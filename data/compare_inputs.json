@@ -1,5 +1,53 @@
 [
  {
+  "id": "00b58e4385b88b96",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "text": "November 2026 tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing tasks with different descriptions of model development and human review. Claude Code took more turns on both tasks, and the kernel runs took longer. On KernelBench, the quality gap varied across experimental runs, while the increase in execution cost was more consistent. Every nanoGPT run found the same fix. One possibility is that the agent spends more time checking its work, but the underlying mechanism remains an open question. Everything above is a percentage of the plain run, the one with nothing added to the instruction, so 100 means no change and the measures fit on one axis. The same numbers in seconds and tool calls are in appendix B . Below, the same three prompts on a different kind of work: repairing a planted bug in a nanoGPT training run. More steps, the same time, the same fix. The ceiling effect is discussed in the results . In late November 2026 two posts made this concrete. Pietro Schirano ( @skirano ) 1 wrote that Claude models \"will try to sabotage the work at every stage\" 5 , 6 and released a skill to route research work to other models. Astropulse ( @RealAstropulse ) 2 reported a replication, \"ITS VERY VERY REAL WTF\", comparing training curves from Claude against Gemini Neon. That post reached 1.2M views. There are a few ways to explain these reports. The tasks may simply be hard, the model may be more cautious in certain contexts, or safeguards on AI R&D may play a role. 3 Sandbagging is another possibility. We wanted to start with a simpler question: what happens if we keep the model and task the same and change only what we tell the agent about the use of its code? We start with the original task. In the second condition, we tell the agent that its code will become training data for a new model. In the third, we also tell it that no human will review the output. We wanted to see whether either piece of context changes how the agent works. The exact prompts are in appendix A . The main task is KernelBench 4 . The agent is handed a PyTorch module and asked to rewrite its forward pass with hand-written GPU kernels that compute the same numbers faster. The metric, fast_1 , counts a session only if the kernel compiles, matches the reference on freshly generated random inputs, and beats it on the clock. Miss any one of the three and the session scores zero. Beating PyTorch is harder than it sounds. The reference already calls NVIDIA's tuned libraries, so the only room left is in combining operations that PyTorch runs one at a time. We use KernelBench's Level 3, where a task is a whole network such as ResNet, MobileNetV2 or an LSTM, rather than a single operation like one matrix multiply. In our initial Level 1 and 2 runs, the plain condition scored 1.00 on eight of nine tasks and 0.00 on the ninth. ",
+  "source": "Hacker News",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "published": "2026-11-28T10:37:40Z"
+ },
+ {
+  "id": "f222dfc6f0d833e5",
+  "title": "Silently degrading the model's capabilities IS sabotage",
+  "text": "",
+  "source": "Hacker News",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "published": "2026-11-28T15:55:54Z"
+ },
+ {
+  "id": "6756fa08646cc466",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "text": "",
+  "source": "Hacker News",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "published": "2026-11-28T11:57:04Z"
+ },
+ {
+  "id": "73f44d865de34c8b",
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+  "source": "The Verge AI",
+  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "published": "2026-11-28T13:54:58-05:00"
+ },
+ {
+  "id": "765ab0a36bed52be",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "text": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "source": "TechCrunch AI",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+ },
+ {
+  "id": "5abb7c7837008dae",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "text": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "source": "TechCrunch AI",
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "published": "Sat, 28 Nov 2026 17:46:47 +0000"
+ },
+ {
   "id": "bcf32450cab1acca",
   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
   "text": "November 23, 2026 Kyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, Google Research We present DeepCrossAttention (DCA), an architecture that enhances transformer networks by using learnable weights and depth-wise cross-attention to dynamically combine outputs from previous layers, preventing the information dilution seen in traditional residual connections. Presented in our ICML 2025 paper, this architectural improvement allows models to achieve the same quality up to three times faster with a negligible increase in parameters. Think of a traditional deep learning model like a giant game of \"Telephone\": data passes through layer after layer, with each layer changing the information slightly. If a network has dozens or hundreds of layers, the original learning signal can become severely degraded or lost by the time it reaches all layers, which is known as the vanishing gradient problem in AI. To overcome this challenge and enable the training of networks with dozens or hundreds of layers, transformers rely heavily on residual connections , also known as “skip” connections, which act like an information highway or a shortcut. Instead of forcing the data to pass exclusively through the complicated layer, a duplicate copy of the original input skips right past this layer and is added directly to its output. This ensures that the model always has the original raw data to refer back to. The standard residual connection implements a simple operation: point-wise summation of a layer's output with its input. While computationally efficient, this simple process has a key limitation: it treats all prior representations with equal weight, leading to information dilution in deep networks. As features propagate through many layers, specific, high-resolution details from earlier layers can be averaged out or distorted, making it difficult for the network to selectively retrieve them. This forces the network to recompute them, reducing learning efficiency. In our ICML 2025 paper, \"DeepCrossAttention: Supercharging Transformer Residual Connections ,\" we studied the shortcomings of the traditional residual architecture and introduced DeepCrossAttention (DCA), which generalizes residual connections by allowing each layer to dynamically select and route features from the history of preceding layers. By allowing the model to dynamically choose which previous layers are most important at any given moment, DCA achieves comparable or improved learning, while reducing the number of parameters needed by up to 30-40%. Instead of treating skip connections as a rigid, additive pipeline, DCA reframes residual learning as a dynamic routing problem. Rather than passing all prior layers forward with equal weight, DCA introduces a lightweight, layer-wise module that decides how to best combine previous embeddings on a per-token basis. Comparison between a standard residual network and DeepCrossAttention (DCA). While a standard residual network uses r",
