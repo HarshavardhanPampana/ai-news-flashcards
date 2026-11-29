@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "time": "2026-11-29T07:38:44+00:00",
+   "collected": 320,
+   "after_fuzzy": 2,
+   "after_semantic": 1,
+   "fuzzy_removed": 318,
+   "semantic_removed": 1,
+   "summarized": 1,
+   "cards_added": 1,
+   "explored": 0,
+   "followups": 0,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 10,
+   "ml": true
+  },
+  {
    "time": "2026-11-28T20:16:41+00:00",
    "collected": 323,
    "after_fuzzy": 7,
@@ -101,26 +118,32 @@
    "ml": true
   }
  ],
- "updated": "2026-11-28T20:16:41+00:00",
- "cards": 940,
+ "updated": "2026-11-29T07:38:44+00:00",
+ "cards": 927,
  "mlp": {
   "category": {
-   "accuracy": 0.805,
-   "baseline_majority": 0.6,
-   "n_train": 779,
-   "n_test": 195,
+   "accuracy": 0.787,
+   "baseline_majority": 0.59,
+   "n_train": 752,
+   "n_test": 188,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.774,
-   "baseline_majority": 0.595,
-   "n_train": 779,
-   "n_test": 195,
-   "params": 49925,
-   "within_1_star": 0.99
+   "accuracy": 0.761,
+   "baseline_majority": 0.601,
+   "n_train": 752,
+   "n_test": 188,
+   "params": 49796,
+   "within_1_star": 0.973
   }
  },
  "semantic_examples": [
+  {
+   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "matches": "Tidal will start banning AI-generated music next month",
+   "similarity": 0.939,
+   "source": "Ars Technica AI"
+  },
   {
    "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
    "matches": "Tidal will start banning AI-generated music next month",
@@ -183,9 +206,9 @@
   }
  ],
  "agreement": {
-  "cards": 82,
-  "category": 0.756,
-  "importance_exact": 0.805,
+  "cards": 83,
+  "category": 0.747,
+  "importance_exact": 0.807,
   "importance_within_1": 1.0
  }
 }
