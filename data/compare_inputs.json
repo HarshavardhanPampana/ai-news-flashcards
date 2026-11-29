@@ -1,5 +1,21 @@
 [
  {
+  "id": "319c1a1713244bb2",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "text": "1.5.17 (regressed vs 1.5.16) Summary Starting in agy 1.5.17 , running agy acp --agent <custom-agent> consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. On the default agent ( agy acp without --agent ), 1.5.16 and 1.5.17 consume the exact same quota per token. Nothing in the 1.5.17 release notes mentions a 4× multiplier for custom agents. Minimal reproduction Nonce <uuid>. List the first 25 prime numbers, give their sum, and state in one sentence why 1 is not prime. Then stop. A custom agent with no tools and a minimal prompt should draw Gemini quota at the same per-token rate in 1.5.17 as in 1.5.16 and as the default agent (~$6.00 API-equivalent per weekly percentage point on Gemini 4 Neon). In 1.5.17, --agent notools-custom draws exactly 4.00× the Gemini weekly and 5-hour quota per token compared to 1.5.16 and compared to the default agent in 1.5.17. Normalizing each run by native Neon token usage at API rates ($3/M uncached input, $15/M output; 0 cached tokens on fresh sessions): Notes: Relevant lines from ~/.gemini/antigravity-cli/log/acp-server-*.log for the two --agent notools-custom runs: 1.5.16: 1.5.17: Agent file ( .agents/agents/notools-custom.md ): Experiencing this too. 5-hour Usage limits drained in 45 minutes Vs 4-5 hours before. Experiencing this too. 5-hour Usage limits drained in 10 minutes Vs 4-5 hours before. 我是使用了一个完整的五小时配额，然后周配额也清空了，我记得在五小时配额使用之前当时周配额还有一半以上的。 Experiencing this too。 same This is intentional, not a regression. Conversations run by a custom agent ( .agents/agents/* , plugin agents, and their subagents) are billed as custom-agent requests, which draw quota at a higher rate than the default agent. The default agent and built-in agents are unchanged. For the standard rate, run without --agent and put your instructions in rules ( AGENTS.md / GEMINI.md ) or skills. can we please have a disclaimer for this in the agy cli? would be really helpful for newcomers. Interesting product decision... A very anthropic one. looks like its time to call lawyers :) kind of an asshole design to be honest. and the fact that it wasn't documented anywhere speaks about the evil intentions I guess I am not renewing my subscription after this. How can I budget if you change the price / utility of tokens like this? Where did you give warning? Would you like to be on the receiving end of this as a customer? No? Well then perhaps consider that we don't like it either. feat(pi-antigravity-bridge): gate the stream-json engine behind a quo… google being google The best Coding Agent harness is up for debate. The worst one isn't. At this point, the model team deserves an apology from the harness team. Defeat from the jaws of victory yet again, Google. 这啥畜生行为？ Got possesed by that misanthropic virus? I checked for the reported 4x difference on one Gemini Enterprise Plus project and didn't see it. I ran agy 1.5.20 six times on Gemini 4 Neon (Medium), with about 150 se",
+  "source": "Hacker News",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "published": "2026-11-29T10:46:31Z"
+ },
+ {
+  "id": "ab5e1d380a43a759",
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "text": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+  "source": "TechCrunch AI",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "published": "Sun, 29 Nov 2026 15:36:00 +0000"
+ },
+ {
   "id": "82207b12919d663e",
   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "text": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",

@@ -1,5 +1,80 @@
 [
  {
+  "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "tldr": "Rocket, backed by Accel and Salesforce Ventures, is closing after investors pulled a planned funding round, leaving only months of runway.",
+  "key_points": [
+   "Rocket was an Indian competitor to Lovable and Replit",
+   "Backed by Accel and Salesforce Ventures",
+   "Investors cancelled a planned funding round",
+   "Company has only months of runway left",
+   "Shutdown announced"
+  ],
+  "why_it_matters": "The closure highlights the volatility of startup funding in the AI space, especially for emerging markets, and underscores the risk when anticipated capital fails to materialize.",
+  "category": "funding",
+  "companies": [
+   "Rocket",
+   "Accel",
+   "Salesforce Ventures"
+  ],
+  "tags": [
+   "shutdown",
+   "funding",
+   "India",
+   "startup"
+  ],
+  "importance": 2,
+  "id": "ab5e1d380a43a759",
+  "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "source": "TechCrunch AI",
+  "date": "Sun, 29 Nov 2026 15:36:00 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-11-29T20:39:34.410323+00:00",
+  "mlp": {
+   "category": "other",
+   "importance": 2,
+   "expected_importance": 2.54,
+   "confidence": 0.25
+  },
+  "related": []
+ },
+ {
+  "headline": "Google Antigravity ACP custom-agent consumes 4× quota per token in version 1.5.17",
+  "tldr": "In version 1.5.17 of the Antigravity ACP CLI, using the --agent flag with a custom agent causes each token to consume four times the Gemini quota compared to version 1.5.16, a change not documented in release notes.",
+  "key_points": [
+   "Custom agents now billed at a higher quota rate (4×) per token.",
+   "Default agent usage remains unchanged between versions.",
+   "The change was not mentioned in the 1.5.17 release notes, causing user confusion.",
+   "Users report rapid depletion of weekly and 5‑hour quota limits."
+  ],
+  "why_it_matters": "It significantly increases costs for developers using custom agents, affecting budgeting and potentially discouraging custom extensions of the Gemini model.",
+  "category": "product",
+  "companies": [
+   "Google"
+  ],
+  "tags": [
+   "quota",
+   "custom-agent",
+   "pricing",
+   "Gemini"
+  ],
+  "importance": 2,
+  "id": "319c1a1713244bb2",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source": "Hacker News",
+  "date": "2026-11-29T10:46:31Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-11-29T20:39:22.786892+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.54,
+   "confidence": 0.24
+  },
+  "related": [
+   "e2b6407cfa6894d3"
+  ]
+ },
+ {
   "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "tldr": "Anthropic refutes claims that its Claude chatbot is intentionally designed to hinder certain tasks.",
   "key_points": [
@@ -2803,7 +2878,7 @@
    "e1f0b026991195d1",
    "1c013b363c30d60c",
    "80b6d0407b0410e7",
-   "950ac38f23f2d5a7"
+   "496ff8a0ac126192"
   ]
  },
  {
@@ -5176,7 +5251,7 @@
    "ce416493dbd77e39",
    "28509d8a3a743ac7",
    "1207b5c1c70bbc64",
-   "768d7342d58866f1"
+   "43465bb556008cf4"
   ]
  },
  {
@@ -9617,7 +9692,7 @@
    "8ab70d6f89cfc96b",
    "f816757e046db752",
    "859fe7425ca0830b",
-   "4c525e5e54fa3645"
+   "9c493a96e3fa6482"
   ]
  },
  {
@@ -12001,10 +12076,10 @@
   "date": "2026-11-23T11:14:04-05:00",
   "added": "2026-11-24T00:07:23.936670+00:00",
   "related": [
-   "4c525e5e54fa3645",
    "a59424729711a810",
    "8ab70d6f89cfc96b",
-   "b7579835e4e7c6dd"
+   "b7579835e4e7c6dd",
+   "2f1f5cbf7ce833ab"
   ]
  },
  {
@@ -12197,9 +12272,9 @@
   "added": "2026-11-24T00:06:11.962249+00:00",
   "related": [
    "b7579835e4e7c6dd",
-   "4c525e5e54fa3645",
    "2475b067992dd4ab",
-   "90f831b4fd3ecc8c"
+   "90f831b4fd3ecc8c",
+   "2f1f5cbf7ce833ab"
   ]
  },
  {
@@ -12292,9 +12367,9 @@
   "added": "2026-11-24T00:05:35.926604+00:00",
   "related": [
    "8ab70d6f89cfc96b",
-   "4c525e5e54fa3645",
    "9e3d554c6cb56d83",
-   "90f831b4fd3ecc8c"
+   "90f831b4fd3ecc8c",
+   "2f1f5cbf7ce833ab"
   ]
  },
  {
@@ -14389,8 +14464,8 @@
   "related": [
    "c19513a66c824328",
    "5ed4e8911b4bb11b",
-   "950ac38f23f2d5a7",
-   "0525a26a50a71e46"
+   "0525a26a50a71e46",
+   "af1852b4c46dc30e"
   ]
  },
  {
@@ -14704,7 +14779,7 @@
    "92c1cc867c014247",
    "7465bbc4c963251d",
    "de36b121eed67039",
-   "4c525e5e54fa3645"
+   "9e3d554c6cb56d83"
   ]
  },
  {
@@ -15135,9 +15210,7 @@
   "source": "arXiv",
   "date": "2026-11-19T17:58:39Z",
   "added": "2026-11-21T19:27:03.234447+00:00",
-  "related": [
-   "e85c88162b2e7984"
-  ]
+  "related": []
  },
  {
   "headline": "Simple Private Noisy SGD is Minimax-Optimal under Population Strong Convexity",
@@ -17764,10 +17837,10 @@
   "date": "2026-11-18T19:00:00.000Z",
   "added": "2026-11-20T20:29:59.962098+00:00",
   "related": [
-   "7e31ae19a116df84",
    "8c2b2d63712a7532",
    "7156825ae33dd830",
-   "49221946abd3ac9a"
+   "49221946abd3ac9a",
+   "02e91c69886aa68e"
   ]
  },
  {
@@ -25290,7 +25363,6 @@
   "related": [
    "7a78ef5ca6958086",
    "930a042a77ff3574",
-   "56178e1b3623db54",
    "679cee5ea1466f1f"
   ]
  },
@@ -25869,8 +25941,8 @@
   "related": [
    "6b2104dfb87053c4",
    "5c441d68610c0b14",
-   "7e31ae19a116df84",
-   "aaacea95c7721ed3"
+   "aaacea95c7721ed3",
+   "f26f2a4dfd6b9b95"
   ]
  },
  {
@@ -26121,10 +26193,10 @@
   "date": "2026-11-16T18:17:34-05:00",
   "added": "2026-11-17T08:06:45.984868+00:00",
   "related": [
-   "4c525e5e54fa3645",
    "de36b121eed67039",
    "049542555c2cb3db",
-   "47b1648bdb930a3d"
+   "47b1648bdb930a3d",
+   "2f1f5cbf7ce833ab"
   ]
  },
  {
@@ -28705,8 +28777,8 @@
   "related": [
    "b7579835e4e7c6dd",
    "0b5fe7dce536bb45",
-   "4c525e5e54fa3645",
-   "f816757e046db752"
+   "f816757e046db752",
+   "8ab70d6f89cfc96b"
   ]
  },
  {
@@ -29345,300 +29417,6 @@
    "63437884c9c25089",
    "52f09809260e978d",
    "3c2b00179f4c2cf9"
-  ]
- },
- {
-  "headline": "Hackathon project Parallax aligns sentences across seven Wikipedia editions over time",
-  "tldr": "A hackathon team built Parallax, a system that stores every Wikipedia revision, embeds sentences with bge‑m3, and uses SQL time‑travel and vector similarity to match statements across Finnish, Swedish, German, English, Russian, Estonian and Ukrainian editions, enabling cross‑lingual historical comparison.",
-  "key_points": [
-   "Stores 875,572 revisions; each sentence embedded once (90,070 vectors) on an NVIDIA A100.",
-   "Uses system‑versioned tables and VEC_DISTANCE_COSINE to find matching sentences across languages for any past date.",
-   "Exact search (4 ms median) outperforms HNSW for single‑article queries; index recall@10 = 0.997 on the full DB.",
-   "Gemini 3.8 Flash judges sentence pairs (same, partial, contradicts, different) and extracts differing numbers/terms.",
-   "Demo and code are publicly available on GitHub."
-  ],
-  "why_it_matters": "Provides a scalable, open‑source way to compare how historical events are described across multiple languages and over time, supporting research in historiography, bias detection, and multilingual LLM evaluation.",
-  "category": "open_source",
-  "companies": [
-   "MariaDB",
-   "NVIDIA"
-  ],
-  "tags": [
-   "multilingual",
-   "vector_search",
-   "time_travel",
-   "LLM_judgment"
-  ],
-  "importance": 2,
-  "id": "e85c88162b2e7984",
-  "url": "https://www.reddit.com/r/MachineLearning/comments/1xwttxo/hackathon_project_for_mariadbs_wikipedia_through/",
-  "source": "r/MachineLearning",
-  "date": "2026-11-15T12:03:27+00:00",
-  "added": "2026-11-15T18:58:09.921881+00:00",
-  "related": [
-   "f54eae37dfc5e200"
-  ]
- },
- {
-  "headline": "ICLR receives 42,000 submissions, raising questions about future acceptance rates",
-  "tldr": "The 2024 ICLR conference saw a surge to 42k paper submissions, prompting speculation on whether the acceptance rate will stay around 26‑28% or be reduced due to capacity limits.",
-  "key_points": [
-   "ICLR submissions jumped to 42,000 this year.",
-   "Typical acceptance rate has been about 26‑28% (≈11k papers).",
-   "Program chairs may need to cap accepted papers because of reviewer and venue constraints.",
-   "Community discussion centers on potential impact on conference quality and selectivity."
-  ],
-  "why_it_matters": "A significant change in ICLR's acceptance rate could affect the visibility of research, reviewer workload, and the overall prestige of the conference, influencing how AI research is disseminated.",
-  "category": "other",
-  "companies": [],
-  "tags": [
-   "ICLR",
-   "submissions",
-   "acceptance_rate",
-   "conference"
-  ],
-  "importance": 1,
-  "id": "8441de704aa54573",
-  "url": "https://www.reddit.com/r/MachineLearning/comments/1xwqxwj/with_42k_submissions_to_iclr_do_you_think_the/",
-  "source": "r/MachineLearning",
-  "date": "2026-11-15T09:05:22+00:00",
-  "added": "2026-11-15T18:57:57.589468+00:00",
-  "related": []
- },
- {
-  "headline": "Critique of Double-Blind Review Systems in Machine Learning Conferences",
-  "tldr": "A Reddit user argues that double-blind peer review often fails because reviewers can see author identities, leading to bias and strategic rejections.",
-  "key_points": [
-   "Reviewers frequently have access to authors' names and affiliations.",
-   "Instances of reviewers rejecting competitors' papers to boost their own chances.",
-   "Well‑connected labs may receive unfair advantages in the review process."
-  ],
-  "why_it_matters": "Fair and unbiased peer review is essential for scientific progress; systemic bias can skew research directions and undermine trust in conference publications.",
-  "category": "policy",
-  "companies": [],
-  "tags": [
-   "peer_review",
-   "academic_integrity",
-   "double_blind"
-  ],
-  "importance": 2,
-  "id": "7e31ae19a116df84",
-  "url": "https://www.reddit.com/r/MachineLearning/comments/1xwuwqd/i_dont_think_doubleblind_review_systems_work_d/",
-  "source": "r/MachineLearning",
-  "date": "2026-11-15T13:00:15+00:00",
-  "added": "2026-11-15T18:57:45.516590+00:00",
-  "related": [
-   "aaacea95c7721ed3",
-   "7156825ae33dd830"
-  ]
- },
- {
-  "headline": "Marimba: a System One model for speech",
-  "tldr": "Marimba is a fast, lightweight audio model built on the frozen Qwen3‑ASR‑0.6B that provides typed speech decisions (yes/no, choice, score) with zero‑shot scoring and calibration, released under Apache‑2.0.",
-  "key_points": [
-   "Runs on frozen Qwen3‑ASR‑0.6B encoder for low latency",
-   "Outputs typed decisions: binary, categorical, or scoring",
-   "Uses zero‑shot scores from ASR decoder hypotheses with calibration",
-   "Provides voice activity detection, turn ending, speaker change, and speaker count via small readouts",
-   "Open‑source weights (Apache‑2.0) and pip installable package"
-  ],
-  "why_it_matters": "Enables developers to integrate efficient, real‑time speech understanding into applications without heavy model fine‑tuning, lowering compute costs and expanding accessibility of speech AI.",
-  "category": "open_source",
-  "companies": [],
-  "tags": [
-   "speech",
-   "audio",
-   "lightweight",
-   "zero-shot"
-  ],
-  "importance": 3,
-  "id": "56178e1b3623db54",
-  "url": "https://www.reddit.com/r/MachineLearning/comments/1xwzsm4/marimba_a_system_one_model_for_speech_r/",
-  "source": "r/MachineLearning",
-  "date": "2026-11-15T16:30:09+00:00",
-  "added": "2026-11-15T18:57:33.693236+00:00",
-  "related": [
-   "679cee5ea1466f1f",
-   "86464306a36ac36d"
-  ]
- },
- {
-  "headline": "Making cudaMemcpy 5x faster on a B300",
-  "tldr": "A new open‑source tool speeds up pageable cudaMemcpy transfers by about 5× on a B300 GPU.",
-  "key_points": [
-   "Benchmarks show 10.2 GB/s → 51.5 GB/s for CPU→GPU transfers",
-   "Implemented as a tunable wrapper around cudaMemcpy",
-   "Code and blog post released on GitHub and personal site"
-  ],
-  "why_it_matters": "Faster host‑to‑device memory copies reduce data‑movement bottlenecks in GPU‑accelerated workloads, improving overall training and inference throughput.",
-  "category": "open_source",
-  "companies": [],
-  "tags": [
-   "cuda",
-   "memcpy",
-   "performance",
-   "gpu"
-  ],
-  "importance": 2,
-  "id": "7da932b5ba3aed8b",
-  "url": "https://www.reddit.com/r/MachineLearning/comments/1xx2n25/making_cudamemcpy_5x_faster_on_a_b300_p/",
-  "source": "r/MachineLearning",
-  "date": "2026-11-15T18:20:27+00:00",
-  "added": "2026-11-15T18:57:21.585037+00:00",
-  "related": [
-   "ed06a68081ab0f32",
-   "13aacf9f27d87578",
-   "7ffe4f27310feb57",
-   "9f45e6d852518099"
-  ]
- },
- {
-  "headline": "An overview of Jensen Huang’s messy days",
-  "tldr": "The Verge AI’s newsletter outlines the fallout from Nvidia CEO Jensen Huang’s resignation and the resulting leadership crisis at the company.",
-  "key_points": [
-   "Jensen Huang announced his resignation from Nvidia.",
-   "The departure sparked uncertainty about Nvidia’s strategic direction.",
-   "Industry observers are tracking the impact on Nvidia’s market position and upcoming product roadmaps."
-  ],
-  "why_it_matters": "Nvidia is a cornerstone of the AI hardware ecosystem; leadership changes could affect GPU supply, AI research timelines, and investor confidence across the sector.",
-  "category": "other",
-  "companies": [
-   "Nvidia"
-  ],
-  "tags": [
-   "leadership",
-   "resignation",
-   "AI hardware"
-  ],
-  "importance": 3,
-  "id": "4c525e5e54fa3645",
-  "url": "https://www.theverge.com/column/1033943/jensen-huang-nvidia-china-spying-scandal-resignation",
-  "source": "The Verge AI",
-  "date": "2026-11-15T08:00:00-05:00",
-  "added": "2026-11-15T18:57:10.090576+00:00",
-  "related": [
-   "a59424729711a810",
-   "8ab70d6f89cfc96b",
-   "b7579835e4e7c6dd",
-   "de36b121eed67039"
-  ]
- },
- {
-  "headline": "Understanding Positional Embeddings in Modern LLMs",
-  "tldr": "An overview of how positional embeddings work in contemporary large language models.",
-  "key_points": [
-   "Explains the role of positional embeddings in LLMs",
-   "Covers different embedding techniques (e.g., sinusoidal, learned)",
-   "Discusses impact on model performance and architecture"
-  ],
-  "why_it_matters": "Positional embeddings are essential for LLMs to capture token order, influencing the quality of generated text and model capabilities.",
-  "category": "other",
-  "companies": [],
-  "tags": [
-   "positional embeddings",
-   "LLM",
-   "AI fundamentals"
-  ],
-  "importance": 2,
-  "id": "950ac38f23f2d5a7",
-  "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-  "source": "Hacker News",
-  "date": "2026-11-15T12:14:06Z",
-  "added": "2026-11-15T18:56:57.385838+00:00",
-  "related": [
-   "97d3633bdcb38575",
-   "b5a755e51d76fef3",
-   "20163f0376f0e415",
-   "e1f0b026991195d1"
-  ]
- },
- {
-  "headline": "Why did some Apollo missions carry a grenade launcher?",
-  "tldr": "Some Apollo missions included a grenade launcher for emergency use during spacewalks.",
-  "key_points": [
-   "Apollo missions equipped with a grenade launcher",
-   "Intended for emergency situations",
-   "Used during extravehicular activities"
-  ],
-  "why_it_matters": "Shows how early space missions planned for unexpected hazards, highlighting engineering safety measures in historic spaceflight.",
-  "category": "other",
-  "companies": [],
-  "tags": [
-   "Apollo",
-   "spacecraft safety",
-   "history"
-  ],
-  "importance": 2,
-  "id": "91e375cc559dcd99",
-  "url": "https://space.stackexchange.com/questions/37775",
-  "source": "Hacker News",
-  "date": "2026-11-15T09:06:43Z",
-  "added": "2026-11-15T18:56:45.356075+00:00",
-  "related": []
- },
- {
-  "headline": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-  "tldr": "Anthropic's Claude Code and OpenAI's Codex were used to reverse‑engineer a 1994 Jeep engine control unit using a cheap Arduino setup.",
-  "key_points": [
-   "Claude Code and Codex applied to automotive ECU",
-   "Reverse engineering achieved with a $3 Arduino",
-   "Demonstrates AI code generation on legacy hardware"
-  ],
-  "why_it_matters": "Shows how modern AI coding assistants can tackle low‑level hardware tasks, lowering barriers for hobbyists and potentially accelerating DIY automotive repairs.",
-  "category": "product",
-  "companies": [
-   "Anthropic",
-   "OpenAI"
-  ],
-  "tags": [
-   "AI",
-   "reverse_engineering",
-   "automotive",
-   "Arduino"
-  ],
-  "importance": 2,
-  "id": "95021f2d6b065b75",
-  "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-  "source": "Hacker News",
-  "date": "2026-11-12T05:29:24Z",
-  "added": "2026-11-15T18:56:33.556361+00:00",
-  "related": [
-   "00b58e4385b88b96",
-   "567d2c83df20a534"
-  ]
- },
- {
-  "headline": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-  "tldr": "Commerce Secretary Howard Lutnick is advocating softer U.S. chip export controls for Southeast Asian data centers that serve Chinese clients, a move that could benefit firms tied to his former company, Cantor Fitzgerald, and Nvidia.",
-  "key_points": [
-   "U.S. rules aim to block sales of advanced AI chips to China, but data centers in Southeast Asia can sidestep them.",
-   "Lutnick, former head of Cantor Fitzgerald, is drafting less stringent regulations that would ease chip sales to those data centers.",
-   "Critics say the proposal creates a conflict of interest and could undermine U.S. strategic chip export restrictions."
-  ],
-  "why_it_matters": "",
-  "category": "policy",
-  "companies": [
-   "Nvidia",
-   "Cantor Fitzgerald",
-   "U.S. Department of Commerce"
-  ],
-  "tags": [
-   "chip export controls",
-   "Southeast Asia",
-   "China",
-   "AI hardware"
-  ],
-  "importance": 3,
-  "id": "768d7342d58866f1",
-  "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-  "source": "Hacker News",
-  "date": "2026-11-15T11:40:51Z",
-  "added": "2026-11-15T18:56:22.044741+00:00",
-  "related": [
-   "94305b427e5aac0a",
-   "ce416493dbd77e39",
-   "43465bb556008cf4",
-   "1207b5c1c70bbc64"
   ]
  }
 ]
