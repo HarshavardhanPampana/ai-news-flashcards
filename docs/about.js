@@ -10,8 +10,10 @@ const bar = (label, v, cls = "", text) =>
   `<div class="barrow"><span>${label}</span><div class="track"><div class="fill ${cls}" style="width:${Math.round((v || 0) * 100)}%"></div></div><b>${text ?? pct(v)}</b></div>`;
 
 async function main() {
-  const [stats, images, compare, cards] = await Promise.all(
-    ["stats.json", "images.json", "compare.json", "cards.json"].map(getJSON));
+  const [stats, images, compare, cards, hype, fc] = await Promise.all(
+    ["stats.json", "images.json", "compare.json", "cards.json", "hype.json", "factcheck.json"].map(getJSON));
+  renderFactcheck(fc);
+  renderHype(hype, stats?.hype, cards || []);
   const runs = stats?.runs || [];
   const nImg = Object.keys(images?.images || {}).length;
 
@@ -157,3 +159,117 @@ main();
   draw();
   new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 })();
+
+
+// ---------- hype detector: model comparison, per-source scores, training curve ----------
+const pct1 = (x) => (x == null ? "–" : (x * 100).toFixed(1) + "%");
+function renderHype(h, live, cards) {
+  if (!h?.models?.length) {
+    $("hypeTable").innerHTML = `<p class="empty-note">Run <code>python -m train.hype</code> to train the hype detector.</p>`;
+    return;
+  }
+  const num = (v) => (v == null ? "–" : v.toFixed(3));
+  const params = (n) => (!n ? "–" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : n);
+  const shipped = h.models.find((m) => m.shipped);
+  if (shipped) $("hypeModelInfo").innerHTML =
+    `${params(shipped.trainable_params)} params, every weight fine-tuned · test F1 ${num(shipped.test.f1)} · ` +
+    `${shipped.onnx_int8_mb} MB int8 ONNX · pipeline <i>and</i> browser`;
+  $("hypeTable").innerHTML = `<h3>Held-out test set <span class="muted" style="font-weight:400;font-size:13px">· ${h.dataset.test.toLocaleString()} headlines
+      from <a href="${esc(h.dataset.url)}" target="_blank" rel="noopener">${esc(h.dataset.name)}</a></span></h3>
+    <div class="table-scroll"><table class="runs"><thead><tr><th>Model</th><th>Type</th><th class="num">Trainable params</th>
+      <th class="num">Accuracy</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th><th class="num">AUC</th>
+      ${h.ai_examples ? `<th class="num">AI headlines acc.</th>` : ""}<th class="num">Train time</th></tr></thead><tbody>
+    ${h.models.map((m) => `<tr class="${m.shipped ? "ship" : ""}"><td><b>${esc(m.name)}</b>${m.shipped ? `<span class="ship-tag">on the site</span>` : ""}</td>
+      <td>${esc(m.kind)}</td><td class="num">${params(m.trainable_params)}</td>
+      <td class="num">${pct1(m.test.accuracy)}</td><td class="num">${num(m.test.precision)}</td><td class="num">${num(m.test.recall)}</td>
+      <td class="num"><b>${num(m.test.f1)}</b></td><td class="num">${num(m.test.auc)}</td>
+      ${h.ai_examples ? `<td class="num">${m.ai_examples ? pct(m.ai_examples.accuracy) : "–"}</td>` : ""}
+      <td class="num">${m.train_seconds != null ? Math.round(m.train_seconds) + "s" : "–"}</td></tr>`).join("")}
+    </tbody></table></div>
+    <p class="note">The <b>MLP on frozen MiniLM</b> uses the same input features as the pipeline's importance MLP: the encoder
+      stays fixed and only a small network on top learns. <b>Fine-tuning</b> updates every weight of the encoder, so it can learn
+      what hype <i>sounds</i> like (second person, teasers, superlatives) rather than what the story is <i>about</i>.
+      ${h.ai_examples ? `"AI headlines" is a small check of ${h.ai_examples} headlines we wrote ourselves in the style of AI news
+      (half hype, half plain) to see how the model does outside the training data's domain. It's illustrative, not a benchmark.` : ""}
+      ${shipped?.onnx_agrees_with_pytorch != null ? `<br>The site runs an int8 version: ${shipped.onnx_int8_mb} MB, agrees with the full model on
+      ${pct1(shipped.onnx_agrees_with_pytorch)} of test headlines, about ${shipped.cpu_ms_per_headline} ms per headline on a CPU.` : ""}</p>`;
+
+  // per-source (from stats.json if the pipeline has run with the model, else computed from cards.json)
+  let src = live?.by_source;
+  if (!src) {
+    const g = {};
+    cards.filter((c) => c.hype).forEach((c) => (g[c.source] ||= []).push(c.hype.score));
+    src = Object.entries(g).map(([s, v]) => ({ source: s, cards: v.length, mean: v.reduce((a, b) => a + b, 0) / v.length,
+      hype_share: v.filter((x) => x >= 0.5).length / v.length })).sort((a, b) => b.mean - a.mean);
+  }
+  const tvh = live?.title_vs_headline;
+  $("hypeSources").innerHTML = `<h3>Hype by source</h3>${src.length ? `<div class="bars hype">
+    ${src.filter((r) => r.cards >= 3).slice(0, 9).map((r) => bar(`${esc(r.source)} <span class="muted">(${r.cards})</span>`, r.hype_share)).join("")}</div>
+    <p class="note">Share of each source's cards the detector calls hype (score ≥ 50%).
+    ${tvh?.cards ? `On ${tvh.cards} cards where we kept the outlet's original title, the average hype score was
+      ${pct(tvh.mean_title)} for the title and ${pct(tvh.mean_headline)} for the LLM's headline: the LLM's version was calmer
+      ${pct(tvh.llm_calmer)} of the time.` : ""}</p>` : `<p class="empty-note">Appears after the next pipeline run.</p>`}`;
+
+  const ft = h.models.filter((m) => m.history);
+  $("hypeCurve").innerHTML = `<h3>Training</h3>${ft.map((m) => `<p><b>${esc(m.name)}</b> <span class="muted">· ${esc(m.base)} ·
+      ${m.epochs} epochs · lr ${m.lr} · batch ${m.batch_size} · ${esc(m.device)}</span></p>
+    <div class="bars hype">${m.history.map((e) => bar(`Epoch ${e.epoch} <span class="muted">loss ${e.train_loss.toFixed(3)}</span>`,
+      e.val_f1, "", e.val_f1.toFixed(3))).join("")}</div>`).join("")}
+    <p class="note">Bars show validation F1 after each epoch. The best epoch is kept (early stopping). Data split 80/10/10
+      (${h.dataset.train.toLocaleString()} / ${h.dataset.val.toLocaleString()} / ${h.dataset.test.toLocaleString()}), stratified, fixed seed.</p>`;
+}
+
+
+// ---------- fact checker: NLI model comparison, confusion matrix, examples ----------
+function renderFactcheck(f) {
+  if (!f?.models?.length) {
+    $("fcTable").innerHTML = `<p class="empty-note">Run <code>python -m eval.factcheck_eval</code> to measure the fact checker.</p>`;
+    return;
+  }
+  const n = f.claims.supported + f.claims.contradicted + f.claims.unverified;
+  const ship = f.models.find((m) => m.shipped) || f.models[0];
+  $("nliModel").textContent = ship.name.split(" (")[0];
+  $("nliInfo").innerHTML = `Natural language inference · ${ship.int8_mb} MB int8 ONNX · when it says "supported" it's right
+    ${pct(ship.precision_supported)} of the time · runs in your browser`;
+  const rc = f.real_claims, nReal = rc ? rc.supported + rc.contradicted + rc.unverified : 0;
+  $("fcTable").innerHTML = `<h3>Test set <span class="muted" style="font-weight:400;font-size:13px">· ${n} generated claims
+      (${f.claims.supported} supported, ${f.claims.contradicted} contradicted, ${f.claims.unverified} made up)${rc ? ` + ${nReal} hand-written` : ""}</span></h3>
+    <div class="table-scroll"><table class="runs"><thead><tr><th>NLI model</th><th class="num">Size</th>
+      <th class="num">Supported vs not</th><th class="num">"Supported" precision</th><th class="num">3-way accuracy</th>
+      <th class="num">Finds supported</th><th class="num">Finds contradicted</th><th class="num">Fakes not supported</th>
+      ${f.real_claims ? `<th class="num">Hand-written claims, fully correct</th>` : ""}<th class="num">ms / sentence</th></tr></thead><tbody>
+    ${f.models.map((m) => { const fake = f.claims.unverified ? 1 - m.confusion.unverified.supported / f.claims.unverified : null; return `<tr class="${m.shipped ? "ship" : ""}">
+      <td><b>${esc(m.name)}</b>${m.shipped ? `<span class="ship-tag">on the site</span>` : ""}</td><td class="num">${m.int8_mb} MB</td>
+      <td class="num"><b>${pct(m.accuracy_supported_vs_not)}</b></td><td class="num">${pct(m.precision_supported)}</td>
+      <td class="num">${pct(m.accuracy_3way)}</td><td class="num">${pct(m.recall_by_class.supported)}</td>
+      <td class="num">${pct(m.recall_by_class.contradicted)}</td><td class="num">${pct(fake)}</td>
+      ${f.real_claims ? `<td class="num"><b>${m.real ? pct(m.real.accuracy_3way) : "–"}</b></td>` : ""}<td class="num">${m.cpu_ms_per_pair}</td></tr>`; }).join("")}
+    </tbody></table></div>
+    <p class="note"><b>How the claims were made.</b> <i>Supported</i>: a key point from a card whose facts (numbers, companies,
+      most words) also appear in that card's headline or TL;DR. The key point itself is hidden, so the model has to match a
+      paraphrase. <i>Contradicted</i>: the same kind of key point with one number or company changed. <i>Made up</i>: ${f.claims.unverified}
+      fake AI headlines we wrote ourselves. Thresholds were chosen on a separate dev half (${f.dev_claims} claims) and the table
+      reports the other half. ${rc ? `<i>Hand-written</i>: ${nReal} claims typed the way a person would (${rc.supported} true paraphrases,
+      ${rc.contradicted} with a wrong fact, ${rc.unverified} made up). This is the closest to real use, but we wrote them ourselves after reading the deck,
+      so it's optimistic. The generated claims (long technical sentences) are harder.` : ""} Retrieval finds the claim's own story in the top ${f.top_k}
+      ${pct(f.retrieval_recall_at_k)} of the time. Same rules as the site: "supported" needs ≥ ${pct(f.p_min)} entailment; a sentence
+      may only contradict a claim if it's about the same thing (sentence similarity ≥ ${f.contra_sentence_similarity} and
+      ≥ ${pct(f.contra_overlap)} shared words). Otherwise MNLI models call any unrelated sentence a "contradiction". A rule also
+      flags a <b>different number in the same unit</b> ("$8 billion" vs "$81.3 billion") as a contradiction.</p>`;
+
+  const labs = ["supported", "contradicted", "unverified"], name = { supported: "Supported", contradicted: "Contradicted", unverified: "Not found" };
+  const c = ship.confusion;
+  $("fcConfusion").innerHTML = `<h3>Where it goes wrong <span class="muted" style="font-weight:400;font-size:13px">· ${esc(ship.name.split(" (")[0])}</span></h3>
+    <div class="table-scroll"><table class="runs conf nli"><thead><tr><th>True ↓ / verdict →</th>${labs.map((l) => `<th class="num">${name[l]}</th>`).join("")}</tr></thead><tbody>
+    ${labs.map((g) => `<tr><td><b>${g === "unverified" ? "Made up" : name[g]}</b></td>${labs.map((p) =>
+      `<td class="num ${g === p ? "hit" : ""}">${c[g][p]}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <p class="note">It is <b>cautious</b>: it never called a made-up claim "supported", and most mistakes are true or false claims
+      it couldn't confirm ("not found") rather than wrong verdicts. Changed numbers inside long technical sentences are the
+      hardest case for small NLI models.</p>`;
+
+  const vlabel = { supported: "✅ Supported", contradicted: "❌ Contradicted", unverified: "❓ Not found" };
+  $("fcExamples").innerHTML = `<h3>Examples</h3><ul class="fc-ex">${(f.examples || []).map((e) => `<li>
+      <span class="v ${e.verdict === e.gold ? "ok" : "bad"}">${vlabel[e.verdict]}${e.verdict === e.gold ? "" : " ✗"}</span>${esc(e.claim)}
+      ${e.how && e.gold === "contradicted" ? ` <span class="muted">(${esc(e.how)})</span>` : ""}
+      ${e.evidence ? `<q>${esc(e.evidence.sentence)} · ${esc(e.evidence.source || "")}</q>` : ""}</li>`).join("")}</ul>`;
+}

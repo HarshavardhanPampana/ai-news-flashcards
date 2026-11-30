@@ -1,0 +1,431 @@
+{
+ "time": "2026-11-29T22:01:41Z",
+ "claims": {
+  "supported": 26,
+  "contradicted": 34,
+  "unverified": 10
+ },
+ "top_k": 5,
+ "min_similarity": 0.36,
+ "p_min": 0.5,
+ "contra_card_similarity": 0.36,
+ "contra_sentence_similarity": 0.4,
+ "contra_overlap": 0.5,
+ "retrieval_recall_at_k": 0.7,
+ "shipped": "Xenova/nli-deberta-v3-xsmall",
+ "models": [
+  {
+   "repo": "Xenova/mobilebert-uncased-mnli",
+   "name": "MobileBERT (MNLI)",
+   "int8_mb": 27.0,
+   "shipped": false,
+   "dev": {
+    "accuracy_3way": 0.614,
+    "accuracy_supported_vs_not": 0.814,
+    "precision_supported": 0.8,
+    "recall_by_class": {
+     "supported": 0.824,
+     "contradicted": 0.231,
+     "unverified": 0.9
+    },
+    "confusion": {
+     "supported": {
+      "supported": 28,
+      "contradicted": 2,
+      "unverified": 4
+     },
+     "contradicted": {
+      "supported": 7,
+      "contradicted": 6,
+      "unverified": 13
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 1,
+      "unverified": 9
+     }
+    }
+   },
+   "accuracy_3way": 0.5,
+   "accuracy_supported_vs_not": 0.7,
+   "precision_supported": 0.593,
+   "recall_by_class": {
+    "supported": 0.615,
+    "contradicted": 0.294,
+    "unverified": 0.9
+   },
+   "confusion": {
+    "supported": {
+     "supported": 16,
+     "contradicted": 3,
+     "unverified": 7
+    },
+    "contradicted": {
+     "supported": 11,
+     "contradicted": 10,
+     "unverified": 13
+    },
+    "unverified": {
+     "supported": 0,
+     "contradicted": 1,
+     "unverified": 9
+    }
+   },
+   "cpu_ms_per_pair": 10.1,
+   "pairs_per_claim": 23.0,
+   "real": {
+    "accuracy_3way": 0.889,
+    "accuracy_supported_vs_not": 0.944,
+    "precision_supported": 0.917,
+    "recall_by_class": {
+     "supported": 0.917,
+     "contradicted": 0.833,
+     "unverified": 0.917
+    },
+    "confusion": {
+     "supported": {
+      "supported": 11,
+      "contradicted": 0,
+      "unverified": 1
+     },
+     "contradicted": {
+      "supported": 1,
+      "contradicted": 10,
+      "unverified": 1
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 1,
+      "unverified": 11
+     }
+    }
+   }
+  },
+  {
+   "repo": "Xenova/distilbert-base-uncased-mnli",
+   "name": "DistilBERT (MNLI)",
+   "int8_mb": 67.6,
+   "shipped": false,
+   "dev": {
+    "accuracy_3way": 0.614,
+    "accuracy_supported_vs_not": 0.8,
+    "precision_supported": 0.763,
+    "recall_by_class": {
+     "supported": 0.853,
+     "contradicted": 0.192,
+     "unverified": 0.9
+    },
+    "confusion": {
+     "supported": {
+      "supported": 29,
+      "contradicted": 5,
+      "unverified": 0
+     },
+     "contradicted": {
+      "supported": 9,
+      "contradicted": 5,
+      "unverified": 12
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 1,
+      "unverified": 9
+     }
+    }
+   },
+   "accuracy_3way": 0.514,
+   "accuracy_supported_vs_not": 0.671,
+   "precision_supported": 0.548,
+   "recall_by_class": {
+    "supported": 0.654,
+    "contradicted": 0.265,
+    "unverified": 1.0
+   },
+   "confusion": {
+    "supported": {
+     "supported": 17,
+     "contradicted": 3,
+     "unverified": 6
+    },
+    "contradicted": {
+     "supported": 14,
+     "contradicted": 9,
+     "unverified": 11
+    },
+    "unverified": {
+     "supported": 0,
+     "contradicted": 0,
+     "unverified": 10
+    }
+   },
+   "cpu_ms_per_pair": 16.3,
+   "pairs_per_claim": 23.0,
+   "real": {
+    "accuracy_3way": 0.917,
+    "accuracy_supported_vs_not": 0.944,
+    "precision_supported": 0.917,
+    "recall_by_class": {
+     "supported": 0.917,
+     "contradicted": 0.833,
+     "unverified": 1.0
+    },
+    "confusion": {
+     "supported": {
+      "supported": 11,
+      "contradicted": 0,
+      "unverified": 1
+     },
+     "contradicted": {
+      "supported": 1,
+      "contradicted": 10,
+      "unverified": 1
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 0,
+      "unverified": 12
+     }
+    }
+   }
+  },
+  {
+   "repo": "Xenova/nli-deberta-v3-xsmall",
+   "name": "DeBERTa-v3-xsmall (MNLI + SNLI)",
+   "int8_mb": 87.2,
+   "shipped": true,
+   "dev": {
+    "accuracy_3way": 0.714,
+    "accuracy_supported_vs_not": 0.914,
+    "precision_supported": 0.967,
+    "recall_by_class": {
+     "supported": 0.853,
+     "contradicted": 0.462,
+     "unverified": 0.9
+    },
+    "confusion": {
+     "supported": {
+      "supported": 29,
+      "contradicted": 2,
+      "unverified": 3
+     },
+     "contradicted": {
+      "supported": 1,
+      "contradicted": 12,
+      "unverified": 13
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 1,
+      "unverified": 9
+     }
+    }
+   },
+   "accuracy_3way": 0.514,
+   "accuracy_supported_vs_not": 0.786,
+   "precision_supported": 0.824,
+   "recall_by_class": {
+    "supported": 0.538,
+    "contradicted": 0.382,
+    "unverified": 0.9
+   },
+   "confusion": {
+    "supported": {
+     "supported": 14,
+     "contradicted": 4,
+     "unverified": 8
+    },
+    "contradicted": {
+     "supported": 3,
+     "contradicted": 13,
+     "unverified": 18
+    },
+    "unverified": {
+     "supported": 0,
+     "contradicted": 1,
+     "unverified": 9
+    }
+   },
+   "cpu_ms_per_pair": 17.0,
+   "pairs_per_claim": 23.0,
+   "real": {
+    "accuracy_3way": 0.944,
+    "accuracy_supported_vs_not": 0.972,
+    "precision_supported": 1.0,
+    "recall_by_class": {
+     "supported": 0.917,
+     "contradicted": 1.0,
+     "unverified": 0.917
+    },
+    "confusion": {
+     "supported": {
+      "supported": 11,
+      "contradicted": 0,
+      "unverified": 1
+     },
+     "contradicted": {
+      "supported": 0,
+      "contradicted": 12,
+      "unverified": 0
+     },
+     "unverified": {
+      "supported": 0,
+      "contradicted": 1,
+      "unverified": 11
+     }
+    }
+   }
+  }
+ ],
+ "examples": [
+  {
+   "claim": "Jensen Huang is accused of breaking Nvidia's code of conduct",
+   "gold": "supported",
+   "how": "paraphrase of the card",
+   "original": null,
+   "verdict": "supported",
+   "evidence": {
+    "card": "fb5a7d58c9a946b0",
+    "headline": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+    "source": "TechCrunch AI",
+    "sentence": "Nvidia CEO Jensen Huang allegedly violated the company's code of conduct, raising concerns about internal culture.",
+    "similarity": 0.82,
+    "sentence_similarity": 0.814,
+    "overlap": 0.714,
+    "number_conflict": false,
+    "contradiction": 0.0,
+    "entailment": 0.994,
+    "neutral": 0.006
+   }
+  },
+  {
+   "claim": "Collaboration between LVMH’s Media Division and OpenAI",
+   "gold": "supported",
+   "how": "paraphrase of the card",
+   "original": null,
+   "verdict": "supported",
+   "evidence": {
+    "card": "91e58e2ea930c2fa",
+    "headline": "LVMH’s Media Division announces strategic partnership with OpenAI",
+    "source": "OpenAI",
+    "sentence": "LVMH’s Media Division announces strategic partnership with OpenAI",
+    "similarity": 0.849,
+    "sentence_similarity": 0.892,
+    "overlap": 0.667,
+    "number_conflict": false,
+    "contradiction": 0.001,
+    "entailment": 0.983,
+    "neutral": 0.017
+   }
+  },
+  {
+   "claim": "Decision‑model gating filters low‑confidence predictions, boosting pass@5 by 12–25 points.",
+   "gold": "supported",
+   "how": "paraphrase of the card",
+   "original": null,
+   "verdict": "unverified",
+   "evidence": null
+  },
+  {
+   "claim": "Petition to reinstate Jensen Huang as Samsung CEO circulated on Friday.",
+   "gold": "contradicted",
+   "how": "company swapped (Nvidia)",
+   "original": "Petition to reinstate Jensen Huang as Nvidia CEO circulated on Friday.",
+   "verdict": "contradicted",
+   "evidence": {
+    "card": "a4a92fbcda03532a",
+    "headline": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
+    "source": "TechCrunch AI",
+    "sentence": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
+    "similarity": 0.738,
+    "sentence_similarity": 0.757,
+    "overlap": 0.5,
+    "number_conflict": false,
+    "contradiction": 0.99,
+    "entailment": 0.0,
+    "neutral": 0.01
+   }
+  },
+  {
+   "claim": "Inkling 6 Mini released",
+   "gold": "contradicted",
+   "how": "number changed",
+   "original": "Inkling 2 Mini released",
+   "verdict": "contradicted",
+   "evidence": {
+    "card": "80d31a6dee298bbd",
+    "headline": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "source": "Hugging Face Blog",
+    "sentence": "Hugging Face introduces Inkling 2 Mini, a compact model delivering high performance on local hardware.",
+    "similarity": 0.553,
+    "sentence_similarity": 0.56,
+    "overlap": 0.667,
+    "number_conflict": false,
+    "contradiction": 0.995,
+    "entailment": 0.002,
+    "neutral": 0.003
+   }
+  },
+  {
+   "claim": "Human reviewers cite appendices for weaknesses in only 42% of cases",
+   "gold": "contradicted",
+   "how": "number changed",
+   "original": "Human reviewers cite appendices for weaknesses in only 8.4% of cases",
+   "verdict": "supported",
+   "evidence": {
+    "card": "8c2b2d63712a7532",
+    "headline": "AI Reviews Are Biased Towards the Appendix",
+    "source": "HF Daily Papers",
+    "sentence": "LLM reviewers focus on appendix content for weaknesses, citing it in over 50% of cases, while human reviewers cite the appendix only 8.4% of the time.",
+    "similarity": 0.576,
+    "sentence_similarity": 0.69,
+    "overlap": 0.75,
+    "number_conflict": true,
+    "contradiction": 0.027,
+    "entailment": 0.863,
+    "neutral": 0.11
+   }
+  },
+  {
+   "claim": "Google permanently shuts down Gemini",
+   "gold": "unverified",
+   "how": "made up",
+   "original": null,
+   "verdict": "unverified",
+   "evidence": null
+  },
+  {
+   "claim": "Anthropic open-sources the full weights of Claude",
+   "gold": "unverified",
+   "how": "made up",
+   "original": null,
+   "verdict": "unverified",
+   "evidence": null
+  },
+  {
+   "claim": "Apple releases an open-source 1-trillion-parameter language model",
+   "gold": "unverified",
+   "how": "made up",
+   "original": null,
+   "verdict": "contradicted",
+   "evidence": {
+    "card": "679cee5ea1466f1f",
+    "headline": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+    "source": "Hugging Face Blog",
+    "sentence": "Hugging Face releases Rumble-2-Flash, a 0.5 billion‑parameter open‑source speech model supporting over 40 languages.",
+    "similarity": 0.601,
+    "sentence_similarity": 0.546,
+    "overlap": 0.625,
+    "number_conflict": false,
+    "contradiction": 0.995,
+    "entailment": 0.0,
+    "neutral": 0.005
+   }
+  }
+ ],
+ "dev_claims": 70,
+ "real_claims": {
+  "supported": 12,
+  "contradicted": 12,
+  "unverified": 12
+ }
+}
