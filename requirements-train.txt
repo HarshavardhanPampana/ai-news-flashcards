@@ -1,0 +1,5 @@
+# Training the hype detector (python -m train.hype). Also needs requirements.txt.
+torch==2.15.0
+transformers==5.24.1
+onnx==1.23.2
+onnxruntime==1.32.0

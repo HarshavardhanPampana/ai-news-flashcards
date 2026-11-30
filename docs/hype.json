@@ -1,0 +1,156 @@
+{
+ "time": "2026-11-29T20:20:38Z",
+ "dataset": {
+  "name": "Clickbait headlines (Chakraborty et al., 2016)",
+  "size": 32000,
+  "train": 25600,
+  "val": 3200,
+  "test": 3200,
+  "url": "https://github.com/bhargaviparanjape/clickbait"
+ },
+ "ai_examples": 40,
+ "shipped": "Fine-tuned MiniLM-L6",
+ "models": [
+  {
+   "name": "Keyword list",
+   "kind": "rules",
+   "test": {
+    "accuracy": 0.7262,
+    "precision": 0.9491,
+    "recall": 0.4781,
+    "f1": 0.6359,
+    "auc": 0.7271
+   },
+   "ai_examples": {
+    "accuracy": 0.75,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "auc": 0.75
+   },
+   "trainable_params": 0,
+   "words": 36
+  },
+  {
+   "name": "MLP on frozen MiniLM",
+   "kind": "feedforward",
+   "test": {
+    "accuracy": 0.9781,
+    "precision": 0.9769,
+    "recall": 0.9794,
+    "f1": 0.9782,
+    "auc": 0.9967
+   },
+   "ai_examples": {
+    "accuracy": 0.9,
+    "precision": 0.9444,
+    "recall": 0.85,
+    "f1": 0.8947,
+    "auc": 0.9575
+   },
+   "trainable_params": 49409,
+   "train_seconds": 116.3
+  },
+  {
+   "name": "Fine-tuned MiniLM-L6",
+   "kind": "encoder",
+   "test": {
+    "accuracy": 0.9941,
+    "precision": 0.9944,
+    "recall": 0.9938,
+    "f1": 0.9941,
+    "auc": 0.9998
+   },
+   "ai_examples": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "auc": 1.0
+   },
+   "base": "sentence-transformers/all-MiniLM-L6-v2",
+   "trainable_params": 22713986,
+   "train_seconds": 287.3,
+   "epochs": 3,
+   "lr": 5e-05,
+   "batch_size": 32,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.124,
+     "val_f1": 0.9869,
+     "val_accuracy": 0.9869
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.0266,
+     "val_f1": 0.9891,
+     "val_accuracy": 0.9891
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.0086,
+     "val_f1": 0.9894,
+     "val_accuracy": 0.9894
+    }
+   ],
+   "device": "mps",
+   "shipped": true,
+   "onnx_int8_mb": 23.0,
+   "onnx_test": {
+    "accuracy": 0.9909,
+    "precision": 0.987,
+    "recall": 0.995,
+    "f1": 0.991,
+    "auc": 0.9997
+   },
+   "onnx_agrees_with_pytorch": 0.995,
+   "cpu_ms_per_headline": 6.52
+  },
+  {
+   "name": "Fine-tuned DistilBERT",
+   "kind": "encoder",
+   "test": {
+    "accuracy": 0.9931,
+    "precision": 0.9919,
+    "recall": 0.9944,
+    "f1": 0.9931,
+    "auc": 0.9996
+   },
+   "ai_examples": {
+    "accuracy": 0.975,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9744,
+    "auc": 1.0
+   },
+   "base": "distilbert-base-uncased",
+   "trainable_params": 66955010,
+   "train_seconds": 1047.6,
+   "epochs": 3,
+   "lr": 5e-05,
+   "batch_size": 32,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 0.0949,
+     "val_f1": 0.9919,
+     "val_accuracy": 0.9919
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.0156,
+     "val_f1": 0.9925,
+     "val_accuracy": 0.9925
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.002,
+     "val_f1": 0.9928,
+     "val_accuracy": 0.9928
+    }
+   ],
+   "device": "mps"
+  }
+ ]
+}
