@@ -1,6 +1,23 @@
 {
  "runs": [
   {
+   "time": "2026-11-30T08:45:11+00:00",
+   "collected": 320,
+   "after_fuzzy": 103,
+   "after_semantic": 102,
+   "fuzzy_removed": 217,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 482,
+   "ml": true
+  },
+  {
    "time": "2026-11-29T20:39:34+00:00",
    "collected": 319,
    "after_fuzzy": 3,
@@ -135,26 +152,32 @@
    "ml": true
   }
  ],
- "updated": "2026-11-29T20:39:34+00:00",
+ "updated": "2026-11-30T08:45:11+00:00",
  "cards": 919,
  "mlp": {
   "category": {
-   "accuracy": 0.785,
-   "baseline_majority": 0.591,
-   "n_train": 741,
-   "n_test": 186,
+   "accuracy": 0.815,
+   "baseline_majority": 0.598,
+   "n_train": 735,
+   "n_test": 184,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.801,
-   "baseline_majority": 0.618,
-   "n_train": 741,
-   "n_test": 186,
+   "accuracy": 0.826,
+   "baseline_majority": 0.598,
+   "n_train": 735,
+   "n_test": 184,
    "params": 49925,
-   "within_1_star": 0.984
+   "within_1_star": 0.995
   }
  },
  "semantic_examples": [
+  {
+   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "matches": "Tidal will start banning AI-generated music next month",
+   "similarity": 0.939,
+   "source": "Ars Technica AI"
+  },
   {
    "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
    "matches": "Tidal will start banning AI-generated music next month",
@@ -220,18 +243,12 @@
    "matches": "Nvidia CEO Jensen Huang says it's 'not true' Trump got him rehired",
    "similarity": 0.837,
    "source": "Ars Technica AI"
-  },
-  {
-   "new": "Will Wright's next simulation will use AI to mine content from your memories",
-   "matches": "Will Wright’s next game uses AI to map your memories",
-   "similarity": 0.822,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
-  "cards": 85,
-  "category": 0.729,
-  "importance_exact": 0.812,
+  "cards": 125,
+  "category": 0.784,
+  "importance_exact": 0.848,
   "importance_within_1": 1.0
  }
 }
