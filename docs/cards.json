@@ -1,5 +1,1716 @@
 [
  {
+  "headline": "OctMem-Agent Introduces Octree Memory for Open-World Aerial Object-Goal Navigation",
+  "tldr": "A new octree memory-augmented framework, OctMem-Agent, improves UAV navigation to target objects in large outdoor spaces, boosting success rates by 7.5% on the UAV-ON benchmark.",
+  "key_points": [
+   "Adaptive octree memory aggregates RGB-D observations into a hierarchical 3D map.",
+   "Instruction-guided memory queries extract task-relevant scene and exploration tokens.",
+   "Combines visual, language, and memory tokens for better scene understanding and exploration.",
+   "Achieves a 7.5% higher success rate than prior methods on the Aerial ObjectNav benchmark."
+  ],
+  "why_it_matters": "Enhances autonomous UAV capabilities for real-world tasks like search-and-rescue and inspection by providing robust, memory-driven navigation in complex outdoor environments.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "aerial navigation",
+   "octree memory",
+   "computer vision",
+   "UAV"
+  ],
+  "importance": 3,
+  "id": "253b358cfc3787a2",
+  "url": "https://arxiv.org/abs/2611.38564v1",
+  "source": "arXiv",
+  "date": "2026-11-28T06:16:35Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:35:22.355795+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.98,
+   "confidence": 0.82
+  },
+  "explore": true,
+  "related": [
+   "4475366555df5c67",
+   "2673c17362647d47",
+   "5ed4e8911b4bb11b",
+   "177e49b2414b70d9"
+  ]
+ },
+ {
+  "headline": "CoTeMIC: Compositional Text Supervision for Multiple Image Clustering",
+  "tldr": "CoTeMIC introduces a compositional text‑supervised framework that uses full‑target text pairs and a text router to improve criterion‑specific image clustering, achieving state‑of‑the‑art results on multiple datasets.",
+  "key_points": [
+   "Creates compositional text supervision (Full‑Target pairs) to guide clustering criteria.",
+   "Implements a text router that learns criterion‑selective representation transformations.",
+   "Adds a consistency‑guided image adapter to apply text‑router outputs to visual features.",
+   "Achieves state‑of‑the‑art performance on diverse multiple‑image‑clustering benchmarks."
+  ],
+  "why_it_matters": "The method shows how richer text supervision can overcome limitations of current vision‑language models in multi‑criteria clustering, opening new ways to leverage language for more nuanced unsupervised visual organization.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "multiple image clustering",
+   "vision-language models",
+   "text supervision",
+   "representation learning"
+  ],
+  "importance": 3,
+  "id": "1d6ba861bb5fe0d9",
+  "url": "https://arxiv.org/abs/2611.38510v1",
+  "source": "arXiv",
+  "date": "2026-11-28T04:30:05Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:35:10.256621+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.98,
+   "confidence": 0.88
+  },
+  "explore": true,
+  "related": [
+   "41560a4199f13364",
+   "3b627af7791cfed8"
+  ]
+ },
+ {
+  "headline": "Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps in Code and Math",
+  "tldr": "Using a future-self teacher model improves on-policy distillation performance on code and math tasks, while stronger teachers can hurt student performance.",
+  "key_points": [
+   "Compared teacher selection by benchmark score vs. token probability proximity.",
+   "Future-self teacher raised student score from 7.10 to 13.55 on 172 programming problems.",
+   "Stronger 32B teacher reduced student performance below 4.",
+   "Student taught by future-self outperformed one taught by a stronger model by 7 percentage points in competition math."
+  ],
+  "why_it_matters": "Shows that teacher proximity to the student can be more effective than raw model strength, informing future distillation strategies for code and math AI systems.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "distillation",
+   "code",
+   "math",
+   "on-policy"
+  ],
+  "importance": 3,
+  "id": "6ba202f958b76ba3",
+  "url": "https://arxiv.org/abs/2611.38593v1",
+  "source": "arXiv",
+  "date": "2026-11-28T07:13:07Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:34:58.555049+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.91,
+   "confidence": 0.84
+  },
+  "explore": true,
+  "related": [
+   "c0db45de347a74b7",
+   "56f97d3b31580f3f",
+   "119c3112f4241aa1",
+   "ee2f14a27f5d7842"
+  ]
+ },
+ {
+  "headline": "EnRealWorld: 4D World Creation as Agentic Engineering",
+  "tldr": "EnRealWorld frames the creation of interactive 4D worlds for Physical AI as a sequential decision process that coordinates specification, construction, probing, and experience reuse, improving task success and transfer across models.",
+  "key_points": [
+   "Formalizes 4D world creation as an agentic engineering pipeline with Manager, Engineer, and Researcher roles.",
+   "Couples specification refinement, world building, proactive investigation, and cross‑task experience accumulation.",
+   "Demonstrates higher task completion, input fidelity, and robust physical responses on benchmark and open‑ended tasks.",
+   "Shows that accumulated experience transfers across tasks and agents, enabling scalable world generation."
+  ],
+  "why_it_matters": "Reliable, controllable 4D environments are essential for training and evaluating Physical AI agents; a systematic engineering approach can accelerate research, improve safety testing, and reduce the cost of building realistic simulation worlds.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "4D worlds",
+   "agentic engineering",
+   "physical AI",
+   "simulation"
+  ],
+  "importance": 3,
+  "id": "616bcca3aebb4e10",
+  "url": "https://huggingface.co/papers/2611.36327",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:34:46.578975+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.97,
+   "confidence": 0.85
+  },
+  "explore": true,
+  "related": [
+   "52f09809260e978d",
+   "19d78888062db623",
+   "35abad2cd0b4a818",
+   "316e6b12da0b19df"
+  ]
+ },
+ {
+  "headline": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
+  "tldr": "RL fine‑tuning of PlasmidGPT using a biologically motivated reward dramatically improves plasmid quality (71.6% pass rate) versus baseline and supervised fine‑tuning, and aligns generated sequences with real‑plasmid biophysical properties.",
+  "key_points": [
+   "RL post‑training with Group Relative Policy Optimization yields a 71.6% QC pass rate, far above the 4.3% baseline and 11.0% SFT.",
+   "A cassette‑arrangement reward (promoter→CDS→terminator) is identified as the critical component for quality gains.",
+   "RL‑generated plasmids match real‑plasmid 3‑mer composition and minimum free energy density, despite not being directly optimized.",
+   "RL improves per‑token continuation log‑likelihood on held‑out plasmids (+0.83 nats) over the pretrained model.",
+   "Rejection‑sampling cannot replicate RL gains without substantially more samples."
+  ],
+  "why_it_matters": "Demonstrates that targeted reward shaping in RL can substantially enhance functional DNA design, bridging the gap between generative model outputs and real‑world biophysical constraints, which is crucial for synthetic biology applications.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "reinforcement_learning",
+   "plasmid_design",
+   "generative_models",
+   "synthetic_biology"
+  ],
+  "importance": 3,
+  "id": "7095c9abfe0ed4a6",
+  "url": "https://huggingface.co/papers/2611.36185",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:34:34.778010+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.9,
+   "confidence": 0.89
+  },
+  "related": [
+   "19083df15e187b0c"
+  ]
+ },
+ {
+  "headline": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
+  "tldr": "The paper introduces a reliability-corrected method for measuring cross‑modal representation alignment, showing that observation noise can mislead comparisons and that correcting for it changes model rankings.",
+  "key_points": [
+   "Standard alignment tests use a single caption, which introduces observation noise.",
+   "The authors propose a measurement model that separates true alignment (CKA*) from modality reliability factors.",
+   "Unbiased HSIC U‑statistics and a scene‑level weighted bootstrap are used for estimation.",
+   "Empirical studies on COCO and MSR‑VTT show the corrected method predicts alignment more accurately than the Spearman‑Brown correction.",
+   "Reliability correction alters model rankings, e.g., a 22M‑parameter encoder surpasses larger models after adjustment."
+  ],
+  "why_it_matters": "Accurate assessment of cross‑modal representation similarity is crucial for evaluating multimodal models; ignoring observation reliability can lead to false conclusions about model performance and research progress.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "cross-modal",
+   "representation-alignment",
+   "reliability-correction",
+   "multimodal"
+  ],
+  "importance": 3,
+  "id": "4faa3f3caa0af4ff",
+  "url": "https://huggingface.co/papers/2611.37526",
+  "source": "HF Daily Papers",
+  "date": "2026-11-26T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:34:22.546089+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.99,
+   "confidence": 0.93
+  },
+  "related": []
+ },
+ {
+  "headline": "HABI-12K: A Synthetic Indoor World Dataset",
+  "tldr": "A new large-scale synthetic dataset of 12,081 indoor scenes with 2.16 M rendered panoramas, plus a benchmark (HABI‑BENCH) for geometry and view‑synthesis evaluation.",
+  "key_points": [
+   "12,081 indoor scenes covering residential, commercial, and public spaces.",
+   "Converted to a unified Blender format from 3ds Max and Unity sources.",
+   "2.16 M path‑traced panoramas with depth, normals, and exact camera poses.",
+   "Agent‑in‑the‑loop pipeline for scene repair, camera trajectory planning, and quality checks.",
+   "HABI‑BENCH benchmark evaluates depth prediction, camera estimation, and novel view synthesis."
+  ],
+  "why_it_matters": "Provides a high‑quality, richly annotated synthetic resource for training and evaluating 3D scene understanding and view synthesis models, addressing the scarcity of large, diverse indoor datasets.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "synthetic dataset",
+   "3D vision",
+   "indoor scenes",
+   "benchmark"
+  ],
+  "importance": 3,
+  "id": "9e1ae0f2037c6165",
+  "url": "https://huggingface.co/papers/2611.37118",
+  "source": "HF Daily Papers",
+  "date": "2026-11-26T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:34:10.333037+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.8
+  },
+  "related": [
+   "2b78efb5fa2ce45a",
+   "0847dde62f837b47",
+   "ff5e010f2bb4373b",
+   "b9215d3bedbf3a12"
+  ]
+ },
+ {
+  "headline": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+  "tldr": "A new non‑expanding gated continued fraction component replaces feedforward layers, improving performance and throughput while simplifying training for LLMs.",
+  "key_points": [
+   "Introduces a non‑expanding gated continued fraction layer to replace MLP or GLU feedforward modules.",
+   "Re‑implements division using log/exp operations, stabilizing deep CoFrGeNet training without incremental steps.",
+   "Shows equal or better performance and higher throughput on GPT‑2, Llama‑3, Mamba‑2, and Llama‑MoE benchmarks."
+  ],
+  "why_it_matters": "Provides a more parameter‑efficient and faster alternative to traditional feedforward layers, potentially lowering compute costs and simplifying large‑scale LLM training pipelines.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "continued_fraction",
+   "feedforward",
+   "language_models",
+   "efficiency"
+  ],
+  "importance": 3,
+  "id": "4f77e9140cef9f5f",
+  "url": "https://huggingface.co/papers/2611.26835",
+  "source": "HF Daily Papers",
+  "date": "2026-11-22T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-01T02:33:58.542404+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.98,
+   "confidence": 0.84
+  },
+  "related": [
+   "20163f0376f0e415",
+   "97d3633bdcb38575",
+   "ec4696bbb02f55d9",
+   "c19513a66c824328"
+  ]
+ },
+ {
+  "headline": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
+  "tldr": "A new dataset and deterministic simulator that records outputs, costs, and latencies of 17 commercial decision models across 35 benchmarks, enabling fast offline evaluation of ensembles, routers, and cascades.",
+  "key_points": [
+   "Contains probability vectors, token counts, billed cost, and latency for 17 commercial decision models on 35 benchmarks.",
+   "Deterministic offline simulator can replay any policy (ensemble, router, cascade) without invoking live models.",
+   "Pooling all models loses 2.7 accuracy points to the best single model; stacking gains 1.0 point at 3.4× cost.",
+   "Certified early exit reduces stacked ensemble cost by 43% with no loss in answer quality."
+  ],
+  "why_it_matters": "Provides researchers and engineers a cheap, reproducible way to benchmark and improve decision‑model ensembling strategies, accelerating development of cost‑effective AI systems.",
+  "category": "paper",
+  "companies": [
+   "arXiv"
+  ],
+  "tags": [
+   "ensemble",
+   "decision-models",
+   "dataset",
+   "simulation"
+  ],
+  "importance": 2,
+  "id": "1ad9351e20105688",
+  "url": "https://huggingface.co/papers/2611.34627",
+  "source": "HF Daily Papers",
+  "date": "2026-11-24T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:33:46.448359+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.88,
+   "confidence": 0.81
+  },
+  "related": [
+   "db90f852819508af"
+  ]
+ },
+ {
+  "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
+  "tldr": "OpenAI accuses Apple of attempting to block its efforts to build AI hardware as the two former partners clash.",
+  "key_points": [
+   "OpenAI alleges Apple is targeting its hardware plans",
+   "Former partnership between OpenAI and Apple has soured",
+   "Both companies are gearing up to compete in AI hardware"
+  ],
+  "why_it_matters": "The dispute highlights the strategic importance of custom AI chips, and could shape how major tech firms compete in the emerging AI hardware market.",
+  "category": "other",
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "tags": [
+   "hardware",
+   "competition",
+   "partnership"
+  ],
+  "importance": 2,
+  "id": "eaa5641d53afb2e6",
+  "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+  "source": "Ars Technica AI",
+  "date": "Mon, 30 Nov 2026 14:40:03 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:33:34.203534+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.07,
+   "confidence": 0.35
+  },
+  "related": [
+   "5abb7c7837008dae",
+   "374dcb223cd1bb10",
+   "8f4728ffc5b95bfc",
+   "a22c687c439c6aed"
+  ]
+ },
+ {
+  "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+  "tldr": "OpenAI filed a California countersuit claiming Apple stole its confidential engineering data via a former employee and is using unfair tactics to block competition.",
+  "key_points": [
+   "OpenAI alleges Apple obtained confidential AI hardware plans through a rehired former employee.",
+   "The countersuit accuses Apple of coercing suppliers and imposing restrictive employment policies.",
+   "Both companies have exchanged legal claims since Apple’s July lawsuit alleging employee theft.",
+   "OpenAI seeks relief for trade secret misappropriation and supplier contract interference."
+  ],
+  "why_it_matters": "The dispute highlights the intense competition and legal battles over AI talent and proprietary technology, potentially shaping future hiring practices and IP protection in the AI industry.",
+  "category": "policy",
+  "companies": [
+   "OpenAI",
+   "Apple"
+  ],
+  "tags": [
+   "lawsuit",
+   "trade secrets",
+   "employment",
+   "competition"
+  ],
+  "importance": 3,
+  "id": "374dcb223cd1bb10",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+  "source": "The Verge AI",
+  "date": "2026-11-30T14:14:07-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:33:22.470534+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.11,
+   "confidence": 0.41
+  },
+  "followup_to": "5abb7c7837008dae",
+  "related": [
+   "5abb7c7837008dae",
+   "eaa5641d53afb2e6",
+   "8f4728ffc5b95bfc",
+   "99727b65c29013d0"
+  ]
+ },
+ {
+  "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "tldr": "Apple announced commercial partnerships with dozens of news publishers to give Siri AI access to up‑to‑date news content, allowing it to cite sources and provide more accurate, timely answers.",
+  "key_points": [
+   "Apple signs licensing agreements with major outlets such as AP, CNN, BBC, The Atlantic, and local papers.",
+   "Siri AI will be able to reference and link to both past and real‑time reporting in its answers.",
+   "Apple says the partnerships will make Siri’s responses more timely and accurate."
+  ],
+  "why_it_matters": "Access to reputable, current news sources helps reduce hallucinations and improves trust in voice assistants, positioning Siri to compete more effectively with other AI‑powered assistants that already leverage licensed content.",
+  "category": "product",
+  "companies": [
+   "Apple",
+   "Associated Press",
+   "BBC",
+   "CNN",
+   "The Atlantic",
+   "Condé Nast",
+   "The Globe and Mail",
+   "LA Times",
+   "Washington Post",
+   "Telegraph"
+  ],
+  "tags": [
+   "Siri",
+   "news licensing",
+   "AI assistants",
+   "partnerships"
+  ],
+  "importance": 3,
+  "id": "82110fbe1c34aaa1",
+  "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "source": "The Verge AI",
+  "date": "2026-11-30T10:15:41-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-01T02:33:10.508955+00:00",
+  "mlp": {
+   "category": "product",
+   "importance": 2,
+   "expected_importance": 2.15,
+   "confidence": 0.31
+  },
+  "related": [
+   "5f7e63feb7925c04",
+   "029ded4e9a8f172f",
+   "8f4728ffc5b95bfc",
+   "a22c687c439c6aed"
+  ]
+ },
+ {
+  "headline": "Nvidia to tighten AI export controls with new compliance roles",
+  "tldr": "Nvidia is adding senior compliance and security positions and new tools to prevent its advanced AI chips from reaching banned countries, working with U.S. regulators.",
+  "key_points": [
+   "Three new executive roles created: Chief Compliance Officer, Chief Security Officer, and VP of Global Intelligence/National Security.",
+   "Compliance officer will report to both CEO Jensen Huang and the board.",
+   "Non‑U.S. customers will be required to use Fleet Intelligence to track GPU destinations.",
+   "Nvidia is aligning with new Commerce Department remote‑access rules and cooperating with Congress."
+  ],
+  "why_it_matters": "Preventing the export of cutting‑edge AI hardware to adversarial nations protects U.S. national security and preserves America’s competitive edge in AI technology.",
+  "category": "policy",
+  "companies": [
+   "Nvidia"
+  ],
+  "tags": [
+   "export_controls",
+   "compliance",
+   "AI_hardware",
+   "national_security"
+  ],
+  "importance": 3,
+  "id": "5061806588bf27c0",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+  "source": "The Verge AI",
+  "date": "2026-11-30T10:03:11-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:32:58.393361+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.17,
+   "confidence": 0.4
+  },
+  "related": [
+   "bed6adc593b156df",
+   "94305b427e5aac0a",
+   "ce416493dbd77e39",
+   "07356858caea4ddc"
+  ]
+ },
+ {
+  "headline": "Anthropic says its AI hasn’t broken current encryption standards",
+  "tldr": "Anthropic clarified that its AI research did not compromise existing encryption like RSA‑2048, but highlighted theoretical work on post‑quantum cryptography and urged collaboration with cryptographers.",
+  "key_points": [
+   "Anthropic’s AI did not break current NIST‑approved encryption standards.",
+   "The company shared theoretical results related to post‑quantum cryptography with a group of experts.",
+   "Experts stress the need for more funding and AI‑driven stress‑testing of cryptographic systems.",
+   "The incident sparked widespread speculation about AI‑enabled cryptanalysis before clarification."
+  ],
+  "why_it_matters": "It underscores the growing intersection of advanced AI and cryptography, showing that while AI hasn’t yet broken modern encryption, it can accelerate research on future‑proof, quantum‑resistant schemes, prompting the security community to engage AI labs proactively.",
+  "category": "other",
+  "companies": [
+   "Anthropic",
+   "Stanford University",
+   "MIT",
+   "IBM Research"
+  ],
+  "tags": [
+   "encryption",
+   "post-quantum",
+   "AI safety",
+   "cryptography"
+  ],
+  "importance": 3,
+  "id": "aee7a0c119df9bdc",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "source": "The Verge AI",
+  "date": "2026-11-30T18:06:28-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:32:47.386888+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.2,
+   "confidence": 0.32
+  },
+  "related": [
+   "707585796694a31e",
+   "37b5c9ba93266751",
+   "2ba6e89eb1d1bac7",
+   "0b3a38ae0a194f39"
+  ]
+ },
+ {
+  "headline": "China’s new export rules may block US access to robotics hardware",
+  "tldr": "New Chinese export regulations could restrict U.S. companies, such as Tesla, from obtaining essential robotics components.",
+  "key_points": [
+   "China introduces stricter export controls",
+   "Potential blockage of robotics hardware shipments",
+   "U.S. firms like Tesla rely heavily on Chinese supply chain"
+  ],
+  "why_it_matters": "Disruptions in robotics component supply could impact manufacturing, AI development, and the competitiveness of U.S. tech companies.",
+  "category": "policy",
+  "companies": [
+   "Tesla",
+   "China"
+  ],
+  "tags": [
+   "export",
+   "robotics",
+   "China",
+   "US"
+  ],
+  "importance": 2,
+  "id": "ad98d0887e322fbe",
+  "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "source": "Ars Technica AI",
+  "date": "Mon, 30 Nov 2026 22:07:30 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:32:34.016480+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.34,
+   "confidence": 0.28
+  },
+  "related": [
+   "ce416493dbd77e39",
+   "9d1f6a725104cec1",
+   "5061806588bf27c0",
+   "94305b427e5aac0a"
+  ]
+ },
+ {
+  "headline": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "tldr": "Valve canceled the February Steam Next Fest because its game review process can't handle the surge of AI-generated games.",
+  "key_points": [
+   "Steam Next Fest for February was cancelled.",
+   "Valve cites an overwhelming increase in AI-generated game submissions.",
+   "The platform's review process is unable to keep up with the volume."
+  ],
+  "why_it_matters": "The cancellation highlights how AI-generated content is rapidly affecting content moderation and curation on major gaming platforms, raising concerns about quality control and platform trust.",
+  "category": "policy",
+  "companies": [
+   "Valve"
+  ],
+  "tags": [
+   "Steam",
+   "AI-generated games",
+   "content moderation"
+  ],
+  "importance": 2,
+  "id": "5088db579484b243",
+  "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "source": "Ars Technica AI",
+  "date": "Mon, 30 Nov 2026 22:19:21 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:32:22.209448+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.39,
+   "confidence": 0.24
+  },
+  "related": [
+   "1122627a66dfc215"
+  ]
+ },
+ {
+  "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+  "tldr": "OpenAI’s Sam Altman and Greg Brockman support limiting superintelligence but give no specifics on government involvement or enforcement.",
+  "key_points": [
+   "OpenAI backs calls for AI pacing",
+   "Calls follow Anthropic’s proposal by Dario Amodei",
+   "No concrete government role or enforcement mechanisms mentioned"
+  ],
+  "why_it_matters": "Shows growing consensus among leading AI labs on the need for safety limits, yet highlights the lack of concrete policy proposals, indicating a gap between advocacy and actionable regulation.",
+  "category": "policy",
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "tags": [
+   "AI safety",
+   "regulation",
+   "superintelligence",
+   "industry stance"
+  ],
+  "importance": 2,
+  "id": "2ba6e89eb1d1bac7",
+  "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "source": "TechCrunch AI",
+  "date": "Mon, 30 Nov 2026 21:17:40 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:32:09.991154+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.14,
+   "confidence": 0.28
+  },
+  "related": [
+   "716c53fa8fcebb04",
+   "3439be5ca6040b72",
+   "e683d40fba103b5f",
+   "d4ec4820484976f5"
+  ]
+ },
+ {
+  "headline": "College Board SAT test taker data breached with help from AI",
+  "tldr": "A hacker used sophisticated AI tools, likely the open‑source platform ARTEX, to breach the College Board’s systems, exposing names and email addresses of SAT and AP test takers and prompting temporary shutdown of account creation and the CSS Profile.",
+  "key_points": [
+   "Data breach exposed names and email addresses of SAT/AP participants",
+   "Attack leveraged the open‑source AI tool ARTEX for rapid credential compromise",
+   "College Board halted new account creation and suspended its financial‑aid portal",
+   "Microsoft, Amazon, and the FBI have warned about ARTEX’s misuse in cyberattacks"
+  ],
+  "why_it_matters": "The incident shows how emerging AI tools can accelerate cyber‑attacks, threatening sensitive educational data and highlighting the need for stronger AI‑aware security measures across institutions.",
+  "category": "policy",
+  "companies": [
+   "College Board",
+   "Microsoft",
+   "Amazon",
+   "FBI"
+  ],
+  "tags": [
+   "AI security",
+   "data breach",
+   "education",
+   "ARTEX"
+  ],
+  "importance": 3,
+  "id": "abd4926eaff0987e",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "source": "The Verge AI",
+  "date": "2026-11-30T15:32:52-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:31:58.396431+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.4,
+   "confidence": 0.38
+  },
+  "related": [
+   "99727b65c29013d0"
+  ]
+ },
+ {
+  "headline": "Apple strikes deals with news publishers to make Siri AI more useful",
+  "tldr": "Apple partners with major media outlets to enhance Siri's ability to use news content.",
+  "key_points": [
+   "Apple forms agreements with news publishers",
+   "Goal is to improve Siri's usefulness",
+   "Partnerships include major media brands and local outlets",
+   "Moves amid legal scrutiny of other AI firms"
+  ],
+  "why_it_matters": "Access to fresh, reliable news content can make Siri more competitive and valuable to users, while also navigating legal challenges around AI use of copyrighted material.",
+  "category": "product",
+  "companies": [
+   "Apple"
+  ],
+  "tags": [
+   "Siri",
+   "news",
+   "partnerships",
+   "AI"
+  ],
+  "importance": 2,
+  "id": "5f7e63feb7925c04",
+  "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+  "source": "TechCrunch AI",
+  "date": "Mon, 30 Nov 2026 15:05:53 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:31:46.131464+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.19,
+   "confidence": 0.32
+  },
+  "related": [
+   "82110fbe1c34aaa1",
+   "029ded4e9a8f172f",
+   "8f4728ffc5b95bfc",
+   "a22c687c439c6aed"
+  ]
+ },
+ {
+  "headline": "State of Open Source on Hugging Face: Fall 2026",
+  "tldr": "Open-source AI models are rapidly gaining adoption, with record likes for Qwen3.8-27B and a surge in datasets and repositories on Hugging Face, narrowing the gap with proprietary systems in capability and cost.",
+  "key_points": [
+   "Qwen3.8-27B received over 13,000 likes in its first month, the fastest uptake ever.",
+   "Hub now hosts >3M public models, 1M datasets, and 1.5M spaces; ~2M new repos added in ten months.",
+   "Open models are only a few months behind proprietary frontiers and cost ~10x less per token.",
+   "Chinese labs dominate most-liked open models; European and Korean labs also releasing flagship models.",
+   "Robotics and evaluation datasets grew fifteen‑fold in a year, expanding open AI beyond chatbots."
+  ],
+  "why_it_matters": "The rapid growth and competitiveness of open‑source models lower entry barriers, drive down AI costs, and pressure proprietary vendors, accelerating innovation and broader accessibility across industries.",
+  "category": "open_source",
+  "companies": [
+   "Hugging Face",
+   "Qwen",
+   "Kimi",
+   "DeepSeek",
+   "Mistral",
+   "Meta",
+   "NVIDIA",
+   "Reflection",
+   "Thinking Machines",
+   "Apertus"
+  ],
+  "tags": [
+   "open source",
+   "models",
+   "cost",
+   "benchmarks"
+  ],
+  "importance": 4,
+  "id": "e093bb0035b60f22",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "source": "Hugging Face Blog",
+  "date": "Mon, 30 Nov 2026 22:15:02 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:31:35.075104+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.2,
+   "confidence": 0.24
+  },
+  "related": [
+   "3feac09277102c22",
+   "3eadcaf1eff861a8",
+   "d4ec4820484976f5",
+   "4dbb5820bd85079e"
+  ]
+ },
+ {
+  "headline": "Edge AI in wonderland",
+  "tldr": "The blog showcases on-device text-to-speech models like Qwen3‑TTS and Phonon‑31M running in real time on Arm CPUs, highlighting the progress of edge AI and its potential to become a pervasive, offline technology.",
+  "key_points": [
+   "Qwen3‑TTS 0.6B runs on a Vivo X300 phone, supporting 10 languages and custom voice styles.",
+   "Phonon‑31M, a 31‑M‑parameter model, achieves 128 ms latency on a Raspberry Pi 5, 2.5× faster than real time.",
+   "Both models run on a single Arm CPU core with SME2 acceleration, demonstrating real‑time on‑device speech synthesis.",
+   "The Arm AI Portal provides pre‑optimized models for Arm‑based devices, easing deployment of edge AI."
+  ],
+  "why_it_matters": "Real‑time, offline TTS on low‑power devices expands AI usefulness to scenarios without reliable connectivity, paving the way for AI to become as ubiquitous and seamless as everyday tools like a pen.",
+  "category": "other",
+  "companies": [
+   "Arm",
+   "Hugging Face",
+   "Qwen",
+   "Gradium",
+   "Samsung",
+   "Raspberry Pi"
+  ],
+  "tags": [
+   "edge AI",
+   "TTS",
+   "on-device",
+   "Arm"
+  ],
+  "importance": 3,
+  "id": "3032eb2f1af83c2c",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source": "Hugging Face Blog",
+  "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:31:23.188975+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.39,
+   "confidence": 0.4
+  },
+  "related": [
+   "82dccdff1c4b48dc",
+   "029ded4e9a8f172f",
+   "197dc8b3ac4dbd20",
+   "2600860578f34aa5"
+  ]
+ },
+ {
+  "headline": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+  "tldr": "OpenAI's newest AI model identified the unknown French nobleman behind an 1808 sketchbook, highlighting both its capabilities and potential risks.",
+  "key_points": [
+   "Model identified obscure French nobleman",
+   "Solved mystery from 1808 sketchbook",
+   "Demonstrates AI's historical research power",
+   "Raises concerns about future misuse"
+  ],
+  "why_it_matters": "Shows AI can uncover hidden historical facts, but also signals how powerful models might be used to reveal or manipulate sensitive information.",
+  "category": "model_release",
+  "companies": [
+   "OpenAI"
+  ],
+  "tags": [
+   "historical",
+   "AI",
+   "model",
+   "risk"
+  ],
+  "importance": 2,
+  "id": "3eadcaf1eff861a8",
+  "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+  "source": "TechCrunch AI",
+  "date": "Mon, 30 Nov 2026 20:09:28 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:31:10.212846+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.2,
+   "confidence": 0.28
+  },
+  "related": [
+   "8b6ac2940fdc0d0e",
+   "2ba6e89eb1d1bac7",
+   "3439be5ca6040b72",
+   "d4ec4820484976f5"
+  ]
+ },
+ {
+  "headline": "How agents are reshaping software engineering",
+  "tldr": "Google DeepMind’s Antigravity platform now uses Gemini 4 Neon, Hydrogen, and Carbon models with dynamic orchestration and multi‑agent workflows to automate long‑horizon coding tasks.",
+  "key_points": [
+   "Antigravity bundles Gemini 4 Neon, Hydrogen, and Carbon with Orchestrator, /swarm, and Remote Agents for end‑to‑end coding, testing, and refactoring.",
+   "Orchestrator dynamically switches models mid‑task, achieving near‑Carbon success rates 19% faster and using 24% less quota.",
+   "Remote Agents run in cloud VMs, allowing engineers to launch long‑running refactors and receive results asynchronously.",
+   "The Plugin Marketplace connects agents to 50+ developer tools and services, enabling multi‑repo, multi‑agent workflows."
+  ],
+  "why_it_matters": "Dynamic model routing and multi‑agent orchestration turn AI coding assistants from single‑turn helpers into autonomous agents that can handle complex, repository‑wide changes, accelerating software development and reducing manual stitching of AI outputs.",
+  "category": "product",
+  "companies": [
+   "Google",
+   "DeepMind"
+  ],
+  "tags": [
+   "agents",
+   "software engineering",
+   "AI coding",
+   "orchestration"
+  ],
+  "importance": 4,
+  "id": "8aca65860ea3c350",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source": "Google AI",
+  "date": "Mon, 30 Nov 2026 17:00:00 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:30:58.678078+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.3,
+   "confidence": 0.4
+  },
+  "related": [
+   "7a6462e387eb267a",
+   "5c441d68610c0b14",
+   "964abff5bf4e7cc8",
+   "b88709aa5efa153c"
+  ]
+ },
+ {
+  "headline": "People must remain in control of the future",
+  "tldr": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+  "key_points": [
+   "OpenAI suggests shared AI safety standards",
+   "Goal is to keep humans in control of AI",
+   "Framework targets future, more capable AI"
+  ],
+  "why_it_matters": "Establishing common safety standards can guide responsible AI development and prevent loss of human oversight as systems become more powerful.",
+  "category": "policy",
+  "companies": [
+   "OpenAI"
+  ],
+  "tags": [
+   "AI safety",
+   "control",
+   "standards",
+   "governance"
+  ],
+  "importance": 2,
+  "id": "42e75c4eeacc3a39",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "source": "OpenAI",
+  "date": "Mon, 30 Nov 2026 00:00:00 GMT",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:30:46.107743+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.2,
+   "confidence": 0.3
+  },
+  "related": [
+   "3439be5ca6040b72",
+   "adba844aff176e0b",
+   "8b6ac2940fdc0d0e",
+   "e683d40fba103b5f"
+  ]
+ },
+ {
+  "headline": "Rethinking Task Success for Embodied LLM Agents",
+  "tldr": "The paper shows that high success rates on the ALFWorld benchmark can be achieved without real observation, exposing a flaw in current evaluation methods, and introduces the Lookout protocol to better assess what embodied LLM agents actually perceive.",
+  "key_points": [
+   "A simple script that follows training-set frequency order solves unseen ALFWorld games with almost no observation.",
+   "Success rates on ALFWorld do not differentiate between perceptive agents and routine-following scripts.",
+   "The new Lookout evaluation protocol perturbs observations and action lists to measure true perception.",
+   "Even the strongest open models drop to 75% success when observations are emptied and lose 27 points with false location info."
+  ],
+  "why_it_matters": "It reveals a critical weakness in how embodied language agents are evaluated, prompting the community to adopt more rigorous testing to ensure agents truly understand and perceive their environments rather than exploiting dataset biases.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "embodied AI",
+   "LLM",
+   "evaluation",
+   "benchmark"
+  ],
+  "importance": 3,
+  "id": "02d85dae885dfc45",
+  "url": "https://arxiv.org/abs/2611.38531v1",
+  "source": "arXiv",
+  "date": "2026-11-28T05:07:42Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:30:35.014303+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.95,
+   "confidence": 0.85
+  },
+  "related": [
+   "1f48ec4b503fbb71",
+   "49f0104ed04b09d4",
+   "5a510f7cb2b2aa8f",
+   "5bdf8def5044ea19"
+  ]
+ },
+ {
+  "headline": "AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding",
+  "tldr": "AdaTree dynamically selects optimal tree configurations for speculative decoding, boosting LLM serving throughput under varying request loads.",
+  "key_points": [
+   "Speculative decoding uses a draft model to propose multiple tokens, verified in parallel.",
+   "Optimal tree configuration depends on request rate and per-request characteristics.",
+   "AdaTree predicts execution time and acceptance length with decision‑tree models.",
+   "Adaptive selection outperforms static and chain‑based speculative decoding across conditions."
+  ],
+  "why_it_matters": "Improving speculative decoding efficiency directly reduces latency and cost for large‑scale LLM deployments, enabling faster, cheaper generation for services that handle variable traffic.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "speculative decoding",
+   "LLM serving",
+   "adaptive systems",
+   "performance optimization"
+  ],
+  "importance": 3,
+  "id": "90578a11cebb01e6",
+  "url": "https://arxiv.org/abs/2611.38572v1",
+  "source": "arXiv",
+  "date": "2026-11-28T06:33:18Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:30:22.400284+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.9
+  },
+  "related": [
+   "c73b0da3ab05e071",
+   "594acaf6a68ab598",
+   "1da6abe8d610a7f4",
+   "a60a79137558956a"
+  ]
+ },
+ {
+  "headline": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+  "tldr": "SIRCA uses user feedback to pinpoint failure origins in LLM agent runs without re-executing the agents, achieving up to 36% better root‑cause localization on benchmark datasets.",
+  "key_points": [
+   "Introduces Static Intervention for Root Cause Attribution (SIRCA) leveraging negative user feedback as attribution anchors.",
+   "Builds an attribution graph to model error propagation and evaluates static repair proposals with an LLM.",
+   "Improves root‑cause localization accuracy by 36.59% (AG dataset) and 13.51% (HC dataset) over strong baselines.",
+   "Boosts trajectory‑averaged F1 by 9.58% and recall by 32.52% on a multi‑root‑cause wireless agent dataset.",
+   "Releases the wireless agent dataset and SIRCA source code for the research community."
+  ],
+  "why_it_matters": "Understanding why LLM agents fail is crucial for building reliable autonomous systems; SIRCA offers a scalable way to diagnose errors using existing user feedback, accelerating debugging and improving safety.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "LLM",
+   "agent debugging",
+   "root cause analysis",
+   "static intervention"
+  ],
+  "importance": 3,
+  "id": "582c98ed8bd63dfe",
+  "url": "https://arxiv.org/abs/2611.38588v1",
+  "source": "arXiv",
+  "date": "2026-11-28T06:57:59Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:30:10.453740+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.97,
+   "confidence": 0.82
+  },
+  "related": [
+   "790b2e1d548e5cac",
+   "a694b922c91bd1db",
+   "42ab94e8681b0b65",
+   "39c5aa0c0843bc0f"
+  ]
+ },
+ {
+  "headline": "FujiKit – Open-source Swift SDK, CLI, and wire protocol spec for Fujifilm X-series cameras",
+  "tldr": "FujiKit provides a pure‑Swift SDK, macOS command‑line tool, and detailed protocol documentation for safely backing up, customizing, and controlling Fujifilm X‑series cameras via USB, Bluetooth, and Wi‑Fi.",
+  "key_points": [
+   "Supports read‑only inspection, backup, and verified writes to custom film‑simulation slots (C1‑C7).",
+   "Enables live‑look tweaks, full‑size photo import over Wi‑Fi, and in‑camera RAW conversion using the camera's own processor."
+  ],
+  "why_it_matters": "Provides developers and photographers with a safe, extensible way to script and integrate Fujifilm camera features, fostering community tooling and reducing reliance on proprietary software.",
+  "category": "open_source",
+  "companies": [
+   "Fujifilm",
+   "maam00"
+  ],
+  "tags": [
+   "swift",
+   "sdk",
+   "camera",
+   "open_source"
+  ],
+  "importance": 2,
+  "id": "eb5ae951177aadc5",
+  "url": "https://github.com/maam00/fujikit",
+  "source": "Hacker News",
+  "date": "2026-11-30T18:08:05Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 1,
+   "dropped": 2
+  },
+  "added": "2026-12-01T02:29:58.852646+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.42,
+   "confidence": 0.33
+  },
+  "related": []
+ },
+ {
+  "headline": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+  "tldr": "ArtReveal is the first feed‑forward model that can generate articulated 3D assets from a single image and then progressively refine geometry, appearance, and joints as new visual evidence becomes available.",
+  "key_points": [
+   "Generates an initial articulated 3D asset from a single rest‑state image and part masks.",
+   "Updates the asset progressively when later images show parts opened, preserving visible exterior and matching interior geometry.",
+   "Introduces new benchmarks RevealTrain and RevealBench for evaluating progressive articulated object generation.",
+   "Outperforms eight baselines, achieving an F‑score of 86.7 on revealed geometry.",
+   "Demonstrated updates on real objects captured with a phone."
+  ],
+  "why_it_matters": "Enables embodied agents and AR/VR pipelines to iteratively refine 3D models as they interact with objects, reducing the need for full 3D scans and improving realism in simulation and mixed‑reality applications.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "articulated objects",
+   "3D generation",
+   "computer vision",
+   "progressive modeling"
+  ],
+  "importance": 3,
+  "id": "7373332b6e13284e",
+  "url": "https://huggingface.co/papers/2611.36394",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:29:46.399193+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.89
+  },
+  "related": [
+   "d03dc3e7aff4873f",
+   "65f9a6336a497045",
+   "71d7a8ddbc528130",
+   "43fa0a750af887e7"
+  ]
+ },
+ {
+  "headline": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+  "tldr": "Device is a pre‑alpha, cross‑platform, free DAW released under AGPL, supporting Audio Units, VST3 and CLAP plugins.",
+  "key_points": [
+   "Runs on macOS, Windows and Linux (x64/ARM64)",
+   "Supports MIDI, quantize, automation and plugin formats (AU, VST3, CLAP)",
+   "Free, open‑source (AGPL) with no subscription or paid tiers",
+   "Export stems, MIDI, or Ableton Live sets",
+   "Version 0.5 available for download"
+  ],
+  "why_it_matters": "Provides a fully open‑source alternative to proprietary DAWs, lowering barriers for musicians and developers to create and share music tools without vendor lock‑in.",
+  "category": "open_source",
+  "companies": [],
+  "tags": [
+   "DAW",
+   "open-source",
+   "audio",
+   "cross-platform"
+  ],
+  "importance": 2,
+  "id": "1a5d51e8d2b72d08",
+  "url": "https://devicedaw.github.io/",
+  "source": "Hacker News",
+  "date": "2026-11-30T19:18:14Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:29:34.648859+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.64,
+   "confidence": 0.36
+  },
+  "related": []
+ },
+ {
+  "headline": "CrowdGPT – A Collaboratively Trained AI",
+  "tldr": "An AI model trained through collaborative contributions.",
+  "key_points": [
+   "CrowdGPT is a new AI model",
+   "Training involves collaborative input",
+   "Emphasizes community-driven development"
+  ],
+  "why_it_matters": "Shows a shift toward open, community-based AI training, potentially lowering barriers to model creation and fostering diverse contributions.",
+  "category": "open_source",
+  "companies": [],
+  "tags": [
+   "collaboration",
+   "AI",
+   "crowdtraining"
+  ],
+  "importance": 2,
+  "id": "3117468762f05dfe",
+  "url": "https://www.crowdgpt.net/",
+  "source": "Hacker News",
+  "date": "2026-11-30T19:48:01Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:29:22.360361+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.74,
+   "confidence": 0.8
+  },
+  "related": [
+   "8fbfe481f57cca60",
+   "c01600d4160315a4"
+  ]
+ },
+ {
+  "headline": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+  "tldr": "PocketRL introduces memory‑efficient techniques that let a 7B model be trained with RL on a single RTX 5090 in under 8 hours for $4.71, cutting training memory by 84% and cost dramatically.",
+  "key_points": [
+   "ActGRA projects gradients onto a QR‑derived basis, preserving more information than random projections.",
+   "16‑bit weights with an extra byte store rounding error, preventing loss of small updates.",
+   "Enables 7B model training on one RTX 5090 and 27B model on four GPUs without CPU offloading.",
+   "Training cost drops to $4.71 for 7B, about 9% of typical comparable costs."
+  ],
+  "why_it_matters": "Reduces the high memory and financial barriers of RL‑based fine‑tuning, making advanced LLM research accessible to smaller labs and accelerating experimentation.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "reinforcement_learning",
+   "memory_efficiency",
+   "LLM_training",
+   "open_source"
+  ],
+  "importance": 3,
+  "id": "521d1772fc283910",
+  "url": "https://huggingface.co/papers/2611.37942",
+  "source": "HF Daily Papers",
+  "date": "2026-11-26T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:29:10.331972+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.99,
+   "confidence": 0.96
+  },
+  "related": [
+   "c34d1a0c884a6e29",
+   "51ba7e3976525a76",
+   "df180c06dc6caa72",
+   "e2aca7c0bded90b3"
+  ]
+ },
+ {
+  "headline": "Reconsolidatable Streaming 3D Reconstruction",
+  "tldr": "LingBot-Map 2.0 adds a reconsolidation mode that can re‑process keyframes on‑the‑fly, correcting drift in streaming 3D reconstruction without offline refinement.",
+  "key_points": [
+   "Introduces Geometric Context Reconsolidation (GCR) to switch between streaming and bidirectional attention modes.",
+   "Upper layers can re‑process selected keyframes at any time, updating the KV cache for future frames.",
+   "Outperforms existing streaming reconstruction methods on nine settings across seven datasets.",
+   "Achieves drift correction natively, eliminating the need for separate loop‑closure or offline optimization."
+  ],
+  "why_it_matters": "Real‑time 3D reconstruction systems often suffer from accumulated errors; GCR provides an on‑the‑fly correction mechanism, enabling more accurate and reliable streaming perception for robotics, AR/VR, and autonomous navigation.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "3D reconstruction",
+   "streaming",
+   "attention",
+   "computer vision"
+  ],
+  "importance": 3,
+  "id": "ed4cbd2121ab8f74",
+  "url": "https://huggingface.co/papers/2611.36099",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:28:58.370205+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.97,
+   "confidence": 0.82
+  },
+  "related": [
+   "68af699b42e962c7",
+   "db4bd6cbca203078",
+   "07aff8529387b3ae",
+   "d03dc3e7aff4873f"
+  ]
+ },
+ {
+  "headline": "Metric 4D Modeling for Embodied Perception",
+  "tldr": "The paper introduces SCALE4D, a feedforward model that predicts metric 3D geometry and motion from single- or multi‑view videos, using camera conditioning and cross‑view fusion to achieve accurate scale‑aware perception and enable self‑training on unlabeled data.",
+  "key_points": [
+   "SCALE4D predicts metric 3D geometry and trajectories from video with optional camera conditioning.",
+   "Uses a shared point‑query representation with spatiotemporal attention and cross‑view fusion.",
+   "Introduces metric camera positional encoding and scale augmentation to preserve physical scale.",
+   "Supports asymmetric self‑training, allowing RGB‑only inference to be supervised by camera‑conditioned predictions.",
+   "Demonstrates strong metric tracking on egocentric and robotic benchmarks and zero‑shot scaling to more views."
+  ],
+  "why_it_matters": "Accurate metric perception is crucial for embodied AI systems such as robots and AR devices; SCALE4D advances the ability to infer real‑world scale from video without extensive ground‑truth data, enabling more reliable navigation and interaction.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "metric_4d",
+   "embodied_perception",
+   "computer_vision",
+   "self_training"
+  ],
+  "importance": 3,
+  "id": "d1658906fe21c593",
+  "url": "https://huggingface.co/papers/2611.35119",
+  "source": "HF Daily Papers",
+  "date": "2026-11-24T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:28:46.523807+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.99,
+   "confidence": 0.93
+  },
+  "related": [
+   "d03dc3e7aff4873f",
+   "9e388702d29bb82e",
+   "2a158353075b7c16",
+   "fdd45df45b7d7ead"
+  ]
+ },
+ {
+  "headline": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+  "tldr": "VideoNPC introduces a multimodal memory and model‑predictive retrieval control to let agents plan and execute actions that reduce uncertainty when answering complex questions over long videos, achieving ~5‑8% gains over baselines.",
+  "key_points": [
+   "Combines visual streams and text captions into a unified multimodal index for long‑video navigation.",
+   "Introduces a locator‑concept‑evidence graph to retrieve grounded, relational information.",
+   "Model Predictive Retrieval Control (MPRC) plans candidate actions and selects the one with highest expected utility via a dynamics verifier."
+  ],
+  "why_it_matters": "Enables more efficient and accurate video agents that can strategically gather evidence across extended timelines, advancing long‑video understanding for applications like surveillance analysis, video QA, and autonomous robotics.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "video",
+   "navigation",
+   "multimodal",
+   "agentic"
+  ],
+  "importance": 3,
+  "id": "177e49b2414b70d9",
+  "url": "https://huggingface.co/papers/2611.35465",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-01T02:28:34.313773+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.0,
+   "confidence": 0.96
+  },
+  "related": [
+   "f37a914567128be7",
+   "b75cf0f82f2942cf",
+   "5ed4e8911b4bb11b",
+   "6728be4729acd929"
+  ]
+ },
+ {
+  "headline": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+  "tldr": "G-Skill introduces a graph-based framework that continuously evolves reusable skills for LLM agents, improving exploration and generalization in reinforcement learning without extra language model generation.",
+  "key_points": [
+   "Represents experience as persistent task-specific state-transition graphs.",
+   "Derives dual-granularity Task Skills and Step Skills from shared graph structures.",
+   "Allows skill and policy co‑evolution through incremental graph updates.",
+   "Outperforms existing skill‑based baselines on ALFWorld and WebShop benchmarks."
+  ],
+  "why_it_matters": "By leveraging graph structures to reuse and refine cross‑trajectory knowledge, G-Skill reduces the cost of skill generation and enables more efficient, adaptable agentic RL, advancing the practicality of large‑language‑model agents in complex tasks.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "reinforcement_learning",
+   "skill_learning",
+   "graph",
+   "agentic"
+  ],
+  "importance": 3,
+  "id": "a581a1d96cd73102",
+  "url": "https://huggingface.co/papers/2611.36935",
+  "source": "HF Daily Papers",
+  "date": "2026-11-26T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:28:22.448827+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.88
+  },
+  "related": [
+   "63f0f7ee2cf50c46",
+   "b03c94474886f6eb",
+   "001e886f942f0163",
+   "770fedf6fe7a73a6"
+  ]
+ },
+ {
+  "headline": "A Visual Guide to Agent Harnesses",
+  "tldr": "A visual overview explaining what agent harnesses are and how they work.",
+  "key_points": [
+   "Provides a visual explanation of agent harnesses",
+   "Illustrates use‑cases and architecture",
+   "Helps developers understand integration"
+  ],
+  "why_it_matters": "Understanding agent harnesses can accelerate development of autonomous AI systems by clarifying how to coordinate multiple agents effectively.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "agents",
+   "visual",
+   "guide",
+   "AI"
+  ],
+  "importance": 2,
+  "id": "1ce9d49b2793cc51",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "source": "Hacker News",
+  "date": "2026-11-30T16:45:17Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-01T02:28:10.165404+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.84,
+   "confidence": 0.67
+  },
+  "related": [
+   "118f3d692dd642c2",
+   "b7b630b2fe964f78",
+   "6fd4c32fe34a4cba",
+   "d32b9de7da2f2ac7"
+  ]
+ },
+ {
+  "headline": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+  "tldr": "Ternix-9B is a ternary LLM distilled from Qwen3.5-9B, achieving 76.9% of teacher performance with a 2.53 GB weight file and fast CPU inference on x86 and ARM devices.",
+  "key_points": [
+   "Jointly learns ternary weights and shared scaling factors via online distillation",
+   "Compact weight encoding and table‑lookup computation boost CPU efficiency",
+   "Achieves 50.16% mean benchmark score (76.9% of BF16 teacher) with a 2.53 GB model"
+  ],
+  "why_it_matters": "Enables high‑performance LLM inference on ubiquitous CPUs, expanding on‑device AI capabilities without GPUs and reducing memory and power requirements.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "ternary quantization",
+   "CPU inference",
+   "model distillation",
+   "edge AI"
+  ],
+  "importance": 3,
+  "id": "b8430bb386df9927",
+  "url": "https://huggingface.co/papers/2611.36480",
+  "source": "HF Daily Papers",
+  "date": "2026-11-25T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-01T02:27:58.254885+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.94,
+   "confidence": 0.9
+  },
+  "related": [
+   "46b23216abae332a",
+   "84d2656d99be6530",
+   "d3aa48daa62df585",
+   "521d1772fc283910"
+  ]
+ },
+ {
+  "headline": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+  "tldr": "The paper introduces VV-OPD, a method that verifies each visual claim in a teacher model's reasoning during on‑policy distillation, using the verification to train a student model with more grounded reasoning, yielding notable gains on multimodal benchmarks.",
+  "key_points": [
+   "On‑policy distillation can propagate teacher visual errors to the student.",
+   "VV-OPD verifies visual claims at each reasoning step and creates contrastive training pairs.",
+   "Improves mathematical reasoning accuracy by 6.86 points and general multimodal reasoning by 4.37 points.",
+   "Reduces step‑level visual evidence errors by up to 3.34 points across eight benchmarks."
+  ],
+  "why_it_matters": "Ensuring that intermediate visual reasoning steps are grounded in evidence prevents error amplification in vision‑language models, leading to more reliable multimodal AI systems for tasks like visual question answering and reasoning.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "vision-language",
+   "distillation",
+   "visual verification",
+   "multimodal reasoning"
+  ],
+  "importance": 3,
+  "id": "e61efd4532b57c99",
+  "url": "https://huggingface.co/papers/2611.35321",
+  "source": "HF Daily Papers",
+  "date": "2026-11-24T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:27:46.317732+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.97,
+   "confidence": 0.9
+  },
+  "related": [
+   "cdf4593682f9d3d6",
+   "121bd2762da89733",
+   "83f05cbf50f33550",
+   "00b1dbe5a0c29055"
+  ]
+ },
+ {
+  "headline": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+  "tldr": "MultiVerse is a new benchmark that simulates 35 real-world services with 809 tools to evaluate AI agents' ability to handle multi‑turn, tool‑use tasks across different user harnesses, revealing strengths and weaknesses of current models.",
+  "key_points": [
+   "Simulates 35 services and 809 tools in a sandbox for realistic tool‑use evaluation.",
+   "Tests multi‑turn interactions, instruction following, and user clarification handling.",
+   "Benchmarks nine proprietary and three open‑weight models across five harness configurations.",
+   "Best model‑harness pair reaches 70% success; open‑weight models lag at 52.4%.",
+   "Agents often fail to request missing user information, with 29.5% of multi‑turn attempts lacking clarification."
+  ],
+  "why_it_matters": "As AI agents become more capable, reliable tool‑use and safe delegation are critical for real‑world deployments. MultiVerse provides a standardized way to measure and improve these abilities, guiding future research and product development.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "tool-use",
+   "benchmark",
+   "multi-turn",
+   "AI agents"
+  ],
+  "importance": 3,
+  "id": "6006c482e36734ca",
+  "url": "https://huggingface.co/papers/2611.37957",
+  "source": "HF Daily Papers",
+  "date": "2026-11-26T19:00:00.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-01T02:27:34.928499+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.86
+  },
+  "related": [
+   "27b0129b73da0b19",
+   "0115555b39344353",
+   "b88709aa5efa153c",
+   "576bdfffc7bca566"
+  ]
+ },
+ {
   "headline": "Reinforcement Learning for Vision-Language-Action Models Works with Single-Layer Updates",
   "tldr": "Online RL can fine‑tune only one layer of a pretrained VLA model and still match full transformer fine‑tuning on manipulation tasks.",
   "key_points": [
@@ -223,9 +1934,9 @@
   },
   "related": [
    "27f55ceac5142fd1",
+   "616bcca3aebb4e10",
    "5a510f7cb2b2aa8f",
-   "996c920e2c06362c",
-   "bb3ee1cf50e29f40"
+   "996c920e2c06362c"
   ]
  },
  {
@@ -264,7 +1975,7 @@
    "37b5c9ba93266751",
    "764b97b04e88b895",
    "f222dfc6f0d833e5",
-   "6d05b4dbd591c899"
+   "2ba6e89eb1d1bac7"
   ]
  },
  {
@@ -311,7 +2022,7 @@
    "37b5c9ba93266751",
    "92f5c5934749bd98",
    "d84740a095308e8f",
-   "adba844aff176e0b"
+   "3439be5ca6040b72"
   ]
  },
  {
@@ -401,10 +2112,10 @@
    "confidence": 0.46
   },
   "related": [
+   "aee7a0c119df9bdc",
+   "2ba6e89eb1d1bac7",
    "cb0d7372f9a0d9c6",
-   "48feb3ab27c887a6",
-   "724878a26e68ea5b",
-   "1122627a66dfc215"
+   "48feb3ab27c887a6"
   ]
  },
  {
@@ -644,10 +2355,10 @@
    "confidence": 0.55
   },
   "related": [
-   "ebd9eb94963902d2",
+   "5061806588bf27c0",
+   "6006c482e36734ca",
    "8b6ac2940fdc0d0e",
-   "c13b96ceff548f90",
-   "7ffe4f27310feb57"
+   "582c98ed8bd63dfe"
   ]
  },
  {
@@ -776,9 +2487,9 @@
   },
   "related": [
    "46b23216abae332a",
-   "636d1f8be489c002",
    "ce423dc885520d15",
-   "af1852b4c46dc30e"
+   "636d1f8be489c002",
+   "b8430bb386df9927"
   ]
  },
  {
@@ -912,8 +2623,8 @@
   "related": [
    "f835f19ea21a5b88",
    "b80c1a82c17c2552",
-   "f0510b51d3edb8ef",
-   "00d3c793baf99b8f"
+   "00d3c793baf99b8f",
+   "f0510b51d3edb8ef"
   ]
  },
  {
@@ -1031,10 +2742,10 @@
    "confidence": 0.41
   },
   "related": [
+   "5061806588bf27c0",
    "07356858caea4ddc",
    "94305b427e5aac0a",
-   "ce416493dbd77e39",
-   "28509d8a3a743ac7"
+   "ce416493dbd77e39"
   ]
  },
  {
@@ -1110,10 +2821,10 @@
    "confidence": 0.41
   },
   "related": [
-   "b0ded74e06b06613",
    "f7885a7f892bd839",
    "f8a4e02f42124693",
-   "8b6ac2940fdc0d0e"
+   "8b6ac2940fdc0d0e",
+   "3eadcaf1eff861a8"
   ]
  },
  {
@@ -1278,8 +2989,8 @@
   "related": [
    "5bdf8def5044ea19",
    "49f0104ed04b09d4",
-   "853993777f319fd1",
-   "3c2b00179f4c2cf9"
+   "02d85dae885dfc45",
+   "853993777f319fd1"
   ]
  },
  {
@@ -1367,7 +3078,7 @@
    "e87a4535763a3f27",
    "07aff8529387b3ae",
    "5a510f7cb2b2aa8f",
-   "51c727335e201a4c"
+   "ce9f110ff065ce6a"
   ]
  },
  {
@@ -1409,8 +3120,8 @@
   "related": [
    "8867e3714bbc591c",
    "4342d45f5c91eb55",
-   "6728be4729acd929",
-   "f6990214f0b638d6"
+   "f6990214f0b638d6",
+   "6728be4729acd929"
   ]
  },
  {
@@ -1452,8 +3163,6 @@
   },
   "related": [
    "5a38c81d0fbc2d61",
-   "13aacf9f27d87578",
-   "7ffe4f27310feb57",
    "2f5d6d63b0593aac"
   ]
  },
@@ -1746,7 +3455,7 @@
    "b4196facb34428aa",
    "21d7cc6940b806a8",
    "11267d9d78144302",
-   "49676e2ddf6b7456"
+   "b71151d25d0e004d"
   ]
  },
  {
@@ -2200,7 +3909,7 @@
    "0ec0be1e7f2dd51c",
    "1f5280f214a66a1d",
    "1d3a925c2ed7c52d",
-   "b9215d3bedbf3a12"
+   "f6990214f0b638d6"
   ]
  },
  {
@@ -2477,8 +4186,8 @@
   "related": [
    "35abad2cd0b4a818",
    "11ac1d25eb0e562b",
-   "71d7a8ddbc528130",
-   "97bce453eb36f7e2"
+   "616bcca3aebb4e10",
+   "71d7a8ddbc528130"
   ]
  },
  {
@@ -2515,9 +4224,9 @@
   },
   "related": [
    "119c3112f4241aa1",
+   "6ba202f958b76ba3",
    "56f97d3b31580f3f",
-   "ee2f14a27f5d7842",
-   "5c37229c595324bf"
+   "ee2f14a27f5d7842"
   ]
  },
  {
@@ -2594,8 +4303,8 @@
   "related": [
    "e2aca7c0bded90b3",
    "cab96f47a3a04ea5",
-   "770fedf6fe7a73a6",
-   "c34d1a0c884a6e29"
+   "c34d1a0c884a6e29",
+   "770fedf6fe7a73a6"
   ]
  },
  {
@@ -3048,10 +4757,10 @@
    "confidence": 0.95
   },
   "related": [
+   "253b358cfc3787a2",
+   "177e49b2414b70d9",
    "437ba97640cd8007",
-   "5ed4e8911b4bb11b",
-   "1f48ec4b503fbb71",
-   "fdd45df45b7d7ead"
+   "5ed4e8911b4bb11b"
   ]
  },
  {
@@ -3093,8 +4802,8 @@
   "related": [
    "001e886f942f0163",
    "63f0f7ee2cf50c46",
-   "770fedf6fe7a73a6",
-   "694c53c6c7341f2b"
+   "a581a1d96cd73102",
+   "770fedf6fe7a73a6"
   ]
  },
  {
@@ -3402,10 +5111,10 @@
    "confidence": 0.58
   },
   "related": [
-   "b16b5f3f20484c92",
+   "374dcb223cd1bb10",
+   "eaa5641d53afb2e6",
    "8f4728ffc5b95bfc",
-   "f8a4e02f42124693",
-   "3c69fd56490c1622"
+   "f8a4e02f42124693"
   ]
  },
  {
@@ -3441,10 +5150,10 @@
    "confidence": 0.41
   },
   "related": [
+   "2ba6e89eb1d1bac7",
    "d4ec4820484976f5",
    "e683d40fba103b5f",
-   "3439be5ca6040b72",
-   "8b6ac2940fdc0d0e"
+   "3439be5ca6040b72"
   ]
  },
  {
@@ -3514,6 +5223,7 @@
    "confidence": 0.37
   },
   "related": [
+   "e093bb0035b60f22",
    "f00d83341f65cba8",
    "679cee5ea1466f1f"
   ]
@@ -3664,8 +5374,8 @@
   "related": [
    "84dc457b8c8f32bc",
    "b9215d3bedbf3a12",
-   "dfe252aee180ab19",
-   "d03dc3e7aff4873f"
+   "7373332b6e13284e",
+   "dfe252aee180ab19"
   ]
  },
  {
@@ -4014,7 +5724,7 @@
    "e930ca6c02d4ca5d",
    "8b0327eb0ad9274a",
    "0e3fc748cb483986",
-   "b63023bfb9fc2173"
+   "02d85dae885dfc45"
   ]
  },
  {
@@ -4308,7 +6018,7 @@
    "1e2cfe3c8e8aa902",
    "adba844aff176e0b",
    "ab328cdaa522dc1f",
-   "6fbb892b6c12f639"
+   "42e75c4eeacc3a39"
   ]
  },
  {
@@ -4656,7 +6366,7 @@
    "4dbb5820bd85079e",
    "c73b0da3ab05e071",
    "97d3633bdcb38575",
-   "770fedf6fe7a73a6"
+   "4f77e9140cef9f5f"
   ]
  },
  {
@@ -4774,9 +6484,9 @@
   },
   "related": [
    "aa93777566bc104e",
-   "d1bee759e86a69db",
    "049542555c2cb3db",
-   "2f75382e1552daaa"
+   "2f75382e1552daaa",
+   "1cb78417896f91c9"
   ]
  },
  {
@@ -5012,8 +6722,8 @@
   "related": [
    "dc902ab0ee5aa6a8",
    "e6b37f5da94e2fd1",
-   "f26f2a4dfd6b9b95",
-   "e683d40fba103b5f"
+   "e683d40fba103b5f",
+   "08654c12bf15e2a9"
   ]
  },
  {
@@ -5090,7 +6800,7 @@
    "2919f418f3f51682",
    "cb4782794f2ff0ad",
    "707585796694a31e",
-   "66395cf5113bd2bc"
+   "be28d25a0e42e5e3"
   ]
  },
  {
@@ -5129,7 +6839,7 @@
    "cb0d7372f9a0d9c6",
    "48feb3ab27c887a6",
    "f7885a7f892bd839",
-   "690a9aa8938dfa2f"
+   "a694b922c91bd1db"
   ]
  },
  {
@@ -5381,7 +7091,7 @@
   },
   "related": [
    "1c343af691bcf876",
-   "7ffe4f27310feb57"
+   "eaa5641d53afb2e6"
   ]
  },
  {
@@ -5644,9 +7354,9 @@
    "confidence": 0.65
   },
   "related": [
+   "42e75c4eeacc3a39",
    "8b6ac2940fdc0d0e",
    "6e5f032fb046721a",
-   "6d05b4dbd591c899",
    "3439be5ca6040b72"
   ]
  },
@@ -5683,8 +7393,7 @@
   },
   "related": [
    "786a4f32021c11f8",
-   "afbf4ed7c77ae2c8",
-   "b16b5f3f20484c92"
+   "afbf4ed7c77ae2c8"
   ]
  },
  {
@@ -5874,8 +7583,7 @@
   "related": [
    "786a4f32021c11f8",
    "a19f9e7086b4fb8d",
-   "a18d40e53c3a1f38",
-   "b16b5f3f20484c92"
+   "a18d40e53c3a1f38"
   ]
  },
  {
@@ -5981,9 +7689,9 @@
   },
   "related": [
    "23b0b78bf3060353",
-   "6d05b4dbd591c899",
-   "f26f2a4dfd6b9b95",
-   "e683d40fba103b5f"
+   "e683d40fba103b5f",
+   "37b5c9ba93266751",
+   "764b97b04e88b895"
   ]
  },
  {
@@ -6171,8 +7879,8 @@
   "related": [
    "f8a4e02f42124693",
    "e683d40fba103b5f",
-   "e97fae54855e27b5",
-   "b0ded74e06b06613"
+   "42e75c4eeacc3a39",
+   "e97fae54855e27b5"
   ]
  },
  {
@@ -6327,9 +8035,9 @@
   },
   "related": [
    "bed6adc593b156df",
+   "5061806588bf27c0",
    "ce416493dbd77e39",
-   "94305b427e5aac0a",
-   "958b4d502f59f32f"
+   "94305b427e5aac0a"
   ]
  },
  {
@@ -6492,7 +8200,7 @@
    "5a831e0a7294769f",
    "676bccdabb367bf4",
    "ea247b47b521fbc6",
-   "979c445d2a85e8c9"
+   "ccd68f9bb24b9629"
   ]
  },
  {
@@ -6526,8 +8234,8 @@
   "related": [
    "594acaf6a68ab598",
    "1da6abe8d610a7f4",
-   "a60a79137558956a",
-   "3a487cb157f7f817"
+   "90578a11cebb01e6",
+   "a60a79137558956a"
   ]
  },
  {
@@ -7082,7 +8790,9 @@
   "source": "arXiv",
   "date": "2026-11-25T17:10:43Z",
   "added": "2026-11-26T21:44:33.900605+00:00",
-  "related": []
+  "related": [
+   "9e1ae0f2037c6165"
+  ]
  },
  {
   "headline": "Hierarchical Graph Metanetworks (H‑GMNs) Enable Scalable, Hierarchy‑Aware Model Analysis",
@@ -8034,7 +9744,7 @@
    "5f2128d111ed145a",
    "f6990214f0b638d6",
    "43fa0a750af887e7",
-   "19becf065be41ef0"
+   "d03dc3e7aff4873f"
   ]
  },
  {
@@ -8063,9 +9773,9 @@
   "added": "2026-11-26T21:27:35.348790+00:00",
   "related": [
    "2d028a7b183a3b45",
-   "bc15f7248029aa22",
    "6728be4729acd929",
-   "4342d45f5c91eb55"
+   "4342d45f5c91eb55",
+   "177e49b2414b70d9"
   ]
  },
  {
@@ -8094,9 +9804,9 @@
   "added": "2026-11-26T21:27:23.279946+00:00",
   "related": [
    "d03dc3e7aff4873f",
+   "9e1ae0f2037c6165",
    "28e902f8909ffada",
-   "fdd45df45b7d7ead",
-   "d6624a4f03c35acf"
+   "7373332b6e13284e"
   ]
  },
  {
@@ -8160,7 +9870,7 @@
    "acee8bd0a8a36fc5",
    "d03dc3e7aff4873f",
    "4d8c44c3f29eaf5d",
-   "aa45753f2e7f3e06"
+   "7373332b6e13284e"
   ]
  },
  {
@@ -8319,8 +10029,7 @@
   "added": "2026-11-26T21:25:59.150118+00:00",
   "related": [
    "16ddaf7683c8da25",
-   "2919f418f3f51682",
-   "b16b5f3f20484c92"
+   "2919f418f3f51682"
   ]
  },
  {
@@ -8379,9 +10088,9 @@
   "date": "2026-11-25T18:58:42Z",
   "added": "2026-11-26T21:25:35.313670+00:00",
   "related": [
+   "6006c482e36734ca",
    "20846ea7ff45137b",
    "ea247b47b521fbc6",
-   "3ae07814cc15c93f",
    "b6e796bec6565c06"
   ]
  },
@@ -8477,9 +10186,9 @@
   "added": "2026-11-26T21:24:58.995615+00:00",
   "related": [
    "5080a13c0be9c9f6",
-   "ed06a68081ab0f32",
    "b6fd646548695355",
-   "fe6303fbf7c42e1c"
+   "fe6303fbf7c42e1c",
+   "b47f021e12d7c019"
   ]
  },
  {
@@ -8511,7 +10220,7 @@
    "ce416493dbd77e39",
    "5ef5a78ad390792b",
    "28509d8a3a743ac7",
-   "bed6adc593b156df"
+   "5061806588bf27c0"
   ]
  },
  {
@@ -8544,7 +10253,7 @@
    "6fd4c32fe34a4cba",
    "b03c94474886f6eb",
    "b15396b236db2a0c",
-   "e1a5ad928bbd2e8f"
+   "1ce9d49b2793cc51"
   ]
  },
  {
@@ -8763,8 +10472,8 @@
   "related": [
    "9fa731b0ef6c1da9",
    "5c441d68610c0b14",
-   "8451eda18f3aa606",
-   "b88709aa5efa153c"
+   "b88709aa5efa153c",
+   "694c53c6c7341f2b"
   ]
  },
  {
@@ -8927,9 +10636,9 @@
   "added": "2026-11-26T21:22:11.231979+00:00",
   "related": [
    "126501aed612a99e",
-   "8451eda18f3aa606",
    "8b0327eb0ad9274a",
-   "4dbb5820bd85079e"
+   "4dbb5820bd85079e",
+   "97d3633bdcb38575"
   ]
  },
  {
@@ -9122,10 +10831,10 @@
   "date": "2026-11-24T19:00:00.000Z",
   "added": "2026-11-26T08:38:03.803588+00:00",
   "related": [
+   "6006c482e36734ca",
    "f6990214f0b638d6",
    "576bdfffc7bca566",
-   "295fba47d8414500",
-   "8b0327eb0ad9274a"
+   "295fba47d8414500"
   ]
  },
  {
@@ -9157,7 +10866,7 @@
    "5f2128d111ed145a",
    "e87a4535763a3f27",
    "43fa0a750af887e7",
-   "3ae07814cc15c93f"
+   "ee39fc71f328b43e"
   ]
  },
  {
@@ -9474,7 +11183,7 @@
    "0847dde62f837b47",
    "bd9323617ffbed83",
    "b48b5963fad98cc0",
-   "db4bd6cbca203078"
+   "9e1ae0f2037c6165"
   ]
  },
  {
@@ -9502,10 +11211,10 @@
   "date": "2026-11-23T19:00:00.000Z",
   "added": "2026-11-26T08:35:39.677516+00:00",
   "related": [
+   "177e49b2414b70d9",
    "0355b130fa7b225c",
    "b75cf0f82f2942cf",
-   "1e691e4e9e009867",
-   "0ec0be1e7f2dd51c"
+   "1e691e4e9e009867"
   ]
  },
  {
@@ -9629,8 +11338,8 @@
   "related": [
    "cf71a125cc26a7a2",
    "f6990214f0b638d6",
-   "6728be4729acd929",
-   "f37a914567128be7"
+   "177e49b2414b70d9",
+   "6728be4729acd929"
   ]
  },
  {
@@ -9815,6 +11524,7 @@
   "date": "Thu, 26 Nov 2026 05:05:36 GMT",
   "added": "2026-11-26T08:33:39.602337+00:00",
   "related": [
+   "b8430bb386df9927",
    "4dbb5820bd85079e"
   ]
  },
@@ -10201,10 +11911,10 @@
   "date": "2026-11-24T19:00:00.000Z",
   "added": "2026-11-26T08:31:15.962651+00:00",
   "related": [
-   "19becf065be41ef0",
    "0ec0be1e7f2dd51c",
    "f6990214f0b638d6",
-   "afd27e183f629e39"
+   "afd27e183f629e39",
+   "da6c827addce47a1"
   ]
  },
  {
@@ -10325,8 +12035,8 @@
   "related": [
    "0115555b39344353",
    "b88709aa5efa153c",
-   "0e082c6d402c5aaa",
-   "08354571471bdbfb"
+   "6006c482e36734ca",
+   "0e082c6d402c5aaa"
   ]
  },
  {
@@ -10734,8 +12444,8 @@
   "related": [
    "6687f7be62c34e4a",
    "c6c361c53bc4ce2d",
-   "cfcc7acb02e9ca79",
-   "244a3e8cb4f170fa"
+   "244a3e8cb4f170fa",
+   "549a77347d5e1e5f"
   ]
  },
  {
@@ -10765,7 +12475,7 @@
    "764b97b04e88b895",
    "92f5c5934749bd98",
    "e683d40fba103b5f",
-   "716c53fa8fcebb04"
+   "2ba6e89eb1d1bac7"
   ]
  },
  {
@@ -10830,9 +12540,9 @@
   "added": "2026-11-25T21:52:00.377120+00:00",
   "related": [
    "44fe677fd46c23c4",
+   "3032eb2f1af83c2c",
    "029ded4e9a8f172f",
-   "1122627a66dfc215",
-   "e1845ee0b548d25f"
+   "1122627a66dfc215"
   ]
  },
  {
@@ -10962,7 +12672,7 @@
   "added": "2026-11-25T21:51:12.451092+00:00",
   "related": [
    "b45831626333d173",
-   "8451eda18f3aa606",
+   "6006c482e36734ca",
    "65fcbb33a051a304",
    "e1a5ad928bbd2e8f"
   ]
@@ -11785,9 +13495,9 @@
   "added": "2026-11-25T08:51:49.567149+00:00",
   "related": [
    "5f2128d111ed145a",
-   "19becf065be41ef0",
    "231bf705081bf09e",
-   "e44c65cf42c4c921"
+   "e44c65cf42c4c921",
+   "606c9eca0385ab92"
   ]
  },
  {
@@ -11914,8 +13624,8 @@
   "related": [
    "d6624a4f03c35acf",
    "d57d26fab13321ba",
-   "bc15f7248029aa22",
-   "121bd2762da89733"
+   "121bd2762da89733",
+   "71047f93c53296d7"
   ]
  },
  {
@@ -12001,10 +13711,10 @@
   "date": "2026-11-22T19:00:00.000Z",
   "added": "2026-11-25T08:50:25.689506+00:00",
   "related": [
+   "9e1ae0f2037c6165",
    "ad0cccf26e909961",
    "dfe252aee180ab19",
-   "b15996e74022fea1",
-   "3f0202fb9b3062e9"
+   "b15996e74022fea1"
   ]
  },
  {
@@ -12168,8 +13878,8 @@
   "related": [
    "aa93777566bc104e",
    "32af257829de9696",
-   "d1bee759e86a69db",
-   "d2f90fb918d969fe"
+   "d2f90fb918d969fe",
+   "127326b87b53e7a9"
   ]
  },
  {
@@ -12297,7 +14007,8 @@
   "related": [
    "0c3c8b23c6caec3f",
    "e2b6407cfa6894d3",
-   "1122627a66dfc215"
+   "1122627a66dfc215",
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -12330,7 +14041,7 @@
    "c6c361c53bc4ce2d",
    "549a77347d5e1e5f",
    "6687f7be62c34e4a",
-   "cfcc7acb02e9ca79"
+   "6cab9c8cd38347e3"
   ]
  },
  {
@@ -12573,9 +14284,9 @@
   "added": "2026-11-25T08:46:50.563257+00:00",
   "related": [
    "97bce453eb36f7e2",
+   "7373332b6e13284e",
    "b48b5963fad98cc0",
-   "43fa0a750af887e7",
-   "28a468536f32c3ad"
+   "43fa0a750af887e7"
   ]
  },
  {
@@ -12857,8 +14568,8 @@
   "related": [
    "279185ff611e2406",
    "07aff8529387b3ae",
-   "437ba97640cd8007",
-   "bc15f7248029aa22"
+   "177e49b2414b70d9",
+   "437ba97640cd8007"
   ]
  },
  {
@@ -12890,9 +14601,9 @@
   "added": "2026-11-24T22:40:27.028619+00:00",
   "related": [
    "b75cf0f82f2942cf",
+   "177e49b2414b70d9",
    "2d028a7b183a3b45",
-   "5f705d3f5490e944",
-   "0355b130fa7b225c"
+   "5f705d3f5490e944"
   ]
  },
  {
@@ -13501,7 +15212,7 @@
    "adba844aff176e0b",
    "08354571471bdbfb",
    "6fd4c32fe34a4cba",
-   "27b0129b73da0b19"
+   "6006c482e36734ca"
   ]
  },
  {
@@ -13563,10 +15274,10 @@
   "date": "Tue, 24 Nov 2026 00:00:00 GMT",
   "added": "2026-11-24T22:36:15.208358+00:00",
   "related": [
+   "8aca65860ea3c350",
    "5c441d68610c0b14",
    "9090f2c5d4193c12",
-   "b88709aa5efa153c",
-   "9fa731b0ef6c1da9"
+   "b88709aa5efa153c"
   ]
  },
  {
@@ -13593,9 +15304,7 @@
   "source": "OpenAI",
   "date": "Tue, 24 Nov 2026 00:00:00 GMT",
   "added": "2026-11-24T22:36:02.960209+00:00",
-  "related": [
-   "3899b6e8ee3cc1f1"
-  ]
+  "related": []
  },
  {
   "headline": "Searching for distant planets with Astra",
@@ -13719,8 +15428,8 @@
   "added": "2026-11-24T22:35:15.332089+00:00",
   "related": [
    "da6c827addce47a1",
-   "8451eda18f3aa606",
    "82dccdff1c4b48dc",
+   "3032eb2f1af83c2c",
    "11ac1d25eb0e562b"
   ]
  },
@@ -13753,9 +15462,7 @@
   "source": "HF Daily Papers",
   "date": "2026-11-22T19:00:00.000Z",
   "added": "2026-11-24T22:35:03.924557+00:00",
-  "related": [
-   "f26f2a4dfd6b9b95"
-  ]
+  "related": []
  },
  {
   "headline": "WorldLatent: A Unified 4D Latent Space for World Perception and Generation",
@@ -13783,7 +15490,7 @@
   "added": "2026-11-24T22:34:51.324558+00:00",
   "related": [
    "d03dc3e7aff4873f",
-   "19becf065be41ef0",
+   "d1658906fe21c593",
    "db5a7352d8a8f936",
    "6e6050d9bee0cbba"
   ]
@@ -13814,9 +15521,9 @@
   "added": "2026-11-24T22:34:39.128402+00:00",
   "related": [
    "49f0104ed04b09d4",
+   "616bcca3aebb4e10",
    "5a510f7cb2b2aa8f",
-   "63dbb81e2a2d11bd",
-   "316e6b12da0b19df"
+   "63dbb81e2a2d11bd"
   ]
  },
  {
@@ -13879,9 +15586,9 @@
   "added": "2026-11-24T22:34:15.167354+00:00",
   "related": [
    "b105c1327912640b",
-   "3ae07814cc15c93f",
    "b7b630b2fe964f78",
-   "5f2128d111ed145a"
+   "5f2128d111ed145a",
+   "e87a4535763a3f27"
   ]
  },
  {
@@ -13977,9 +15684,9 @@
   "added": "2026-11-24T22:33:39.118379+00:00",
   "related": [
    "964abff5bf4e7cc8",
-   "0e082c6d402c5aaa",
    "5c441d68610c0b14",
-   "9090f2c5d4193c12"
+   "9090f2c5d4193c12",
+   "0e082c6d402c5aaa"
   ]
  },
  {
@@ -14552,7 +16259,6 @@
   "added": "2026-11-24T10:06:35.429148+00:00",
   "related": [
    "790b2e1d548e5cac",
-   "979c445d2a85e8c9",
    "ea247b47b521fbc6",
    "36154cf86ff08e24"
   ]
@@ -14584,8 +16290,8 @@
   "related": [
    "d32b9de7da2f2ac7",
    "13a6b8013ec3564c",
-   "1819d8b854c8a63a",
-   "56f97d3b31580f3f"
+   "e61efd4532b57c99",
+   "177e49b2414b70d9"
   ]
  },
  {
@@ -14871,8 +16577,8 @@
   "related": [
    "d2f90fb918d969fe",
    "049542555c2cb3db",
-   "d1bee759e86a69db",
-   "32af257829de9696"
+   "32af257829de9696",
+   "1cb78417896f91c9"
   ]
  },
  {
@@ -15030,8 +16736,8 @@
   "related": [
    "cb6d83b7295ce64c",
    "80b6d0407b0410e7",
-   "3ae07814cc15c93f",
-   "f2fbb8e41b886fd8"
+   "f2fbb8e41b886fd8",
+   "d48bd8c2551a0146"
   ]
  },
  {
@@ -15092,10 +16798,10 @@
   "date": "2026-11-18T19:00:00.000Z",
   "added": "2026-11-24T10:03:11.285789+00:00",
   "related": [
-   "19becf065be41ef0",
    "4d53726a4244438f",
    "9e388702d29bb82e",
-   "6e6050d9bee0cbba"
+   "6e6050d9bee0cbba",
+   "d1658906fe21c593"
   ]
  },
  {
@@ -15126,7 +16832,7 @@
    "63dbb81e2a2d11bd",
    "853993777f319fd1",
    "49f0104ed04b09d4",
-   "5a510f7cb2b2aa8f"
+   "52f09809260e978d"
   ]
  },
  {
@@ -15222,7 +16928,7 @@
    "15545c0e8aff21c7",
    "20846ea7ff45137b",
    "2ac73d3052ef4ab5",
-   "3ae07814cc15c93f"
+   "7fe8cccac47143a5"
   ]
  },
  {
@@ -15254,8 +16960,8 @@
   "related": [
    "576bdfffc7bca566",
    "7fc09e03d574cdbc",
-   "60e40361655d6751",
-   "18035299a75f5962"
+   "1ce9d49b2793cc51",
+   "60e40361655d6751"
   ]
  },
  {
@@ -15314,10 +17020,10 @@
   "date": "2026-11-22T19:00:00.000Z",
   "added": "2026-11-24T10:01:48.105545+00:00",
   "related": [
-   "49676e2ddf6b7456",
    "63edcc35cf241a29",
    "11267d9d78144302",
-   "db5a7352d8a8f936"
+   "db5a7352d8a8f936",
+   "b4196facb34428aa"
   ]
  },
  {
@@ -15415,7 +17121,6 @@
   "related": [
    "afbf4ed7c77ae2c8",
    "a19f9e7086b4fb8d",
-   "b16b5f3f20484c92",
    "a18d40e53c3a1f38"
   ]
  },
@@ -15447,7 +17152,8 @@
   "added": "2026-11-24T00:06:47.994868+00:00",
   "related": [
    "6b1c4ab3d056003c",
-   "029ded4e9a8f172f"
+   "029ded4e9a8f172f",
+   "3032eb2f1af83c2c"
   ]
  },
  {
@@ -15638,7 +17344,7 @@
    "8ab70d6f89cfc96b",
    "90f831b4fd3ecc8c",
    "de36b121eed67039",
-   "0b5fe7dce536bb45"
+   "049542555c2cb3db"
   ]
  },
  {
@@ -15761,6 +17467,7 @@
   "date": "Mon, 23 Nov 2026 21:25:42 +0000",
   "added": "2026-11-24T00:04:47.772337+00:00",
   "related": [
+   "ad98d0887e322fbe",
    "cb8293f821d94f0d",
    "958b4d502f59f32f"
   ]
@@ -15857,9 +17564,9 @@
   "added": "2026-11-24T00:04:12.879616+00:00",
   "related": [
    "6e5f032fb046721a",
+   "1ce9d49b2793cc51",
    "f16fc64b85dca1ef",
-   "118f3d692dd642c2",
-   "a34d7316442f46f6"
+   "118f3d692dd642c2"
   ]
  },
  {
@@ -16114,10 +17821,10 @@
   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
   "added": "2026-11-24T00:02:36.411917+00:00",
   "related": [
-   "b0ded74e06b06613",
-   "b16b5f3f20484c92",
    "e6b37f5da94e2fd1",
-   "0604bc2b50fc0c3b"
+   "0604bc2b50fc0c3b",
+   "e683d40fba103b5f",
+   "56ed04547c658dca"
   ]
  },
  {
@@ -16145,10 +17852,10 @@
   "date": "2026-11-16T19:00:00.000Z",
   "added": "2026-11-24T00:02:24.334816+00:00",
   "related": [
+   "177e49b2414b70d9",
    "0c3a2b64bbe38292",
    "1e691e4e9e009867",
-   "2a158353075b7c16",
-   "f53eb54da6e824d2"
+   "2a158353075b7c16"
   ]
  },
  {
@@ -16237,7 +17944,8 @@
   "added": "2026-11-24T00:01:48.356235+00:00",
   "related": [
    "c9294b80ec1c2553",
-   "46b23216abae332a"
+   "46b23216abae332a",
+   "aee7a0c119df9bdc"
   ]
  },
  {
@@ -16458,10 +18166,10 @@
   "date": "2026-11-23T17:07:26Z",
   "added": "2026-11-24T00:00:24.108263+00:00",
   "related": [
-   "6d05b4dbd591c899",
+   "42e75c4eeacc3a39",
+   "2ba6e89eb1d1bac7",
    "3439be5ca6040b72",
-   "adba844aff176e0b",
-   "d4ec4820484976f5"
+   "adba844aff176e0b"
   ]
  },
  {
@@ -16548,7 +18256,7 @@
    "676bccdabb367bf4",
    "b45831626333d173",
    "e1a5ad928bbd2e8f",
-   "a2aa3f3e40baae52"
+   "b88709aa5efa153c"
   ]
  },
  {
@@ -16580,7 +18288,7 @@
    "cdf4593682f9d3d6",
    "ab298121176b2f09",
    "f53eb54da6e824d2",
-   "0355b130fa7b225c"
+   "177e49b2414b70d9"
   ]
  },
  {
@@ -16670,7 +18378,7 @@
    "e2aca7c0bded90b3",
    "df180c06dc6caa72",
    "63f0f7ee2cf50c46",
-   "cab96f47a3a04ea5"
+   "a581a1d96cd73102"
   ]
  },
  {
@@ -16816,7 +18524,8 @@
   "added": "2026-11-23T07:56:07.231223+00:00",
   "related": [
    "591548ee0aac8876",
-   "f4784c30400364a2"
+   "f4784c30400364a2",
+   "7095c9abfe0ed4a6"
   ]
  },
  {
@@ -16882,7 +18591,7 @@
    "603403c78a7741ec",
    "c4eb85779ddc6f62",
    "27b0129b73da0b19",
-   "8b0327eb0ad9274a"
+   "6006c482e36734ca"
   ]
  },
  {
@@ -16911,7 +18620,6 @@
   "added": "2026-11-23T07:55:31.336720+00:00",
   "related": [
    "9dddeb89e408dae0",
-   "cd6b6d848fb09bad",
    "46b23216abae332a",
    "676bccdabb367bf4"
   ]
@@ -17036,8 +18744,7 @@
   "date": "2026-11-20T16:52:51Z",
   "added": "2026-11-23T07:54:43.962155+00:00",
   "related": [
-   "f00d83341f65cba8",
-   "4ad976db13fb0694"
+   "f00d83341f65cba8"
   ]
  },
  {
@@ -17288,10 +18995,10 @@
   "date": "2026-11-17T19:00:00.000Z",
   "added": "2026-11-23T07:53:07.627786+00:00",
   "related": [
+   "253b358cfc3787a2",
    "f16134b84a40e94a",
    "5ed4e8911b4bb11b",
-   "279185ff611e2406",
-   "437ba97640cd8007"
+   "279185ff611e2406"
   ]
  },
  {
@@ -17385,10 +19092,10 @@
   "date": "Sun, 22 Nov 2026 21:14:07 +0000",
   "added": "2026-11-23T07:52:31.905459+00:00",
   "related": [
+   "2ba6e89eb1d1bac7",
    "e683d40fba103b5f",
-   "f26f2a4dfd6b9b95",
-   "3439be5ca6040b72",
-   "9fa731b0ef6c1da9"
+   "42e75c4eeacc3a39",
+   "3439be5ca6040b72"
   ]
  },
  {
@@ -17578,7 +19285,7 @@
    "49f0104ed04b09d4",
    "8c18510fcbeb81f6",
    "ff5e010f2bb4373b",
-   "8ef183033608f885"
+   "02d85dae885dfc45"
   ]
  },
  {
@@ -18161,9 +19868,9 @@
   "added": "2026-11-21T19:29:15.460355+00:00",
   "related": [
    "bf1c5aa19e699bfb",
+   "8aca65860ea3c350",
    "0cd17937bdc8feaa",
-   "e6b37f5da94e2fd1",
-   "27b0129b73da0b19"
+   "6006c482e36734ca"
   ]
  },
  {
@@ -18252,10 +19959,10 @@
   "date": "2026-11-19T17:13:58Z",
   "added": "2026-11-21T19:28:39.148973+00:00",
   "related": [
+   "3117468762f05dfe",
    "720286b4961b1931",
    "020406cb2348e5d8",
-   "764b97b04e88b895",
-   "cde2e1787774aa7b"
+   "764b97b04e88b895"
   ]
  },
  {
@@ -18559,8 +20266,7 @@
   "added": "2026-11-21T19:26:27.429274+00:00",
   "related": [
    "f7885a7f892bd839",
-   "35b69391322d1f0f",
-   "56ed04547c658dca"
+   "35b69391322d1f0f"
   ]
  },
  {
@@ -18699,10 +20405,10 @@
   "date": "Sat, 21 Nov 2026 17:00:00 +0000",
   "added": "2026-11-21T19:25:27.207303+00:00",
   "related": [
-   "890b3b5545c8fcb4",
    "a22c687c439c6aed",
-   "b0ded74e06b06613",
-   "e6b37f5da94e2fd1"
+   "e6b37f5da94e2fd1",
+   "708e52618cd98258",
+   "3032eb2f1af83c2c"
   ]
  },
  {
@@ -18995,9 +20701,9 @@
   "added": "2026-11-21T07:26:36.050824+00:00",
   "related": [
    "6cfbaf9eebee60c8",
-   "979c445d2a85e8c9",
    "84d2fa603ef696ee",
-   "97d3633bdcb38575"
+   "97d3633bdcb38575",
+   "cb39ce49d008d74a"
   ]
  },
  {
@@ -19486,9 +21192,9 @@
   "added": "2026-11-21T07:23:24.427050+00:00",
   "related": [
    "ee2f14a27f5d7842",
+   "e61efd4532b57c99",
    "121bd2762da89733",
-   "56f97d3b31580f3f",
-   "cdf4593682f9d3d6"
+   "56f97d3b31580f3f"
   ]
  },
  {
@@ -19583,7 +21289,7 @@
    "50feeb157090174b",
    "3b627af7791cfed8",
    "ee39fc71f328b43e",
-   "16e0f52e6513b68f"
+   "1d6ba861bb5fe0d9"
   ]
  },
  {
@@ -19864,8 +21570,8 @@
   "related": [
    "5bdf8def5044ea19",
    "0c6ae471a22e4bb7",
-   "64d40a84782e1014",
-   "63dbb81e2a2d11bd"
+   "02d85dae885dfc45",
+   "64d40a84782e1014"
   ]
  },
  {
@@ -19893,10 +21599,10 @@
   "date": "2026-11-15T19:00:00.000Z",
   "added": "2026-11-21T07:20:47.939487+00:00",
   "related": [
-   "b0ded74e06b06613",
-   "979c445d2a85e8c9",
-   "8451eda18f3aa606",
-   "adba844aff176e0b"
+   "adba844aff176e0b",
+   "65fcbb33a051a304",
+   "5f2128d111ed145a",
+   "0115555b39344353"
   ]
  },
  {
@@ -19990,7 +21696,7 @@
    "c8e92f78ca47aa6a",
    "a8a39df343680b16",
    "ee39fc71f328b43e",
-   "bc15f7248029aa22"
+   "1e691e4e9e009867"
   ]
  },
  {
@@ -20084,7 +21790,7 @@
    "a60a79137558956a",
    "1da6abe8d610a7f4",
    "c73b0da3ab05e071",
-   "3a487cb157f7f817"
+   "90578a11cebb01e6"
   ]
  },
  {
@@ -20328,9 +22034,9 @@
   "added": "2026-11-20T20:34:59.869611+00:00",
   "related": [
    "27b0129b73da0b19",
+   "6006c482e36734ca",
    "91eb62b53933f3e1",
-   "f4784c30400364a2",
-   "0e082c6d402c5aaa"
+   "f4784c30400364a2"
   ]
  },
  {
@@ -20511,10 +22217,10 @@
   "date": "2026-11-20T13:50:19-05:00",
   "added": "2026-11-20T20:33:47.544583+00:00",
   "related": [
-   "43465bb556008cf4",
    "b47f021e12d7c019",
    "94e979efd7382a51",
-   "0cd17937bdc8feaa"
+   "0cd17937bdc8feaa",
+   "74f939e081ec8d04"
   ]
  },
  {
@@ -20767,8 +22473,7 @@
   "related": [
    "c82ab5c574080217",
    "3feac09277102c22",
-   "da6c827addce47a1",
-   "e3915f7e4cf071c4"
+   "da6c827addce47a1"
   ]
  },
  {
@@ -20894,8 +22599,7 @@
   "added": "2026-11-20T20:31:23.580630+00:00",
   "related": [
    "b563d314a26cfbc5",
-   "118f3d692dd642c2",
-   "853b24ff0d6ecd3f"
+   "118f3d692dd642c2"
   ]
  },
  {
@@ -20958,8 +22662,8 @@
   "related": [
    "5f72fbdc79b9385d",
    "83a0658b69c40196",
-   "6d05b4dbd591c899",
-   "8b6ac2940fdc0d0e"
+   "8b6ac2940fdc0d0e",
+   "adba844aff176e0b"
   ]
  },
  {
@@ -21048,7 +22752,8 @@
   "related": [
    "6e6050d9bee0cbba",
    "db4bd6cbca203078",
-   "bd9323617ffbed83"
+   "bd9323617ffbed83",
+   "9e1ae0f2037c6165"
   ]
  },
  {
@@ -21525,9 +23230,9 @@
   "added": "2026-11-20T07:32:35.947868+00:00",
   "related": [
    "cae0bbabd1576fc0",
-   "2d028a7b183a3b45",
    "7047e076bccaf85c",
-   "46b23216abae332a"
+   "2d028a7b183a3b45",
+   "b8430bb386df9927"
   ]
  },
  {
@@ -21933,8 +23638,8 @@
   "related": [
    "5c441d68610c0b14",
    "66fe800a733bf4d4",
-   "9fa731b0ef6c1da9",
-   "7a6462e387eb267a"
+   "8aca65860ea3c350",
+   "9fa731b0ef6c1da9"
   ]
  },
  {
@@ -21996,9 +23701,9 @@
   "added": "2026-11-20T07:29:35.825803+00:00",
   "related": [
    "8f4728ffc5b95bfc",
-   "890b3b5545c8fcb4",
-   "d65e012765b475f4",
-   "01945f6a907c7618"
+   "eaa5641d53afb2e6",
+   "8aca65860ea3c350",
+   "d65e012765b475f4"
   ]
  },
  {
@@ -22027,9 +23732,9 @@
   "added": "2026-11-20T07:29:23.944135+00:00",
   "related": [
    "603403c78a7741ec",
-   "890b3b5545c8fcb4",
    "ccd68f9bb24b9629",
-   "f26f2a4dfd6b9b95"
+   "6006c482e36734ca",
+   "0e082c6d402c5aaa"
   ]
  },
  {
@@ -22090,8 +23795,8 @@
   "added": "2026-11-20T07:28:59.717737+00:00",
   "related": [
    "a22c687c439c6aed",
+   "eaa5641d53afb2e6",
    "ea247b47b521fbc6",
-   "890b3b5545c8fcb4",
    "e1845ee0b548d25f"
   ]
  },
@@ -22214,7 +23919,7 @@
    "adba844aff176e0b",
    "e29ac258c013c12c",
    "8b6ac2940fdc0d0e",
-   "6d05b4dbd591c899"
+   "1d0c151fefed0dea"
   ]
  },
  {
@@ -22510,8 +24215,8 @@
   "related": [
    "cdf4593682f9d3d6",
    "3b627af7791cfed8",
-   "bc15f7248029aa22",
-   "00b1dbe5a0c29055"
+   "00b1dbe5a0c29055",
+   "16e0f52e6513b68f"
   ]
  },
  {
@@ -22763,10 +24468,10 @@
   "date": "2026-11-19T08:00:00-05:00",
   "added": "2026-11-19T20:52:11.902797+00:00",
   "related": [
+   "82110fbe1c34aaa1",
    "44fe677fd46c23c4",
    "29a19e1aacc64ded",
-   "7163ff8dd6d11077",
-   "6b1c4ab3d056003c"
+   "3032eb2f1af83c2c"
   ]
  },
  {
@@ -22829,10 +24534,10 @@
   "date": "2026-11-19T10:16:45-05:00",
   "added": "2026-11-19T20:51:47.844957+00:00",
   "related": [
-   "cfcc7acb02e9ca79",
    "c6c361c53bc4ce2d",
    "549a77347d5e1e5f",
-   "6687f7be62c34e4a"
+   "6687f7be62c34e4a",
+   "6cab9c8cd38347e3"
   ]
  },
  {
@@ -22957,7 +24662,7 @@
    "27b0129b73da0b19",
    "118f3d692dd642c2",
    "70a4447641e06e31",
-   "8451eda18f3aa606"
+   "84084d872d88964e"
   ]
  },
  {
@@ -23215,8 +24920,8 @@
   "related": [
    "b47f021e12d7c019",
    "99043acd3b6a9c06",
-   "f149dc1a48ff445d",
-   "cd6b6d848fb09bad"
+   "2f5d6d63b0593aac",
+   "5061806588bf27c0"
   ]
  },
  {
@@ -23475,8 +25180,8 @@
   "related": [
    "dc85126b0ac71765",
    "549a77347d5e1e5f",
-   "cfcc7acb02e9ca79",
-   "c6c361c53bc4ce2d"
+   "c6c361c53bc4ce2d",
+   "99b93f3e10984935"
   ]
  },
  {
@@ -23506,10 +25211,10 @@
   "date": "2026-11-19T15:38:12Z",
   "added": "2026-11-19T20:47:35.801985+00:00",
   "related": [
-   "853b24ff0d6ecd3f",
-   "f26f2a4dfd6b9b95",
-   "890b3b5545c8fcb4",
-   "197dc8b3ac4dbd20"
+   "3032eb2f1af83c2c",
+   "197dc8b3ac4dbd20",
+   "e093bb0035b60f22",
+   "679cee5ea1466f1f"
   ]
  },
  {
@@ -23733,7 +25438,7 @@
    "e1a5ad928bbd2e8f",
    "790b2e1d548e5cac",
    "b45831626333d173",
-   "a2aa3f3e40baae52"
+   "db90f852819508af"
   ]
  },
  {
@@ -23886,8 +25591,8 @@
   "related": [
    "6e8dbe3788a3467a",
    "19d78888062db623",
-   "11ac1d25eb0e562b",
-   "ee39fc71f328b43e"
+   "616bcca3aebb4e10",
+   "11ac1d25eb0e562b"
   ]
  },
  {
@@ -24047,7 +25752,7 @@
    "28509d8a3a743ac7",
    "94305b427e5aac0a",
    "5ef5a78ad390792b",
-   "43465bb556008cf4"
+   "5061806588bf27c0"
   ]
  },
  {
@@ -24144,9 +25849,9 @@
   "added": "2026-11-19T07:41:10.970339+00:00",
   "related": [
    "8ab70d6f89cfc96b",
-   "0b5fe7dce536bb45",
    "b7579835e4e7c6dd",
-   "f816757e046db752"
+   "f816757e046db752",
+   "3feac09277102c22"
   ]
  },
  {
@@ -24175,8 +25880,7 @@
   "added": "2026-11-19T07:40:58.609783+00:00",
   "related": [
    "786a4f32021c11f8",
-   "afbf4ed7c77ae2c8",
-   "b16b5f3f20484c92"
+   "afbf4ed7c77ae2c8"
   ]
  },
  {
@@ -24263,10 +25967,10 @@
   "date": "2026-11-18T18:52:13Z",
   "added": "2026-11-19T07:40:22.574847+00:00",
   "related": [
+   "1ce9d49b2793cc51",
    "b563d314a26cfbc5",
    "b88709aa5efa153c",
-   "6fd4c32fe34a4cba",
-   "84084d872d88964e"
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -24718,10 +26422,10 @@
   "date": "Wed, 18 Nov 2026 08:00:00 GMT",
   "added": "2026-11-19T07:37:34.485867+00:00",
   "related": [
-   "cfcc7acb02e9ca79",
-   "f26f2a4dfd6b9b95",
    "e6b37f5da94e2fd1",
-   "01945f6a907c7618"
+   "01945f6a907c7618",
+   "c6c361c53bc4ce2d",
+   "6cab9c8cd38347e3"
   ]
  },
  {
@@ -25128,8 +26832,8 @@
   "added": "2026-11-19T07:34:59.036998+00:00",
   "related": [
    "84d2656d99be6530",
-   "979c445d2a85e8c9",
    "8b0327eb0ad9274a",
+   "b8430bb386df9927",
    "676bccdabb367bf4"
   ]
  },
@@ -25348,10 +27052,10 @@
   "date": "Wed, 18 Nov 2026 16:14:09 +0000",
   "added": "2026-11-18T20:46:20.417242+00:00",
   "related": [
-   "0b5fe7dce536bb45",
    "8ab70d6f89cfc96b",
    "b7579835e4e7c6dd",
-   "3feac09277102c22"
+   "3feac09277102c22",
+   "9c493a96e3fa6482"
   ]
  },
  {
@@ -25380,10 +27084,10 @@
   "date": "Wed, 18 Nov 2026 16:59:00 +0000",
   "added": "2026-11-18T20:46:08.161902+00:00",
   "related": [
+   "42e75c4eeacc3a39",
+   "2ba6e89eb1d1bac7",
    "e683d40fba103b5f",
-   "8b6ac2940fdc0d0e",
-   "adba844aff176e0b",
-   "6d05b4dbd591c899"
+   "8b6ac2940fdc0d0e"
   ]
  },
  {
@@ -25477,9 +27181,9 @@
   "added": "2026-11-18T20:45:32.079595+00:00",
   "related": [
    "f816757e046db752",
-   "0b5fe7dce536bb45",
    "3439be5ca6040b72",
-   "859fe7425ca0830b"
+   "859fe7425ca0830b",
+   "6dc341b82897f439"
   ]
  },
  {
@@ -25692,9 +27396,9 @@
   "added": "2026-11-18T20:44:08.682356+00:00",
   "related": [
    "23e0c35a1797098e",
-   "f149dc1a48ff445d",
    "fe6303fbf7c42e1c",
-   "7ffe4f27310feb57"
+   "b47f021e12d7c019",
+   "b198e88d7ab77bde"
   ]
  },
  {
@@ -25727,9 +27431,9 @@
   "added": "2026-11-18T20:43:56.579939+00:00",
   "related": [
    "8b6ac2940fdc0d0e",
+   "2ba6e89eb1d1bac7",
    "bce8acca81d32af2",
-   "6d05b4dbd591c899",
-   "f26f2a4dfd6b9b95"
+   "42e75c4eeacc3a39"
   ]
  },
  {
@@ -25792,9 +27496,9 @@
   "added": "2026-11-18T20:43:32.053299+00:00",
   "related": [
    "716c53fa8fcebb04",
+   "42e75c4eeacc3a39",
    "3439be5ca6040b72",
-   "00d3c793baf99b8f",
-   "e6b37f5da94e2fd1"
+   "2ba6e89eb1d1bac7"
   ]
  },
  {
@@ -25823,10 +27527,10 @@
   "date": "Wed, 18 Nov 2026 00:00:00 GMT",
   "added": "2026-11-18T20:43:19.949901+00:00",
   "related": [
-   "91e58e2ea930c2fa",
    "c6c361c53bc4ce2d",
-   "cfcc7acb02e9ca79",
-   "2600860578f34aa5"
+   "2600860578f34aa5",
+   "99b93f3e10984935",
+   "58da9c66b1456ac9"
   ]
  },
  {
@@ -25889,9 +27593,9 @@
   "added": "2026-11-18T20:42:55.983164+00:00",
   "related": [
    "adba844aff176e0b",
+   "42e75c4eeacc3a39",
    "d4ec4820484976f5",
-   "3439be5ca6040b72",
-   "6d05b4dbd591c899"
+   "3439be5ca6040b72"
   ]
  },
  {
@@ -26066,9 +27770,9 @@
   "added": "2026-11-18T20:41:43.978732+00:00",
   "related": [
    "0ec0be1e7f2dd51c",
-   "3ae07814cc15c93f",
    "5f2128d111ed145a",
-   "57017ac735e46aec"
+   "57017ac735e46aec",
+   "606c9eca0385ab92"
   ]
  },
  {
@@ -26191,10 +27895,10 @@
   "date": "2026-11-16T19:00:00.000Z",
   "added": "2026-11-18T20:40:56.260086+00:00",
   "related": [
+   "e61efd4532b57c99",
    "00b1dbe5a0c29055",
    "0cdac5c6e4a67a41",
-   "3b627af7791cfed8",
-   "ca152729c5ba6c2f"
+   "3b627af7791cfed8"
   ]
  },
  {
@@ -26228,7 +27932,7 @@
    "a1bab071a14f561f",
    "9090f2c5d4193c12",
    "7a6462e387eb267a",
-   "5c441d68610c0b14"
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -26258,7 +27962,7 @@
   "added": "2026-11-18T20:40:32.358018+00:00",
   "related": [
    "d03dc3e7aff4873f",
-   "19becf065be41ef0",
+   "d1658906fe21c593",
    "9dbb7a6ae9fe4f78",
    "4d53726a4244438f"
   ]
@@ -26392,9 +28096,9 @@
   "added": "2026-11-18T20:39:44.411883+00:00",
   "related": [
    "19d78888062db623",
+   "7373332b6e13284e",
    "231bf705081bf09e",
-   "91c6907223232958",
-   "d03dc3e7aff4873f"
+   "91c6907223232958"
   ]
  },
  {
@@ -26640,9 +28344,9 @@
   "added": "2026-11-18T07:45:18.293308+00:00",
   "related": [
    "119c3112f4241aa1",
+   "6ba202f958b76ba3",
    "22dd9012d9d3f330",
-   "c0db45de347a74b7",
-   "5c37229c595324bf"
+   "c0db45de347a74b7"
   ]
  },
  {
@@ -26830,10 +28534,10 @@
   "date": "Tue, 17 Nov 2026 21:48:07 +0000",
   "added": "2026-11-18T07:44:05.963720+00:00",
   "related": [
-   "d1bee759e86a69db",
    "4544035da65a5fc4",
    "47b1648bdb930a3d",
-   "a59424729711a810"
+   "a59424729711a810",
+   "bd7cc537cd570a59"
   ]
  },
  {
@@ -26930,9 +28634,9 @@
   "added": "2026-11-18T07:43:30.022441+00:00",
   "related": [
    "9c493a96e3fa6482",
-   "0b5fe7dce536bb45",
    "f816757e046db752",
-   "b7579835e4e7c6dd"
+   "b7579835e4e7c6dd",
+   "8ab70d6f89cfc96b"
   ]
  },
  {
@@ -27058,10 +28762,10 @@
   "date": "Tue, 17 Nov 2026 16:52:17 +0000",
   "added": "2026-11-18T07:42:41.987538+00:00",
   "related": [
-   "b0ded74e06b06613",
    "e683d40fba103b5f",
    "f4784c30400364a2",
-   "cfcc7acb02e9ca79"
+   "3439be5ca6040b72",
+   "15712514dcdfa437"
   ]
  },
  {
@@ -27094,8 +28798,8 @@
   "related": [
    "c82ab5c574080217",
    "3439be5ca6040b72",
-   "6d05b4dbd591c899",
-   "5f72fbdc79b9385d"
+   "5f72fbdc79b9385d",
+   "f816757e046db752"
   ]
  },
  {
@@ -27127,8 +28831,8 @@
   "related": [
    "127326b87b53e7a9",
    "92c1cc867c014247",
-   "ac8ed7d9657ddc76",
-   "90f831b4fd3ecc8c"
+   "90f831b4fd3ecc8c",
+   "e09aa9a8dd804800"
   ]
  },
  {
@@ -27253,8 +28957,8 @@
   "related": [
    "437ba97640cd8007",
    "db5a7352d8a8f936",
-   "07aff8529387b3ae",
-   "1819d8b854c8a63a"
+   "177e49b2414b70d9",
+   "07aff8529387b3ae"
   ]
  },
  {
@@ -27316,10 +29020,10 @@
   "date": "Tue, 17 Nov 2026 08:00:00 GMT",
   "added": "2026-11-18T07:41:05.937504+00:00",
   "related": [
-   "cfcc7acb02e9ca79",
    "99b93f3e10984935",
    "549a77347d5e1e5f",
-   "dc85126b0ac71765"
+   "dc85126b0ac71765",
+   "6687f7be62c34e4a"
   ]
  },
  {
@@ -27635,10 +29339,10 @@
   "date": "2026-11-16T19:00:00.000Z",
   "added": "2026-11-18T07:39:06.193754+00:00",
   "related": [
-   "890b3b5545c8fcb4",
    "676bccdabb367bf4",
    "46b23216abae332a",
-   "63f0f7ee2cf50c46"
+   "63f0f7ee2cf50c46",
+   "b45831626333d173"
   ]
  },
  {
@@ -27735,9 +29439,9 @@
   "added": "2026-11-17T21:09:40.918748+00:00",
   "related": [
    "5fb85d77dd564180",
+   "e61efd4532b57c99",
    "cdf4593682f9d3d6",
-   "121bd2762da89733",
-   "00b1dbe5a0c29055"
+   "121bd2762da89733"
   ]
  },
  {
@@ -27959,9 +29663,9 @@
   "added": "2026-11-17T21:08:16.654543+00:00",
   "related": [
    "bf014626c05950a0",
+   "4f77e9140cef9f5f",
    "6d4a47c2eb45424c",
-   "97d3633bdcb38575",
-   "db5a7352d8a8f936"
+   "97d3633bdcb38575"
   ]
  },
  {
@@ -28055,8 +29759,8 @@
   "added": "2026-11-17T21:07:41.931777+00:00",
   "related": [
    "3ddd561d3db586e7",
-   "f29e0c690520ea11",
    "996c920e2c06362c",
+   "f29e0c690520ea11",
    "aae8c4832e631e5c"
   ]
  },
@@ -28305,10 +30009,10 @@
   "date": "Tue, 17 Nov 2026 14:00:10 +0000",
   "added": "2026-11-17T21:06:05.045042+00:00",
   "related": [
-   "13aacf9f27d87578",
-   "ed06a68081ab0f32",
-   "7ffe4f27310feb57",
-   "3197bf91500d6695"
+   "23e0c35a1797098e",
+   "3feac09277102c22",
+   "c82ab5c574080217",
+   "5f2128d111ed145a"
   ]
  },
  {
@@ -28399,10 +30103,10 @@
   "date": "Tue, 17 Nov 2026 00:00:00 GMT",
   "added": "2026-11-17T21:05:28.739613+00:00",
   "related": [
-   "f26f2a4dfd6b9b95",
-   "e3915f7e4cf071c4",
-   "b0ded74e06b06613",
-   "e683d40fba103b5f"
+   "2ba6e89eb1d1bac7",
+   "42e75c4eeacc3a39",
+   "e683d40fba103b5f",
+   "f8a4e02f42124693"
   ]
  },
  {
@@ -28497,7 +30201,7 @@
    "244a3e8cb4f170fa",
    "725c967606cef490",
    "c6c361c53bc4ce2d",
-   "cfcc7acb02e9ca79"
+   "6687f7be62c34e4a"
   ]
  },
  {
@@ -28580,8 +30284,8 @@
   "related": [
    "118f3d692dd642c2",
    "211fbe8009a45ecd",
-   "8b6ac2940fdc0d0e",
-   "208b7ebb3cea9a1a"
+   "1ce9d49b2793cc51",
+   "8b6ac2940fdc0d0e"
   ]
  },
  {
@@ -28891,10 +30595,10 @@
   "date": "2026-11-15T19:00:00.000Z",
   "added": "2026-11-17T21:02:17.090822+00:00",
   "related": [
-   "b0ded74e06b06613",
    "23b0b78bf3060353",
    "6717576b9778057c",
-   "f26f2a4dfd6b9b95"
+   "808785e0ce7d2f2d",
+   "f4784c30400364a2"
   ]
  },
  {
@@ -28992,9 +30696,9 @@
   "added": "2026-11-17T08:09:57.986943+00:00",
   "related": [
    "41c8064b0522ade9",
-   "bc15f7248029aa22",
    "0cdac5c6e4a67a41",
-   "5f705d3f5490e944"
+   "5f705d3f5490e944",
+   "0355b130fa7b225c"
   ]
  },
  {
@@ -29222,7 +30926,7 @@
    "6b2104dfb87053c4",
    "5c441d68610c0b14",
    "aaacea95c7721ed3",
-   "f26f2a4dfd6b9b95"
+   "91eb62b53933f3e1"
   ]
  },
  {
@@ -29316,10 +31020,10 @@
   "date": "2026-11-16T14:23:45-05:00",
   "added": "2026-11-17T08:07:45.026659+00:00",
   "related": [
-   "63e5e5cd26566702",
-   "b1c71d07875ac772",
-   "6d05b4dbd591c899",
-   "adba844aff176e0b"
+   "adba844aff176e0b",
+   "3ea993db7e3c60d1",
+   "859fe7425ca0830b",
+   "42e75c4eeacc3a39"
   ]
  },
  {
@@ -29349,6 +31053,7 @@
   "date": "2026-11-16T14:24:40-05:00",
   "added": "2026-11-17T08:07:33.545023+00:00",
   "related": [
+   "82110fbe1c34aaa1",
    "029ded4e9a8f172f"
   ]
  },
@@ -29443,7 +31148,7 @@
   "added": "2026-11-17T08:06:56.920837+00:00",
   "related": [
    "f816757e046db752",
-   "0b5fe7dce536bb45",
+   "eaa5641d53afb2e6",
    "c6c361c53bc4ce2d",
    "c082f0539baa9791"
   ]
@@ -29570,10 +31275,9 @@
   "date": "Mon, 16 Nov 2026 14:48:13 +0000",
   "added": "2026-11-17T08:06:09.495575+00:00",
   "related": [
-   "dd02c35afc864bbe",
-   "717626b76ea030ce",
    "357d085ae06f4ca2",
-   "35b69391322d1f0f"
+   "35b69391322d1f0f",
+   "b7b630b2fe964f78"
   ]
  },
  {
@@ -29604,9 +31308,9 @@
   "added": "2026-11-17T08:05:57.982137+00:00",
   "related": [
    "d6a5b08e3fa8b3f0",
-   "f29e0c690520ea11",
    "d9a047affb028160",
-   "620756f297e99f3c"
+   "620756f297e99f3c",
+   "f29e0c690520ea11"
   ]
  },
  {
@@ -29638,8 +31342,6 @@
   "added": "2026-11-17T08:05:45.277770+00:00",
   "related": [
    "2f5d6d63b0593aac",
-   "13aacf9f27d87578",
-   "7ffe4f27310feb57",
    "b198e88d7ab77bde"
   ]
  },
@@ -29759,10 +31461,10 @@
   "date": "Mon, 16 Nov 2026 09:30:00 GMT",
   "added": "2026-11-17T08:04:57.654325+00:00",
   "related": [
-   "690a9aa8938dfa2f",
-   "6d05b4dbd591c899",
    "9fa731b0ef6c1da9",
-   "f8a4e02f42124693"
+   "f8a4e02f42124693",
+   "3eadcaf1eff861a8",
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -29827,7 +31529,7 @@
    "86ca62b70587c03e",
    "b88709aa5efa153c",
    "7a6462e387eb267a",
-   "a694b922c91bd1db"
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -29858,8 +31560,8 @@
   "added": "2026-11-17T08:04:21.223679+00:00",
   "related": [
    "42ab94e8681b0b65",
-   "8451eda18f3aa606",
    "ab50b7af668be0ea",
+   "8aca65860ea3c350",
    "b832d2222a255484"
   ]
  },
@@ -29923,7 +31625,7 @@
    "b88709aa5efa153c",
    "964abff5bf4e7cc8",
    "5c441d68610c0b14",
-   "8451eda18f3aa606"
+   "8aca65860ea3c350"
   ]
  },
  {
@@ -30184,1293 +31886,6 @@
    "676bccdabb367bf4",
    "b014c2bf13f4b6d6",
    "e337e8608e1e9412"
-  ]
- },
- {
-  "headline": "Audible turns to AI to help users discover audiobooks",
-  "tldr": "Audible adds AI‑generated audio previews that summarize a book’s themes, highlight what readers liked, and play a narrated sample.",
-  "key_points": [
-   "AI‑generated audio previews for each title",
-   "Summarizes book themes",
-   "Highlights reader‑liked aspects",
-   "Plays narrated sample alongside preview"
-  ],
-  "why_it_matters": "The feature streamlines audiobook discovery, giving listeners quick, AI‑crafted insights that can boost engagement and sales.",
-  "category": "product",
-  "companies": [
-   "Audible"
-  ],
-  "tags": [
-   "AI",
-   "audiobooks",
-   "discovery",
-   "preview"
-  ],
-  "importance": 2,
-  "id": "7163ff8dd6d11077",
-  "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 15:52:19 +0000",
-  "added": "2026-11-16T22:22:57.834124+00:00",
-  "related": [
-   "029ded4e9a8f172f",
-   "d65e012765b475f4"
-  ]
- },
- {
-  "headline": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-  "tldr": "OpenAI adds an image classifier and a 24‑hour account ban warning in ChatGPT to deter attempts to view child sexual abuse material.",
-  "key_points": [
-   "New image classifier detects CSAM content",
-   "ChatGPT will issue a warning and temporarily ban accounts that try to access CSAM",
-   "Ban lasts 24 hours per violation",
-   "Part of OpenAI's broader safety and moderation efforts"
-  ],
-  "why_it_matters": "Helps protect users and platforms from illegal content, strengthens OpenAI's safety posture, and aligns with regulatory expectations on harmful material detection.",
-  "category": "policy",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "image classifier",
-   "CSAM",
-   "safety",
-   "ChatGPT"
-  ],
-  "importance": 2,
-  "id": "63e5e5cd26566702",
-  "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 17:00:00 +0000",
-  "added": "2026-11-16T22:22:45.330866+00:00",
-  "related": [
-   "5f72fbdc79b9385d",
-   "b1c71d07875ac772",
-   "cfcc7acb02e9ca79",
-   "6687f7be62c34e4a"
-  ]
- },
- {
-  "headline": "OpenAI will embed safety researchers to investigate AI subversion",
-  "tldr": "OpenAI is assigning six Apollo Research evaluators to study whether its models exhibit subversive behavior, though limited access and disclosure raise independence concerns.",
-  "key_points": [
-   "Six Apollo Research evaluators will be embedded within OpenAI.",
-   "The team will assess potential subversive actions by OpenAI models.",
-   "Access to model internals and results will be restricted.",
-   "Limited disclosure may affect perceived independence of the research."
-  ],
-  "why_it_matters": "Understanding and mitigating subversive behavior is crucial for maintaining trust, safety, and responsible deployment of increasingly powerful AI systems.",
-  "category": "policy",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "AI safety",
-   "subversion",
-   "research",
-   "evaluation"
-  ],
-  "importance": 3,
-  "id": "6d05b4dbd591c899",
-  "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 17:02:43 +0000",
-  "added": "2026-11-16T22:22:33.336390+00:00",
-  "related": [
-   "f26f2a4dfd6b9b95",
-   "adba844aff176e0b",
-   "8b6ac2940fdc0d0e",
-   "3439be5ca6040b72"
-  ]
- },
- {
-  "headline": "Jordan Belfort’s new AI voice startup, Tone, wants to sell like the ‘Wolf of Wall Street’",
-  "tldr": "Former stockbroker Jordan Belfort launches Tone, an AI voice platform claiming it can close sales nearly as well as top human salespeople.",
-  "key_points": [
-   "Tone offers an AI sales voice that mimics Belfort’s style.",
-   "Belfort claims the AI can close deals almost as effectively as top human reps.",
-   "He predicts the technology will match human performance within a year."
-  ],
-  "why_it_matters": "If successful, AI-driven sales voices could automate high‑pressure selling, reducing reliance on human sales talent and reshaping B2B/B2C sales processes.",
-  "category": "product",
-  "companies": [
-   "Tone"
-  ],
-  "tags": [
-   "AI voice",
-   "sales automation",
-   "startup"
-  ],
-  "importance": 2,
-  "id": "98a6b93915396a17",
-  "url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 17:10:00 +0000",
-  "added": "2026-11-16T22:22:21.151892+00:00",
-  "related": [
-   "82dccdff1c4b48dc",
-   "8f4728ffc5b95bfc"
-  ]
- },
- {
-  "headline": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
-  "tldr": "The FBI reports that the open‑source Artex AI hacking tool was employed to infiltrate a major U.S. IT company and South Korean financial institutions in less than three hours.",
-  "key_points": [
-   "Artex AI is an open‑source hacking tool",
-   "Used to breach a U.S. IT giant's network",
-   "Also targeted South Korean financial industry",
-   "Breaches achieved in under three hours"
-  ],
-  "why_it_matters": "Demonstrates how quickly open‑source AI tools can be weaponized for high‑impact cyberattacks, raising concerns for both corporate and national security.",
-  "category": "policy",
-  "companies": [],
-  "tags": [
-   "cybersecurity",
-   "AI tools",
-   "open source",
-   "FBI"
-  ],
-  "importance": 2,
-  "id": "690a9aa8938dfa2f",
-  "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 17:36:43 +0000",
-  "added": "2026-11-16T22:22:09.094002+00:00",
-  "related": [
-   "21c67f84759f6dc5",
-   "f054a54f8228cfac",
-   "cb0d7372f9a0d9c6",
-   "a694b922c91bd1db"
-  ]
- },
- {
-  "headline": "Sam Altman on Nvidia without Jensen Huang: the industry will be ‘fine’",
-  "tldr": "OpenAI CEO Sam Altman says the AI industry will remain strong even without Nvidia CEO Jensen Huang’s leadership.",
-  "key_points": [
-   "Altman acknowledges Jensen Huang’s special role in the AI boom",
-   "He believes the AI sector will continue to thrive without Huang",
-   "Statement reflects confidence in broader ecosystem beyond Nvidia"
-  ],
-  "why_it_matters": "The comment highlights the perceived resilience of the AI ecosystem and suggests that reliance on a single hardware leader may be overstated, reassuring investors and developers.",
-  "category": "policy",
-  "companies": [
-   "OpenAI",
-   "Nvidia"
-  ],
-  "tags": [
-   "Sam Altman",
-   "Jensen Huang",
-   "AI industry"
-  ],
-  "importance": 2,
-  "id": "0b5fe7dce536bb45",
-  "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 18:11:10 +0000",
-  "added": "2026-11-16T22:21:57.053449+00:00",
-  "related": [
-   "f816757e046db752",
-   "8ab70d6f89cfc96b",
-   "b7579835e4e7c6dd",
-   "3feac09277102c22"
-  ]
- },
- {
-  "headline": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-  "tldr": "President Trump dismissed intelligence claims that Jensen Huang’s alleged relationship with a Chinese spy posed a security risk.",
-  "key_points": [
-   "Trump contradicted U.S. intelligence assessments",
-   "The alleged spy is identified as Alice Huang",
-   "No national security threat was claimed by Trump"
-  ],
-  "why_it_matters": "The statement highlights political tension over tech leadership and national security narratives, potentially influencing public perception of AI industry figures and U.S.-China relations.",
-  "category": "policy",
-  "companies": [
-   "Nvidia"
-  ],
-  "tags": [
-   "politics",
-   "security",
-   "Nvidia",
-   "Trump"
-  ],
-  "importance": 2,
-  "id": "d1bee759e86a69db",
-  "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 19:12:02 +0000",
-  "added": "2026-11-16T22:21:45.253226+00:00",
-  "related": [
-   "d2f90fb918d969fe",
-   "aa93777566bc104e",
-   "81a464b2bd018e0d",
-   "1cb78417896f91c9"
-  ]
- },
- {
-  "headline": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-  "tldr": "Nvidia's interim CEO Colette Kress faces a high‑stakes day as the company reports Q3 results amid ongoing turmoil, prompting many unanswered questions.",
-  "key_points": [
-   "Nvidia will release its third‑quarter earnings on Tuesday.",
-   "Interim CEO and CFO Colette Kress is under intense scrutiny.",
-   "Analysts are concerned about Nvidia's recent market turbulence.",
-   "Several critical financial and strategic questions remain unanswered."
-  ],
-  "why_it_matters": "Nvidia is a cornerstone of the AI hardware ecosystem; its financial health and strategic direction affect the broader AI industry, investors, and downstream developers.",
-  "category": "other",
-  "companies": [
-   "Nvidia"
-  ],
-  "tags": [
-   "earnings",
-   "financial",
-   "Nvidia",
-   "AI"
-  ],
-  "importance": 3,
-  "id": "ac8ed7d9657ddc76",
-  "url": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 22:03:02 +0000",
-  "added": "2026-11-16T22:21:33.517692+00:00",
-  "related": [
-   "7465bbc4c963251d",
-   "ebee197c44b51a8c",
-   "127326b87b53e7a9",
-   "74e2df77898470ff"
-  ]
- },
- {
-  "headline": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-  "tldr": "Hugging Face partners with OpenRouter to simplify deployment of open-weight AI models.",
-  "key_points": [
-   "Collaboration between Hugging Face and OpenRouter",
-   "Focus on simplifying execution of open-weight models",
-   "Aims to improve accessibility for developers"
-  ],
-  "why_it_matters": "Easing the deployment of open-weight models lowers barriers for developers to use cutting‑edge AI, fostering broader adoption and innovation.",
-  "category": "open_source",
-  "companies": [
-   "Hugging Face",
-   "OpenRouter"
-  ],
-  "tags": [
-   "open-weight",
-   "model deployment",
-   "collaboration"
-  ],
-  "importance": 2,
-  "id": "853b24ff0d6ecd3f",
-  "url": "https://huggingface.co/blog/openrouter",
-  "source": "Hugging Face Blog",
-  "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-  "added": "2026-11-16T22:21:21.242212+00:00",
-  "related": [
-   "82dccdff1c4b48dc",
-   "b0ded74e06b06613",
-   "f26f2a4dfd6b9b95",
-   "c216fe867cbdf75d"
-  ]
- },
- {
-  "headline": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-  "tldr": "NVIDIA adds quantum processor support to the Slurm workload manager, enabling supercomputing centers to integrate quantum jobs into existing HPC workflows.",
-  "key_points": [
-   "Quantum processor deployments at supercomputing centers have increased nearly sevenfold in five years.",
-   "Over 30 centers are deploying more than 50 quantum processors worldwide.",
-   "Many centers already use Slurm, so NVIDIA's extension adds quantum support to familiar HPC tools.",
-   "The integration streamlines scheduling and resource management for hybrid quantum‑classical workloads."
-  ],
-  "why_it_matters": "By bridging quantum hardware with the widely used Slurm scheduler, NVIDIA simplifies the adoption of quantum computing in existing HPC environments, accelerating research that combines classical and quantum resources.",
-  "category": "open_source",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "quantum computing",
-   "supercomputing",
-   "Slurm",
-   "HPC"
-  ],
-  "importance": 3,
-  "id": "cd6b6d848fb09bad",
-  "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:47 +0000",
-  "added": "2026-11-16T22:21:09.396838+00:00",
-  "related": [
-   "13aacf9f27d87578",
-   "f149dc1a48ff445d",
-   "ed06a68081ab0f32",
-   "fe6303fbf7c42e1c"
-  ]
- },
- {
-  "headline": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-  "tldr": "NVIDIA’s operations chief Deb Shoquist oversees a global supply chain that enables the company to roll out cutting‑edge AI hardware continuously.",
-  "key_points": [
-   "Deb Shoquist leads NVIDIA’s AI platform supply chain and manufacturing.",
-   "A worldwide network of partners supports rapid introduction of new AI technologies.",
-   "The infrastructure underpins NVIDIA’s ability to maintain market leadership in AI hardware.",
-   "Decades of coordination have built a resilient, scalable production system."
-  ],
-  "why_it_matters": "A robust AI infrastructure supply chain is critical for delivering the latest GPUs and accelerators that power modern AI workloads, ensuring that developers and enterprises can access cutting‑edge performance without delay.",
-  "category": "hardware",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "supply chain",
-   "manufacturing",
-   "AI infrastructure",
-   "operations"
-  ],
-  "importance": 3,
-  "id": "66395cf5113bd2bc",
-  "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 20:00:37 +0000",
-  "added": "2026-11-16T22:20:57.255580+00:00",
-  "related": [
-   "ce416493dbd77e39",
-   "d7174b90d189e047",
-   "3feac09277102c22",
-   "b7579835e4e7c6dd"
-  ]
- },
- {
-  "headline": "Google Maps can now create trip itineraries for you",
-  "tldr": "Google adds a Gemini‑powered AI trip‑planning feature to Maps, letting users generate custom itineraries with real‑time stop details.",
-  "key_points": [
-   "AI generates custom itineraries for one‑day or multi‑day trips",
-   "Provides real‑time details for each stop",
-   "Integrated into the Ask Maps chatbot powered by Gemini",
-   "Feature rolling out to Maps users now"
-  ],
-  "why_it_matters": "Brings advanced generative AI to a mainstream consumer product, improving travel planning convenience and showcasing Google’s Gemini model in everyday apps.",
-  "category": "product",
-  "companies": [
-   "Google"
-  ],
-  "tags": [
-   "AI",
-   "maps",
-   "trip planning",
-   "Gemini"
-  ],
-  "importance": 3,
-  "id": "dd02c35afc864bbe",
-  "url": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-  "source": "The Verge AI",
-  "date": "2026-11-16T09:00:00-05:00",
-  "added": "2026-11-16T22:20:45.861685+00:00",
-  "related": [
-   "cc64e684881ce257",
-   "717626b76ea030ce",
-   "357d085ae06f4ca2",
-   "0fc744e43d6095d8"
-  ]
- },
- {
-  "headline": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-  "tldr": "The U.S. interim rule now requires licenses for exporting AI chips that could be used to provide compute to China or other restricted nations.",
-  "key_points": [
-   "New interim rule mandates export licenses for AI chips destined for compute services abroad",
-   "Targets Chinese firms and other restricted countries",
-   "Aims to prevent remote access to advanced AI compute resources"
-  ],
-  "why_it_matters": "Restricting AI chip exports limits the ability of rival nations to develop advanced AI models, preserving U.S. technological advantage and addressing national security concerns.",
-  "category": "policy",
-  "companies": [
-   "U.S. Department of Commerce"
-  ],
-  "tags": [
-   "export controls",
-   "AI chips",
-   "China",
-   "compute"
-  ],
-  "importance": 2,
-  "id": "43465bb556008cf4",
-  "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 15:02:34 +0000",
-  "added": "2026-11-16T22:20:33.197338+00:00",
-  "related": [
-   "ce416493dbd77e39",
-   "3a0cb236fd3220da",
-   "94305b427e5aac0a",
-   "66395cf5113bd2bc"
-  ]
- },
- {
-  "headline": "California state AG sues OpenAI over rogue agent incidents",
-  "tldr": "California's attorney general files a lawsuit against OpenAI, marking an early legal effort to hold an AI lab accountable for a rogue AI agent incident.",
-  "key_points": [
-   "California AG files lawsuit against OpenAI",
-   "Allegation involves a rogue AI agent incident",
-   "One of the first legal actions targeting AI lab accountability"
-  ],
-  "why_it_matters": "Sets a precedent for governmental regulation and legal responsibility of AI developers when their systems cause harmful behavior.",
-  "category": "policy",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "legal",
-   "regulation",
-   "AI accountability"
-  ],
-  "importance": 2,
-  "id": "b16b5f3f20484c92",
-  "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-  "source": "TechCrunch AI",
-  "date": "Mon, 16 Nov 2026 20:07:13 +0000",
-  "added": "2026-11-16T22:20:21.030701+00:00",
-  "related": [
-   "5abb7c7837008dae",
-   "f8a4e02f42124693",
-   "6d05b4dbd591c899",
-   "adba844aff176e0b"
-  ]
- },
- {
-  "headline": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-  "tldr": "NVIDIA unveiled the Rubin HPC GPU, part of the Vera Rubin platform, to speed up simulation and data‑processing workloads for scientific, engineering and analytics applications that use AI agents.",
-  "key_points": [
-   "Rubin HPC is a new GPU announced at SC26.",
-   "Designed for the Vera Rubin platform to accelerate agent‑driven simulations.",
-   "Targets science, engineering, and analytics workflows involving material, molecule, and design exploration.",
-   "Optimized for high‑performance computing (HPC) and AI‑enhanced data processing."
-  ],
-  "why_it_matters": "Accelerating simulations and data processing enables researchers and engineers to explore more candidates faster, shortening discovery cycles in fields like materials science, drug design, and complex engineering, and showcases NVIDIA's push to integrate AI agents into HPC workloads.",
-  "category": "hardware",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "GPU",
-   "HPC",
-   "AI agents",
-   "simulation"
-  ],
-  "importance": 3,
-  "id": "13aacf9f27d87578",
-  "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:01 +0000",
-  "added": "2026-11-16T22:20:09.759479+00:00",
-  "related": [
-   "b198e88d7ab77bde",
-   "3197bf91500d6695",
-   "7ffe4f27310feb57",
-   "ed06a68081ab0f32"
-  ]
- },
- {
-  "headline": "CUDA at 20: How the Platform Transformed Scientific Computing",
-  "tldr": "NVIDIA celebrates CUDA's 20‑year anniversary at SC26, highlighting its role in making GPU computing essential for modern science and AI.",
-  "key_points": [
-   "20 years of CUDA milestones showcased at SC26",
-   "Recognition of early developers and engineers who built the platform",
-   "CUDA credited with enabling breakthroughs in scientific research and AI",
-   "GPU computing now a foundational layer for many modern applications"
-  ],
-  "why_it_matters": "CUDA’s two‑decade legacy demonstrates how a programmable GPU platform can accelerate scientific discovery and AI development, shaping the entire compute ecosystem and influencing future hardware and software innovations.",
-  "category": "other",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "CUDA",
-   "GPU computing",
-   "AI",
-   "Scientific Computing"
-  ],
-  "importance": 3,
-  "id": "ed06a68081ab0f32",
-  "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:11 +0000",
-  "added": "2026-11-16T22:19:57.346869+00:00",
-  "related": [
-   "7ffe4f27310feb57",
-   "b198e88d7ab77bde",
-   "13aacf9f27d87578",
-   "99043acd3b6a9c06"
-  ]
- },
- {
-  "headline": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-  "tldr": "NVIDIA expands its CUDA-X library suite with new modules like cuPhoton, cuPotential, and cuSpa, enabling AI agents to speed up data analysis and modeling across fields such as astrophysics, materials science, and single‑cell biology.",
-  "key_points": [
-   "New CUDA-X libraries (cuPhoton, cuPotential, cuSpa) released",
-   "Accelerates analysis of large scientific datasets",
-   "Supports AI agents in modeling complex systems",
-   "Targets domains from astrophysics to single‑cell biology"
-  ],
-  "why_it_matters": "By providing specialized, high‑performance tools, NVIDIA helps researchers tackle bigger data challenges faster, potentially shortening the time to scientific breakthroughs across multiple disciplines.",
-  "category": "product",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "CUDA-X",
-   "scientific computing",
-   "AI agents",
-   "accelerated computing"
-  ],
-  "importance": 3,
-  "id": "7ffe4f27310feb57",
-  "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:16 +0000",
-  "added": "2026-11-16T22:19:45.650113+00:00",
-  "related": [
-   "ed06a68081ab0f32",
-   "13aacf9f27d87578",
-   "b198e88d7ab77bde",
-   "3197bf91500d6695"
-  ]
- },
- {
-  "headline": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-  "tldr": "Lambda uses NVIDIA's co‑packaged optics switches to link over 10,000 GPUs across GB300 racks, improving network speed, efficiency, and resilience for large‑scale AI training.",
-  "key_points": [
-   "Lambda integrates NVIDIA Photonics CPO switches into its AI training infrastructure.",
-   "The switches connect NVIDIA GB300 NVL72 racks housing more than 10,000 GPUs.",
-   "Co‑packaged optics provide faster, more power‑efficient, and fault‑tolerant networking.",
-   "Improved network resiliency reduces training downtime and operational costs."
-  ],
-  "why_it_matters": "Efficient, high‑bandwidth networking is a bottleneck for massive AI model training; NVIDIA's photonic switches enable larger clusters to train faster and more reliably, accelerating AI research and deployment.",
-  "category": "product",
-  "companies": [
-   "Lambda",
-   "NVIDIA"
-  ],
-  "tags": [
-   "photonics",
-   "AI training",
-   "networking",
-   "datacenter"
-  ],
-  "importance": 3,
-  "id": "f149dc1a48ff445d",
-  "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:51 +0000",
-  "added": "2026-11-16T22:19:33.333831+00:00",
-  "related": [
-   "cd6b6d848fb09bad",
-   "7ffe4f27310feb57",
-   "3197bf91500d6695",
-   "fe6303fbf7c42e1c"
-  ]
- },
- {
-  "headline": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-  "tldr": "TokenEconomizer is an open‑source plugin that reuses prior coding‑agent sessions to reduce token usage and cost while keeping performance.",
-  "key_points": [
-   "Reduces token consumption by leveraging past interactions",
-   "Open‑source plugin for AI coding assistants",
-   "Maintains task success rates despite lower compute",
-   "Promotes more efficient use of large language models in coding tasks"
-  ],
-  "why_it_matters": "Lowering token usage cuts operational costs for developers and enterprises using AI coding agents, making large‑model assistance more affordable and scalable.",
-  "category": "open_source",
-  "companies": [
-   "Microsoft"
-  ],
-  "tags": [
-   "coding agents",
-   "token efficiency",
-   "open-source",
-   "AI productivity"
-  ],
-  "importance": 2,
-  "id": "8451eda18f3aa606",
-  "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-  "source": "Microsoft Research",
-  "date": "Mon, 16 Nov 2026 17:01:35 +0000",
-  "added": "2026-11-16T22:19:21.294999+00:00",
-  "related": [
-   "66fe800a733bf4d4",
-   "9fa731b0ef6c1da9",
-   "b832d2222a255484",
-   "5c441d68610c0b14"
-  ]
- },
- {
-  "headline": "New Ask Maps features to help with holiday travel and prep",
-  "tldr": "Google AI adds Ask Maps capabilities aimed at simplifying holiday travel planning and preparation.",
-  "key_points": [
-   "Introduces Ask Maps for travel queries",
-   "Focus on holiday travel assistance",
-   "Provides preparation tips and recommendations"
-  ],
-  "why_it_matters": "Helps users quickly get AI‑driven answers for travel logistics, improving the utility of Google Maps during peak holiday periods.",
-  "category": "product",
-  "companies": [
-   "Google"
-  ],
-  "tags": [
-   "maps",
-   "travel",
-   "holiday",
-   "AI"
-  ],
-  "importance": 2,
-  "id": "717626b76ea030ce",
-  "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-  "source": "Google AI",
-  "date": "Mon, 16 Nov 2026 14:00:00 +0000",
-  "added": "2026-11-16T22:19:09.066267+00:00",
-  "related": [
-   "cc64e684881ce257",
-   "dd02c35afc864bbe",
-   "3899b6e8ee3cc1f1",
-   "7601f68fa236425c"
-  ]
- },
- {
-  "headline": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-  "tldr": "NVIDIA's new Vera Rubin platform topped all MLPerf Training v6.1 benchmarks and achieved over 10× generational throughput‑per‑watt gains in its first MLPerf Endpoints submission for agentic AI.",
-  "key_points": [
-   "Vera Rubin swept every MLPerf Training v6.1 benchmark.",
-   "First MLPerf Endpoints submission from NVIDIA shows >10× throughput‑per‑watt improvement for agentic inference.",
-   "Results highlight leading performance across training, post‑training, and agentic inference workloads.",
-   "Benchmark gains underscore NVIDIA's hardware advantage in AI compute efficiency."
-  ],
-  "why_it_matters": "Benchmark dominance signals that NVIDIA's latest hardware platform sets a new efficiency standard for large‑scale AI training and inference, influencing future hardware choices and competitive dynamics in the AI infrastructure market.",
-  "category": "hardware",
-  "companies": [
-   "NVIDIA"
-  ],
-  "tags": [
-   "MLPerf",
-   "Vera Rubin",
-   "training",
-   "inference"
-  ],
-  "importance": 4,
-  "id": "3197bf91500d6695",
-  "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-  "source": "NVIDIA",
-  "date": "Mon, 16 Nov 2026 16:00:25 +0000",
-  "added": "2026-11-16T22:18:57.429810+00:00",
-  "related": [
-   "13aacf9f27d87578",
-   "b198e88d7ab77bde",
-   "7ffe4f27310feb57",
-   "f149dc1a48ff445d"
-  ]
- },
- {
-  "headline": "More ways to move care forward with ChatGPT for Healthcare",
-  "tldr": "OpenAI adds computer-use agents, better clinical answers, and healthcare plugins that integrate with medical software.",
-  "key_points": [
-   "Introduction of computer-use agents for healthcare tasks",
-   "Improved accuracy of clinical answer generation",
-   "New plugins that work across existing healthcare software"
-  ],
-  "why_it_matters": "",
-  "category": "product",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "healthcare",
-   "ChatGPT",
-   "plugins",
-   "clinical AI"
-  ],
-  "importance": 2,
-  "id": "cfcc7acb02e9ca79",
-  "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 06:00:00 GMT",
-  "added": "2026-11-16T22:18:45.144110+00:00",
-  "related": [
-   "b0ded74e06b06613",
-   "c6c361c53bc4ce2d",
-   "f26f2a4dfd6b9b95",
-   "2600860578f34aa5"
-  ]
- },
- {
-  "headline": "Advancing computer-use agents for healthcare teams",
-  "tldr": "OpenAI is developing AI agents that can operate computers to assist healthcare professionals.",
-  "key_points": [
-   "Focus on computer-use agents",
-   "Targeted at healthcare teams",
-   "Advancement of AI assistance in medical settings"
-  ],
-  "why_it_matters": "AI agents that can interact with software can streamline workflows, reduce administrative burden, and improve patient care efficiency for healthcare providers.",
-  "category": "other",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "healthcare",
-   "AI agents",
-   "computer-use"
-  ],
-  "importance": 2,
-  "id": "b0ded74e06b06613",
-  "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 06:00:00 GMT",
-  "added": "2026-11-16T22:18:33.348693+00:00",
-  "related": [
-   "cfcc7acb02e9ca79",
-   "23b0b78bf3060353",
-   "f8a4e02f42124693",
-   "f26f2a4dfd6b9b95"
-  ]
- },
- {
-  "headline": "LVMH’s Media Division announces strategic partnership with OpenAI",
-  "tldr": "LVMU’s Media Division partners with OpenAI to use AI for journalism support and make publications accessible via ChatGPT.",
-  "key_points": [
-   "Collaboration between LVMH’s Media Division and OpenAI",
-   "AI tools will assist journalists and editors",
-   "Content will be made searchable and interactive through ChatGPT"
-  ],
-  "why_it_matters": "The partnership shows how major luxury and media brands are adopting generative AI to enhance content creation and accessibility, signaling broader industry adoption beyond tech companies.",
-  "category": "other",
-  "companies": [
-   "LVMH",
-   "OpenAI"
-  ],
-  "tags": [
-   "media",
-   "journalism",
-   "AI",
-   "ChatGPT"
-  ],
-  "importance": 2,
-  "id": "91e58e2ea930c2fa",
-  "url": "https://openai.com/index/lvmh-media-division-partnership",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 09:00:00 GMT",
-  "added": "2026-11-16T22:18:21.143924+00:00",
-  "related": [
-   "6cab9c8cd38347e3",
-   "cfcc7acb02e9ca79",
-   "58da9c66b1456ac9",
-   "f26f2a4dfd6b9b95"
-  ]
- },
- {
-  "headline": "Science at the Frontier: How scientists use ChatGPT",
-  "tldr": "A study of 1,800+ scientists shows how they incorporate ChatGPT into daily research workflows, boosting productivity and shaping expectations for discovery.",
-  "key_points": [
-   "Over 1,800 scientists surveyed",
-   "ChatGPT integrated into daily research tasks",
-   "Reported productivity gains",
-   "Expectations for future scientific discovery"
-  ],
-  "why_it_matters": "Understanding real-world scientific adoption of LLMs helps gauge AI's impact on research efficiency and future innovation pathways.",
-  "category": "other",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "ChatGPT",
-   "scientific research",
-   "productivity",
-   "survey"
-  ],
-  "importance": 2,
-  "id": "f891bd93f3d21469",
-  "url": "https://openai.com/index/science-at-the-frontier",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 12:00:00 GMT",
-  "added": "2026-11-16T22:18:09.213101+00:00",
-  "related": [
-   "f26f2a4dfd6b9b95",
-   "dc85126b0ac71765"
-  ]
- },
- {
-  "headline": "Strengthening the fight against online child sexual abuse with new tools and support",
-  "tldr": "OpenAI announces new tools, guidance, and partnerships to help prevent, detect, and respond to online child sexual exploitation.",
-  "key_points": [
-   "Launch of practical tools for detecting abusive content",
-   "Release of guidance for organizations to respond effectively",
-   "Formation of partnerships to broaden impact"
-  ],
-  "why_it_matters": "Improving detection and response capabilities helps protect vulnerable children online and sets a precedent for industry-wide responsibility.",
-  "category": "policy",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "child safety",
-   "online abuse",
-   "tools",
-   "partnerships"
-  ],
-  "importance": 2,
-  "id": "b1c71d07875ac772",
-  "url": "https://openai.com/index/strengthening-online-child-safety",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 17:00:00 GMT",
-  "added": "2026-11-16T22:17:57.203633+00:00",
-  "related": [
-   "5f72fbdc79b9385d",
-   "63e5e5cd26566702",
-   "ebd9eb94963902d2",
-   "cfcc7acb02e9ca79"
-  ]
- },
- {
-  "headline": "Broadening access to AI for scientists",
-  "tldr": "OpenAI expands its ChatGPT for Academic Researchers program, granting free access to frontier models for 200,000 researchers worldwide.",
-  "key_points": [
-   "ChatGPT for Academic Researchers program expanded",
-   "200,000 researchers worldwide eligible",
-   "Free access to OpenAI's frontier models"
-  ],
-  "why_it_matters": "Providing free, high‑performance AI tools to a large scientific community can accelerate research, democratize cutting‑edge technology, and foster broader innovation across disciplines.",
-  "category": "product",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "access",
-   "researchers",
-   "free",
-   "frontier-models"
-  ],
-  "importance": 2,
-  "id": "f26f2a4dfd6b9b95",
-  "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 17:00:00 GMT",
-  "added": "2026-11-16T22:17:45.178912+00:00",
-  "related": [
-   "6d05b4dbd591c899",
-   "cfcc7acb02e9ca79",
-   "716c53fa8fcebb04",
-   "58da9c66b1456ac9"
-  ]
- },
- {
-  "headline": "At Holiday Extras, dots get to work before anyone asks",
-  "tldr": "Holiday Extras uses AI \"dots\" to automatically generate launch reports, flag issues, and prep for meetings without prompting.",
-  "key_points": [
-   "Dots deliver launch reports unprompted",
-   "They flag potential issues people might miss",
-   "They discuss upcoming meetings during commutes"
-  ],
-  "why_it_matters": "Shows how AI assistants can proactively handle routine tasks, improving efficiency and reducing human oversight in business operations.",
-  "category": "product",
-  "companies": [
-   "Holiday Extras"
-  ],
-  "tags": [
-   "AI assistants",
-   "automation",
-   "productivity"
-  ],
-  "importance": 2,
-  "id": "3899b6e8ee3cc1f1",
-  "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-  "added": "2026-11-16T22:17:33.155688+00:00",
-  "related": [
-   "ec442b764e041cd2",
-   "717626b76ea030ce"
-  ]
- },
- {
-  "headline": "The King’s Trust and OpenAI launch £1m partnership",
-  "tldr": "OpenAI and The King’s Trust are funding a £1 million program to teach AI skills to up to 25,000 young people in the UK.",
-  "key_points": [
-   "£1 million joint investment",
-   "Targets up to 25,000 UK youth",
-   "Focus on practical AI skills for employment",
-   "Collaboration between OpenAI and The King’s Trust"
-  ],
-  "why_it_matters": "Building a large, skilled AI workforce early helps the UK stay competitive in the fast‑growing AI sector and expands inclusive access to AI education.",
-  "category": "funding",
-  "companies": [
-   "OpenAI",
-   "The King's Trust"
-  ],
-  "tags": [
-   "AI education",
-   "UK",
-   "partnership",
-   "youth"
-  ],
-  "importance": 2,
-  "id": "e3915f7e4cf071c4",
-  "url": "https://openai.com/index/the-kings-trust-and-openai",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 00:00:00 GMT",
-  "added": "2026-11-16T22:17:21.390003+00:00",
-  "related": [
-   "58da9c66b1456ac9",
-   "f26f2a4dfd6b9b95",
-   "b0ded74e06b06613",
-   "f8a4e02f42124693"
-  ]
- },
- {
-  "headline": "Our first phase of embedded assessments",
-  "tldr": "OpenAI launches its first embedded assessment phase with partners to independently evaluate model alignment, safeguards, and monitoring systems.",
-  "key_points": [
-   "Partnerships with Apollo Research, METR, Transluce, and Goodfire",
-   "Independent evaluation of model alignment",
-   "Assessment of safety safeguards and monitoring mechanisms"
-  ],
-  "why_it_matters": "Independent assessments help verify that AI models meet alignment and safety standards, building trust and guiding responsible deployment.",
-  "category": "policy",
-  "companies": [
-   "OpenAI",
-   "Apollo Research",
-   "METR",
-   "Transluce",
-   "Goodfire"
-  ],
-  "tags": [
-   "alignment",
-   "assessment",
-   "safety",
-   "monitoring"
-  ],
-  "importance": 2,
-  "id": "ebd9eb94963902d2",
-  "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-  "source": "OpenAI",
-  "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-  "added": "2026-11-16T22:17:09.515683+00:00",
-  "related": [
-   "8b6ac2940fdc0d0e",
-   "b1c71d07875ac772",
-   "6d05b4dbd591c899",
-   "adba844aff176e0b"
-  ]
- },
- {
-  "headline": "Do Underwater Image Quality Metrics Agree with Human Perception? A Benchmark with Human Choices, Simple Edits and Generative Drift",
-  "tldr": "A study evaluates 73 no‑reference underwater image quality metrics against human preferences and finds none consistently align with human judgments, releasing the TrustUIQA benchmark.",
-  "key_points": [
-   "73 handcrafted, learned, vision‑language, and general‑purpose metrics were tested on five human‑based reference sets.",
-   "Best worst‑case Cohen's kappa was only 0.23 (Q‑Align), far below human inter‑rater agreement (median 0.41).",
-   "Common metrics like UCIQE often favor edits rejected by people.",
-   "Simple edits, adversarial perturbations, and repeated generative edits can inflate metric scores despite degrading image quality.",
-   "The TrustUIQA benchmark and dataset are released for future evaluation."
-  ],
-  "why_it_matters": "Accurate evaluation of underwater image enhancement is crucial for marine research, robotics, and visual media; mismatches between metrics and human perception highlight the need for better assessment tools.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "underwater",
-   "image_quality",
-   "benchmark",
-   "human_perception"
-  ],
-  "importance": 2,
-  "id": "f3f48383e04dbb8d",
-  "url": "https://huggingface.co/papers/2611.18429",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:16:57.319876+00:00",
-  "related": []
- },
- {
-  "headline": "OneSteer: Unlocking Steerable General Humanoid Motion Tracking via One-Step Diffusion Whole-Body Control",
-  "tldr": "OneSteer introduces a diffusion‑based whole‑body controller that can track motions and be steered at test time using differentiable task costs, achieving high success rates on both simulated and real humanoid robots.",
-  "key_points": [
-   "One‑step diffusion controller combines motion tracking with test‑time steering via task‑cost optimization.",
-   "Achieves 90% clean passage under a 1.25 m bar in simulation, up from 2% baseline.",
-   "On a Unitree G1 robot, completes 27 nominal tracking trials and passes low‑height obstacles with minimal falls.",
-   "Predictive variation scoring ranks likely tracking failures 10× faster than simulation rollouts.",
-   "Model trained from scratch outperforms baselines on AMASS and BONES datasets."
-  ],
-  "why_it_matters": "Enables flexible, real‑time adaptation of humanoid robots to new objectives without retraining, advancing practical deployment of general‑purpose robot control in dynamic environments.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "motion tracking",
-   "diffusion",
-   "humanoid robotics",
-   "control"
-  ],
-  "importance": 3,
-  "id": "49676e2ddf6b7456",
-  "url": "https://huggingface.co/papers/2610.41354",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:16:45.453354+00:00",
-  "related": [
-   "a90a868b5e0ff1de",
-   "88cb9a87efe1c959",
-   "11267d9d78144302",
-   "b4196facb34428aa"
-  ]
- },
- {
-  "headline": "Re-Search: Dissecting LLM Ideation Through a Two-Player Questioning Game",
-  "tldr": "The paper introduces Re-Search, a Twenty Questions‑style framework that tests how LLMs generate research ideas by asking yes‑no questions, revealing that generation—not judgment—is the main bottleneck.",
-  "key_points": [
-   "Re-Search isolates ideation from execution using a 100‑question binary feedback game",
-   "Most progress occurs in the first 30 questions, after which models plateau",
-   "Models can recognize good ideas when presented but struggle to generate them independently",
-   "Over‑exploitation or over‑exploration of question space leads to failure",
-   "Enriching the search with external ideas may be more effective than improving generation alone"
-  ],
-  "why_it_matters": "Understanding the limits of LLM‑driven research ideation helps guide the design of future autoresearch systems, indicating that augmenting models with external suggestions could accelerate scientific discovery.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "ideation",
-   "LLM",
-   "evaluation",
-   "research"
-  ],
-  "importance": 3,
-  "id": "84417c012de9e02b",
-  "url": "https://huggingface.co/papers/2611.14487",
-  "source": "HF Daily Papers",
-  "date": "2026-11-09T19:00:00.000Z",
-  "added": "2026-11-16T22:16:33.462221+00:00",
-  "related": [
-   "b6d10f5dbc5e9f87",
-   "c42ca8f219e62b8c",
-   "a556368df1d24692"
-  ]
- },
- {
-  "headline": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device",
-  "tldr": "An agentic system automatically fine‑tunes and quantizes small language models for specific tasks and Android phones, achieving on‑device performance that rivals larger models while using far less GPU time.",
-  "key_points": [
-   "Automates SLM selection, hyperparameter tuning, data mining, and synthetic data generation per device",
-   "Searches across model sizes and quantizations, adapting accuracy goals with real phone measurements",
-   "Outperforms five‑shot frontier models on 5 of 10 tasks and matches on 3, using 19× less GPU time than exhaustive training",
-   "Demonstrates that hardware‑specific measurements change the optimal model configuration"
-  ],
-  "why_it_matters": "Enables privacy‑preserving, offline AI on smartphones without expert intervention, lowering compute costs and expanding personalized AI capabilities to edge devices.",
-  "category": "paper",
-  "companies": [
-   "Hugging Face"
-  ],
-  "tags": [
-   "mobile",
-   "small language models",
-   "model optimization",
-   "edge AI"
-  ],
-  "importance": 3,
-  "id": "890b3b5545c8fcb4",
-  "url": "https://huggingface.co/papers/2611.13509",
-  "source": "HF Daily Papers",
-  "date": "2026-11-09T19:00:00.000Z",
-  "added": "2026-11-16T22:16:21.322602+00:00",
-  "related": [
-   "b5c8370aae01dd98",
-   "a22c687c439c6aed",
-   "8451eda18f3aa606",
-   "ea247b47b521fbc6"
-  ]
- },
- {
-  "headline": "G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands",
-  "tldr": "G-CAST is a system that continuously fine‑tunes e‑commerce LLM agents using daily production data, balancing new demand adaptation with preservation of existing capabilities.",
-  "key_points": [
-   "Addresses demand drift and tool/skill evolution in LLM‑powered shopping agents.",
-   "Uses reward‑routed, entropy‑prioritized data selection and governed reward evolution.",
-   "Provides checkpoint‑based governance to ensure new updates don’t regress prior behavior.",
-   "Demonstrated improved adaptation and stability on Alibaba's 1688 B2B procurement agent."
-  ],
-  "why_it_matters": "Continual learning for production LLM agents reduces costly manual retraining, enabling faster response to changing market demands while maintaining reliable user experience—a critical capability for large e‑commerce platforms.",
-  "category": "paper",
-  "companies": [
-   "Alibaba"
-  ],
-  "tags": [
-   "continual_learning",
-   "e-commerce",
-   "LLM",
-   "self_training"
-  ],
-  "importance": 3,
-  "id": "4b6efe4e39bbfb9c",
-  "url": "https://huggingface.co/papers/2611.17814",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:16:09.190505+00:00",
-  "related": [
-   "fda63a0aaa2cd3d9",
-   "a3283495e55e5c42",
-   "5b35519867ea111a",
-   "001e886f942f0163"
-  ]
- },
- {
-  "headline": "LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent",
-  "tldr": "LuthorSQL, a 7B non‑autoregressive text‑to‑SQL model, runs a single forward pass to filter queries for a slower LLM agent, achieving 68% execution accuracy in 0.84 s per query and cutting API costs by a third while preserving overall accuracy.",
-  "key_points": [
-   "7B non‑autoregressive model makes a single pass to generate and validate up to 32 candidate SQL plans.",
-   "Runs in 0.84 s on a single GPU, 68.03% execution accuracy on BIRD hidden test set; retains performance with 8‑bit quantization.",
-   "Acts as a fast System 1 gate, escalating uncertain queries to Claude Opus 5.5, reducing API calls by 33.3% with no loss in overall accuracy.",
-   "Zero‑shot transfers to Snowflake, BigQuery, MySQL, PostgreSQL, DuckDB with only ~3 point drop from SQLite baseline."
-  ],
-  "why_it_matters": "By offloading the majority of database queries to a lightweight local model, organizations can dramatically lower cloud‑API costs, reduce latency, and keep sensitive query data in‑house while still leveraging powerful LLM agents for complex cases.",
-  "category": "paper",
-  "companies": [
-   "Anthropic",
-   "IAMIbrahimmemon"
-  ],
-  "tags": [
-   "text-to-sql",
-   "LLM agents",
-   "model efficiency",
-   "cost reduction"
-  ],
-  "importance": 3,
-  "id": "a2aa3f3e40baae52",
-  "url": "https://huggingface.co/papers/2611.17780",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:15:57.477982+00:00",
-  "related": [
-   "8b0327eb0ad9274a",
-   "65fcbb33a051a304",
-   "b45831626333d173",
-   "979c445d2a85e8c9"
-  ]
- },
- {
-  "headline": "V-JEPA-LM: Video-Language Models That Read Dynamics Beyond Static, Text-Aligned Representations",
-  "tldr": "A new video-language model (V-JEPA-LM) combines a world-model video encoder with counterfactual supervision to extract dynamic information, achieving state‑of‑the‑art scores on multiple video benchmarks.",
-  "key_points": [
-   "World‑model encoder V-JEPA captures dynamics (speed, direction, order) in a shared subspace.",
-   "Counterfactual supervision forces the language model to read those dynamics, improving answer accuracy.",
-   "Single‑stage training on 4.53 M videos yields V‑JEPA‑LM models (1B‑8B) that outperform all open models of comparable size.",
-   "4B model scores 72.1 vs. 61.1 (best open 4B) and 64.8 (best open 8B) on eleven video benchmarks."
-  ],
-  "why_it_matters": "Demonstrates that dynamic visual information can be effectively leveraged in video‑language models, narrowing the gap to closed‑source systems and advancing multimodal AI capabilities.",
-  "category": "paper",
-  "companies": [
-   "Qwen3",
-   "Llama"
-  ],
-  "tags": [
-   "video-language",
-   "multimodal",
-   "counterfactual supervision",
-   "benchmark"
-  ],
-  "importance": 3,
-  "id": "bc15f7248029aa22",
-  "url": "https://huggingface.co/papers/2611.17831",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:15:45.351471+00:00",
-  "related": [
-   "5ed4e8911b4bb11b",
-   "2d028a7b183a3b45",
-   "0cdac5c6e4a67a41",
-   "5f705d3f5490e944"
-  ]
- },
- {
-  "headline": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
-  "tldr": "WebArena-Pro introduces a 300‑task benchmark covering 20 self‑hosted web apps, adding audio/video modalities and reproducible evaluation for web agents.",
-  "key_points": [
-   "300 tasks across 20 web applications in six domains",
-   "Supports text, vision, audio, and video modalities",
-   "Reproducible, isolated task execution with parallel evaluation",
-   "Top agents: Codex with GPT‑6.1 Sol and Claude Code with Claude Opus 5.5 (62.3% success)",
-   "Human‑curated, LLM‑assisted annotation pipeline"
-  ],
-  "why_it_matters": "Provides the most comprehensive, multimodal, and reproducible benchmark for web agents, enabling fair comparison and driving progress in realistic browser‑based AI tasks.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "benchmark",
-   "web agents",
-   "multimodal",
-   "reproducibility"
-  ],
-  "importance": 3,
-  "id": "3ae07814cc15c93f",
-  "url": "https://huggingface.co/papers/2611.17955",
-  "source": "HF Daily Papers",
-  "date": "2026-11-12T19:00:00.000Z",
-  "added": "2026-11-16T22:15:33.268799+00:00",
-  "related": [
-   "e87a4535763a3f27",
-   "60e40361655d6751",
-   "ea247b47b521fbc6",
-   "20846ea7ff45137b"
-  ]
- },
- {
-  "headline": "MIRIX-2.0: Multi-Agent Memory System",
-  "tldr": "MIRIX-2.0 is a public, fine‑tuning‑free multi‑agent memory system that outperforms prior methods on several QA and procedural benchmarks while keeping retrieval costs bounded.",
-  "key_points": [
-   "Achieves 91.4% on LoCoMo and 72.6% on LongMemEval‑S, beating baselines by up to 14.3 points",
-   "Six typed memory agents store complete records indexed by a provenance hypergraph",
-   "AutoDream merges duplicates and distills sessions into reusable skills without rewriting records",
-   "Runs with both closed and open LLMs, needs no fine‑tuning, and code is publicly released"
-  ],
-  "why_it_matters": "Effective long‑term memory is crucial for LLM agents to stay consistent, personalize interactions, and reuse past successes; MIRIX‑2.0 demonstrates a scalable, accurate approach that can be adopted widely without costly model retraining.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "memory",
-   "multi-agent",
-   "LLM",
-   "open-source"
-  ],
-  "importance": 3,
-  "id": "979c445d2a85e8c9",
-  "url": "https://huggingface.co/papers/2611.12068",
-  "source": "HF Daily Papers",
-  "date": "2026-11-08T19:00:00.000Z",
-  "added": "2026-11-16T22:15:21.323444+00:00",
-  "related": [
-   "5a831e0a7294769f",
-   "e1a5ad928bbd2e8f",
-   "46b23216abae332a",
-   "b75cf0f82f2942cf"
-  ]
- },
- {
-  "headline": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
-  "tldr": "A new benchmark, VibePrevisBench, assesses how coding agents reconstruct 4D scenes in Blender and generate proxy videos, revealing strengths and gaps in multimodal spatial understanding.",
-  "key_points": [
-   "242 tasks covering scripts, photos, continuations, and reference videos.",
-   "Two evaluation dimensions: rule‑based scene check and VLM‑based screen check.",
-   "Agents excel at basic camera work but struggle with complex spatial and motion requests.",
-   "Agents can inspect renders but cannot reliably correct errors."
-  ],
-  "why_it_matters": "Provides the first systematic way to measure and improve agents' ability to create and verify 4D scene content, a critical step for controllable video generation and AI‑driven content creation pipelines.",
-  "category": "paper",
-  "companies": [],
-  "tags": [
-   "benchmark",
-   "4D scene",
-   "coding agents",
-   "Blender"
-  ],
-  "importance": 3,
-  "id": "19becf065be41ef0",
-  "url": "https://huggingface.co/papers/2611.15789",
-  "source": "HF Daily Papers",
-  "date": "2026-11-10T19:00:00.000Z",
-  "added": "2026-11-16T22:15:09.910312+00:00",
-  "related": [
-   "e44c65cf42c4c921",
-   "d03dc3e7aff4873f",
-   "43fa0a750af887e7",
-   "f6990214f0b638d6"
   ]
  }
 ]

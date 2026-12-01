@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-01T02:35:22+00:00",
+   "collected": 324,
+   "after_fuzzy": 110,
+   "after_semantic": 108,
+   "fuzzy_removed": 214,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 31,
+   "points_checked": 133,
+   "points_dropped": 6,
+   "llm_calls": 40,
+   "llm_tokens": 43057,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 486,
+   "ml": true
+  },
+  {
    "time": "2026-11-30T18:46:49+00:00",
    "collected": 322,
    "after_fuzzy": 111,
@@ -174,26 +196,38 @@
    "ml": true
   }
  ],
- "updated": "2026-11-30T18:46:49+00:00",
+ "updated": "2026-12-01T02:35:22+00:00",
  "cards": 959,
  "mlp": {
   "category": {
-   "accuracy": 0.772,
-   "baseline_majority": 0.609,
-   "n_train": 735,
-   "n_test": 184,
+   "accuracy": 0.745,
+   "baseline_majority": 0.599,
+   "n_train": 767,
+   "n_test": 192,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.788,
-   "baseline_majority": 0.614,
-   "n_train": 735,
-   "n_test": 184,
-   "params": 49925,
-   "within_1_star": 0.995
+   "accuracy": 0.75,
+   "baseline_majority": 0.599,
+   "n_train": 767,
+   "n_test": 192,
+   "params": 49796,
+   "within_1_star": 0.984
   }
  },
  "semantic_examples": [
+  {
+   "new": "Amazon takes another shot at productivity software, this time with AI agents",
+   "matches": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "similarity": 0.812,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "matches": "Tidal will start banning AI-generated music next month",
+   "similarity": 0.939,
+   "source": "Ars Technica AI"
+  },
   {
    "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
    "matches": "Tidal will start banning AI-generated music next month",
@@ -253,24 +287,12 @@
    "matches": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
    "similarity": 0.817,
    "source": "MIT Technology Review AI"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.938,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-   "matches": "Trump engineered a risky comeback for Jensen Huang",
-   "similarity": 0.824,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
-  "cards": 165,
-  "category": 0.745,
-  "importance_exact": 0.8,
-  "importance_within_1": 1.0
+  "cards": 205,
+  "category": 0.741,
+  "importance_exact": 0.78,
+  "importance_within_1": 0.99
  }
 }
