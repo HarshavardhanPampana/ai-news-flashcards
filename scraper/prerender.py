@@ -15,7 +15,7 @@ from pathlib import Path
 
 DOCS = Path("docs")
 INDEX = DOCS / "index.html"
-SITE = "https://harshavardhanpampana.github.io/ai-flashcards/"
+SITE = "https://harshavardhanpampana.github.io/ai-news-flashcards/"
 TOP = 5
 
 

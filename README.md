@@ -5,7 +5,7 @@ infrastructure. Every few hours GitHub Actions scans about 300 new stories from 
 (by text *and* by meaning), predicts which ones matter, has an LLM write flashcards, illustrates the top ones with
 a diffusion model, and publishes everything to a static site on GitHub Pages.
 
-**Live:** https://harshavardhanpampana.github.io/ai-flashcards/ · **How it works:** [`/about.html`](docs/about.html)
+**Live:** https://harshavardhanpampana.github.io/ai-news-flashcards/ · **How it works:** [`/about.html`](docs/about.html)
 
 | Model family | Model | What it does here |
 |---|---|---|
