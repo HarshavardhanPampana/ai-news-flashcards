@@ -770,6 +770,122 @@ async function askTheNews(browser, base) {
   check(page.errors.length === 0, "no JavaScript errors", page.errors.join(" | "));
   await page.browserContext().close();
 }
+// a stand-in for Kokoro: each sentence becomes a short silent WAV, and we record what it was asked to say
+const fakeTTS = (secs) => {
+  const wav = (sec, rate = 8000) => {
+    const n = Math.round(sec * rate), b = new ArrayBuffer(44 + n * 2), v = new DataView(b);
+    const w = (o, s) => [...s].forEach((ch, i) => v.setUint8(o + i, ch.charCodeAt(0)));
+    w(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true);
+    v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true);
+    v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, n * 2, true);
+    return new Blob([b], { type: "audio/wav" });
+  };
+  window.said = []; window.busy = 0; window.maxBusy = 0; window.loads = 0;
+  briefLoadTTS = async (progress) => {
+    window.loads++;
+    progress({ status: "progress", name: "kokoro", file: "model_quantized.onnx", loaded: 46e6, total: 92e6 });
+    progress({ status: "done", name: "kokoro", file: "model_quantized.onnx" });
+    return { generate: async (text) => {
+      window.busy++; window.maxBusy = Math.max(window.maxBusy, window.busy);
+      await new Promise((r) => setTimeout(r, 30));
+      window.busy--; window.said.push(text);
+      return { toBlob: () => wav(secs) };
+    } };
+  };
+};
+async function audioBriefing(browser, base) {
+  console.log("\nAudio briefing (text-to-speech reads the top stories)");
+  const page = await freshPage(browser, base);
+  await page.evaluate(fakeTTS, 0.7);
+  const btn = await page.$eval("#briefPlay", (b) => ({ hidden: b.hidden, label: b.textContent.trim() }));
+  check(!btn.hidden && /^Play .+ briefing$/.test(btn.label), "the masthead offers the briefing", btn.label);
+  const top = await page.evaluate(() => briefCards().map((c) => ({ id: c.id, headline: c.headline })));
+  eq(top.length, 5, "it covers the edition's top 5 stories");
+
+  await page.click("#briefPlay");
+  await page.waitForSelector("#briefBar:not([hidden])");
+  await page.waitForFunction(() => /^Story 1 of 5$/.test(document.getElementById("briefPos").textContent), { timeout: 20000 });
+  check(true, "the player opens and reaches story 1");
+  const said = await page.evaluate(() => window.said.slice());
+  check(/top five stories/.test(said[0]), "it opens with an intro", said[0]);
+  check(said[1].startsWith("Story one, from ") && said[1].includes(top[0].headline.replace(/[“”"]/g, "").slice(0, 25)),
+    "then reads story one's source and headline", said[1]);
+  eq(await text(page, "#briefTitle"), top[0].headline, "the player shows the story being read");
+  check((await text(page, "#briefVoice")).includes("Kokoro-82M"), "and names the voice model");
+  check(await page.evaluate(() => !document.getElementById("briefAudio").paused), "audio is playing");
+  const lit = await page.evaluate((id) => document.querySelector(`#grid .card[data-id="${id}"]`)?.classList.contains("briefing-now") ?? null, top[0].id);
+  check(lit !== false, "the card being read is highlighted in the grid");
+  await shot(page, "13-audio-briefing");
+
+  // controls: pause, B, next, previous
+  await page.click("#briefToggle");
+  check(await page.evaluate(() => document.getElementById("briefAudio").paused), "Pause pauses it");
+  eq(await page.$eval("#briefToggle", (b) => b.getAttribute("aria-label")), "Play", "and the button becomes Play");
+  const before = await page.evaluate(() => window.said.length);
+  await new Promise((r) => setTimeout(r, 1200));
+  eq(await text(page, "#briefPos"), "Story 1 of 5", "while paused it stays on the story");
+  check(await page.evaluate((n) => window.said.length <= n + 1, before), "and doesn't race ahead making speech");
+  await page.evaluate(() => document.activeElement.blur());
+  await page.keyboard.press("b");
+  await page.waitForFunction(() => !document.getElementById("briefAudio").paused);
+  check(true, "B resumes it");
+  await page.click("#briefNext");
+  await page.waitForFunction(() => document.getElementById("briefPos").textContent === "Story 2 of 5");
+  eq(await text(page, "#briefTitle"), top[1].headline, "Next skips to story 2");
+  await page.click("#briefPrev");
+  await page.waitForFunction(() => document.getElementById("briefPos").textContent === "Story 1 of 5");
+  check(true, "Previous goes back to story 1");
+  check(await page.evaluate(() => window.maxBusy) === 1, "speech is generated one sentence at a time");
+  eq(await page.evaluate(() => window.loads), 1, "the voice model loads once");
+
+  // open the story being read: study mode opens above, the player stays
+  await page.click("#briefTitle");
+  await page.waitForSelector("#studyView:not([hidden])");
+  eq(await page.$eval("#studyStage .card", (el) => el.dataset.id), top[0].id, "clicking the headline opens that card");
+  check(await page.$eval("#briefBar", (b) => !b.hidden), "and the briefing keeps going");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("#studyView", { hidden: true });
+
+  // to the end
+  for (let k = 0; k < 5; k++) { await page.click("#briefNext"); await new Promise((r) => setTimeout(r, 150)); }
+  await page.waitForFunction(() => document.getElementById("briefPos").textContent === "Briefing finished", { timeout: 15000 });
+  check((await page.evaluate(() => window.said.at(-1))).startsWith("That's the briefing"), "it signs off at the end");
+  eq(await page.$eval("#briefToggle", (b) => b.getAttribute("aria-label")), "Play again", "then offers to play again");
+  await page.click("#briefClose");
+  check(await page.$eval("#briefBar", (b) => b.hidden), "✕ closes the player");
+  check(await page.evaluate(() => !document.querySelector(".card.briefing-now") && !document.body.classList.contains("briefing")),
+    "and clears the highlight");
+  check(page.errors.length === 0, "no JavaScript errors", page.errors.join(" | "));
+  await page.browserContext().close();
+
+  // the AI voice can't load: the browser's own voice reads the same script
+  const p2 = await freshPage(browser, base);
+  await p2.evaluate(() => {
+    window.spoken = [];
+    briefLoadTTS = async () => { throw new Error("offline test"); };
+    briefSpeak = (t) => { window.spoken.push(t); return new Promise((r) => { B.stop = r; setTimeout(r, 40); }); };
+  });
+  await p2.click("#briefPlay");
+  await p2.waitForFunction(() => window.spoken.length >= 3);
+  check((await text(p2, "#briefVoice")).includes("browser's voice"), "if the AI voice can't load, the browser's voice reads it");
+  check(/top five stories/.test(await p2.evaluate(() => window.spoken[0])), "with the same script");
+  await p2.waitForFunction(() => document.getElementById("briefPos").textContent === "Briefing finished", { timeout: 15000 });
+  check(true, "to the end");
+  check(p2.errors.length === 0, "no JavaScript errors", p2.errors.join(" | "));
+  await p2.browserContext().close();
+
+  if (process.env.BRIEF_LIVE) {                    // the real Kokoro model (~92 MB download)
+    const p3 = await freshPage(browser, base);
+    await p3.click("#briefPlay");
+    await p3.waitForFunction(() => !document.getElementById("briefAudio").paused && /Kokoro/.test(document.getElementById("briefVoice").textContent),
+      { timeout: 300000 });
+    check(true, "the real Kokoro model loads and speaks");
+    const dur = await p3.waitForFunction(() => { const d = document.getElementById("briefAudio").duration; return isFinite(d) && d; }).then((h) => h.jsonValue());
+    check(dur > 1, `the intro is real speech (${dur.toFixed(1)} s)`);
+    check(p3.errors.length === 0, "no JavaScript errors", p3.errors.join(" | "));
+    await p3.browserContext().close();
+  }
+}
 async function freshAbout(browser, base) {
   const ctx = await browser.createBrowserContext();
   const page = await ctx.newPage();
@@ -786,7 +902,7 @@ const server = await serve();
 const base = `http://127.0.0.1:${server.address().port}`;
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: !process.env.HEADED, slowMo: process.env.HEADED ? 40 : 0 });
 try {
-  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer, factCheckAndHype, askTheNews]) {
+  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer, factCheckAndHype, askTheNews, audioBriefing]) {
     try { await scenario(browser, base); }
     catch (e) { failed++; console.log(`  \x1b[31m✗ ${scenario.name} crashed: ${e.message}\x1b[0m`); }
   }
