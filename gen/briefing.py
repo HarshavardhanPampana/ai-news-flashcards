@@ -57,7 +57,8 @@ def speakable(s):
     s = re.sub(r"\s+", " ", str(s or ""))
     s = re.sub(r"\s[–—]\s", ", ", s)
     s = s.replace("\u2011", "-").replace("\u2010", "-")              # non-breaking hyphens ("AI‑focused")
-    return s.replace("“", "").replace("”", "").replace('"', "").replace("’", "'").strip()
+    s = re.sub(r"(\d)\s?[×x](?=\W|$)", r"\1 times", s)       # "2.6×" -> "2.6 times"
+    return s.replace("“", "").replace("”", "").replace('"', "").replace("‘", "'").replace("’", "'").strip()
 
 
 def sentences(s):

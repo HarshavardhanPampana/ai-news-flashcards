@@ -1856,7 +1856,7 @@ function ensureTTS() {
 }
 
 // the script: an intro, then for each story its number, source, headline and TL;DR, then a sign-off
-const speakable = (s) => String(s || "").replace(/\s+/g, " ").replace(/\s[–—]\s/g, ", ").replace(/[\u2010\u2011]/g, "-").replace(/[“”"]/g, "").replace(/’/g, "'").trim();
+const speakable = (s) => String(s || "").replace(/\s+/g, " ").replace(/\s[–—]\s/g, ", ").replace(/[\u2010\u2011]/g, "-").replace(/(\d)\s?[×x](?=\W|$)/g, "$1 times").replace(/[“”"]/g, "").replace(/[‘’]/g, "'").trim();
 const spokenSentences = (s) => (speakable(s).match(/.+?(?:[.!?]+(?=\s|$)|$)/g) || []).map((x) => x.trim()).filter(Boolean);
 // the pipeline's briefing: used while every story in it is still in the deck (also just after an update, before
 // the next one is voiced)

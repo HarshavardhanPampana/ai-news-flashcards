@@ -28,6 +28,8 @@ def test_sentences_do_not_split_decimals():
 
 def test_speakable_cleans_quotes_dashes_and_hyphens():
     assert b.speakable("“AI‑focused” chips — finally") == "AI-focused chips, finally"
+    assert b.speakable("to ‘fundamentally shift’ Search") == "to 'fundamentally shift' Search"
+    assert b.speakable("up to 2.6× more, 12x faster, 4 x86 servers") == "up to 2.6 times more, 12 times faster, 4 x86 servers"
 
 
 def test_script_shape():
