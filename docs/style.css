@@ -960,3 +960,32 @@ body.studying { overflow: hidden; }
   .fc-row .btn { height: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { .hype-meter span { transition: none; } }
+
+/* ---------- Ask the news ---------- */
+.ask-key { margin: 12px 0 0; font-size: 13px; }
+.ask-key summary { cursor: pointer; color: var(--accent); font-weight: 700; width: max-content; max-width: 100%; }
+.ask-key p { font-size: 12.5px; line-height: 1.5; margin: 8px 0 0; }
+.ask-key-row { display: flex; gap: 6px; margin-top: 8px; }
+.ask-key-row input { flex: 1; min-width: 0; height: 38px; padding: 0 10px; font: inherit; font-size: 14px; color: var(--text);
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px; }
+.ask-key-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ask-key-row .btn[hidden] { display: none; }
+#askInput {
+  width: 100%; box-sizing: border-box; resize: vertical; min-height: 64px; padding: 10px 12px; font: inherit; font-size: 16px;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px;
+}
+#askInput:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.ask-result { margin: 14px 0 4px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 2px; background: var(--surface-2); }
+.ask-how { margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+.ask-answer { margin: 0; font-family: var(--serif); font-size: 17px; line-height: 1.55; }
+.ask-note { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+.ask-note.warn { margin: 10px 0 0; color: var(--warn); }
+.uncited { text-decoration: underline dotted var(--warn); text-underline-offset: 3px; }
+.cite { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin: 0 1px; padding: 0 5px; vertical-align: 2px;
+  font: 700 11.5px/1 var(--sans); color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 2px; cursor: pointer; }
+.cite:hover { background: var(--accent); color: var(--accent-ink); }
+.ask-quotes { display: grid; gap: 8px; }
+.ask-quotes .fc-quote { margin: 0; }
+.ask-src .ask-n { flex: none; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .top-actions #askOpen span { display: none; } }

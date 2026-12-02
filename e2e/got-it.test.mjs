@@ -675,6 +675,101 @@ async function factCheckAndHype(browser, base) {
   check(about.errors.length === 0, "no JavaScript errors on About", about.errors.join(" | "));
   await about.browserContext().close();
 }
+async function askTheNews(browser, base) {
+  console.log("\nAsk the news (retrieval over the cards + Groq answer with citations)");
+  const page = await freshPage(browser, base);
+  if (!process.env.ASK_LIVE) {
+    // offline and deterministic: the search model can't load (keyword fallback), and Groq is answered by a stub
+    await page.evaluate(() => { tfLib = Promise.reject(new Error("offline test")); tfLib.catch(() => {}); });
+  }
+  await page.evaluate(() => {
+    window.groqCalls = [];
+    window.groqReply = { status: 200, text: "" };
+    const real = window.fetch;
+    window.fetch = async (url, opts) => {
+      if (!String(url).startsWith("https://api.groq.com/")) return real(url, opts);
+      window.groqCalls.push({ url: String(url), auth: opts.headers.authorization, body: JSON.parse(opts.body) });
+      const { status, text } = window.groqReply;
+      return new Response(JSON.stringify({ choices: [{ message: { content: text } }] }), { status });
+    };
+  });
+  await page.click("#askOpen");
+  await page.waitForSelector("#askView:not([hidden])");
+  eq(await text(page, "#askTitle"), "Ask the news", "the header button opens Ask the news");
+  check(await page.evaluate(() => document.activeElement === document.querySelector("#askInput")), "the question box has focus");
+  const ex = await page.$$eval("#askExamples .fc-example", (bs) => bs.map((b) => b.dataset.example));
+  check(ex.length >= 3 && ex.some((x) => / this week\?$/.test(x)), `it offers example questions (${ex.length})`);
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("#askView", { hidden: true });
+  await page.evaluate(() => document.activeElement.blur());
+  await page.keyboard.press("q");
+  await page.waitForSelector("#askView:not([hidden])");
+  eq(await page.$eval("#askInput", (t) => t.value), "", "Q opens it, without typing the “q”");
+
+  // retrieval: dates and company names narrow the deck before ranking
+  const r = await page.evaluate(async () => {
+    const co = Object.entries(cards.flatMap((c) => c.companies || []).reduce((n, x) => ((n[x] = (n[x] || 0) + 1), n), {}))
+      .sort((a, b) => b[1] - a[1])[0][0];
+    const a = await askRetrieve(`What did ${co} announce this week?`);
+    const t = await askRetrieve("What happened today?");
+    const lc = co.toLowerCase();
+    return { co, n: a.hits.length, aboutCo: a.hits.every((h) => (h.card.companies || []).some((x) => x.toLowerCase() === lc) || h.card._text.includes(lc)),
+      week: a.hits.every((h) => latestAdded - ts(h.card.added) < 7 * DAY), applied: a.applied.join(" · "),
+      today: t.hits.length > 0 && t.hits.every((h) => latestAdded - ts(h.card.added) < DAY) };
+  });
+  check(r.n > 0 && r.aboutCo, `a question about ${r.co} only uses cards about ${r.co}`, JSON.stringify(r));
+  check(r.week && /this week/.test(r.applied), "“this week” keeps it to the last 7 days", r.applied);
+  check(r.today, "“today” keeps it to the latest day");
+
+  // no key: quotes from the top cards, with citations
+  await page.evaluate(() => localStorage.removeItem("groqKey"));
+  await page.type("#askInput", `What did ${r.co} announce this week?`);
+  await page.click("#askGo");
+  await page.waitForSelector("#askResult:not([hidden])", { timeout: process.env.ASK_LIVE ? 120000 : 15000 });
+  check(await page.$$eval("#askResult .ask-quotes .fc-quote", (q) => q.length) >= 1, "without a key it quotes the most relevant lines");
+  check((await text(page, "#askResult .ask-note")).includes("No Groq key"), "and says a key gives a written answer");
+  eq(await page.evaluate(() => window.groqCalls.length), 0, "and never calls Groq");
+
+  // with a key: the LLM's answer, its citations turned into buttons, and uncited sentences flagged
+  await page.click("#askResult [data-ask-do=key]");
+  await page.type("#askKey", "gsk_test_1234");
+  await page.click("#askKeySave");
+  eq(await page.evaluate(() => JSON.parse(localStorage.getItem("groqKey"))), "gsk_test_1234", "the key is saved in this browser");
+  check((await text(page, "#askKeyState")).includes("…1234"), "and the panel shows only its last 4 characters");
+  await page.evaluate(() => { window.groqReply.text = "They shipped a new model [1]. It also signed a deal. [2] Rivals reacted quickly."; });
+  await page.click("#askGo");
+  await page.waitForSelector("#askResult .ask-answer .cite");
+  const call = await page.evaluate(() => window.groqCalls.at(-1));
+  eq(call.auth, "Bearer gsk_test_1234", "the key goes only in the Groq request header");
+  eq(call.body.model, "openai/gpt-oss-120b", "it asks gpt-oss-120b first");
+  check(call.body.messages[1].content.includes("[1] ") && call.body.messages[1].content.includes(`QUESTION: What did ${r.co}`),
+    "the prompt holds the numbered cards and the question");
+  eq(await page.$$eval("#askResult .ask-answer .cite", (b) => b.length), 2, "both citations become buttons");
+  eq(await page.$$eval("#askResult .uncited", (s) => s.length), 1, "the sentence with no citation is flagged");
+  eq(await page.$$eval("#askResult .ask-src .fc-tag.sup", (s) => s.length), 2, "the cited cards are marked in the list");
+  await shot(page, "12-ask-the-news");
+  const cid = await page.$eval("#askResult .ask-answer .cite", (b) => b.dataset.askOpen);
+  await page.click("#askResult .ask-answer .cite");
+  await page.waitForSelector("#studyView:not([hidden])");
+  eq(await page.$eval("#studyStage .card", (el) => el.dataset.id), cid, "clicking a citation opens that card");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("#studyView", { hidden: true });
+
+  // errors: a rejected key, and every model out of quota
+  await page.evaluate(() => { window.groqReply = { status: 401, text: "" }; openAsk(); });
+  await page.click("#askGo");
+  await page.waitForFunction(() => /didn't accept this key/.test(document.getElementById("askStatus").textContent));
+  check(true, "a rejected key gets a clear message");
+  await page.evaluate(() => { window.groqReply = { status: 429, text: "" }; window.groqCalls = []; });
+  await page.click("#askGo");
+  await page.waitForFunction(() => /couldn't answer right now/.test(document.getElementById("askStatus").textContent));
+  eq(await page.evaluate(() => window.groqCalls.length), 3, "when rate limited it tries the next models, then says so");
+  await page.click("#askKeyBox summary");
+  await page.click("#askKeyForget");
+  eq(await page.evaluate(() => localStorage.getItem("groqKey")), null, "Forget removes the key");
+  check(page.errors.length === 0, "no JavaScript errors", page.errors.join(" | "));
+  await page.browserContext().close();
+}
 async function freshAbout(browser, base) {
   const ctx = await browser.createBrowserContext();
   const page = await ctx.newPage();
@@ -691,7 +786,7 @@ const server = await serve();
 const base = `http://127.0.0.1:${server.address().port}`;
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: !process.env.HEADED, slowMo: process.env.HEADED ? 40 : 0 });
 try {
-  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer, factCheckAndHype]) {
+  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer, factCheckAndHype, askTheNews]) {
     try { await scenario(browser, base); }
     catch (e) { failed++; console.log(`  \x1b[31m✗ ${scenario.name} crashed: ${e.message}\x1b[0m`); }
   }
