@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-02T15:14:06+00:00",
+   "collected": 323,
+   "after_fuzzy": 145,
+   "after_semantic": 142,
+   "fuzzy_removed": 178,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 5,
+   "fulltext": 28,
+   "points_checked": 120,
+   "points_dropped": 14,
+   "llm_calls": 40,
+   "llm_tokens": 44440,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 479,
+   "ml": true
+  },
+  {
    "time": "2026-12-01T17:06:50+00:00",
    "collected": 322,
    "after_fuzzy": 136,
@@ -218,26 +240,44 @@
    "ml": true
   }
  ],
- "updated": "2026-12-01T17:06:50+00:00",
- "cards": 959,
+ "updated": "2026-12-02T15:14:06+00:00",
+ "cards": 919,
  "mlp": {
   "category": {
-   "accuracy": 0.802,
+   "accuracy": 0.823,
    "baseline_majority": 0.609,
    "n_train": 767,
    "n_test": 192,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.776,
-   "baseline_majority": 0.615,
+   "accuracy": 0.792,
+   "baseline_majority": 0.698,
    "n_train": 767,
    "n_test": 192,
-   "params": 49796,
-   "within_1_star": 0.99
+   "params": 49925,
+   "within_1_star": 0.995
   }
  },
  "semantic_examples": [
+  {
+   "new": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "matches": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "similarity": 0.842,
+   "source": "Google DeepMind"
+  },
+  {
+   "new": "Meta’s Muse Charm is officially on sale",
+   "matches": "Muse Charm launches this week, and it’s going on sale today",
+   "similarity": 0.837,
+   "source": "TechCrunch AI"
+  },
+  {
+   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "matches": "Tidal will start banning AI-generated music next month",
+   "similarity": 0.939,
+   "source": "Ars Technica AI"
+  },
   {
    "new": "Granite Docling V2: Technical Report",
    "matches": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -291,30 +331,12 @@
    "matches": "Tidal will start banning AI-generated music next month",
    "similarity": 0.939,
    "source": "Ars Technica AI"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.939,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.939,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.939,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
-  "cards": 245,
-  "category": 0.718,
-  "importance_exact": 0.763,
-  "importance_within_1": 0.98
+  "cards": 285,
+  "category": 0.698,
+  "importance_exact": 0.758,
+  "importance_within_1": 0.975
  }
 }
