@@ -163,6 +163,7 @@ async function load() {
   }
   editionHTML(latest, fresh);
   syncBriefButton();
+  loadBriefFile().then(syncBriefButton);
   $("editionCount").textContent = `${cards.length.toLocaleString()} cards from ${new Set(cards.map(c => c.source).filter(Boolean)).size} sources`;
   syncHypeUI();
   buildChips();
@@ -1820,9 +1821,11 @@ $("askView").addEventListener("click", (e) => {
 });
 
 
-// ---------- Audio briefing: a text-to-speech model (Kokoro-82M) reads the edition's top 5 stories, in the browser ----------
-// Each sentence is its own clip; the next one is generated while the current one plays, so speech starts after the
-// first sentence, not after the whole briefing. If the model can't load, the browser's built-in voice reads it instead.
+// ---------- Audio briefing: a text-to-speech model (Kokoro-82M) reads the edition's top 5 stories ----------
+// Normally the pipeline has already voiced it (gen/briefing.py -> briefing.m4a + briefing.json with each sentence's start
+// time), so it plays at once and pause / skip are instant. Without that file the same model runs here in the browser,
+// one sentence ahead of playback; it is slower than real time on one CPU thread (measured ~0.6x), so expect pauses.
+// If even that can't load, the browser's built-in voice reads it.
 const BRIEF = { n: 5, voice: "af_heart", model: "onnx-community/Kokoro-82M-v1.0-ONNX",
   lib: "https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js" };
 const NUM_WORD = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
@@ -1853,9 +1856,23 @@ function ensureTTS() {
 }
 
 // the script: an intro, then for each story its number, source, headline and TL;DR, then a sign-off
-const speakable = (s) => String(s || "").replace(/\s+/g, " ").replace(/\s[–—]\s/g, ", ").replace(/[“”"]/g, "").replace(/’/g, "'").trim();
+const speakable = (s) => String(s || "").replace(/\s+/g, " ").replace(/\s[–—]\s/g, ", ").replace(/[\u2010\u2011]/g, "-").replace(/[“”"]/g, "").replace(/’/g, "'").trim();
 const spokenSentences = (s) => (speakable(s).match(/.+?(?:[.!?]+(?=\s|$)|$)/g) || []).map((x) => x.trim()).filter(Boolean);
+// the pipeline's briefing: used while every story in it is still in the deck (also just after an update, before
+// the next one is voiced)
+let briefFile = null, briefFileLoading = null;
+let briefLoadFile = () => fetch("briefing.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+function validBrief(d) {
+  if (!d || !d.file || !Array.isArray(d.cards) || !Array.isArray(d.segments) || !d.segments.length) return null;
+  const list = d.cards.map((id) => byId.get(id));
+  return list.length && list.every(Boolean) ? { ...d, list } : null;
+}
+function loadBriefFile() {
+  briefFileLoading ||= briefLoadFile().then((d) => (briefFile = validBrief(d)));
+  return briefFileLoading;
+}
 function briefCards() {
+  if (briefFile) return briefFile.list;
   const list = editionTop.length ? editionTop : cards.filter((c) => !c.no_llm).slice()
     .sort((a, b) => (b.importance || 1) - (a.importance || 1) || ts(b.added) - ts(a.added));
   return list.slice(0, BRIEF.n);
@@ -1942,23 +1959,71 @@ function briefHalt() {                 // end whatever is playing now
   const s = B.stop; B.stop = null; s?.();
 }
 function briefJump(i) {
+  i = Math.max(0, Math.min(i, B.segs.length - 1));
+  if (B.engine === "file") {            // one file: just move the playhead
+    const a = $("briefAudio");
+    B.i = i; B.done = false;
+    briefShow(i);
+    a.currentTime = B.segs[i].start;
+    if (!B.paused) a.play().catch(() => {});
+    return briefSync();
+  }
   briefHalt();
-  B.i = Math.max(0, Math.min(i, B.segs.length - 1));
+  B.i = i;
   B.done = false;
   briefShow(B.i);
   if (B.engine) briefLoop(B.run);       // still loading the voice: it starts from here once ready
 }
+// pipeline audio: the playhead says which sentence is being read
+function briefTrack() {
+  const t = $("briefAudio").currentTime + 0.05;
+  let i = 0;
+  while (i + 1 < B.segs.length && B.segs[i + 1].start <= t) i++;
+  if (i !== B.i) { B.i = i; briefShow(i); }
+}
+// The whole file (~0.5 MB) is fetched and played from memory: seeking in a file streamed from the server needs
+// HTTP range requests, which some static servers (python -m http.server) don't support, and then skips go nowhere.
+let briefBlob = { file: "", url: null };
+function loadBriefAudio(f) {
+  if (briefBlob.file !== f.file) briefBlob = { file: f.file, url: fetch(f.file)
+    .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.blob(); })
+    .then((b) => URL.createObjectURL(b))
+    .catch((e) => { briefBlob = { file: "", url: null }; throw e; }) };
+  return briefBlob.url;
+}
+async function briefPlayFile(f) {
+  const a = $("briefAudio"), session = B.session;
+  const fallBack = () => {              // the file is gone or broken: read it with the voice model instead
+    if (B.engine !== "file" || !B.on || session !== B.session) return;
+    console.warn("briefing audio failed to play; using the live voice");
+    briefFile = null; briefFileLoading = Promise.resolve(null); B.engine = "";
+    briefStart();
+  };
+  let url;
+  try { url = await loadBriefAudio(f); } catch { return fallBack(); }
+  if (session !== B.session || !B.on) return;
+  a.onended = () => { if (B.engine === "file" && B.on) briefFinish(); };
+  a.onerror = fallBack;
+  a.ontimeupdate = () => { if (B.engine === "file" && B.on && !B.done) briefTrack(); };
+  if (a.getAttribute("src") !== url) a.src = url;
+  a.currentTime = B.segs[B.i].start;
+  B.inClip = true;
+  if (!B.paused) a.play().catch((e) => { if (e.name !== "AbortError") console.warn(e); });
+}
 async function briefStart() {
-  const list = briefCards();
+  await loadBriefFile();
+  const f = briefFile, list = briefCards();
   if (!list.length) return;
   briefHalt();
   B.clips.forEach((p) => p.then((u) => URL.revokeObjectURL(u), () => {}));
-  Object.assign(B, { on: true, done: false, paused: false, list, segs: briefScript(list), i: 0, clips: new Map(), ready: new Set() });
+  if (f) B.engine = "file"; else if (B.engine === "file") B.engine = "";
+  Object.assign(B, { on: true, done: false, paused: false, list, segs: f ? f.segments : briefScript(list), i: 0, clips: new Map(), ready: new Set() });
   const session = ++B.session;
   $("briefBar").hidden = false;
   document.body.classList.add("briefing");
   $("briefDots").innerHTML = list.map((c) => `<span style="--c:var(--c-${c._cat})"></span>`).join("");
   briefShow(0); briefSync();
+  if (f) { briefVoiceLabel(); return briefPlayFile(f); }
   if (!B.engine) {
     $("briefLine").textContent = briefTTS ? "" : "Loading the AI voice (about 92 MB, first time only)…";
     $("briefVoice").textContent = "";
@@ -1996,7 +2061,7 @@ function briefStop() {
 function briefToggle() {
   if (!B.on || B.done) return briefStart();
   B.paused = !B.paused;
-  if (B.engine === "kokoro") { if (B.paused) $("briefAudio").pause(); else if (B.inClip) $("briefAudio").play().catch(() => {}); }
+  if (B.engine === "kokoro" || B.engine === "file") { if (B.paused) $("briefAudio").pause(); else if (B.inClip) $("briefAudio").play().catch(() => {}); }
   else if (B.engine === "browser") { if (B.paused) speechSynthesis.pause(); else speechSynthesis.resume(); }
   briefSync();
 }
@@ -2008,7 +2073,8 @@ const briefPrev = () => {
 const briefNext = () => briefJump(briefStoryStart(Math.min(briefStory() + 1, B.list.length)));
 
 function briefVoiceLabel() {
-  $("briefVoice").textContent = B.engine === "kokoro" ? " · Kokoro-82M, generated on your device"
+  $("briefVoice").textContent = B.engine === "file" ? " · Kokoro-82M, voiced by the pipeline"
+    : B.engine === "kokoro" ? " · Kokoro-82M on your device (slower than real time, so expect pauses)"
     : B.engine === "browser" ? " · your browser's voice (the AI voice couldn't load)" : "";
 }
 function briefSync() {
@@ -2034,15 +2100,24 @@ function briefShow(i) {
   if ("mediaSession" in navigator && typeof MediaMetadata === "function")
     navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.headline : "Today's AI briefing", artist: c ? c.source : "AI News Flashcards", album: "AI News Flashcards · briefing" });
 }
+function dayWhose(t) {                 // "today’s", "yesterday’s", "Monday’s", "the November 28"
+  const day = new Date(t).setHours(0, 0, 0, 0), d = new Date(day);
+  const n = Math.round((new Date().setHours(0, 0, 0, 0) - day) / DAY);
+  return n === 0 ? "today’s" : n === 1 ? "yesterday’s" : n < 7 ? d.toLocaleDateString(undefined, { weekday: "long" }) + "’s"
+    : "the " + d.toLocaleDateString(undefined, { month: "long", day: "numeric" });
+}
 function syncBriefButton() {
-  const n = briefCards().length;
+  const n = briefCards().length, f = briefFile;
   $("briefPlay").hidden = !n;
-  $("briefPlay").querySelector("span").textContent = `Play ${editionWhose || "today’s"} briefing`;
+  $("briefPlay").querySelector("span").textContent = f
+    ? `Play ${dayWhose(ts(f.latest_added))} briefing · ${Math.max(1, Math.round(f.duration / 60))} min`
+    : `Play ${editionWhose || "today’s"} briefing`;
 }
 
 $("briefPlay").addEventListener("click", () => (B.on && !B.done ? briefToggle() : briefStart()));
-// pointing at the button is a strong hint: start downloading the voice then
-for (const ev of ["pointerenter", "focus"]) $("briefPlay").addEventListener(ev, () => ensureTTS().catch(() => {}), { once: true });
+// pointing at the button is a strong hint: if there's no pre-made audio, start downloading the voice model then
+for (const ev of ["pointerenter", "focus"])
+  $("briefPlay").addEventListener(ev, () => loadBriefFile().then((f) => (f ? loadBriefAudio(f) : ensureTTS())).catch(() => {}), { once: true });
 $("briefToggle").addEventListener("click", briefToggle);
 $("briefPrev").addEventListener("click", briefPrev);
 $("briefNext").addEventListener("click", briefNext);

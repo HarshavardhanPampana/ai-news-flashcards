@@ -2,7 +2,7 @@ name: tests
 
 on:
   push:
-    paths-ignore: ["docs/cards.json", "docs/embeddings.json", "docs/stats.json", "data/**", "docs/img/**"]
+    paths-ignore: ["docs/cards.json", "docs/embeddings.json", "docs/stats.json", "data/**", "docs/img/**", "docs/briefing.json", "docs/briefing.m4a"]
   pull_request:
   workflow_dispatch:
 
