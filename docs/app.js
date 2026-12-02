@@ -332,6 +332,28 @@ function becauseHTML(c) {
   return `<span class="because" title="Recommended because it's like “${esc(like.headline)}”, which you chose">Like “${esc(short)}”</span>`;
 }
 
+// Card back, under the key points: how many of the LLM's points the article confirmed (pipeline grounding step)
+function groundHTML(c) {
+  const g = c.grounding;
+  if (!g || !g.checked) return "";
+  return `<p class="ai-ground ${g.supported === g.checked ? "all" : ""}" title="Each key point the LLM wrote was compared with the article's sentences by the MiniLM encoder; points the article doesn't support are removed">
+      ${ICON.check}<span><b>${g.supported} of ${g.checked}</b> key points confirmed by the article${g.dropped ? ` · ${g.dropped} unsupported ${g.dropped === 1 ? "point" : "points"} removed` : ""}</span></p>`;
+}
+// Card back, after "Why it matters": the MLP's guess, made from the raw story before the LLM read it,
+// next to the LLM's own rating
+function vsHTML(c) {
+  const m = c.mlp;
+  if (!m) return "";
+  const llmCat = catKey(c.category), mlpCat = catKey(m.category);
+  const starsSame = (m.importance || 1) === (c.importance || 1), catSame = mlpCat === llmCat;
+  const verdict = starsSame && catSame ? "The MLP agreed with the LLM"
+    : !starsSame && !catSame ? "Stars and topic differ" : !starsSame ? "Stars differ" : "Topic differs";
+  return `<h4>The MLP vs the LLM</h4><div class="ai-vs" role="table" aria-label="MLP prediction compared with the LLM">
+      <div role="row"><span role="rowheader">${ICON.llm}LLM</span><span role="cell">★${c.importance || 1}</span><span role="cell">${esc(catName(llmCat))}</span></div>
+      <div role="row"><span role="rowheader">${ICON.mlp}MLP</span><span role="cell" class="${starsSame ? "" : "off"}">★${m.importance}</span><span role="cell" class="${catSame ? "" : "off"}">${esc(catName(mlpCat))}</span></div>
+    </div>
+    <p class="ai-vs-note ${starsSame && catSame ? "same" : ""}">${verdict} · guessed before the LLM read the story</p>`;
+}
 const ICON = {
   hype: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 5V5L6 10zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>`,
   llm: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h3a2 2 0 0 1 2 2v3h2v6h-2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3H2V9h2V6a2 2 0 0 1 2-2h3zm0 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-6 5v2h6v-2z"/></svg>`,
@@ -380,17 +402,17 @@ function cardHTML(c, layout = "") {
       </div>
       <div class="face back" inert>
         <div class="scroll">
-          ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
+          ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>${groundHTML(c)}` : ""}
           ${c.why_it_matters ? `<h4>Why it matters</h4><p>${esc(c.why_it_matters)}</p>` : ""}
+          ${vsHTML(c)}
           ${c.source_title ? `<h4>Original title</h4><p class="orig-title">${esc(c.source_title)}</p>` : ""}
           ${(c.companies || []).length ? `<p class="companies">${c.companies.map(esc).join(" · ")}</p>` : ""}
           <div class="concepts-slot"></div>
           ${rel.length ? `<h4>Related stories</h4><div class="rel">${rel.map((r) =>
             `<button type="button" data-rel="${esc(r.id)}" style="--c:var(--c-${r._cat})">${esc(r.headline)}</button>`).join("")}</div>` : ""}
           <div class="ai-labels">
-            <span title="This card was written and rated by this LLM">${ICON.llm}${esc(shortModel(c.model))} · ★${c.importance || 1} · ${esc(catName(c._cat))}</span>
+            <span title="This card was written and rated by this LLM">${ICON.llm}Written by ${esc(shortModel(c.model))}</span>
             ${c.hype ? `<span title="Fine-tuned MiniLM hype detector: chance the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} is clickbait / hype${c.hype.scored === "title" ? ", then the LLM's rewritten headline" : ""}">${ICON.hype}Hype ${pct(c.hype.score)}${c.hype.scored === "title" ? ` → ${pct(c.hype.headline)} after LLM` : ""}</span>` : ""}
-            ${c.mlp ? `<span title="Predicted by the MLP from the raw story, before the LLM saw it">${ICON.mlp}MLP · ★${c.mlp.importance} · ${esc(catName(c.mlp.category))}</span>` : ""}
           </div>
         </div>
         <p class="next-review">${esc(nextReviewText(c.id))}</p>
