@@ -861,6 +861,7 @@ document.addEventListener("keydown", (e) => {
     return;
   }
   if (!$("hypeView").hidden) { if (e.key === "Escape") closeHype(); return; }
+  if (!$("askView").hidden) { if (e.key === "Escape") closeAsk(); return; }
   if (!$("pickView").hidden) {
     if (e.key === "Escape") closePick();
     else if (e.key === "ArrowRight") decide(1);
@@ -914,6 +915,7 @@ document.addEventListener("keydown", (e) => {
   else if (k === "s") openStudy();
   else if (k === "p") openPick();
   else if (k === "f") { e.preventDefault(); openHype(); }   // so the "f" isn't typed into the claim box
+  else if (k === "q") { e.preventDefault(); openAsk(); }
 });
 
 // ---------- keyboard navigation in the grid ----------
@@ -1566,6 +1568,251 @@ $("hypeView").addEventListener("click", (e) => {
   if (open) {                                     // open the story (and its related ones) in study mode
     const c = byId.get(open.dataset.fcOpen);
     closeHype();
+    if (c) openStudy([c, ...(c.related || []).map((id) => byId.get(id)).filter(Boolean)]);
+  }
+});
+
+
+// ---------- Ask the news: retrieve cards (date + company filters, MiniLM by meaning) -> LLM answer that cites them ----------
+// The LLM is Groq's gpt-oss-120b (the model that writes the cards), called from the browser with the visitor's own key.
+// Without a key the answer is the most relevant line from each of the top cards, quoted.
+const ASK = {
+  k: 6, minSim: 0.25, quotes: 3,
+  models: ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b"],   // next one on 404 / 429 / 5xx
+  url: "https://api.groq.com/openai/v1/chat/completions",
+};
+// [pattern, from, to (age since the latest update), label]; counted from the latest update like the time filters
+const ASK_TIME = [
+  [/\b(today|last 24 hours|past day)\b/i, 0, DAY, "from the latest day"],
+  [/\byesterday\b/i, DAY, 2 * DAY, "from the day before"],
+  [/\b(this|past|last) week\b|\blast (7|seven) days\b/i, 0, 7 * DAY, "from this week"],
+];
+// question words -> categories that get a small boost (they don't filter: "release" can be a product or a model)
+const ASK_CATS = [
+  [/\b(releas\w*|launch\w*|unveil\w*|announc\w*|ship\w*|new models?)\b/i, ["model_release", "product", "open_source"]],
+  [/\b(fund\w*|rais\w*|invest\w*|valuation|round)\b/i, ["funding"]],
+  [/\b(acqui\w*|buys?|bought|merg\w*)\b/i, ["acquisition"]],
+  [/\b(laws?|regulat\w*|polic\w*|govern\w*|bans?|courts?|lawsuits?|congress|senate)\b/i, ["policy"]],
+  [/\b(chips?|gpus?|hardware|data ?cent\w*)\b/i, ["hardware"]],
+  [/\b(papers?|research\w*|stud(y|ies)|arxiv)\b/i, ["paper"]],
+  [/\bopen[- ]?(source|weights?)\b/i, ["open_source"]],
+];
+const ASK_STOP = new Set("what which who whom whose when where why how did does do done has have had any about there tell me us happened happening new news latest recent recently week today yesterday".split(" "));
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+let askCompanyList = null;
+const askCompanies = () => (askCompanyList ||= [...new Set(cards.flatMap((c) => c.companies || [])
+  .map((s) => s.toLowerCase().trim()).filter((s) => s.length > 1))]);
+
+async function askRetrieve(q) {
+  const ref = latestAdded || Date.now(), lower = q.toLowerCase();
+  let pool = cards.filter((c) => !c.no_llm);
+  const applied = [];
+  const time = ASK_TIME.find(([re]) => re.test(q));
+  if (time) {
+    const p = pool.filter((c) => { const age = ref - ts(c.added); return age >= time[1] && age < time[2]; });
+    if (p.length) { pool = p; applied.push(time[3]); }
+  }
+  const names = askCompanies().filter((n) => new RegExp(`(^|[^a-z0-9])${reEsc(n)}([^a-z0-9]|$)`).test(lower));
+  if (names.length) {
+    const p = pool.filter((c) => names.some((n) => (c.companies || []).some((x) => x.toLowerCase() === n) || c._text.includes(n)));
+    if (p.length) {
+      pool = p;
+      const shown = names.filter((n) => !names.some((m) => m !== n && m.includes(n)));   // "google deepmind", not also "google"
+      applied.push("about " + shown.map((n) => (cards.flatMap((c) => c.companies || []).find((x) => x.toLowerCase() === n) || n)).join(" / "));
+    }
+  }
+  const cats = new Set(ASK_CATS.filter(([re]) => re.test(q)).flatMap(([, c]) => c));
+  // meaning: the same MiniLM encoder as AI search; if it can't load, fall back to shared words
+  let qv = null;
+  try {
+    await ensureEncoder();
+    [qv] = await embedTexts([q]);
+  } catch { qv = null; }
+  const words = [...fcWords(q)].filter((w) => !ASK_STOP.has(w));
+  const kw = (c) => (words.length ? words.filter((w) => c._text.includes(w)).length / words.length : 0) * 0.6;
+  const scored = pool.map((c) => {
+    const r = rowById.get(c.id);
+    const sim = qv && r != null ? dot(vecs.subarray(r * dim, (r + 1) * dim), qv) : kw(c);
+    return { card: c, sim, score: sim + (cats.has(c._cat) ? 0.08 : 0) + 0.02 * (c.importance || 1) };
+  }).sort((a, b) => b.score - a.score);
+  // once a date or company has narrowed the deck, its best cards are the answer; otherwise they must be close in meaning
+  const hits = (applied.length ? scored : scored.filter((h) => h.sim >= (qv ? ASK.minSim : 0.2))).slice(0, ASK.k);
+  applied.push(qv ? `${hits.length} closest by meaning` : `${hits.length} best keyword matches`);
+  return { hits, qv, applied };
+}
+
+const isoDay = (c) => new Date(ts(c.date) || ts(c.added)).toISOString().slice(0, 10);
+function askMessages(q, hits) {
+  const ctx = hits.map((h, i) => {
+    const c = h.card;
+    return `[${i + 1}] ${c.headline} (${c.source}, ${isoDay(c)})\nTL;DR: ${c.tldr}\nKey points: ${(c.key_points || []).join(" | ")}`;
+  }).join("\n\n");
+  return [
+    { role: "system", content: `You answer questions about recent AI news using ONLY the numbered news cards given.
+Rules:
+- At most 4 short sentences, under 110 words. Plain text: no markdown, no lists, no headings.
+- End every sentence with the numbers of the cards it uses, in square brackets, like [1] or [2][4].
+- Use only facts stated in the cards. Never add facts, numbers or dates from your own knowledge.
+- If the cards don't answer the question, reply exactly: The deck doesn't cover that.
+- Don't talk about "the cards" or "the sources"; just state what happened.` },
+    { role: "user", content: `Latest update: ${new Date(latestAdded || Date.now()).toISOString().slice(0, 10)}\n\nCARDS:\n${ctx}\n\nQUESTION: ${q}` },
+  ];
+}
+class AskError extends Error {}
+async function askGroq(messages, key) {
+  let last = "";
+  for (const model of ASK.models) {
+    let r;
+    try {
+      r = await fetch(ASK.url, {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${key}` },
+        body: JSON.stringify({ model, messages, temperature: 0.2, max_completion_tokens: 1024,
+          ...(model.includes("gpt-oss") ? { reasoning_effort: "low" } : {}) }),   // fewer thinking tokens, as in the pipeline
+      });
+    } catch { throw new AskError("Couldn't reach Groq. Check your connection."); }
+    if (r.status === 401 || r.status === 403) throw new AskError("Groq didn't accept this key. Check it, or save a new one below.");
+    if (r.status === 404 || r.status === 429 || r.status >= 500) { last = r.status === 429 ? "out of free quota or rate limited" : `HTTP ${r.status}`; continue; }
+    if (!r.ok) throw new AskError(`Groq returned an error (HTTP ${r.status}).`);
+    const text = (await r.json())?.choices?.[0]?.message?.content?.trim();
+    if (text) return { text, model };
+    last = "an empty answer";
+  }
+  throw new AskError(`Groq couldn't answer right now (${last}). Try again in a minute.`);
+}
+
+// "[2]", "[1, 3]" -> card numbers that exist
+const CITE_RE = /\[(\d+(?:\s*[,;]\s*\d+)*)\]/g;
+const citeNums = (g, n) => g.split(/[\s,;]+/).filter(Boolean).map(Number).filter((x) => x >= 1 && x <= n);
+const citeBtn = (n, h) => `<button type="button" class="cite" data-ask-open="${esc(h.card.id)}" title="${esc(h.card.headline)}" aria-label="Source ${n}: ${esc(h.card.headline)}">${n}</button>`;
+function askAnswerHTML(text, hits) {
+  const cited = new Set();
+  const parts = (text.replace(/\s+/g, " ").match(/.+?(?:[.!?]+(?:\s*\[[\d\s,;]+\])*(?=\s|$)|$)/g) || [text]).map((s) => s.trim()).filter(Boolean);
+  const html = parts.map((s) => {
+    const nums = [...s.matchAll(CITE_RE)].flatMap((m) => citeNums(m[1], hits.length));
+    nums.forEach((n) => cited.add(n));
+    const body = esc(s).replace(CITE_RE, (_, g) => citeNums(g, hits.length).map((n) => citeBtn(n, hits[n - 1])).join(""));
+    return nums.length || /doesn.t cover that/i.test(s) ? body : `<span class="uncited" title="No card is cited for this sentence">${body}</span>`;
+  }).join(" ");
+  return { html, cited, uncited: html.split('class="uncited"').length - 1 };
+}
+function askSourcesHTML(hits, cited) {
+  const row = (h, i) => `<li><button type="button" data-ask-open="${esc(h.card.id)}" style="--c:var(--c-${h.card._cat})">
+      <span class="ask-n">${i + 1}</span>${esc(h.card.headline)}</button>
+      ${cited.has(i + 1) ? `<span class="fc-tag sup">cited</span>` : `<span class="fc-tag">checked</span>`}
+      <small class="muted">${esc(h.card.source)} · ${esc(ago(h.card.date) || ago(h.card.added))}</small></li>`;
+  return `<p class="fc-h">Cards used</p><ul class="fc-ev ask-src">${hits.map(row).join("")}</ul>`;
+}
+// no key: the line of each top card that is closest to the question
+async function askQuotesHTML(qv, q, hits) {
+  const top = hits.slice(0, ASK.quotes);
+  const lines = top.map((h) => [h.card.tldr, ...(h.card.key_points || [])].filter(Boolean));
+  let best;
+  if (qv) {
+    const flat = lines.flat(), v = await embedTexts(flat);
+    let k = 0;
+    best = lines.map((ls) => { let b = 0, bs = -2; ls.forEach((_, j) => { const s = dot(v[k + j], qv); if (s > bs) { bs = s; b = j; } }); k += ls.length; return ls[b]; });
+  } else best = lines.map((ls) => ls.slice().sort((a, b) => overlap(q, b) - overlap(q, a))[0]);
+  return `<div class="ask-quotes">${top.map((h, i) => `<blockquote class="fc-quote">“${esc(best[i])}” ${citeBtn(i + 1, h)}
+      <cite>${esc(h.card.source)} · ${esc(ago(h.card.date) || ago(h.card.added))}</cite></blockquote>`).join("")}</div>`;
+}
+
+let askSeq = 0;
+const askStatus = (t) => { $("askStatus").textContent = t; };
+const askKey = () => store.get("groqKey", "");
+function syncAskKey() {
+  const k = askKey();
+  $("askKeyState").textContent = k ? `Groq key saved in this browser (…${k.slice(-4)})` : "Add a Groq key for written answers";
+  $("askKeyForget").hidden = !k;
+  $("askKey").value = "";
+}
+async function runAsk() {
+  const q = $("askInput").value.trim();
+  const seq = ++askSeq;
+  if (!q) { $("askResult").hidden = true; return; }
+  $("askGo").disabled = true;
+  const bar = $("askProgress");
+  const watch = (l, t) => { bar.hidden = false; bar.style.setProperty("--p", Math.min(100, (l / t) * 100).toFixed(1) + "%");
+    askStatus(`Loading the search model (first time only): ${mb(l)} of ${mb(t)} MB…`); };
+  try {
+    const t0 = performance.now();
+    askStatus(encoder ? "Finding the cards that answer this…" : "Loading the search model (about 23 MB, first time only)…");
+    downloadWatchers.add(watch);
+    const { hits, qv, applied } = await askRetrieve(q).finally(() => { downloadWatchers.delete(watch); bar.hidden = true; });
+    if (seq !== askSeq) return;
+    const out = $("askResult");
+    const how = `<p class="ask-how">Looked at cards ${applied.map(esc).join(" · ")}</p>`;
+    if (!hits.length) {
+      out.hidden = false;
+      out.innerHTML = `${how}<p class="ask-answer">Nothing in the deck is close enough to answer that. It only covers the last 14 days of AI news.</p>`;
+      askStatus("");
+      return;
+    }
+    const key = askKey();
+    if (!key) {
+      out.hidden = false;
+      out.innerHTML = `${how}<p class="ask-note">No Groq key saved, so here are the most relevant lines from the top cards.
+        <button type="button" class="linkbtn" data-ask-do="key">Add a key</button> for a written answer.</p>
+        ${await askQuotesHTML(qv, q, hits)}${askSourcesHTML(hits, new Set(hits.slice(0, ASK.quotes).map((_, i) => i + 1)))}`;
+      askStatus(`Found ${hits.length} cards in ${Math.round(performance.now() - t0)} ms on your device.`);
+      return;
+    }
+    askStatus(`Asking ${shortModel(ASK.models[0])} about ${hits.length} cards…`);
+    const { text, model } = await askGroq(askMessages(q, hits), key);
+    if (seq !== askSeq) return;
+    const a = askAnswerHTML(text, hits);
+    out.hidden = false;
+    out.innerHTML = `${how}<p class="ask-answer">${a.html}</p>
+      ${a.uncited ? `<p class="ask-note warn">${a.uncited} sentence${a.uncited > 1 ? "s" : ""} (underlined) ${a.uncited > 1 ? "cite" : "cites"} no card. Treat ${a.uncited > 1 ? "them" : "it"} with care.</p>` : ""}
+      ${askSourcesHTML(hits, a.cited)}`;
+    askStatus(`Answered by ${shortModel(model)} from ${hits.length} cards in ${((performance.now() - t0) / 1000).toFixed(1)} s.`);
+  } catch (e) {
+    if (seq !== askSeq) return;
+    askStatus(e instanceof AskError ? e.message : "Something went wrong. Try again.");
+    if (!(e instanceof AskError)) console.warn(e);
+  } finally {
+    if (seq === askSeq) $("askGo").disabled = false;
+  }
+}
+function askExamples() {
+  const ref = latestAdded || Date.now(), week = cards.filter((c) => ref - ts(c.added) < 7 * DAY);
+  const n = {};
+  week.forEach((c) => (c.companies || []).forEach((x) => (n[x] = (n[x] || 0) + 1)));
+  const [co = "OpenAI", co2 = "Nvidia"] = Object.entries(n).sort((a, b) => b[1] - a[1]).map(([x]) => x);
+  return [`What did ${co} release this week?`, `What's new with ${co2}?`, "Which AI companies raised money this week?", "What happened in AI policy today?"];
+}
+function openAsk() {
+  $("askView").hidden = false; document.body.classList.add("studying");
+  $("askExamples").innerHTML = askExamples().map((x) => `<button type="button" class="fc-example" data-example="${esc(x)}">${esc(x)}</button>`).join("");
+  syncAskKey();
+  $("askInput").focus();
+  ensureEncoder().catch(() => {});        // start loading the search model while they type
+}
+function closeAsk() { $("askView").hidden = true; document.body.classList.remove("studying"); $("askOpen").focus(); }
+$("askOpen").addEventListener("click", openAsk);
+$("askClose").addEventListener("click", closeAsk);
+$("askGo").addEventListener("click", runAsk);
+$("askInput").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); runAsk(); } });
+$("askKeySave").addEventListener("click", () => {
+  const k = $("askKey").value.trim();
+  if (!k) return $("askKey").focus();
+  store.set("groqKey", k); syncAskKey(); $("askKeyBox").open = false;
+  askStatus("Key saved in this browser."); $("askInput").focus();
+});
+$("askKey").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("askKeySave").click(); } });
+$("askKeyForget").addEventListener("click", () => {
+  try { localStorage.removeItem("groqKey"); } catch {}
+  syncAskKey(); askStatus("Key removed from this browser.");
+});
+$("askView").addEventListener("click", (e) => {
+  if (e.target === $("askView")) return closeAsk();
+  if (e.target.closest('[data-ask-do="key"]')) { $("askKeyBox").open = true; return $("askKey").focus(); }
+  const ex = e.target.closest("[data-example]");
+  if (ex) { $("askInput").value = ex.dataset.example; return runAsk(); }
+  const open = e.target.closest("[data-ask-open]");
+  if (open) {                                     // open the cited story (and its related ones) in study mode
+    const c = byId.get(open.dataset.askOpen);
+    closeAsk();
     if (c) openStudy([c, ...(c.related || []).map((id) => byId.get(id)).filter(Boolean)]);
   }
 });
