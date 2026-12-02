@@ -1,0 +1,13 @@
+{
+  "name": "ai-flashcards-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser tests for the flashcards site (docs/)",
+  "scripts": {
+    "test": "node got-it.test.mjs",
+    "test:headed": "HEADED=1 node got-it.test.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^22.15.0"
+  }
+}

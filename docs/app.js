@@ -17,6 +17,44 @@ let progress = store.get("progress", {});
 let picks = store.get("picks", {});          // id -> "keep" | "skip"
 const state = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top", semantic: false, tone: "" };
 Object.assign(state, store.get("filters", {}), { q: "" });
+if (state.time === "new") state.time = "foryou";    // "New for you" became "For you"
+
+// ---------- shareable URLs: filters and search live in the address bar ----------
+// A link like ?cat=policy&q=nvidia opens the same view; ?card=<id> opens one card.
+const DEFAULTS = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top", tone: "" };
+const URL_KEYS = { cat: "cat", time: "time", q: "q", minImp: "imp", review: "status", sort: "sort", tone: "tone" };
+const ALLOWED = {
+  time: ["all", "foryou", "today", "week"], minImp: [1, 3, 4, 5],
+  review: ["", "picked", "due", "todo", "again", "got"], sort: ["top", "new"], tone: ["", "calm", "hype"],
+};
+function urlToState() {
+  const sp = new URLSearchParams(location.search);
+  if (![...Object.values(URL_KEYS), "sem"].some((k) => sp.has(k))) return false;
+  Object.assign(state, DEFAULTS, { semantic: sp.get("sem") === "1" });
+  for (const [k, p] of Object.entries(URL_KEYS)) {
+    if (!sp.has(p)) continue;
+    const v = k === "minImp" ? +sp.get(p) : sp.get(p);
+    if (!ALLOWED[k] || ALLOWED[k].includes(v)) state[k] = v;
+  }
+  return true;
+}
+let pushNext = false;          // the next render adds a history entry (so Back undoes a filter change)
+function stateToURL() {
+  const u = new URL(location.href);
+  for (const [k, p] of Object.entries(URL_KEYS)) {
+    const v = k === "q" ? state.q.trim() : state[k];
+    if (String(v) === String(DEFAULTS[k])) u.searchParams.delete(p); else u.searchParams.set(p, v);
+  }
+  if (state.semantic && state.q.trim()) u.searchParams.set("sem", "1"); else u.searchParams.delete("sem");
+  const push = pushNext; pushNext = false;
+  if (u.href !== location.href) history[push ? "pushState" : "replaceState"](null, "", u);
+}
+urlToState();
+
+// Hype detector (fine-tuned MiniLM, run by the pipeline): card.hype = { score, headline, scored }
+const HYPE_MIN = 0.5;   // the hype detector's threshold (same as scraper/hype.py)
+const hypeOf = (c) => (c.hype ? c.hype.score : null);
+const pct = (p) => Math.round(p * 100) + "%";
 
 // "New since last visit": a visit = a session separated by 30+ minutes
 const now = Date.now();
@@ -28,6 +66,38 @@ const lastVisit = visits.previous;
 let cards = [];
 let view = [];
 let byId = new Map();
+let latestAdded = 0;          // when the pipeline last added cards; time filters count back from here
+const DAY = 86400 * 1000;
+
+// ---------- spaced repetition ----------
+// "Got it" brings a card back after 1 day, then 3, 7, 14, 30 and 60 days. "Again" makes it due now.
+const INTERVALS = [1, 3, 7, 14, 30, 60];
+const srs = store.get("srs", {});            // id -> { step, due }
+for (const [id, st] of Object.entries(progress))   // cards marked before scheduling existed
+  if (!srs[id]) srs[id] = { step: 0, due: st === "got" ? now + DAY : now };
+const isDue = (c) => !!progress[c.id] && (srs[c.id]?.due ?? 0) <= Date.now();
+function saveReview() { store.set("progress", progress); store.set("srs", srs); updateProgress(); }
+function review(id, how) {
+  const prev = srs[id] || { step: 0, due: 0 };
+  if (how === "got") {
+    if (progress[id] === "got" && prev.due > Date.now()) return;     // already scheduled, not due yet
+    const step = progress[id] === "got" ? Math.min(prev.step + 1, INTERVALS.length - 1) : 0;
+    srs[id] = { step, due: Date.now() + INTERVALS[step] * DAY };
+  } else srs[id] = { step: 0, due: Date.now() };
+  progress[id] = how;
+  const days = store.get("studyDays", []), today = dayKey();
+  if (!days.includes(today)) store.set("studyDays", [...days, today].slice(-90));
+  saveReview();
+}
+const dayKey = (t = Date.now()) => new Date(t).toLocaleDateString("en-CA");   // YYYY-MM-DD, local
+function nextReviewText(id) {
+  if (progress[id] === "again") return "Due for review now";
+  if (progress[id] !== "got" || !srs[id]) return "";
+  const d = srs[id].due;
+  if (d <= Date.now()) return "Due for review now";
+  const days = Math.round((d - Date.now()) / DAY);
+  return `Next review ${days <= 1 ? "tomorrow" : `in ${days} days`}`;
+}
 
 // ---------- helpers ----------
 function esc(s) {
@@ -47,9 +117,6 @@ function ago(d) {
 let images = {};
 const shortModel = (m) => String(m || "LLM").split("/").pop().replace(/-instruct$/i, "");
 const isNew = (c) => lastVisit && ts(c.added) > lastVisit;
-const HYPE_MIN = 0.5;   // the hype detector's threshold (same as scraper/hype.py)
-const hypeOf = (c) => (c.hype ? c.hype.score : null);
-const pct = (p) => Math.round(p * 100) + "%";
 const stars = (n) => { n = Math.max(1, Math.min(5, n || 1)); return "★".repeat(n) + `<span class="off">${"★".repeat(5 - n)}</span>`; };
 
 // ---------- load ----------
@@ -75,16 +142,132 @@ async function load() {
   });
   byId = new Map(cards.map((c) => [c.id, c]));
   syncSem();
-  const latest = Math.max(0, ...cards.map((c) => ts(c.added)));
+  $("search").value = state.q;
+  const latest = latestAdded = Math.max(0, ...cards.map((c) => ts(c.added)));
   const fresh = cards.filter(isNew).length;
   $("updated").innerHTML = latest
-    ? `Updated ${esc(ago(new Date(latest).toISOString()))}<span class="hide-sm"> · refreshes every 6 hours</span>` + (fresh ? ` · ${fresh} new for you` : "")
+    ? `Updated ${esc(ago(new Date(latest).toISOString()))}<span class="hide-sm"> · refreshes every 6 hours</span>` + (fresh ? ` · ${fresh} new since your last visit` : "")
     : "No cards yet";
+  // The masthead dates the edition by the last pipeline run, not by today's date
+  if (latest) {
+    const ed = new Date(latest);
+    $("editionDate").textContent = ed.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+    if (ed.toDateString() === new Date().toDateString()) $("editionTitle").textContent = "Today in AI.";
+  }
+  editionHTML(latest, fresh);
+  $("editionCount").textContent = `${cards.length.toLocaleString()} cards from ${new Set(cards.map(c => c.source).filter(Boolean)).size} sources`;
   buildChips();
-  buildMasthead();
   syncControls();
   render();
+  if (state.semantic && state.q.trim()) runSemantic(state.q);
+  $("firstTip").hidden = !cards.length || store.get("tipSeen", false);
+  loadConcepts().then(() => {
+    const cid = new URLSearchParams(location.search).get("concept");
+    if (cid && conceptsById.has(cid)) openConcept(cid);
+  });
+  const linked = byId.get(new URLSearchParams(location.search).get("card"));
+  if (linked) openStudy([linked, ...(linked.related || []).map((id) => byId.get(id)).filter(Boolean)]);
 }
+
+// Desktop masthead: the day in large type, its date and numbers in the dateline between the
+// top rules, and a bottom rule coloured by the edition's category mix
+const PLURAL = { paper: "papers", product: "product stories", policy: "policy stories", funding: "funding stories",
+  open_source: "open-source releases", model_release: "model releases", hardware: "hardware stories",
+  acquisition: "acquisitions", other: "other stories" };
+function catMix(list) {
+  const n = {};
+  list.forEach((c) => (n[c._cat] = (n[c._cat] || 0) + 1));
+  return Object.entries(n).sort((a, b) => b[1] - a[1]);
+}
+// a strip of category colours, each segment as wide as that category's share
+function mixSpans(mix) {
+  return mix.map(([k, v]) => `<span data-cat="${k}" data-n="${v}" style="--c:var(--c-${k});flex-grow:${v}" title="${esc(catName(k))}: ${v}"></span>`).join("");
+}
+const mixLabel = (mix) => "Stories by category: " + mix.map(([k, v]) => `${catName(k)} ${v}`).join(", ");
+let editionWhose = "", editionTop = [];
+function editionHTML(latest, fresh) {
+  if (!latest) return;
+  const day = new Date(latest).setHours(0, 0, 0, 0), d = new Date(day);
+  const daysOld = Math.round((new Date().setHours(0, 0, 0, 0) - day) / DAY);
+  $("editionName").textContent = daysOld === 0 ? "Today" : daysOld === 1 ? "Yesterday"
+    : daysOld < 7 ? d.toLocaleDateString(undefined, { weekday: "long" })
+    : d.toLocaleDateString(undefined, { month: "long", day: "numeric" });
+  const added = cards.filter((c) => new Date(ts(c.added)).setHours(0, 0, 0, 0) === day);
+  const top = added.filter((c) => (c.importance || 1) >= 5).length;
+  const sources = new Set(cards.map((c) => c.source).filter(Boolean)).size;
+  $("dateline").innerHTML =
+    `<span>${d.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" })}</span>
+     <span><b>${added.length}</b> new cards${top ? ` · <b>${top}</b> rated five stars` : ""} · ${sources} sources</span>
+     <span>Updated ${esc(ago(new Date(latest).toISOString()))} · refreshes every 6 hours</span>`;
+  editionWhose = daysOld === 0 ? "today’s" : daysOld === 1 ? "yesterday’s"
+    : daysOld < 7 ? `${$("editionName").textContent}’s` : `the ${$("editionName").textContent}`;
+  editionTop = added.slice().sort((x, y) => (y.importance || 1) - (x.importance || 1)).slice(0, 10);
+  const mix = catMix(added);
+  const [a, b] = mix;
+  $("editionFacts").textContent = !a ? ""
+    : (a[1] * 2 > added.length ? `Mostly ${PLURAL[a[0]]}: ${a[1]} of the ${added.length} new cards.`
+      : `Led by ${PLURAL[a[0]]}${b ? ` and ${PLURAL[b[0]]}` : ""}.`)
+    + (fresh ? ` ${fresh} new since your last visit.` : "");
+  $("editionMix").innerHTML = mixSpans(mix);
+  $("editionMix").setAttribute("aria-label", mixLabel(mix));
+}
+
+// Desktop masthead: what you've learned, what's due and coming up, your streak, and a
+// one-click way into the due cards or the edition's top stories
+function streakDays() {
+  const days = new Set(store.get("studyDays", []));
+  let n = 0, t = Date.now();
+  if (!days.has(dayKey(t))) t -= DAY;                 // not studied yet today: yesterday's streak still counts
+  while (days.has(dayKey(t))) { n++; t -= DAY; }
+  return { n, today: days.has(dayKey()) };
+}
+function forecastText() {
+  const now_ = Date.now(), endTomorrow = new Date(now_ + DAY).setHours(24, 0, 0, 0);
+  const upcoming = Object.entries(srs).filter(([id, r]) => progress[id] && r.due > now_).map(([, r]) => r.due);
+  const tomorrow = upcoming.filter((d) => d < endTomorrow).length;
+  const week = upcoming.filter((d) => d < now_ + 7 * DAY).length;
+  if (tomorrow) return `${tomorrow} due tomorrow${week > tomorrow ? ` · ${week} this week` : ""}`;
+  if (week) return `${week} due this week`;
+  if (upcoming.length) return `Next review in ${Math.ceil((Math.min(...upcoming) - now_) / DAY)} days`;
+  return "";
+}
+function deckHTML() {
+  const got = cards.filter((c) => progress[c.id] === "got").length;
+  const due = cards.filter(isDue).length;
+  const catchUp = editionTop.length
+    ? `<button type="button" class="btn${due ? "" : " primary"}" data-do="catch-up">Catch up on ${editionWhose} top ${editionTop.length}</button>` : "";
+  if (!Object.keys(progress).length) {
+    $("deckBox").innerHTML = `<h3>Your deck</h3><p>Nothing learned yet. Flip a card and mark it <b>Got it</b> to start.</p>${catchUp}`;
+    return;
+  }
+  const { n, today } = streakDays();
+  const soon = forecastText();
+  $("deckBox").innerHTML = `<h3>Your deck</h3>
+    <p class="deck-n"><span><b>${got}</b> learned</span><span><b>${due}</b> due</span></p>
+    ${n ? `<p class="streak"><b>${n} day${n > 1 ? "s" : ""} in a row</b>${today ? "" : " · study today to keep it"}</p>` : ""}
+    ${soon ? `<p>${soon}</p>` : due ? "" : `<p>Nothing due right now.</p>`}
+    <div class="deck-actions">${due ? `<button type="button" class="btn primary" data-do="study-due">Study the ${due} due</button>` : ""}${catchUp}</div>`;
+}
+$("deckBox").addEventListener("click", (e) => {
+  if (e.target.closest('[data-do="study-due"]')) openStudy(cards.filter(isDue));
+  if (e.target.closest('[data-do="catch-up"]')) openStudy(editionTop);
+});
+
+// Back / Forward restore the filters from the address bar
+addEventListener("popstate", () => {
+  if (!urlToState()) Object.assign(state, DEFAULTS);
+  $("search").value = state.q; simById = new Map(); simQuery = "";
+  buildChips(); syncControls(); syncSem();
+  if (state.semantic && state.q.trim()) runSemantic(state.q); else render();
+});
+
+// One-time tip for first-time visitors: goes away when dismissed or after the first flip
+function dismissTip() {
+  if ($("firstTip").hidden) return;
+  $("firstTip").hidden = true;
+  store.set("tipSeen", true);
+}
+$("firstTipClose").addEventListener("click", dismissTip);
 
 function buildChips() {
   const counts = {};
@@ -109,7 +292,10 @@ function syncControls() {
 function filtered(opts = {}) {
   const review = opts.ignorePicked && state.review === "picked" ? "" : state.review;
   const q = state.q.trim().toLowerCase();
-  const day = 86400 * 1000;
+  // "Last 24 hours" and "This week" count back from the latest update, not from the
+  // current time, so they still show the newest cards when the pipeline hasn't run lately
+  const ref = latestAdded || now;
+  const fy = state.time === "foryou" ? forYouScores() : null;
   return cards
     .filter((c) => !state.cat || c._cat === state.cat)
     .filter((c) => (c.importance || 1) >= state.minImp)
@@ -117,65 +303,94 @@ function filtered(opts = {}) {
       (state.tone === "hype" ? hypeOf(c) >= HYPE_MIN : hypeOf(c) < HYPE_MIN)))
     .filter((c) => !review ||
       (review === "picked" ? picks[c.id] === "keep"
+        : review === "due" ? isDue(c)
         : review === "todo" ? !progress[c.id] : progress[c.id] === review))
     .filter((c) => state.time === "all" ||
-      (state.time === "new" ? isNew(c) : now - ts(c.added) < (state.time === "today" ? day : 7 * day)))
+      (state.time === "foryou" ? !!fy?.has(c.id) : ref - ts(c.added) < (state.time === "today" ? DAY : 7 * DAY)))
     .filter((c) => !q || (semanticOn() ? (simById.get(c.id) ?? -1) >= SIM_MIN
       : q.split(/\s+/).every((w) => c._text.includes(w))))
     .sort((a, b) => semanticOn() ? (simById.get(b.id) ?? -1) - (simById.get(a.id) ?? -1)
+      : fy ? fy.get(b.id).score - fy.get(a.id).score
       : state.sort === "new"
       ? ts(b.added) - ts(a.added) || ts(b.date) - ts(a.date)
       : (b.importance || 1) - (a.importance || 1) || ts(b.added) - ts(a.added));
 }
 
+function becauseHTML(c) {
+  const why = state.time === "foryou" && forYou?.get(c.id);
+  const like = why && byId.get(why.likeId);
+  if (!like) return "";
+  const short = like.headline.length > 34 ? like.headline.slice(0, 32).trimEnd() + "…" : like.headline;
+  return `<span class="because" title="Recommended because it's like “${esc(like.headline)}”, which you chose">Like “${esc(short)}”</span>`;
+}
+
+const ICON = {
+  hype: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 5V5L6 10zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>`,
+  llm: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h3a2 2 0 0 1 2 2v3h2v6h-2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3H2V9h2V6a2 2 0 0 1 2-2h3zm0 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-6 5v2h6v-2z"/></svg>`,
+  mlp: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm14-10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM6.6 5.6l11 2.6-.4 1.6-11-2.6zm0 6.9 11-3 .4 1.5-11 3zm0 1 11 1 .1 1.6-11-1zm0 5.4 11-3.4.5 1.5-11 3.4z"/></svg>`,
+  link: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM8.5 20a4.5 4.5 0 0 1-3.2-7.7l2.1-2.1a1 1 0 1 1 1.4 1.4l-2.1 2.1a2.5 2.5 0 0 0 3.5 3.5l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1A4.5 4.5 0 0 1 8.5 20zm7.4-6.8a1 1 0 0 1-.7-1.7l2.1-2.1a2.5 2.5 0 0 0-3.5-3.5l-2.1 2.1a1 1 0 1 1-1.4-1.4l2.1-2.1a4.5 4.5 0 0 1 6.4 6.4l-2.1 2.1a1 1 0 0 1-.8.2z"/></svg>`,
+  check: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg>`,
+  again: `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4.5h-4.5"/></svg>`,
+  ext: `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M17 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4"/></svg>`,
+  party: `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42 18 14l16 16zM22 8l2 6M34 10l-4 6M40 22l-6 2M38 36l-4-3" stroke-width="3" stroke-linecap="round" fill="none"/></svg>`,
+  stack: `<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h32v24H8zM12 10h24M16 4h16" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`,
+};
+
 function cardHTML(c, layout = "") {
   const st = progress[c.id];
   const rel = (c.related || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 3);
   const sim = semanticOn() ? simById.get(c.id) : null;
+  // desktop grid: a card without an illustration gets a cover with its topic, so every headline lines up
+  const cover = !c._img && layout === "pre" && wide.matches;
+  const topic = String((c.tags || [])[0] || catName(c._cat)).replace(/_/g, " ");
   return `
-  <div class="card ${layout} ${st ? "st-" + st : ""}${c._img ? " has-img" : ""}" data-id="${esc(c.id)}" style="--c:var(--c-${c._cat})"
+  <div class="card ${layout} ${st ? "st-" + st : ""}${st === "got" && isDue(c) ? " is-due" : ""}${c._img || cover ? " has-img" : ""}" data-id="${esc(c.id)}" style="--c:var(--c-${c._cat})"
        tabindex="0" role="button" aria-label="${esc(c.headline)}. Press Enter to flip.">
     <span class="badge-state" aria-hidden="true">${st === "got" ? "✓" : st === "again" ? "↻" : ""}</span>
     <div class="inner">
       <div class="face front">
-        ${c._img ? `<div class="thumb"><img src="${esc(c._img)}" alt="AI-generated illustration" loading="lazy" decoding="async"><span class="ai-badge" title="Illustration made by SD-Turbo, not a photo of the real event">AI-generated image</span></div>` : ""}
+        ${c._img ? `<div class="thumb"><img src="${esc(c._img)}" alt="" loading="lazy" decoding="async"><span class="image-credit">AI-generated illustration</span></div>`
+          : cover ? `<div class="thumb cover" aria-hidden="true"><span>${esc(topic)}</span></div>` : ""}
         <div class="meta">
-          ${layout.includes("hero") ? `<span class="ribbon">Top story</span>` : ""}
+          ${layout.includes("hero") ? `<span class="ribbon">${state.time === "foryou" ? "Top pick for you" : "Lead story"}</span>` : ""}
           <span class="cat">${esc(catName(c._cat))}</span>
-          ${isNew(c) ? `<span class="new">NEW</span>` : ""}
+          ${isNew(c) ? `<span class="new">New</span>` : ""}
+          ${st === "got" && isDue(c) ? `<span class="due-pill">Review due</span>` : ""}
+          ${becauseHTML(c)}
           ${picks[c.id] === "keep" ? `<span class="picked-heart" title="In your picks">♥</span>` : ""}
           ${sim != null ? `<span class="match" title="How close this card is in meaning to your search">${Math.round(sim * 100)}% match</span>` : ""}
-          ${hypeOf(c) != null && hypeOf(c) >= HYPE_MIN ? `<span class="hype-badge" title="The hype detector (a fine-tuned MiniLM encoder) rates the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} ${pct(hypeOf(c))} clickbait / hype">📣 Hype ${pct(hypeOf(c))}</span>` : ""}
+          ${hypeOf(c) != null && hypeOf(c) >= HYPE_MIN ? `<span class="hype-badge" title="The hype detector (a fine-tuned MiniLM encoder) rates the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} ${pct(hypeOf(c))} clickbait / hype">Hype ${pct(hypeOf(c))}</span>` : ""}
           <span class="stars" title="Importance ${c.importance || 1}/5">${stars(c.importance)}</span>
         </div>
         <h3>${esc(c.headline)}</h3>
         <p class="tldr">${esc(c.tldr)}</p>
-        ${layout.includes("hero") && (c.key_points || []).length
-          ? `<ul class="hero-points">${c.key_points.slice(0, 3).map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
         <div class="tags">${(c.tags || []).slice(0, 4).map((t) => `<span>${esc(t)}</span>`).join("")}</div>
         <div class="foot">
           <span class="src">${esc(c.source)}</span><span>· ${esc(ago(c.date) || ago(c.added))}</span>
           <span class="flip-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4V6H7a3 3 0 0 0-3 3v1H2V9a5 5 0 0 1 5-5h10zM7 23l-4-4 4-4v3h10a3 3 0 0 0 3-3v-1h2v1a5 5 0 0 1-5 5H7z"/></svg>Flip</span>
         </div>
       </div>
-      <div class="face back">
+      <div class="face back" inert>
         <div class="scroll">
           ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
           ${c.why_it_matters ? `<h4>Why it matters</h4><p>${esc(c.why_it_matters)}</p>` : ""}
           ${c.source_title ? `<h4>Original title</h4><p class="orig-title">${esc(c.source_title)}</p>` : ""}
           ${(c.companies || []).length ? `<p class="companies">${c.companies.map(esc).join(" · ")}</p>` : ""}
+          <div class="concepts-slot"></div>
           ${rel.length ? `<h4>Related stories</h4><div class="rel">${rel.map((r) =>
             `<button type="button" data-rel="${esc(r.id)}" style="--c:var(--c-${r._cat})">${esc(r.headline)}</button>`).join("")}</div>` : ""}
           <div class="ai-labels">
-            <span title="This card was written and rated by this LLM">🤖 ${esc(shortModel(c.model))} · ★${c.importance || 1} · ${esc(catName(c._cat))}</span>
-            ${c.hype ? `<span title="Fine-tuned MiniLM hype detector: chance the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} is clickbait / hype${c.hype.scored === "title" ? ", then the LLM's rewritten headline" : ""}">📣 Hype ${pct(c.hype.score)}${c.hype.scored === "title" ? ` → ${pct(c.hype.headline)} after LLM` : ""}</span>` : ""}
-            ${c.mlp ? `<span title="Predicted by the MLP from the raw story, before the LLM saw it">🧠 MLP · ★${c.mlp.importance} · ${esc(catName(c.mlp.category))}</span>` : ""}
+            <span title="This card was written and rated by this LLM">${ICON.llm}${esc(shortModel(c.model))} · ★${c.importance || 1} · ${esc(catName(c._cat))}</span>
+            ${c.hype ? `<span title="Fine-tuned MiniLM hype detector: chance the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} is clickbait / hype${c.hype.scored === "title" ? ", then the LLM's rewritten headline" : ""}">${ICON.hype}Hype ${pct(c.hype.score)}${c.hype.scored === "title" ? ` → ${pct(c.hype.headline)} after LLM` : ""}</span>` : ""}
+            ${c.mlp ? `<span title="Predicted by the MLP from the raw story, before the LLM saw it">${ICON.mlp}MLP · ★${c.mlp.importance} · ${esc(catName(c.mlp.category))}</span>` : ""}
           </div>
         </div>
+        <p class="next-review">${esc(nextReviewText(c.id))}</p>
         <div class="actions">
-          <a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">Read source ↗</a>
-          <button type="button" class="mark" data-mark="got">✓ Got it</button>
-          <button type="button" class="mark" data-mark="again">↻ Again</button>
+          <a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">Read source${ICON.ext}</a>
+          <button type="button" class="mark copy" data-copy title="Copy a link to this card (C)" aria-label="Copy a link to this card">${ICON.link}</button>
+          <button type="button" class="mark" data-mark="got">${ICON.check}<span>Got it</span></button>
+          <button type="button" class="mark" data-mark="again">${ICON.again}<span>Again</span></button>
         </div>
       </div>
     </div>
@@ -186,17 +401,69 @@ function cardHTML(c, layout = "") {
 const PAGE = 60;
 let shown = PAGE;
 
-// Magazine layout: the first card is a big "Top story", 4-5 star cards are wide
-// (at most one wide card in any run of 5, so it stays a rhythm and not a wall)
-let lastWide = -99;
-function layoutFor(c, i) {
-  const cls = ["pre"];
-  if (i === 0) lastWide = -99;
-  if (i === 0 && view.length > 3) cls.push("hero");
-  else if ((c.importance || 1) >= 4 && i - lastWide >= 5) { cls.push("wide"); lastWide = i; }
-  return cls.join(" ");
+// The first card is drawn as the lead story
+let leadId = null;
+const layoutFor = (c) => (c.id === leadId ? "pre hero" : "pre");
+
+// With the default "Top first" sort, lead with the most important story from the day
+// before the latest update, so the edition doesn't open on an older story
+function pickLead(list) {
+  if (state.sort !== "top" || semanticOn() || state.time === "foryou" || list.length < 4) return list;
+  const i = list.findIndex((c) => latestAdded - ts(c.added) < DAY);
+  if (i <= 0) return list;
+  return [list[i], ...list.slice(0, i), ...list.slice(i + 1)];
 }
-const gridCards = (from, to) => view.slice(from, to).map((c, k) => cardHTML(c, layoutFor(c, from + k))).join("");
+// On desktop the grid is split into sections: "Due for review" first, then either one
+// "Top stories" section (sort: Top first, ranked by importance across all days, so the
+// illustrated top stories lead) or one section per day the pipeline added cards (Newest first).
+const wide = matchMedia("(min-width: 641px)");
+wide.addEventListener("change", () => render(true));
+const sectioned = () => wide.matches && !semanticOn() && state.time !== "foryou";
+const sectionOf = (c) => (isDue(c) ? Infinity : state.sort === "top" ? 0 : new Date(ts(c.added)).setHours(0, 0, 0, 0));
+let secSize = new Map();
+// Desktop: the category row tucks away while you scroll down through the cards and comes
+// back as soon as you scroll up. A small dead zone keeps it from flickering.
+let tuckY = 0;
+addEventListener("scroll", () => {
+  const y = scrollY, tucked = document.body.classList.contains("bar-tucked");
+  if (!wide.matches || y < $("grid").offsetTop) { if (tucked) document.body.classList.remove("bar-tucked"); tuckY = y; return; }
+  if (Math.abs(y - tuckY) < 80) return;
+  const down = y > tuckY;
+  tuckY = y;
+  if (down !== tucked) {
+    document.body.classList.toggle("bar-tucked", down);
+    requestAnimationFrame(() => (tuckY = scrollY));   // the page may shift a little as the row hides
+  }
+}, { passive: true });
+// the day headings pin just below the toolbar, so they need to know how tall it is
+new ResizeObserver(() => document.documentElement.style.setProperty("--toolbar-h", $("toolbar").offsetHeight + "px")).observe($("toolbar"));
+function sectionHTML(key) {
+  const n = secSize.get(key), count = `${n} card${n > 1 ? "s" : ""}`;
+  if (key === Infinity) return `<div class="sec sec-due" data-sec="due"><h2>Due for review</h2>
+    <span class="sec-meta">${count} to look at again</span>
+    <button type="button" class="linkbtn" data-do="study-due">Study these</button></div>`;
+  const filteredView = view.length !== cards.length;   // under a filter, count what matches, not what was added
+  if (key === 0) {
+    const mix = catMix(view.filter((c) => !isDue(c)));
+    return `<div class="sec" data-sec="top"><h2>Top stories</h2>
+      <span class="sec-meta">${n} ${filteredView ? `matching card${n > 1 ? "s" : ""}` : `card${n > 1 ? "s" : ""}`}, most important first</span>
+      <span class="mix mix-sm" role="img" aria-label="${esc(mixLabel(mix))}">${mixSpans(mix)}</span></div>`;
+  }
+  const d = new Date(key), days = Math.round((new Date().setHours(0, 0, 0, 0) - key) / DAY);
+  const long = { month: "long", day: "numeric", ...(d.getFullYear() !== new Date().getFullYear() && { year: "numeric" }) };
+  const title = days === 0 ? "Today" : days === 1 ? "Yesterday" : days < 7 ? d.toLocaleDateString(undefined, { weekday: "long" })
+    : d.toLocaleDateString(undefined, long);
+  const date = days < 7 ? d.toLocaleDateString(undefined, long) + " · " : "";
+  const mix = catMix(view.filter((c) => sectionOf(c) === key));
+  const what = filteredView ? `${n} matching card${n > 1 ? "s" : ""}` : `${count} added`;
+  return `<div class="sec" data-sec="${key}"><h2>${title}</h2><span class="sec-meta">${date}${what}</span>
+    <span class="mix mix-sm" role="img" aria-label="${esc(mixLabel(mix))}">${mixSpans(mix)}</span></div>`;
+}
+const gridCards = (from, to) => view.slice(from, to).map((c, k) => {
+  const i = from + k, key = secSize.size && sectionOf(c);
+  const head = secSize.size && (i === 0 || sectionOf(view[i - 1]) !== key) ? sectionHTML(key) : "";
+  return head + cardHTML(c, layoutFor(c));
+}).join("");
 
 function moreHTML() {
   const left = view.length - shown;
@@ -211,37 +478,107 @@ function updateCount() {
       + (filteredOut ? ` (${cards.length} total)` : "");
 }
 function render(keepPage = false) {
-  view = filtered();
+  if (state.time === "foryou" && !vecs && likedIds().length)
+    loadVectors().then(() => { if (state.time === "foryou") render(); }, () => render());
+  if (sectioned()) {
+    const key = new Map(cards.map((c) => [c.id, sectionOf(c)]));
+    view = pickLead(filtered()).sort((a, b) => key.get(b.id) - key.get(a.id));   // stable, so the ranking holds inside a section
+    secSize = new Map();
+    view.forEach((c) => secSize.set(key.get(c.id), (secSize.get(key.get(c.id)) || 0) + 1));
+    leadId = view.length > 3 ? view.find((c) => !isDue(c))?.id : null;   // the lead story opens the newest day
+  } else {
+    view = pickLead(filtered());
+    secSize = new Map();
+    leadId = view.length > 3 ? view[0].id : null;
+  }
   if (!keepPage) shown = PAGE;
   $("grid").innerHTML = view.length ? gridCards(0, shown) + moreHTML() : emptyHTML();
   observeCards();
+  watchMore();
+  stateToURL();
   updateCount();
   updateProgress();
+  updateFilterUI();
   store.set("filters", { cat: state.cat, time: state.time, minImp: state.minImp, review: state.review, sort: state.sort, semantic: state.semantic, tone: state.tone });
+}
+
+// Infinite scroll: the next page loads as the "Show more" row nears the viewport
+// (the button stays as a fallback and for keyboard users)
+function appendPage() {
+  const m = $("grid").querySelector(".more");
+  if (!m || shown >= view.length) return;
+  const from = shown; shown += PAGE;
+  m.remove();
+  $("grid").insertAdjacentHTML("beforeend", gridCards(from, shown) + moreHTML());
+  observeCards(); updateCount(); watchMore();
+}
+const moreIO = "IntersectionObserver" in window
+  ? new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) appendPage(); }, { rootMargin: "0px 0px 900px 0px" })
+  : null;
+function watchMore() {
+  if (!moreIO) return;
+  moreIO.disconnect();
+  const m = $("grid").querySelector(".more");
+  if (m) moreIO.observe(m);
 }
 
 function emptyHTML() {
   if (!cards.length) return `<div class="empty"><b>No cards yet</b>The scraper runs every 6 hours. Check back soon.</div>`;
   if (state.review === "picked" && !Object.values(picks).includes("keep"))
     return `<div class="empty"><b>No picks yet</b>Press <b>Pick</b> (or <kbd>P</kbd>) and swipe right on the cards you want.</div>`;
-  const why = state.time === "new" ? "Nothing new since your last visit." : "No cards match these filters.";
-  return `<div class="empty"><b>${why}</b><button type="button" class="btn" id="reset">Clear filters</button></div>`;
+  if (state.review === "due")
+    return `<div class="empty"><b>Nothing due for review</b><p>Cards you mark “Got it” come back here after 1, 3, 7 days and so on.</p><button type="button" class="btn" id="reset">Show all cards</button></div>`;
+  if (state.time === "foryou" && !likedIds().length)
+    return `<div class="empty"><b>Nothing to recommend yet</b><p>Mark a few cards “Got it”, or keep them in <b>Pick cards</b>, and stories like them show up here.</p><button type="button" class="btn" id="reset">Show all cards</button></div>`;
+  if (state.time === "foryou" && !vecs)
+    return `<div class="empty"><b>Finding stories for you…</b></div>`;
+  const why = state.time === "foryou" ? "No close matches for your cards yet"
+    : state.q.trim() ? `No cards match “${esc(state.q.trim())}”` : "No cards match these filters";
+  const how = state.q.trim() && !state.semantic ? "Try fewer words, or switch to <b>AI search</b> to find cards about the topic." : "Clear the filters to see every card.";
+  return `<div class="empty"><b>${why}</b><p>${how}</p><button type="button" class="btn" id="reset">Clear filters</button></div>`;
+}
+
+// Filters inside the "Filters & sort" panel are remembered between visits, so the panel
+// shows how many are on, and a "Clear filters" link appears whenever anything narrows the list
+function updateFilterUI() {
+  const hidden = (state.minImp > 1) + !!state.review + !!state.tone;
+  $("filterBadge").hidden = !hidden;
+  $("filterBadge").textContent = hidden;
+  $("clearAll").hidden = !(hidden || state.cat || state.time !== "all" || state.q.trim());
+  $("gotFilter").setAttribute("aria-pressed", state.review === "got");
+}
+function resetFilters() {
+  Object.assign(state, { cat: "", time: "all", q: "", minImp: 1, review: "", tone: "" });
+  $("search").value = ""; simById = new Map(); simQuery = "";
+  buildChips(); syncControls(); render();
+}
+
+// After a filter change while scrolled down the list, bring the top of the results
+// back up under the pinned toolbar
+function toResults() {
+  const top = document.querySelector(".controls").getBoundingClientRect().top + scrollY - $("toolbar").offsetHeight;
+  if (scrollY > top) scrollTo({ top });
 }
 
 function updateProgress() {
   const got = cards.filter((c) => progress[c.id] === "got").length;
-  const pct = cards.length ? Math.round((got / cards.length) * 100) : 0;
-  $("bar").style.width = pct + "%";
+  const pct = cards.length ? (got / cards.length) * 100 : 0;
+  $("bar").style.width = got ? `max(4px, ${pct.toFixed(2)}%)` : "0";   // the first card learned always shows
   $("progress").textContent = `${got} / ${cards.length} learned`;
-  const tile = document.querySelector("#mhStats .mh-stat:last-child b");   // masthead "learned" tile
-  if (tile) tile.textContent = got;
+  $("gotFilter").querySelector(".n").textContent = got;
+  const due = cards.filter(isDue).length;
+  $("dueLink").hidden = !due || state.review === "due";
+  $("dueLink").textContent = `${due} due for review`;
+  deckHTML();
 }
 
+// Grid buttons toggle: pressing the same mark again clears it, unless the card is due for
+// review, in which case "Got it" counts as a review and pushes the next one further out
 function mark(id, how) {
-  progress[id] = progress[id] === how ? undefined : how;
-  if (!progress[id]) delete progress[id];
-  store.set("progress", progress);
-  updateProgress();
+  const c = byId.get(id);
+  if (progress[id] === how && (how === "again" || !(c && isDue(c)))) {
+    delete progress[id]; delete srs[id]; saveReview();
+  } else review(id, how);
   return progress[id];
 }
 
@@ -250,22 +587,38 @@ function applyMarkClass(el, st) {
   if (st) el.classList.add("st-" + st);
   const b = el.querySelector(".badge-state");
   if (b) b.textContent = st === "got" ? "✓" : st === "again" ? "↻" : "";
+  const n = el.querySelector(".next-review");
+  if (n) n.textContent = nextReviewText(el.dataset.id);
+  const due = st === "got" && isDue(byId.get(el.dataset.id));
+  el.classList.toggle("is-due", due);
+  if (!due) el.querySelector(".due-pill")?.remove();
+}
+// Mark a grid card; if a status filter is on, redraw (it may drop out) and keep keyboard focus
+function markCard(card, how) {
+  applyMarkClass(card, mark(card.dataset.id, how));
+  if (!state.review) return;
+  const id = card.dataset.id, hadFocus = card.contains(document.activeElement);
+  setTimeout(() => {
+    render(true);
+    if (hadFocus) ($("grid").querySelector(`.card[data-id="${CSS.escape(id)}"]`) || $("grid").querySelector(".card"))?.focus();
+  }, 250);
+}
+
+// Copy a link that opens this card
+async function copyLink(btn, id) {
+  const u = new URL(location.href); u.search = ""; u.hash = ""; u.searchParams.set("card", id);
+  try { await navigator.clipboard.writeText(u.href); } catch { prompt("Copy this link:", u.href); return; }
+  btn.innerHTML = ICON.check; btn.classList.add("copied"); btn.setAttribute("aria-label", "Link copied");
+  setTimeout(() => { btn.innerHTML = ICON.link; btn.classList.remove("copied"); btn.setAttribute("aria-label", "Copy a link to this card"); }, 1600);
 }
 
 // ---------- events: grid ----------
 $("grid").addEventListener("click", (e) => {
-  if (e.target.closest("#reset")) {
-    Object.assign(state, { cat: "", time: "all", q: "", minImp: 1, review: "" });
-    $("search").value = ""; buildChips(); syncControls(); render(); return;
-  }
-  if (e.target.closest("#more")) {      // append the next page without redrawing the rest
-    const from = shown; shown += PAGE;
-    e.target.closest(".more").remove();
-    $("grid").insertAdjacentHTML("beforeend", gridCards(from, shown) + moreHTML());
-    observeCards();
-    updateCount();
-    return;
-  }
+  if (e.target.closest("#reset")) return resetFilters();
+  if (e.target.closest("#more")) return appendPage();
+  const con = e.target.closest("[data-concept]");
+  if (con) return openConcept(con.dataset.concept);
+  if (e.target.closest('[data-do="study-due"]')) return openStudy(view.filter(isDue));
   const card = e.target.closest(".card");
   if (!card || card.classList.contains("skel") || e.target.closest("a")) return;
   const relBtn = e.target.closest("[data-rel]");
@@ -274,12 +627,10 @@ $("grid").addEventListener("click", (e) => {
     if (r) openStudy([r, ...(r.related || []).map((id) => byId.get(id)).filter(Boolean)]);
     return;
   }
+  const copy = e.target.closest("[data-copy]");
+  if (copy) return copyLink(copy, card.dataset.id);
   const btn = e.target.closest("button[data-mark]");
-  if (btn) {
-    applyMarkClass(card, mark(card.dataset.id, btn.dataset.mark));
-    if (state.review) setTimeout(() => render(true), 250);   // card may no longer match the status filter
-    return;
-  }
+  if (btn) return markCard(card, btn.dataset.mark);
   flipOnly(card);
 });
 $("grid").addEventListener("keydown", (e) => {
@@ -287,10 +638,21 @@ $("grid").addEventListener("keydown", (e) => {
     e.preventDefault(); flipOnly(e.target);
   }
 });
+// Flip a card, and make the face that is turned away unreachable by Tab and screen readers
+function flip(card, on = !card.classList.contains("flipped")) {
+  if (!card) return;
+  card.classList.toggle("flipped", on);
+  card.classList.remove("turning"); void card.offsetWidth; card.classList.add("turning");   // replay the lift
+  const front = card.querySelector(".front"), back = card.querySelector(".back");
+  if (front) front.inert = on;
+  if (back) back.inert = !on;
+  if (on) fillConcepts(card);
+}
 // Only one card is flipped at a time: flipping a card turns any other flipped card back to its front
 function flipOnly(card) {
-  $("grid").querySelectorAll(".card.flipped").forEach((c) => { if (c !== card) c.classList.remove("flipped"); });
-  card.classList.toggle("flipped");
+  $("grid").querySelectorAll(".card.flipped").forEach((c) => { if (c !== card) flip(c, false); });
+  flip(card);
+  dismissTip();
 }
 
 // ---------- events: controls ----------
@@ -298,28 +660,43 @@ $("chips").addEventListener("click", (e) => {
   const chip = e.target.closest(".chip"); if (!chip) return;
   state.cat = chip.dataset.cat;
   document.querySelectorAll(".chip").forEach((c) => c.classList.toggle("on", c === chip));
-  render();
+  pushNext = true; render(); toResults();
 });
 $("time").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
-  state.time = b.dataset.v; syncControls(); render();
+  state.time = b.dataset.v; syncControls(); pushNext = true; render(); toResults();
 });
 let searchTimer;
 $("search").addEventListener("input", (e) => {
   clearTimeout(searchTimer);
   searchTimer = setTimeout(() => {
     state.q = e.target.value;
-    if (state.semantic) runSemantic(state.q); else render();
+    if (state.semantic) runSemantic(state.q); else { render(); toResults(); }
   }, state.semantic ? 300 : 120);
 });
-$("importance").addEventListener("change", (e) => { state.minImp = +e.target.value; render(); });
-$("review").addEventListener("change", (e) => { state.review = e.target.value; render(); });
-$("tone").addEventListener("change", (e) => { state.tone = e.target.value; render(); });
-$("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("importance").addEventListener("change", (e) => { state.minImp = +e.target.value; pushNext = true; render(); toResults(); });
+$("review").addEventListener("change", (e) => { state.review = e.target.value; pushNext = true; render(); toResults(); });
+$("tone").addEventListener("change", (e) => { state.tone = e.target.value; pushNext = true; render(); toResults(); });
+$("sort").addEventListener("change", (e) => { state.sort = e.target.value; pushNext = true; render(); toResults(); });
+$("clearAll").addEventListener("click", () => { pushNext = true; resetFilters(); $("search").focus(); });
+$("gotFilter").addEventListener("click", () => {      // one-click toggle for Status → Got it
+  state.review = state.review === "got" ? "" : "got"; syncControls(); pushNext = true; render(); toResults();
+});
+$("dueLink").addEventListener("click", () => {
+  state.review = "due"; syncControls(); pushNext = true; render(); toResults();
+});
+// close the filter popover on an outside click or Escape
+document.addEventListener("click", (e) => {
+  if ($("filterPanel").open && !e.target.closest("#filterPanel")) $("filterPanel").open = false;
+});
+$("filterPanel").addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { $("filterPanel").open = false; $("filterPanel").querySelector("summary").focus(); }
+});
 
 $("theme").addEventListener("click", () => {
   const root = document.documentElement;
-  const dark = root.dataset.theme !== "light";          // dark is the default look
+  const dark = root.dataset.theme ? root.dataset.theme === "dark"
+    : matchMedia("(prefers-color-scheme: dark)").matches;
   root.dataset.theme = dark ? "light" : "dark";
   try { localStorage.setItem("theme", root.dataset.theme); } catch {}
 });
@@ -327,8 +704,8 @@ $("theme").addEventListener("click", () => {
 // ---------- study mode ----------
 let si = 0, deck = [];
 function openStudy(list) {
-  // unreviewed and "review again" cards first, "got it" last
-  const rank = (c) => (progress[c.id] === "got" ? 2 : progress[c.id] === "again" ? 0 : 1);
+  // cards due for review first, then unreviewed ones, then cards not due yet
+  const rank = (c) => (isDue(c) ? 0 : !progress[c.id] ? 1 : 2);
   deck = Array.isArray(list) ? list : filtered().slice().sort((a, b) => rank(a) - rank(b));
   if (!deck.length) return;
   si = 0;
@@ -336,33 +713,62 @@ function openStudy(list) {
   document.body.classList.add("studying");
   showStudy("");
 }
+const studyDone = () => si >= deck.length;
 function closeStudy() {
+  const u = new URL(location.href);                  // a ?card= link has done its job
+  if (u.searchParams.has("card")) { u.searchParams.delete("card"); history.replaceState(null, "", u); }
   $("studyView").hidden = true;
   document.body.classList.remove("studying");
   render();
   $("study").focus();
 }
 function showStudy(dir) {
+  const learned = deck.filter((d) => progress[d.id] === "got").length;
+  $("studyBar").style.width = `max(4px, ${((Math.min(si + 1, deck.length) / deck.length) * 100).toFixed(2)}%)`;
+  $("studyView").classList.toggle("done", studyDone());
+  if (studyDone()) return showStudyDone(learned);
   const c = deck[si];
   $("studyStage").innerHTML = cardHTML(c);
   const el = $("studyStage").firstElementChild;
   if (dir) el.classList.add(dir === "next" ? "slide-l" : "slide-r");
+  el.classList.add("deck-" + Math.min(2, deck.length - si - 1));   // how many cards peek out behind
   el.focus({ preventScroll: true });   // so Space flips the card, not a focused button
-  const learned = deck.filter((d) => progress[d.id] === "got").length;
   $("studyPos").textContent = `Card ${si + 1} of ${deck.length} · ${learned} learned`;
   $("prev").disabled = si === 0;
-  $("next").textContent = si === deck.length - 1 ? "Done ✓" : "Next →";
+  $("next").textContent = si === deck.length - 1 ? "Finish" : "Next →";
+}
+// End of the deck: say how it went and offer the obvious next step
+function showStudyDone(learned) {
+  const again = deck.filter((d) => progress[d.id] === "again").length;
+  const todo = deck.length - learned - again;
+  $("studyPos").textContent = `Deck finished · ${deck.length} card${deck.length > 1 ? "s" : ""}`;
+  $("studyStage").innerHTML = `<div class="study-done">
+    <h3>Deck finished</h3>
+    <ul class="tally">
+      <li><b>${learned}</b> got it</li>
+      <li><b>${again}</b> to review again</li>
+      <li><b>${todo}</b> not marked</li>
+    </ul>
+    <div class="row">
+      ${again ? `<button type="button" class="btn primary" data-do="again">Review the ${again} again</button>` : ""}
+      <button type="button" class="btn${again ? "" : " primary"}" data-do="restart">Start over</button>
+      <button type="button" class="btn" data-do="close">Back to cards</button>
+    </div></div>`;
+  $("studyStage").querySelector(".btn").focus();
 }
 function step(d) {
   const n = si + d;
-  if (n >= deck.length) return closeStudy();
-  if (n < 0) return;
+  if (n > deck.length || n < 0) return n > deck.length ? closeStudy() : undefined;
   si = n; showStudy(d > 0 ? "next" : "prev");
 }
 function studyMark(how) {
-  if (progress[deck[si].id] !== how) mark(deck[si].id, how);
-  setTimeout(() => step(1), 180);
-  applyMarkClass($("studyStage").firstElementChild, how);
+  if (studyDone()) return;
+  const el = $("studyStage").firstElementChild;
+  if (el.classList.contains("leave-got") || el.classList.contains("leave-again")) return;   // already on its way out
+  review(deck[si].id, how);
+  applyMarkClass(el, how);
+  el.classList.add("leave-" + how);   // the marked card leaves the top of the deck
+  setTimeout(() => step(1), 220);
 }
 $("study").addEventListener("click", () => openStudy());
 $("studyClose").addEventListener("click", closeStudy);
@@ -371,7 +777,18 @@ $("next").addEventListener("click", () => step(1));
 $("got").addEventListener("click", () => studyMark("got"));
 $("again").addEventListener("click", () => studyMark("again"));
 $("studyStage").addEventListener("click", (e) => {
+  const con = e.target.closest("[data-concept]");
+  if (con) return openConcept(con.dataset.concept);
+  const act = e.target.closest(".study-done [data-do]");
+  if (act) {
+    const what = act.dataset.do;
+    if (what === "close") return closeStudy();
+    if (what === "again") return openStudy(deck.filter((d) => progress[d.id] === "again"));
+    return openStudy(deck);
+  }
   const card = e.target.closest(".card"); if (!card || e.target.closest("a")) return;
+  const copy = e.target.closest("[data-copy]");
+  if (copy) return copyLink(copy, card.dataset.id);
   const relBtn = e.target.closest("[data-rel]");
   if (relBtn) {                       // jump to a related story: insert it right after this card
     const r = byId.get(relBtn.dataset.rel);
@@ -384,7 +801,7 @@ $("studyStage").addEventListener("click", (e) => {
   }
   const btn = e.target.closest("button[data-mark]");
   if (btn) return studyMark(btn.dataset.mark);
-  card.classList.toggle("flipped");
+  flip(card);
 });
 // swipe on touch screens
 let tx = null, ty = null;
@@ -399,6 +816,21 @@ $("studyStage").addEventListener("touchend", (e) => {
 // ---------- keyboard ----------
 document.addEventListener("keydown", (e) => {
   const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement?.tagName || "");
+  if (!$("conceptView").hidden) {
+    if (e.key === "Escape") { e.preventDefault(); closeConcept(); }
+    else if (e.key === "Tab") {                       // keep focus inside the panel
+      const f = [...$("conceptView").querySelectorAll("button")];
+      const i = f.indexOf(document.activeElement);
+      e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+    return;
+  }
+  if (!$("keysView").hidden) {
+    if (e.key === "Escape" || e.key === "?") { e.preventDefault(); closeKeys(); }
+    else if (e.key === "Tab") { e.preventDefault(); $("keysClose").focus(); }   // keep focus in the dialog
+    return;
+  }
+  if (!$("hypeView").hidden) { if (e.key === "Escape") closeHype(); return; }
   if (!$("pickView").hidden) {
     if (e.key === "Escape") closePick();
     else if (e.key === "ArrowRight") decide(1);
@@ -406,28 +838,166 @@ document.addEventListener("keydown", (e) => {
     else if (e.key.toLowerCase() === "z" || e.key === "Backspace") { e.preventDefault(); undo(); }
     else if (e.key === " " || e.key === "Enter") {
       if (document.activeElement?.closest?.(".pick-nav, .study-top, .actions, .pick-done")) return;
-      e.preventDefault(); topCard()?.classList.toggle("flipped");
+      e.preventDefault(); flip(topCard());
     }
     return;
   }
-  if (!$("hypeView").hidden) { if (e.key === "Escape") closeHype(); return; }
   if (!$("studyView").hidden) {
     if (e.key === "Escape") closeStudy();
     else if (e.key === "ArrowRight") step(1);
     else if (e.key === "ArrowLeft") step(-1);
     else if (e.key === " " || e.key === "Enter") {
-      if (document.activeElement?.closest?.(".study-nav, .study-top, .actions")) return;
-      e.preventDefault(); $("studyStage").firstElementChild?.classList.toggle("flipped");
+      if (studyDone() || document.activeElement?.closest?.(".study-nav, .study-top, .actions")) return;
+      e.preventDefault(); flip($("studyStage").firstElementChild);
     }
-    else if (e.key === "1") studyMark("again");   // keys follow the buttons, left to right
-    else if (e.key === "2") studyMark("got");
+    else if (e.key === "1") studyMark("got");
+    else if (e.key === "2") studyMark("again");
     return;
   }
-  if (typing) { if (e.key === "Escape") document.activeElement.blur(); return; }
-  if (e.key === "/") { e.preventDefault(); $("search").focus(); }
-  else if (e.key.toLowerCase() === "s" && !e.ctrlKey && !e.metaKey) openStudy();
-  else if (e.key.toLowerCase() === "p" && !e.ctrlKey && !e.metaKey) openPick();
-  else if ("fh".includes(e.key.toLowerCase()) && !e.ctrlKey && !e.metaKey) openHype();
+  if (typing) {
+    if (e.key === "Escape") {
+      const s = $("search");
+      if (document.activeElement === s && s.value) { s.value = ""; s.dispatchEvent(new Event("input")); }
+      else document.activeElement.blur();
+    }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  const card = document.activeElement?.closest?.("#grid .card");
+  const move = { ArrowRight: "next", ArrowLeft: "prev", ArrowDown: "down", ArrowUp: "up", l: "next", h: "prev", j: "down", k: "up" }[k];
+  if (move && (card || k.length === 1)) {            // arrows only take over once a card has focus
+    e.preventDefault(); return moveFocus(move, card);
+  }
+  if (card && !e.target.closest("a, button:not(.card)")) {
+    if (k === "g" || k === "1") return markCard(card, "got");
+    if (k === "a" || k === "2") return markCard(card, "again");
+    if (k === "o") return window.open(byId.get(card.dataset.id)?.url, "_blank", "noopener");
+    if (k === "c") return copyLink(card.querySelector("[data-copy]"), card.dataset.id);
+  }
+  if (k === "Escape" && card) {
+    if (card.classList.contains("flipped")) { flip(card, false); card.focus(); } else card.blur();
+    return;
+  }
+  if (k === "/") { e.preventDefault(); $("search").focus(); }
+  else if (k === "?") { e.preventDefault(); openKeys(); }
+  else if (k === "s") openStudy();
+  else if (k === "p") openPick();
+  else if (k === "f") { e.preventDefault(); openHype(); }   // so the "f" isn't typed into the claim box
+});
+
+// ---------- keyboard navigation in the grid ----------
+const gridCardEls = () => [...$("grid").querySelectorAll(".card:not(.skel)")];
+function focusCard(el) {
+  if (!el) return;
+  el.focus({ preventScroll: true });
+  el.scrollIntoView({ block: "nearest", behavior: motionOK ? "smooth" : "auto" });
+}
+function moveFocus(dir, cur) {
+  const els = gridCardEls();
+  if (!els.length) return;
+  if (!cur) {                        // start from the first card below the pinned toolbar
+    const top = $("toolbar").getBoundingClientRect().bottom;
+    return focusCard(els.find((el) => el.getBoundingClientRect().bottom > top + 40) || els[0]);
+  }
+  const i = els.indexOf(cur);
+  if ((dir === "next" || dir === "down") && i >= els.length - 6 && shown < view.length) {
+    appendPage();                    // load the next page before the keyboard runs off the end
+    return moveFocus(dir, cur);
+  }
+  if (dir === "next") return focusCard(els[i + 1]);
+  if (dir === "prev") return focusCard(els[i - 1]);
+  // up / down: the card in the row above or below whose centre is closest horizontally
+  const r = cur.getBoundingClientRect(), cx = r.left + r.width / 2;
+  const rows = els.map((el) => ({ el, b: el.getBoundingClientRect() }))
+    .filter(({ b }) => (dir === "down" ? b.top >= r.bottom - 1 : b.bottom <= r.top + 1));
+  if (!rows.length) return;
+  const rowTop = dir === "down" ? Math.min(...rows.map((x) => x.b.top)) : Math.max(...rows.map((x) => x.b.top));
+  const row = rows.filter((x) => Math.abs(x.b.top - rowTop) < 2);
+  row.sort((a, b) => Math.abs(a.b.left + a.b.width / 2 - cx) - Math.abs(b.b.left + b.b.width / 2 - cx));
+  focusCard(row[0].el);
+}
+
+// ---------- shortcuts dialog ----------
+let keysReturn = null;
+function openKeys() {
+  keysReturn = document.activeElement;
+  $("keysView").hidden = false;
+  document.body.classList.add("studying");
+  $("keysClose").focus();
+}
+function closeKeys() {
+  $("keysView").hidden = true;
+  document.body.classList.remove("studying");
+  keysReturn?.focus?.();
+}
+$("keysClose").addEventListener("click", closeKeys);
+$("keysView").addEventListener("click", (e) => { if (e.target === $("keysView")) closeKeys(); });
+
+// ---------- concept explorer ----------
+// docs/concepts.json: the technical terms across the cards, merged by the pipeline, each with a
+// definition (filled in a few per run) and the cards that mention it
+let conceptsById = new Map(), conceptsByCard = new Map(), conceptsLoading = null, conceptReturn = null;
+window.conceptsById = conceptsById;
+function loadConcepts() {
+  conceptsLoading ||= fetch("concepts.json?t=" + Date.now()).then((r) => (r.ok ? r.json() : { concepts: [] }))
+    .then((d) => {
+      for (const c of d.concepts || []) {
+        conceptsById.set(c.id, c);
+        for (const id of c.cards) (conceptsByCard.get(id) || conceptsByCard.set(id, []).get(id)).push(c);
+      }
+      document.querySelectorAll(".card.flipped").forEach(fillConcepts);   // cards flipped while it loaded
+    }).catch(() => {});
+  return conceptsLoading;
+}
+// a card's concepts, most widely used first (at most 4)
+const conceptsOf = (id) => (conceptsByCard.get(id) || []).slice().sort((a, b) => b.count - a.count).slice(0, 4);
+function fillConcepts(card) {
+  const slot = card.querySelector(".concepts-slot");
+  const list = conceptsOf(card.dataset.id);
+  if (!slot || slot.childElementCount || !list.length) return;
+  slot.innerHTML = `<h4>Concepts</h4><div class="concepts">${list.map((c) =>
+    `<button type="button" data-concept="${esc(c.id)}" title="What is ${esc(c.term)}?">${esc(c.term)}</button>`).join("")}</div>`;
+}
+const shortDate = (t) => new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+function openConcept(cid) {
+  const c = conceptsById.get(cid);
+  if (!c) return;
+  if ($("conceptView").hidden) conceptReturn = document.activeElement;
+  $("conceptTitle").textContent = c.term;
+  $("conceptAlias").hidden = !c.aliases.length;
+  $("conceptAlias").textContent = c.aliases.length ? `Also called ${c.aliases.join(", ")}` : "";
+  $("conceptDef").textContent = c.definition || "Not defined yet. Each pipeline run defines a few more terms, the most-mentioned first.";
+  $("conceptDef").classList.toggle("pending", !c.definition);
+  $("conceptMeta").textContent = `In ${c.count} card${c.count > 1 ? "s" : ""} · first seen ${shortDate(c.first_seen)}, latest ${shortDate(c.last_seen)}`;
+  $("conceptCards").innerHTML = c.cards.slice(0, 8).map((id) => byId.get(id)).filter(Boolean).map((x) =>
+    `<button type="button" data-card="${esc(x.id)}" style="--c:var(--c-${x._cat})"><span>${esc(x.headline)}</span><small>${esc(x.source)} · ${esc(ago(x.date) || ago(x.added))}</small></button>`).join("");
+  $("conceptView").querySelector('[data-do="study-concept"]').textContent = `Study all ${c.count}`;
+  $("conceptView").hidden = false;
+  document.body.classList.add("studying");
+  const u = new URL(location.href); u.searchParams.set("concept", cid); history.replaceState(null, "", u);
+  $("conceptClose").focus();
+}
+function closeConcept() {
+  $("conceptView").hidden = true;
+  if ($("studyView").hidden) document.body.classList.remove("studying");
+  const u = new URL(location.href); u.searchParams.delete("concept"); history.replaceState(null, "", u);
+  conceptReturn?.focus?.();
+}
+function studyConcept(c, startId) {
+  const list = c.cards.map((id) => byId.get(id)).filter(Boolean);
+  const i = Math.max(0, list.findIndex((x) => x.id === startId));
+  closeConcept();
+  openStudy([...list.slice(i), ...list.slice(0, i)]);
+}
+$("conceptClose").addEventListener("click", closeConcept);
+$("conceptView").addEventListener("click", (e) => {
+  if (e.target === $("conceptView")) return closeConcept();
+  const c = conceptsById.get(new URL(location.href).searchParams.get("concept"));
+  if (!c) return;
+  const one = e.target.closest("[data-card]");
+  if (one) return studyConcept(c, one.dataset.card);
+  if (e.target.closest('[data-do="study-concept"]')) studyConcept(c);
 });
 
 // ---------- pick mode: swipe right = keep, left = skip ----------
@@ -459,7 +1029,7 @@ function renderPick() {
     $("pickPos").textContent = `♥ ${n} kept`;
     $("pickSkip").disabled = $("pickKeep").disabled = true;
     stage.innerHTML = `<div class="pick-done">
-      <div class="big">${n ? "🎉" : "🗂️"}</div>
+      <div class="big">${n ? ICON.party : ICON.stack}</div>
       <h3>${pdeck.length ? "All done!" : "You've already sorted these"}</h3>
       <p class="muted">${n ? `You've kept <b>${n}</b> card${n > 1 ? "s" : ""} to study.` : "You haven't kept any cards yet."}
         ${pool ? `(${pool} card${pool > 1 ? "s" : ""} match your current filters.)` : ""}</p>
@@ -530,7 +1100,7 @@ function endDrag() {
   if (Math.abs(dx) > 110) return decide(dx > 0 ? 1 : -1);
   el.style.transform = "";
   el.querySelectorAll(".stamp").forEach((s) => (s.style.opacity = 0));
-  if (Math.abs(dx) < 6 && Math.abs(dy) < 6) el.classList.toggle("flipped");   // a tap flips
+  if (Math.abs(dx) < 6 && Math.abs(dy) < 6) flip(el);   // a tap flips
 }
 $("pickStage").addEventListener("pointerup", endDrag);
 $("pickStage").addEventListener("pointercancel", endDrag);
@@ -549,6 +1119,8 @@ $("pickStage").addEventListener("click", (e) => {
     if (what === "study") openStudy();
     return;
   }
+  const copy = e.target.closest("[data-copy]");
+  if (copy) return copyLink(copy, copy.closest(".card").dataset.id);
   const btn = e.target.closest("button[data-mark]");
   if (btn) { const card = btn.closest(".card"); applyMarkClass(card, mark(card.dataset.id, btn.dataset.mark)); }
 });
@@ -559,8 +1131,70 @@ $("pickSkip").addEventListener("click", () => decide(-1));
 $("pickUndo").addEventListener("click", undo);
 
 
-// transformers.js, shared by search and the hype checker. Models are looked up in ./models/ first
-// (our fine-tuned hype detector lives there), then on the Hugging Face hub.
+// ---------- AI search by meaning (same MiniLM encoder as the pipeline, running in your browser) ----------
+const SIM_MIN = 0.36;   // below this, a card is not really about your query
+let encoder = null, encLoading = null, vecIds = [], vecs = null, dim = 384;
+let simById = new Map(), simQuery = "";
+const semanticOn = () => state.semantic && state.q.trim() && simQuery === state.q.trim() && simById.size > 0;
+const setSemStatus = (t) => { $("semStatus").textContent = t; $("semStatus").hidden = !t; };
+const SEM_LOADING = "Loading the AI search model (about 23 MB, first time only)…";
+function syncSem() {
+  if (encLoading && !encoder) setSemStatus(state.semantic ? SEM_LOADING : "");   // it keeps loading in the background either way
+  $("semToggle").classList.toggle("on", !!state.semantic);
+  $("semToggle").setAttribute("aria-pressed", state.semantic ? "true" : "false");
+  $("kwToggle").setAttribute("aria-pressed", state.semantic ? "false" : "true");
+  $("search").placeholder = state.semantic ? "Describe a topic… e.g. “cheaper AI chips”, “AI in medicine”"
+    : "Search headlines, companies, tags…";
+}
+// The stored card embeddings (no model needed): one 384-number "meaning" vector per card
+let vecLoading = null, rowById = new Map();
+function loadVectors() {
+  if (!vecLoading) {
+    vecLoading = fetch("embeddings.json?t=" + Date.now()).then((r) => r.json()).then((emb) => {
+      vecIds = emb.ids || []; dim = emb.dim || 384;
+      const raw = Uint8Array.from(atob(emb.vecs || ""), (ch) => ch.charCodeAt(0));
+      const q8 = new Int8Array(raw.buffer);
+      vecs = new Float32Array(q8.length);
+      for (let r = 0; r < vecIds.length; r++) {          // int8 -> float, re-normalize each row
+        let n = 0;
+        for (let k = 0; k < dim; k++) { const v = q8[r * dim + k] / 127; vecs[r * dim + k] = v; n += v * v; }
+        n = Math.sqrt(n) || 1;
+        for (let k = 0; k < dim; k++) vecs[r * dim + k] /= n;
+      }
+      rowById = new Map(vecIds.map((id, r) => [id, r]));
+      return emb;
+    }).catch((e) => { vecLoading = null; throw e; });
+  }
+  return vecLoading;
+}
+
+// ---------- "For you": unmarked cards most like the ones you marked "Got it" or kept ----------
+const FOR_YOU_MIN = 0.3;      // below this, a card isn't really like anything you chose
+let forYou = null, forYouKey = "";
+const likedIds = () => cards.filter((c) => progress[c.id] === "got" || picks[c.id] === "keep").map((c) => c.id);
+function forYouScores() {     // id -> { score, likeId }; recomputed only when your choices change
+  if (!vecs) return null;
+  const liked = likedIds().filter((id) => rowById.has(id));
+  const key = liked.join();
+  if (key === forYouKey && forYou) return forYou;
+  forYou = new Map(); forYouKey = key;
+  for (const c of cards) {
+    if (progress[c.id] || picks[c.id] === "keep" || !rowById.has(c.id)) continue;
+    const o = rowById.get(c.id) * dim;
+    let best = -1, likeId = "";
+    for (const id of liked) {
+      const l = rowById.get(id) * dim;
+      let d = 0;
+      for (let k = 0; k < dim; k++) d += vecs[o + k] * vecs[l + k];
+      if (d > best) { best = d; likeId = id; }
+    }
+    if (best >= FOR_YOU_MIN) forYou.set(c.id, { score: best, likeId });
+  }
+  return forYou;
+}
+
+// transformers.js, shared by search and the fact checker. Models are looked up in ./models/ first
+// (the fine-tuned hype detector lives there), then on the Hugging Face hub.
 let tfLib = null;
 function loadTransformers() {
   if (!tfLib) {
@@ -573,37 +1207,12 @@ function loadTransformers() {
   return tfLib;
 }
 
-// ---------- AI search by meaning (same MiniLM encoder as the pipeline, running in your browser) ----------
-const SIM_MIN = 0.36;   // below this, a card is not really about your query
-let encoder = null, encLoading = null, vecIds = [], vecs = null, dim = 384;
-let simById = new Map(), simQuery = "";
-const semanticOn = () => state.semantic && state.q.trim() && simQuery === state.q.trim() && simById.size > 0;
-const setSemStatus = (t) => { $("semStatus").textContent = t; $("semStatus").hidden = !t; };
-function syncSem() {
-  $("semToggle").classList.toggle("on", !!state.semantic);
-  $("semToggle").setAttribute("aria-pressed", state.semantic ? "true" : "false");
-  $("search").placeholder = state.semantic ? "Ask by meaning… e.g. “cheaper AI chips”, “AI in medicine”"
-    : "Search headlines, companies, tags…  ( / )";
-}
 function ensureEncoder() {
   if (encoder) return Promise.resolve(encoder);
   if (!encLoading) {
     encLoading = (async () => {
-      setSemStatus("Loading the AI search model (about 23 MB, first time only)…");
-      const [lib, emb] = await Promise.all([
-        loadTransformers(),
-        fetch("embeddings.json?t=" + Date.now()).then((r) => r.json()),
-      ]);
-      vecIds = emb.ids || []; dim = emb.dim || 384;
-      const raw = Uint8Array.from(atob(emb.vecs || ""), (ch) => ch.charCodeAt(0));
-      const q8 = new Int8Array(raw.buffer);
-      vecs = new Float32Array(q8.length);
-      for (let r = 0; r < vecIds.length; r++) {          // int8 -> float, re-normalize each row
-        let n = 0;
-        for (let k = 0; k < dim; k++) { const v = q8[r * dim + k] / 127; vecs[r * dim + k] = v; n += v * v; }
-        n = Math.sqrt(n) || 1;
-        for (let k = 0; k < dim; k++) vecs[r * dim + k] /= n;
-      }
+      setSemStatus(SEM_LOADING);
+      const [lib, emb] = await Promise.all([loadTransformers(), loadVectors()]);
       encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2", { dtype: "q8" });
       setSemStatus("");
       return encoder;
@@ -632,11 +1241,50 @@ async function runSemantic(q) {
   if (state.q.trim() !== q || !state.semantic) return;   // user typed more meanwhile
   simById = m; simQuery = q; render();
 }
+// Desktop shows two tabs (Keywords | AI search); phones show one AI-search toggle
+const searchTabs = () => $("kwToggle").offsetParent !== null;
+$("kwToggle").addEventListener("click", () => {
+  if (state.semantic) { state.semantic = false; syncSem(); render(); }
+  $("search").focus();
+});
 $("semToggle").addEventListener("click", () => {
+  if (searchTabs() && state.semantic) return $("search").focus();
   state.semantic = !state.semantic; syncSem();
   if (state.semantic) { ensureEncoder().catch(() => {}); runSemantic(state.q); } else render();
   $("search").focus();
 });
+
+
+const motionOK = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// ---------- cascade in: cards rise into view as you scroll ----------
+const io = motionOK && "IntersectionObserver" in window
+  ? new IntersectionObserver((entries) => entries.forEach((en) => {
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    }), { rootMargin: "0px 0px -30px 0px" })
+  : null;
+function observeCards() {
+  if (!io) { $("grid").querySelectorAll(".card.pre").forEach((c) => c.classList.remove("pre")); return; }
+  let k = 0;
+  $("grid").querySelectorAll(".card.pre:not(.watched)").forEach((c) => {
+    c.classList.add("watched");
+    c.style.setProperty("--d", (k++ % 6) * 55 + "ms");
+    io.observe(c);
+  });
+  // safety net: never leave a card invisible if the observer or animations don't run
+  clearTimeout(observeCards.t);
+  observeCards.t = setTimeout(() => {
+    $("grid").querySelectorAll(".card.pre:not(.in)").forEach((c) => {
+      const r = c.getBoundingClientRect();
+      if (r.top < innerHeight && r.bottom > 0) c.classList.remove("pre", "watched");
+    });
+  }, 2000);
+}
+$("grid").addEventListener("animationend", (e) => {
+  if (e.target.classList?.contains("in")) e.target.classList.remove("pre", "in", "watched");
+});
+
+load();
 
 
 // ---------- Fact check: retrieve evidence (MiniLM) -> verify it (NLI Transformer) -> verdict, plus a hype score ----------
@@ -760,16 +1408,16 @@ function fcExamples() {
     if (!kp) continue;
     const m = NUMRE.exec(kp), v = parseFloat(m[2]);
     const nv = v >= 50 ? Math.round(v / 8) : Math.round(v * 6 * 10) / 10;
-    ex.push(["✅", kp], ["❌", kp.slice(0, m.index) + m[1] + nv + m[3] + kp.slice(m.index + m[0].length)]);
+    ex.push(["True", kp], ["Wrong number", kp.slice(0, m.index) + m[1] + nv + m[3] + kp.slice(m.index + m[0].length)]);
     break;
   }
-  ex.push(["❓", "Apple acquires OpenAI for $500 billion"], ["📣", "You Won't Believe What This New AI Model Can Do"]);
+  ex.push(["Made up", "Apple acquires OpenAI for $500 billion"], ["Clickbait", "You Won't Believe What This New AI Model Can Do"]);
   return ex;
 }
 const VERDICT = {
-  supported: ["✅", "Supported by trusted sources", "A story in the deck states this."],
-  contradicted: ["❌", "Contradicted by trusted sources", "A story about the same thing says something different."],
-  unverified: ["❓", "Not found in trusted sources", "No story in the last 14 days of coverage backs this up."],
+  supported: ["✓", "Supported by trusted sources", "A story in the deck states this."],
+  contradicted: ["✕", "Contradicted by trusted sources", "A story about the same thing says something different."],
+  unverified: ["?", "Not found in trusted sources", "No story in the last 14 days of coverage backs this up."],
 };
 async function runCheck() {
   const text = $("hypeInput").value.trim();
@@ -782,7 +1430,6 @@ async function runCheck() {
     const t = performance.now();
     const [fc, p] = await Promise.all([factCheck(text), hypeScore(text)]);
     if (seq !== fcSeq) return;                                  // a newer check started meanwhile
-    // verdict + evidence
     const [icon, title, sub] = VERDICT[fc.verdict];
     const b = fc.best;
     $("fcResult").hidden = false;
@@ -796,10 +1443,9 @@ async function runCheck() {
         const e = Math.max(0, ...mine.map((x) => x.entailment)), c = Math.max(0, ...mine.filter((x) => canContradict(x, text)).map((x) => x.contradiction));
         const num = mine.some((x) => canContradict(x, text) && numberConflict(text, x.sentence));
         const tag = e >= FC.pMin ? ["sup", "supports"] : c >= FC.pMin || num ? ["con", "contradicts"] : ["neu", "doesn't say"];
-        return `<li><button type="button" data-open="${esc(h.card.id)}" style="--c:var(--c-${h.card._cat})">${esc(h.card.headline)}</button>
+        return `<li><button type="button" data-fc-open="${esc(h.card.id)}" style="--c:var(--c-${h.card._cat})">${esc(h.card.headline)}</button>
           <span class="fc-tag ${tag[0]}">${tag[1]}</span><small class="muted">${esc(h.card.source)} · ${Math.round(h.sim * 100)}% similar</small></li>`;
       }).join("")}</ul>` : `<p class="muted fc-none">No story in the deck is close enough to this claim to check it against.</p>`}`;
-    // style: hype meter
     const isHype = p >= HYPE_MIN, r = $("hypeResult");
     r.hidden = false;
     r.classList.toggle("is-hype", isHype);
@@ -818,13 +1464,13 @@ function hypeDeckSummary() {
   if (!scored.length) return "";
   const n = scored.filter((c) => hypeOf(c) >= HYPE_MIN).length;
   return `Hype in this deck: <b>${n}</b> of ${scored.length} cards (${pct(n / scored.length)}) read as hype.` +
-    (n ? ` <button type="button" class="link" id="hypeShow">Show them →</button>` : "");
+    (n ? ` <button type="button" class="linkbtn" id="hypeShow">Show them →</button>` : "");
 }
 function openHype() {
   $("hypeView").hidden = false; document.body.classList.add("studying");
   $("hypeDeck").innerHTML = hypeDeckSummary();
-  $("hypeExamples").innerHTML = fcExamples().map(([i, x]) =>
-    `<button type="button" class="t-chip" data-example="${esc(x)}"><span aria-hidden="true">${i}</span> ${esc(x)}</button>`).join("");
+  $("hypeExamples").innerHTML = fcExamples().map(([label, x]) =>
+    `<button type="button" class="fc-example" data-example="${esc(x)}"><b>${esc(label)}</b>${esc(x)}</button>`).join("");
   $("hypeInput").focus();
   ensureChecker().catch(() => {});
 }
@@ -834,308 +1480,17 @@ $("hypeClose").addEventListener("click", closeHype);
 $("fcGo").addEventListener("click", runCheck);
 $("hypeInput").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); runCheck(); } });
 $("hypeView").addEventListener("click", (e) => {
-  if (e.target === $("hypeView")) closeHype();
+  if (e.target === $("hypeView")) return closeHype();
   if (e.target.id === "hypeShow") {
-    state.tone = "hype"; syncControls(); closeHype(); render();
-    $("count").scrollIntoView({ behavior: "smooth", block: "start" });
-  }
-  const ex = e.target.closest("[data-example]");
-  if (ex) { $("hypeInput").value = ex.dataset.example; runCheck(); }
-  if (e.target.closest("[data-open]")) closeHype();       // the global handler opens the card in study mode
-});
-
-
-// ---------- living cards: 3D tilt toward the cursor, glare, image parallax ----------
-const motionOK = !matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
-if (motionOK && finePointer) {
-  $("grid").addEventListener("pointermove", (e) => {
-    const card = e.target.closest(".card");
-    if (!card || card.classList.contains("skel")) return;
-    const r = card.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-    const k = card.classList.contains("hero") ? 3 : 6;          // gentle tilt; big cards tilt less
-    card.style.setProperty("--ry", ((x - 0.5) * k).toFixed(2) + "deg");
-    card.style.setProperty("--rx", (-(y - 0.5) * k).toFixed(2) + "deg");
-    card.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
-    card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
-    card.style.setProperty("--px", ((0.5 - x) * 8).toFixed(1) + "px");
-    card.style.setProperty("--py", ((0.5 - y) * 5).toFixed(1) + "px");
-  });
-  $("grid").addEventListener("pointerout", (e) => {
-    const card = e.target.closest(".card");
-    if (!card || card.contains(e.relatedTarget)) return;
-    ["--rx", "--ry", "--px", "--py"].forEach((v) => card.style.removeProperty(v));
-  });
-}
-
-// ---------- cascade in: cards rise into view as you scroll ----------
-const io = motionOK && "IntersectionObserver" in window
-  ? new IntersectionObserver((entries) => entries.forEach((en) => {
-      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-    }), { rootMargin: "0px 0px -30px 0px" })
-  : null;
-function observeCards() {
-  if (!io) { $("grid").querySelectorAll(".card.pre").forEach((c) => c.classList.remove("pre")); return; }
-  let k = 0;
-  $("grid").querySelectorAll(".card.pre:not(.watched)").forEach((c) => {
-    c.classList.add("watched");
-    c.style.setProperty("--d", (k++ % 6) * 35 + "ms");
-    io.observe(c);
-  });
-  // safety net: never leave a card invisible if the observer or animations don't run
-  clearTimeout(observeCards.t);
-  observeCards.t = setTimeout(() => {
-    $("grid").querySelectorAll(".card.pre:not(.in)").forEach((c) => {
-      const r = c.getBoundingClientRect();
-      if (r.top < innerHeight && r.bottom > 0) c.classList.remove("pre", "watched");
-    });
-  }, 2000);
-}
-$("grid").addEventListener("animationend", (e) => {
-  if (e.target.classList?.contains("in")) e.target.classList.remove("pre", "in", "watched");
-});
-
-
-// ---------- masthead, live ticker, stats and trending topics ----------
-function buildMasthead() {
-  const DAY = 86400e3, nowT = Date.now();
-  const today = cards.filter((c) => nowT - ts(c.added) < DAY);
-  const recent = today.length ? today : cards.slice(0, 40);
-  const week = cards.filter((c) => nowT - ts(c.added) < 7 * DAY);
-  const sources = new Set(recent.map((c) => c.source));
-  const latest = Math.max(0, ...cards.map((c) => ts(c.added)));
-  $("mhKicker").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })
-    + (latest ? " · updated " + ago(new Date(latest).toISOString()) : "");
-  const top = recent.slice().sort((a, b) => (b.importance || 1) - (a.importance || 1))[0];
-  $("mhSub").innerHTML = cards.length
-    ? `<b>${recent.length}</b> new ${today.length ? "stories in the last 24 hours" : "stories"} from <b>${sources.size}</b> sources.`
-      + (top ? ` Today's top story: <a href="#" data-open="${esc(top.id)}">${esc(top.headline)}</a>` : "")
-    : "No stories yet. The pipeline runs a couple of times a day.";
-
-  // stats
-  const catCount = {};
-  recent.forEach((c) => { catCount[c._cat] = (catCount[c._cat] || 0) + 1; });
-  const topCat = Object.entries(catCount).sort((a, b) => b[1] - a[1])[0];
-  const learned = cards.filter((c) => progress[c.id] === "got").length;
-  const stat = (n, label, cls = "", style = "") => `<div class="mh-stat ${cls}" style="${style}"><b>${n}</b><span>${label}</span></div>`;
-  $("mhStats").innerHTML = [
-    stat(today.length, "new today", "hot"),
-    stat(new Set(week.map((c) => c.source)).size, "sources this week"),
-    topCat ? stat(esc(catName(topCat[0])), "top topic today", "topic", `--c:var(--c-${topCat[0]})`) : "",
-    stat(learned, "cards you've learned"),
-  ].join("");
-
-  // ticker: newest headlines, duplicated so the loop is seamless
-  const newest = cards.slice().sort((a, b) => ts(b.added) - ts(a.added) || (b.importance || 1) - (a.importance || 1)).slice(0, 16);
-  const items = newest.map((c) => `<button type="button" class="tick" data-open="${esc(c.id)}" style="--c:var(--c-${c._cat})">
-    <span class="dot"></span>${esc(c.headline)}</button>`).join("");
-  $("ticker").innerHTML = items + `<span aria-hidden="true" class="tick-dup">${items}</span>`;
-  $("ticker").style.setProperty("--dur", Math.max(40, newest.length * 7) + "s");
-  $("tickerWrap").hidden = !newest.length;
-
-  // trending tags (last 48 h, or the last week if it's quiet)
-  const pool = cards.filter((c) => nowT - ts(c.added) < 2 * DAY);
-  const tagCount = {};
-  (pool.length >= 20 ? pool : week).forEach((c) => (c.tags || []).forEach((t) => {
-    const k = String(t).trim().toLowerCase(); if (k.length > 1) tagCount[k] = (tagCount[k] || 0) + 1;
-  }));
-  const tags = Object.entries(tagCount).filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]).slice(0, 12);
-  $("trending").innerHTML = tags.length
-    ? `<span class="t-label">Trending</span><div class="t-chips">` + tags.map(([t, n], i) =>
-        `<button type="button" class="t-chip" data-tag="${esc(t)}" style="--i:${i}">#${esc(t)} <span>${n}</span></button>`).join("") + `</div>`
-    : "";
-}
-// clicks in the masthead / ticker open that card; trending chips search for the tag
-document.addEventListener("click", (e) => {
-  const open = e.target.closest("[data-open]");
-  if (open && !open.closest(".card")) {
-    e.preventDefault();
-    const c = byId.get(open.dataset.open);
-    if (c) openStudy([c, ...(c.related || []).map((id) => byId.get(id)).filter(Boolean)]);
+    closeHype(); state.tone = "hype"; pushNext = true; syncControls(); render(); toResults();
     return;
   }
-  const tag = e.target.closest("[data-tag]");
-  if (tag) {
-    const q = state.q.trim().toLowerCase() === tag.dataset.tag ? "" : tag.dataset.tag;
-    state.q = q; $("search").value = q;
-    document.querySelectorAll(".t-chip").forEach((b) => b.classList.toggle("on", b.dataset.tag === q && !!q));
-    if (state.semantic && q) runSemantic(q); else render();
-    if (q) $("count").scrollIntoView({ behavior: "smooth", block: "start" });
+  const ex = e.target.closest("[data-example]");
+  if (ex) { $("hypeInput").value = ex.dataset.example; return runCheck(); }
+  const open = e.target.closest("[data-fc-open]");
+  if (open) {                                     // open the story (and its related ones) in study mode
+    const c = byId.get(open.dataset.fcOpen);
+    closeHype();
+    if (c) openStudy([c, ...(c.related || []).map((id) => byId.get(id)).filter(Boolean)]);
   }
 });
-
-
-// ---------- scroll wheel: a canvas-drawn silver thumbwheel with hair-thin ridges ----------
-// Drawn at full screen resolution with per-ridge lighting, so it reads as polished aluminium.
-// Position, roll, zoom and fade are all eased every frame (transform + opacity only, no layout).
-// Each ridge passing the centre gives a small visual pulse (and a tiny vibration on Android phones).
-(function scrollWheel() {
-  const wheel = $("scrollKnob"), canvas = wheel.querySelector("canvas"), g = canvas.getContext("2d");
-  const coarse = matchMedia("(pointer: coarse)").matches;
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const canBuzz = "vibrate" in navigator && coarse;
-  const W = 20, H = 76, PAD = 10;          // css px; keep in sync with .wheel
-  const RIDGES = 72;                       // fine ridges all the way round (fewer = less shimmer when moving)
-  const DEG_PER_PX = 0.30;                 // roll speed
-  const DETENT_DEG = 15;                   // a click every 15 degrees (~50px of scrolling)
-
-  // ---- canvas at device resolution ----
-  let dpr = 1;
-  function sizeCanvas() {
-    dpr = Math.min(3, window.devicePixelRatio || 1);
-    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
-    canvas.style.width = W + "px"; canvas.style.height = H + "px";
-  }
-  sizeCanvas();
-  const isLight = () => document.documentElement.dataset.theme === "light";
-
-  // ---- draw one frame of the wheel at rotation `deg` ----
-  function draw(deg) {
-    const w = canvas.width, h = canvas.height, R = h / 2, cx = w / 2;
-    const light = isLight();
-    g.clearRect(0, 0, w, h);
-    g.save();
-    // rounded body clip (a cylinder seen edge-on)
-    const rad = Math.min(w / 2, 9 * dpr);
-    g.beginPath(); g.roundRect ? g.roundRect(0, 0, w, h, rad) : g.rect(0, 0, w, h); g.clip();
-
-    // base metal: vertical curvature light (bright just above centre, falling off to the rims)
-    const base = g.createLinearGradient(0, 0, 0, h);
-    const stops = light
-      ? [[0, "#7d8488"], [.18, "#a2a9ad"], [.40, "#d3d9dd"], [.5, "#bfc5ca"], [.72, "#9aa0a5"], [1, "#767c81"]]   // soft brushed silver
-      : [[0, "#101215"], [.18, "#33373d"], [.40, "#7a8089"], [.5, "#5b6068"], [.72, "#30343a"], [1, "#0e1013"]];  // gunmetal
-    stops.forEach(([o, c]) => base.addColorStop(o, c));
-    g.fillStyle = base; g.fillRect(0, 0, w, h);
-
-    // hair-thin ridges: project each ridge around the cylinder, foreshorten and light it
-    const step = 360 / RIDGES;
-    const off = ((deg % step) + step) % step;
-    for (let k = -RIDGES / 2; k <= RIDGES / 2; k++) {
-      const a = (k * step + off) * Math.PI / 180;           // angle from the viewer
-      const c = Math.cos(a);
-      if (c <= 0.02) continue;
-      const y = R + Math.sin(a) * R * 0.985;
-      const t = Math.max(0.45, c) * dpr * 1.25;             // thickness shrinks towards the rims
-      const lit = 0.55 + 0.45 * Math.cos(a + 0.35);         // light from slightly above
-      g.fillStyle = `rgba(0,0,0,${(light ? 0.28 : 0.42) * (0.55 + 0.45 * c)})`;   // groove
-      g.fillRect(0, y - t * 0.55, w, t * 0.55);
-      g.fillStyle = `rgba(255,255,255,${(light ? 0.34 : 0.26) * lit * c})`;        // ridge crest
-      g.fillRect(0, y, w, t * 0.45);
-    }
-
-
-    // soft specular sheen + side bevels so it reads as a solid metal disc edge
-    const sheen = g.createLinearGradient(0, 0, 0, h);
-    sheen.addColorStop(.30, "rgba(255,255,255,0)");
-    sheen.addColorStop(.42, `rgba(255,255,255,${light ? .35 : .22})`);
-    sheen.addColorStop(.52, "rgba(255,255,255,0)");
-    g.fillStyle = sheen; g.fillRect(0, 0, w, h);
-    const bevel = g.createLinearGradient(0, 0, w, 0);
-    bevel.addColorStop(0, "rgba(0,0,0,.45)"); bevel.addColorStop(.16, "rgba(0,0,0,0)");
-    bevel.addColorStop(.84, "rgba(0,0,0,0)"); bevel.addColorStop(1, "rgba(0,0,0,.45)");
-    g.fillStyle = bevel; g.fillRect(0, 0, w, h);
-    const rim = g.createLinearGradient(0, 0, 0, h);                // rims fall into shadow
-    rim.addColorStop(0, "rgba(0,0,0,.55)"); rim.addColorStop(.12, "rgba(0,0,0,0)");
-    rim.addColorStop(.88, "rgba(0,0,0,0)"); rim.addColorStop(1, "rgba(0,0,0,.55)");
-    g.fillStyle = rim; g.fillRect(0, 0, w, h);
-    g.restore();
-  }
-
-  // ---- motion: eased every frame ----
-  // page metrics are cached and refreshed only when the page size changes, so scrolling never forces layout
-  let docH = 0, viewH = innerHeight;
-  const measure = () => { docH = document.documentElement.scrollHeight; viewH = innerHeight; };
-  measure();
-  if ("ResizeObserver" in window) new ResizeObserver(() => { measure(); targets(); kick(); }).observe(document.body);
-  const maxScroll = () => Math.max(1, docH - viewH);
-  let tY = 0, tA = 0, tZ = 0, y = 0, a = 0, z = 0;        // z: 0 = resting, 1 = active
-  let lastFrame = 0, running = false, lastDetent = null, lastClick = 0, hideT = 0, dragging = false, safety = 0;
-  function targets() {
-    const scrollable = docH - viewH > 200;
-    if (wheel.hidden === scrollable) wheel.hidden = !scrollable;
-    const pr = Math.min(1, Math.max(0, scrollY / maxScroll()));
-    tY = PAD + pr * (viewH - H - 2 * PAD);
-    tA = scrollY * DEG_PER_PX;
-    wheel.setAttribute("aria-valuenow", Math.round(pr * 100));
-    return scrollable;
-  }
-  let drawnA = NaN, pulse = 0, vz = 0, scrolling = false, scrollEnd = 0;
-  function render() {
-    const scale = 0.6 + 0.2 * z + 0.015 * pulse;   // 60% at rest, 80% while scrolling, plus a tiny notch pulse
-    const snapY = Math.round(y * dpr) / dpr;                 // land on real pixels: no sub-pixel jitter
-    wheel.style.transform = `translate3d(0, ${snapY}px, 0) scale(${scale.toFixed(3)})`;
-    wheel.style.opacity = ((isLight() ? 0.85 : 0.55) + (isLight() ? 0.15 : 0.45) * z).toFixed(3);   // light: same silver at rest and in motion
-    if (!(Math.abs(a - drawnA) <= 0.04) || pulse > 0.02) { draw(a); drawnA = a; }   // (also true when drawnA is NaN)
-    const d = Math.floor(a / DETENT_DEG);
-    if (lastDetent !== null && d !== lastDetent) {
-      const now = performance.now();
-      if (now - lastClick > 60) {                                 // at most ~16 notches a second
-        lastClick = now;
-        pulse = 1;                                                  // the wheel "seats" into the notch
-        if (canBuzz) { try { navigator.vibrate(4); } catch {} }
-      }
-    }
-    lastDetent = d;
-  }
-  function frame() {
-    const now = performance.now();
-    const dt = Math.min(64, Math.max(0, now - (lastFrame || now - 16))); lastFrame = now;
-    // position and roll follow the page exactly, sampled once per frame. The browser already animates
-    // its own smooth scrolling, so the wheel moves in lock-step with it: no lag, no catch-up, no steps.
-    targets(); y = tY; a = tA;
-    if (reduced) { z = tZ; vz = 0; pulse = 0; }
-    else {
-      // zoom rides a soft spring (slightly under-damped) so it settles with a gentle, physical overshoot
-      const s = dt / 1000, w = 20, zeta = 0.72;
-      for (let n = 0; n < 2; n++) { vz += (w * w * (tZ - z) - 2 * zeta * w * vz) * (s / 2); z += vz * (s / 2); }
-      pulse *= Math.exp(-dt / 70);
-    }
-    render();
-    if (scrolling || Math.abs(tZ - z) > 0.002 || Math.abs(vz) > 0.01 || pulse > 0.01)
-      requestAnimationFrame(frame);
-    else { z = tZ; vz = 0; pulse = 0; render(); running = false; }
-  }
-  function kick() {
-    if (!running) { running = true; lastFrame = 0; requestAnimationFrame(frame); }
-    clearTimeout(safety);                // background tab with no animation frames: snap into place
-    safety = setTimeout(() => {
-      if (running && performance.now() - lastFrame > 140) { y = tY; a = tA; z = tZ; vz = 0; pulse = 0; render(); running = false; }
-    }, 150);
-  }
-  function wake() {
-    tZ = 1;
-    clearTimeout(hideT);
-    if (!dragging) hideT = setTimeout(() => { tZ = 0; kick(); }, 1000);
-  }
-  addEventListener("scroll", () => {
-    if (!targets()) return;
-    scrolling = true; clearTimeout(scrollEnd);
-    scrollEnd = setTimeout(() => { scrolling = false; }, 120);   // keep sampling until the page settles
-    wake(); kick();
-  }, { passive: true });
-  addEventListener("resize", () => { sizeCanvas(); drawnA = NaN; measure(); targets(); kick(); });
-  new MutationObserver(() => { measure(); targets(); kick(); }).observe($("grid"), { childList: true });
-  new MutationObserver(() => { drawnA = NaN; render(); })
-    .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-
-  // ---- drag along the scrollbar line ----
-  function dragTo(clientY) {
-    const pr = Math.min(1, Math.max(0, (clientY - PAD - H / 2) / (innerHeight - H - 2 * PAD)));
-    scrollTo({ top: pr * maxScroll(), behavior: "auto" });
-    targets(); kick();
-  }
-  wheel.addEventListener("pointerdown", (e) => {
-    dragging = true; wake();
-    try { wheel.setPointerCapture(e.pointerId); } catch {}
-    e.preventDefault();
-  });
-  wheel.addEventListener("pointermove", (e) => { if (dragging) dragTo(e.clientY); });
-  const end = () => { if (!dragging) return; dragging = false; wake(); kick(); };
-  wheel.addEventListener("pointerup", end);
-  wheel.addEventListener("pointercancel", end);
-
-  targets(); y = tY; a = tA; z = 0; render();
-})();
-
-load();

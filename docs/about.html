@@ -14,23 +14,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20">
-  <link rel="stylesheet" href="about.css?v=7">
+  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="about.css?v=11">
   <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 </head>
 <body>
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="./" style="text-decoration:none;color:inherit">
+      <div class="brand">
         <img src="icon.svg" alt="" width="34" height="34">
         <div>
           <h1>How it works</h1>
-          <p class="muted" id="updated">Four models run on every update, one draws the covers, two more check facts in your browser</p>
+          <p class="muted" id="updated">Eight AI models, one self-updating pipeline</p>
         </div>
-      </a>
+      </div>
       <div class="top-actions"><a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a></div>
     </div>
   </header>
+  <div class="wrap hide-sm"><div class="about-mast"><p id="aboutDateline" class="about-dateline"></p></div></div>
 
   <main class="wrap about">
     <section class="hero-stats" id="heroStats"></section>
@@ -61,39 +62,42 @@
         <li class="m enc"><span class="step">6</span><div><b>Related cards + search index <em>Encoder</em></b><p>New cards are
           embedded. The 4 nearest neighbours become "Related stories", and the vectors power search by meaning in your
           browser.</p></div></li>
-        <li class="m hype"><span class="step">7</span><div><b>Hype score <em>Fine-tuned encoder</em></b><p>A MiniLM
-          encoder we fine-tuned on 32,000 labelled headlines rates every card for clickbait / hype: the outlet's original
+        <li class="m llm"><span class="step">7</span><div><b>Concepts <em>LLM · decoder</em></b><p>The technical terms in the
+          cards are merged into one index (spellings, plurals and acronyms like MoE become one entry), linked to every card
+          that mentions them, and defined in plain words a few batches per run.</p></div></li>
+        <li class="m hype"><span class="step">8</span><div><b>Hype score <em>Fine-tuned encoder</em></b><p>A MiniLM
+          encoder fine-tuned on 32,000 labelled headlines rates every card for clickbait / hype: the outlet's original
           title, and the LLM's rewritten headline, so you can see whether the LLM calmed it down. The same model runs in
           your browser as part of the "Fact check" box.</p></div></li>
-        <li class="m diff"><span class="step">8</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
+        <li class="m diff"><span class="step">9</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
           SD-Turbo (one-step Stable Diffusion) on CPU to illustrate the most important new cards.</p></div></li>
-        <li class="m nli"><span class="step">✓</span><div><b>Fact check, in your browser <em>Encoder + NLI Transformer</em></b><p>Paste
-          a claim. MiniLM finds the 5 closest stories, a DeBERTa NLI cross-encoder reads each of their sentences against
-          your claim (supports / contradicts / doesn't say), and the hype detector rates the wording. Nothing leaves your device.</p></div></li>
         <li class="m dec"><span class="step">★</span><div><b>Weekly model comparison <em>Local decoder</em></b><p>Two small open models
           (Qwen2.5 0.5B and 1.5B) run locally on the same inputs and are scored against the 120B API model on four things: valid
           JSON rate, same category, stars within ±1, and TL;DR similarity (cosine similarity of the two summaries' MiniLM
           embeddings, where 1.0 means the same meaning).</p></div></li>
+        <li class="m nli"><span class="step">✓</span><div><b>Fact check, in your browser <em>Encoder + NLI Transformer</em></b><p>Paste
+          a claim. MiniLM finds the 5 closest stories, a DeBERTa NLI cross-encoder reads each of their sentences against
+          your claim (supports / contradicts / doesn't say), and the hype detector rates the wording. Nothing leaves your device.</p></div></li>
       </ol>
     </section>
 
     <section>
       <h2>Models</h2>
       <div class="models">
-        <div class="model enc"><span class="tag">Encoder Transformer</span><b>all-MiniLM-L6-v2</b>
+        <div class="model enc"><b>Encoder Transformer</b><code>all-MiniLM-L6-v2</code>
           <p>22M params · 384-d embeddings · runs in the pipeline <i>and</i> in your browser (transformers.js)</p></div>
-        <div class="model hype"><span class="tag">Fine-tuned encoder</span><b>Hype detector (MiniLM-L6)</b>
-          <p id="hypeModelInfo">22M params, every weight fine-tuned · int8 ONNX · pipeline <i>and</i> browser</p></div>
-        <div class="model nli"><span class="tag">NLI cross-encoder</span><b id="nliModel">DeBERTa-v3-xsmall</b>
-          <p id="nliInfo">Natural language inference (MNLI + SNLI) · int8 ONNX · runs in your browser for the fact checker</p></div>
-        <div class="model fnn"><span class="tag">Feedforward network</span><b>MLP (384 → 128 → classes)</b>
+        <div class="model fnn"><b>Feedforward network</b><code>MLP (384 → 128 → classes)</code>
           <p id="mlpParams">scikit-learn · retrained every run on the LLM's own labels</p></div>
-        <div class="model llm"><span class="tag">LLM · Decoder Transformer</span><b id="apiModel">gpt-oss-120b</b>
+        <div class="model llm"><b>LLM (decoder Transformer)</b><code id="apiModel">gpt-oss-120b</code>
           <p>via Groq's free API · Gemini as backup · JSON output mode</p></div>
-        <div class="model dec"><span class="tag">Local decoders</span><b id="localModel">Qwen2.5-0.5B + 1.5B</b>
+        <div class="model dec"><b>Local decoders</b><code id="localModel">Qwen2.5-0.5B + 1.5B</code>
           <p>Hugging Face transformers on CPU · compared against the API model</p></div>
-        <div class="model diff"><span class="tag">Diffusion model</span><b id="imgModel">SD-Turbo</b>
+        <div class="model diff"><b>Diffusion model</b><code id="imgModel">SD-Turbo</code>
           <p id="imgInfo">1 denoising step · 512×512 → 448×280 WebP</p></div>
+        <div class="model hype"><b>Fine-tuned encoder</b><code>Hype detector (MiniLM-L6)</code>
+          <p id="hypeModelInfo">22M params, every weight fine-tuned · int8 ONNX · pipeline <i>and</i> browser</p></div>
+        <div class="model nli"><b>NLI cross-encoder</b><code id="nliModel">DeBERTa-v3-xsmall</code>
+          <p id="nliInfo">Natural language inference (MNLI + SNLI) · int8 ONNX · runs in your browser for the fact checker</p></div>
       </div>
     </section>
 
@@ -109,7 +113,7 @@
     <section id="factcheck">
       <h2>Fact checker: does a trusted source back the claim?</h2>
       <p class="muted lead">Retrieve, then verify. MiniLM finds the closest stories in the deck; an NLI model decides, sentence by
-        sentence, whether each one supports or contradicts the claim. We measured three browser-sized NLI models on a test set
+        sentence, whether each one supports or contradicts the claim. Three browser-sized NLI models were measured on a test set
         built from the deck itself.</p>
       <div class="panel wide" id="fcTable"><p class="muted">Loading…</p></div>
       <div class="results">
@@ -120,8 +124,8 @@
 
     <section id="hype">
       <h2>Hype detector: fine-tuning vs. frozen features</h2>
-      <p class="muted lead">Is a headline written to inform or to get clicks? We trained four models on the same public
-        clickbait dataset and tested them on headlines none of them saw during training. The fine-tuned MiniLM runs on the site.</p>
+      <p class="muted lead">Is a headline written to inform or to get clicks? Four models were trained on the same public
+        clickbait dataset and tested on headlines none of them saw during training. The fine-tuned MiniLM runs on the site.</p>
       <div class="panel wide" id="hypeTable"><p class="muted">Loading…</p></div>
       <div class="results">
         <div class="panel" id="hypeSources"><h3>Hype by source</h3><p class="muted">Loading…</p></div>
@@ -129,7 +133,7 @@
       </div>
     </section>
 
-    <section id="compareSection">
+    <section id="compareSection" hidden>
       <h2>Same story, three decoders</h2>
       <p class="muted lead">Identical prompt and input. The 120B model the site uses, next to two small open models (0.5B
         and 1.5B parameters) running on a free CPU, so you can see how quality grows with model size.</p>
@@ -139,11 +143,7 @@
 
     <section>
       <h2>Colours</h2>
-      <p class="muted lead">The accent and category colours are exact colours from <b>Sanzo Wada's <i>A Dictionary of
-        Color Combinations</i></b> (1933–34), a classic Japanese study of colour harmony, using the values published at
-        <a href="https://www.wada-sanzo-colors.com/combinations/classic/all" target="_blank" rel="noopener">wada-sanzo-colors.com</a>.
-        The "Tokyo neon" theme uses his brightest inks (Peach Red, Yellow, Sea Green, Calamine Blue) on near-black;
-        light mode uses his deeper tones on white. Every colour was checked for WCAG AA contrast.</p>
+      <p class="muted lead">The colours the site uses right now, read live from its stylesheet: paper, ink and accent, then one colour per story category. Switch your system to dark mode to see the night edition.</p>
       <div class="swatches" id="swatches"></div>
     </section>
 
@@ -154,6 +154,6 @@
         <b>Total cost: $0</b>. Everything runs on free tiers.</p>
     </section>
   </main>
-  <script src="about.js?v=8"></script>
+  <script src="about.js?v=9"></script>
 </body>
 </html>

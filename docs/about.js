@@ -10,15 +10,16 @@ const bar = (label, v, cls = "", text) =>
   `<div class="barrow"><span>${label}</span><div class="track"><div class="fill ${cls}" style="width:${Math.round((v || 0) * 100)}%"></div></div><b>${text ?? pct(v)}</b></div>`;
 
 async function main() {
-  const [stats, images, compare, cards, hype, fc] = await Promise.all(
-    ["stats.json", "images.json", "compare.json", "cards.json", "hype.json", "factcheck.json"].map(getJSON));
+  const [stats, images, compare] = await Promise.all(
+    ["stats.json", "images.json", "compare.json"].map(getJSON));
+  const [cards, hype, fc] = await Promise.all(["cards.json", "hype.json", "factcheck.json"].map(getJSON));
   renderFactcheck(fc);
   renderHype(hype, stats?.hype, cards || []);
   const runs = stats?.runs || [];
   const nImg = Object.keys(images?.images || {}).length;
 
   // headline numbers
-  const total = cards?.length ?? stats?.cards ?? 0;
+  const total = stats?.cards ?? 0;
   const sem = runs.reduce((a, r) => a + (r.semantic_removed || 0), 0);
   $("heroStats").innerHTML = [
     stat(total.toLocaleString(), "flashcards live"),
@@ -29,6 +30,11 @@ async function main() {
     stat("$0", "running cost"),
   ].join("");
   if (stats?.updated) $("updated").textContent = "Pipeline last ran " + new Date(stats.updated).toLocaleString();
+  // desktop: the same dateline between heavy and thin rules as the front page
+  const daysAgo = stats?.updated ? Math.floor((Date.now() - Date.parse(stats.updated)) / 864e5) : null;
+  $("aboutDateline").innerHTML = `<span>Eight AI models, one self-updating pipeline</span>
+    <span><b>${total.toLocaleString()}</b> cards · runs every 6 hours · $0 running cost</span>
+    <span>${daysAgo == null ? "" : `Pipeline last ran ${daysAgo === 0 ? "today" : daysAgo === 1 ? "yesterday" : `${daysAgo} days ago`}`}</span>`;
 
   // model details
   const apiModels = new Set(runs.flatMap((r) => r.models || []));
@@ -38,14 +44,13 @@ async function main() {
   if (images?.model) $("imgModel").textContent = shortModel(images.model);
   if (images?.last_run) $("imgInfo").textContent =
     `${images.last_run.steps} denoising step · about ${images.last_run.avg_seconds}s per image on a free CPU · 448×280 WebP`;
+  if (compare?.local_model) $("localModel").textContent = shortModel(compare.local_model);
 
   // MLP panel
   const m = stats?.mlp;
   if (m?.category) {
     const ag = stats.agreement;
-    $("mlpPanel").innerHTML = `<h3>Does the MLP agree with the LLM?</h3>
-      <p class="caveat">The LLM's labels are the reference here, not the truth: this shows how well the MLP imitates
-      gpt-oss, not whether either one is right.</p><div class="bars fnn">
+    $("mlpPanel").innerHTML = `<h3>MLP vs the LLM</h3><div class="bars fnn">
       ${bar("Category, MLP", m.category.accuracy)}
       ${bar("Category, always-guess-most-common", m.category.baseline_majority, "base")}
       ${bar("Stars exactly right", m.importance.accuracy)}
@@ -56,7 +61,7 @@ async function main() {
       120B-parameter LLM, and predicts in microseconds, so ranking uses it to choose what's worth an LLM call.
       ${ag ? `<br>On ${ag.cards} live cards scored before the LLM saw them: category ${pct(ag.category)}, stars within ±1 ${pct(ag.importance_within_1)}.` : ""}</p>`;
   } else {
-    $("mlpPanel").innerHTML = `<h3>Does the MLP agree with the LLM?</h3><p class="empty-note">Appears after the next pipeline run.</p>`;
+    $("mlpPanel").innerHTML = `<h3>MLP vs the LLM</h3><p class="empty-note">Appears after the next pipeline run.</p>`;
   }
 
   // dedupe panel
@@ -77,9 +82,9 @@ async function main() {
         <td>${r.collected}</td><td>${r.after_fuzzy}</td><td>${r.after_semantic}</td><td>${r.cards_added}</td><td>${r.seconds}</td></tr>`).join("")}
       </tbody></table>` : `<p class="empty-note">The table fills in after the next pipeline run.</p>`}`;
 
-  // decoder comparison (accepts the old single-model format too)
+  // decoder comparison (one or more local models; accepts the old single-model format too)
   let items = compare?.items || [];
-  let models = compare?.local_models || (compare?.local_model ? [compare.local_model] : []);
+  const models = compare?.local_models || (compare?.local_model ? [compare.local_model] : []);
   let summary = compare?.summary || {};
   if (compare?.local_model && !compare.local_models) {           // old format
     items = items.map((x) => ({ ...x, locals: x.locals || { [compare.local_model]: { ...x.local, tldr_similarity: x.tldr_similarity } } }));
@@ -87,36 +92,35 @@ async function main() {
       avg_tokens_per_second: summary.avg_tokens_per_second, category_agreement: summary.category_agreement,
       importance_within_1: summary.importance_within_1, avg_tldr_similarity: summary.avg_tldr_similarity } };
   }
-  if (!items.length || !models.length) {
-    $("compareItems").innerHTML = `<p class="empty-note">The weekly comparison hasn't run yet.</p>`;
-    return;
-  }
-  if (models.length) $("localModel").textContent = models.map(shortModel).join(" + ");
+  if (!items.length || !models.length) return;   // the section stays hidden until the weekly job has run
+  $("compareSection").hidden = false;
+  $("localModel").textContent = models.map(shortModel).join(" + ");
   const size = (m) => { const x = /(\d+(?:\.\d+)?)B/i.exec(m); return x ? x[1] + "B" : shortModel(m); };
   const ci = (c) => (c ? ` <span class="ci">${Math.round(c[0] * 100)}–${Math.round(c[1] * 100)}%</span>` : "");
   const cell = (v, c) => (v == null ? "–" : pct(v) + ci(c));
   const nStories = Math.max(...models.map((m) => summary[m]?.n || 0));
-  $("compareSummary").outerHTML = `<div class="panel wide" id="compareSummary">
-    <h3>Results by model <span class="muted" style="font-weight:400;font-size:13px">· ${nStories} stories so far, growing every week</span></h3>
+  const box = $("compareSummary");
+  box.className = "panel wide";
+  box.innerHTML = `<h3>Results by model <span class="muted" style="font-weight:400;font-size:13px">· ${nStories} stories so far, growing every week</span></h3>
     <table class="runs cmp-table"><thead><tr><th>Model</th><th>Stories</th><th>Valid card JSON</th><th>Same category as 120B</th>
       <th>Stars within ±1</th><th>TL;DR similarity</th><th>Speed (CPU)</th></tr></thead><tbody>
-    ${models.map((m) => { const s = summary[m] || {}; return `<tr>
-      <td><b>${esc(shortModel(m))}</b></td><td>${s.n ?? 0}</td>
-      <td>${cell(s.json_valid_rate, s.json_valid_ci)}</td><td>${cell(s.category_agreement, s.category_ci)}</td>
-      <td>${cell(s.importance_within_1, s.importance_ci)}</td>
-      <td>${s.avg_tldr_similarity == null ? "–" : s.avg_tldr_similarity.toFixed(2)}</td>
-      <td>${s.avg_seconds ?? "–"}s · ${s.avg_tokens_per_second ?? "–"} tok/s</td></tr>`; }).join("")}
+    ${models.map((m) => { const r = summary[m] || {}; return `<tr>
+      <td><b>${esc(shortModel(m))}</b></td><td>${r.n ?? 0}</td>
+      <td>${cell(r.json_valid_rate, r.json_valid_ci)}</td><td>${cell(r.category_agreement, r.category_ci)}</td>
+      <td>${cell(r.importance_within_1, r.importance_ci)}</td>
+      <td>${r.avg_tldr_similarity == null ? "–" : r.avg_tldr_similarity.toFixed(2)}</td>
+      <td>${r.avg_seconds ?? "–"}s · ${r.avg_tokens_per_second ?? "–"} tok/s</td></tr>`; }).join("")}
     <tr class="ref"><td><b>${esc(shortModel(compare.api_model))}</b> (reference)</td><td>–</td><td>100%</td><td>–</td><td>–</td><td>1.00</td><td>API</td></tr>
     </tbody></table>
-    <p class="note">Small grey ranges are 95% confidence intervals: with only a few stories they're wide, and they
-      narrow as the weekly runs add more. Agreement is measured only on cards where the local model returned valid JSON.</p></div>`;
+    <p class="note">Grey ranges are 95% confidence intervals: with only a few stories they're wide, and they
+      narrow as the weekly runs add more. Agreement is measured only on cards where the local model returned valid JSON.</p>`;
 
   const side = (who, cls, c, meta, bad) => `<div class="side ${cls}"><span class="who">${who}</span>
     ${bad != null ? `<p class="bad">Didn't return valid card JSON</p><p class="meta2">${esc(bad)}</p>` : `
     <h4>${esc(c.headline)}</h4><p>${esc(c.tldr)}</p>
     ${(c.key_points || []).length ? `<ul>${c.key_points.slice(0, 4).map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}`}
     <p class="meta2">${meta}</p></div>`;
-  const shown = items.filter((x) => models.some((m) => x.locals[m])).slice(0, 6);
+  const shown = items.filter((x) => models.some((m) => x.locals?.[m])).slice(0, 6);
   $("compareItems").innerHTML = shown.map((x) => `<div class="cmp" style="--cols:${1 + models.length}">
       <div class="cmp-head">${esc(x.title)} <a href="${/^https?:/.test(x.url) ? esc(x.url) : "#"}" target="_blank" rel="noopener">source ↗</a></div>
       ${side("API · " + esc(shortModel(x.api.model) || shortModel(compare.api_model)), "llm", x.api,
@@ -129,38 +133,6 @@ async function main() {
           l.valid_json ? null : (l.raw || "").slice(0, 160)); }).join("")}
     </div>`).join("");
 }
-main();
-
-// ---------- palette: exact Sanzo Wada colours used on the site ----------
-(function swatches() {
-  const P = [   // [role, light name, light hex, dark name, dark hex]
-    ["Model release", "Blue", "#006eb8", "Yellow", "#fff200"],
-    ["Paper", "Violet", "#4f4086", "Lilac", "#b984af"],
-    ["Product", "Antwarp Blue", "#007190", "Calamine Blue", "#78cdd0"],
-    ["Funding", "Cossack Green", "#437742", "Light Green", "#87c540"],
-    ["Acquisition", "Rosolanc Purple", "#b73f74", "Yellow Orange", "#f99d1b"],
-    ["Policy", "Carmine", "#cc1236", "Peach Red", "#f15a30"],
-    ["Hardware", "Brick Red", "#a84222", "Eosine Pink", "#f37f94"],
-    ["Open source", "Dusky Green", "#004f46", "Sea Green", "#00b49b"],
-    ["Other", "Slate Color", "#34454c", "Neutral Gray", "#b6bfc1"],
-    ["Accent", "Carmine", "#cc1236", "Peach Red", "#f15a30"],
-    ["Ink / NEW", "Black", "#111314", "Yellow", "#fff200"],
-  ];
-  const el = document.getElementById("swatches");
-  if (!el) return;
-  const dark = () => document.documentElement.dataset.theme !== "light";   // dark is the default
-  const draw = () => {
-    const d = dark();
-    el.innerHTML = P.map(([role, ln, lh, dn, dh]) => {
-      const [n, h] = d ? [dn, dh] : [ln, lh];
-      return `<div class="sw"><span class="chip-c" style="background:${h}"></span><b>${esc(n)}</b><span>${h} · ${esc(role)}</span></div>`;
-    }).join("");
-  };
-  draw();
-  new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-})();
-
-
 // ---------- hype detector: model comparison, per-source scores, training curve ----------
 const pct1 = (x) => (x == null ? "–" : (x * 100).toFixed(1) + "%");
 function renderHype(h, live, cards) {
@@ -267,9 +239,34 @@ function renderFactcheck(f) {
       it couldn't confirm ("not found") rather than wrong verdicts. Changed numbers inside long technical sentences are the
       hardest case for small NLI models.</p>`;
 
-  const vlabel = { supported: "✅ Supported", contradicted: "❌ Contradicted", unverified: "❓ Not found" };
+  const vlabel = { supported: "Supported", contradicted: "Contradicted", unverified: "Not found" };
   $("fcExamples").innerHTML = `<h3>Examples</h3><ul class="fc-ex">${(f.examples || []).map((e) => `<li>
       <span class="v ${e.verdict === e.gold ? "ok" : "bad"}">${vlabel[e.verdict]}${e.verdict === e.gold ? "" : " ✗"}</span>${esc(e.claim)}
       ${e.how && e.gold === "contradicted" ? ` <span class="muted">(${esc(e.how)})</span>` : ""}
       ${e.evidence ? `<q>${esc(e.evidence.sentence)} · ${esc(e.evidence.source || "")}</q>` : ""}</li>`).join("")}</ul>`;
 }
+
+
+main();
+
+// ---------- palette: read from the stylesheet, so it always matches the site ----------
+(function swatches() {
+  const P = [
+    ["Paper", "--bg"], ["Card", "--surface"], ["Ink", "--text"], ["Muted text", "--muted"], ["Accent", "--accent"],
+    ["Got it", "--good"],
+    ["Model release", "--c-model_release"], ["Paper (research)", "--c-paper"], ["Product", "--c-product"],
+    ["Funding", "--c-funding"], ["Acquisition", "--c-acquisition"], ["Policy", "--c-policy"],
+    ["Hardware", "--c-hardware"], ["Open source", "--c-open_source"], ["Other", "--c-other"],
+  ];
+  const el = document.getElementById("swatches");
+  if (!el) return;
+  const draw = () => {
+    const cs = getComputedStyle(document.documentElement);
+    el.innerHTML = P.map(([role, v]) => {
+      const h = cs.getPropertyValue(v).trim().toLowerCase();
+      return `<div class="sw"><span class="chip-c" style="background:var(${v})"></span><b>${esc(role)}</b><span>${esc(h)}</span></div>`;
+    }).join("");
+  };
+  draw();
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", draw);
+})();
