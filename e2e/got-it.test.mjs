@@ -601,13 +601,97 @@ async function conceptExplorer(browser, base) {
   await page.browserContext().close();
 }
 
+async function factCheckAndHype(browser, base) {
+  console.log("\nFact check and hype detector (from feature/fact-checker)");
+  const page = await freshPage(browser, base);
+  // the dialog: header button and the F key open it, Esc closes it
+  await page.click("#hypeOpen");
+  await page.waitForSelector("#hypeView:not([hidden])");
+  eq(await text(page, "#hypeTitle"), "Fact check", "the header button opens the Fact check dialog");
+  const ex = await page.$$eval("#hypeExamples .fc-example", (bs) => bs.map((b) => b.dataset.example));
+  check(ex.length >= 2 && ex.includes("Apple acquires OpenAI for $500 billion"), `it offers example claims (${ex.length})`);
+  check(await page.evaluate(() => document.activeElement === document.querySelector("#hypeInput")), "the claim box has focus");
+  await shot(page, "10-fact-check");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("#hypeView", { hidden: true });
+  check(true, "Esc closes it");
+  await page.evaluate(() => document.activeElement.blur());
+  await page.keyboard.press("f");
+  await page.waitForSelector("#hypeView:not([hidden])");
+  check(true, "F opens it from the keyboard");
+  eq(await page.$eval("#hypeInput", (t) => t.value), "", "without typing the “f” into the claim box");
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("#hypeView", { hidden: true });
+
+  // hype scores come from the pipeline; give two cards one, the way scraper/hype.py writes them
+  const ids = await page.evaluate(() => {
+    const [a, b] = cards.slice(0, 2);
+    a.hype = { score: 0.82, headline: 0.21, scored: "title" }; a.source_title = "You won't believe this";
+    b.hype = { score: 0.12, headline: 0.1, scored: "headline" };
+    render(); return [a.id, b.id];
+  });
+  eq(await page.$eval(cardSel(ids[0]), (el) => el.querySelector(".hype-badge")?.textContent.trim() || ""), "Hype 82%",
+    "a hyped card shows a Hype badge");
+  check(await page.$eval(cardSel(ids[1]), (el) => !el.querySelector(".hype-badge")), "a calm card shows none");
+  const back = await page.$eval(cardSel(ids[0]), (el) => el.querySelector(".back").textContent.replace(/\s+/g, " "));
+  check(back.includes("Original title") && back.includes("Hype 82% → 21% after LLM"), "the back shows the original title and the hype before / after the LLM");
+  await page.select("#tone", "hype");
+  await page.waitForFunction(() => document.querySelectorAll("#grid .card").length === 1);
+  eq(await page.$eval("#grid .card", (el) => el.dataset.id), ids[0], "“Hype only” leaves just the hyped card");
+  eq(new URL(page.url()).searchParams.get("tone"), "hype", "the tone is in the address bar");
+  eq(await text(page, "#filterBadge"), "1", "the Filters & sort badge counts it");
+  await page.select("#tone", "calm");
+  await page.waitForFunction(() => document.querySelectorAll("#grid .card").length === 1);
+  eq(await page.$eval("#grid .card", (el) => el.dataset.id), ids[1], "“Calm only” leaves just the calm card");
+  await page.click("#clearAll");
+  await page.waitForFunction(() => document.querySelectorAll("#grid .card").length > 2);
+  eq(await page.$eval("#tone", (s) => s.value), "", "Clear filters resets the tone");
+  await page.evaluate(() => openHype());
+  check((await text(page, "#hypeDeck")).startsWith("Hype in this deck: 1 of 2 cards"), "the dialog summarises hype in the deck");
+  await page.click("#hypeShow");
+  await page.waitForSelector("#hypeView", { hidden: true });
+  eq(await page.$eval("#tone", (s) => s.value), "hype", "“Show them” filters the grid to hyped cards");
+
+  if (process.env.FACTCHECK_LIVE) {                // downloads ~130 MB of models, so only on request
+    await page.evaluate(() => openHype());
+    await page.type("#hypeInput", "Apple acquires OpenAI for $500 billion");
+    await page.click("#fcGo");
+    await page.waitForSelector("#fcResult:not([hidden])", { timeout: 240000 });
+    check(await page.$eval("#fcResult", (el) => el.classList.contains("v-unverified")), "a made-up claim is “Not found”");
+    check(!(await page.$eval("#hypeResult", (el) => el.hidden)), "and gets a hype reading");
+    eq(await text(page, "#fcResult .fc-icon"), "?", "the verdict shows its symbol");
+    check(await contrastOf(page, "#fcResult .fc-icon") >= 3, "and the symbol is readable on its circle");
+    await shot(page, "10-fact-check-result");
+  }
+  check(page.errors.length === 0, "no JavaScript errors", page.errors.join(" | "));
+  await page.browserContext().close();
+
+  const about = await freshAbout(browser, base);
+  check(await about.$eval("#fcTable", (el) => !!el.querySelector("table")), "About shows the fact checker's measured results");
+  check(await about.$eval("#hypeTable", (el) => !!el.querySelector("table")), "and the hype detector's model comparison");
+  check(await about.$$eval("#hypeCurve .bar, #hypeCurve .bars > *", (b) => b.length) > 0, "and its training curve");
+  await about.$eval("#factcheck", (el) => el.scrollIntoView());
+  await shot(about, "11-about-factcheck");
+  check(about.errors.length === 0, "no JavaScript errors on About", about.errors.join(" | "));
+  await about.browserContext().close();
+}
+async function freshAbout(browser, base) {
+  const ctx = await browser.createBrowserContext();
+  const page = await ctx.newPage();
+  await page.setViewport({ width: 1366, height: 900 });
+  page.errors = [];
+  page.on("pageerror", (e) => page.errors.push(e.message));
+  await page.goto(base + "/about.html", { waitUntil: "networkidle0" });
+  return page;
+}
+
 // ---------- run ----------
 fs.mkdirSync(SHOTS, { recursive: true });
 const server = await serve();
 const base = `http://127.0.0.1:${server.address().port}`;
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: !process.env.HEADED, slowMo: process.env.HEADED ? 40 : 0 });
 try {
-  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer]) {
+  for (const scenario of [readThenGotIt, keyboardGotIt, studyModeGotIt, dueReviewGotIt, forYouRecommendations, daySections, mastheadRules, deckAndPolish, conceptExplorer, factCheckAndHype]) {
     try { await scenario(browser, base); }
     catch (e) { failed++; console.log(`  \x1b[31m✗ ${scenario.name} crashed: ${e.message}\x1b[0m`); }
   }

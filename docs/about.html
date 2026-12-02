@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=39">
-  <link rel="stylesheet" href="about.css?v=9">
+  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="about.css?v=11">
   <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 </head>
 <body>
@@ -25,7 +25,7 @@
         <img src="icon.svg" alt="" width="34" height="34">
         <div>
           <h1>How it works</h1>
-          <p class="muted" id="updated">Six AI models, one self-updating pipeline</p>
+          <p class="muted" id="updated">Eight AI models, one self-updating pipeline</p>
         </div>
       </div>
       <div class="top-actions"><a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a></div>
@@ -41,8 +41,11 @@
       <p class="muted lead">Every 6 hours a GitHub Actions job runs this pipeline on a free CPU machine. The site
         you're reading is a static page that loads the results.</p>
       <ol class="flow">
-        <li><span class="step">1</span><div><b>Fetch</b><p>About 300 new items each run (scheduled every 6 hours; GitHub usually manages 2–4 runs a day) from 14 sources: OpenAI, DeepMind, Google AI,
-          Microsoft Research, NVIDIA, Hugging Face, BAIR, TechCrunch, The Verge, MIT Tech Review, Ars Technica, arXiv, HF Daily Papers, Hacker News</p></div></li>
+        <li><span class="step">1</span><div><b>Fetch</b><p>About 300 new items each run (scheduled every 6 hours; GitHub usually manages 2–4 runs a day) from 25 sources. <b>Labs:</b> OpenAI, DeepMind, Google AI, Google Research,
+          Microsoft Research, NVIDIA, Hugging Face, Apple ML, Meta, AWS, BAIR. <b>News:</b> TechCrunch, The Verge, Wired, MIT Tech Review,
+          Ars Technica, IEEE Spectrum, The Decoder, Import AI. <b>Policy:</b> The Guardian, Politico Europe (AI stories only).
+          <b>Research and open models:</b> arXiv, HF Daily Papers, HF Trending Models, Hacker News. Sites that disallow
+          automated access in robots.txt (Anthropic, xAI) are not scraped.</p></div></li>
         <li><span class="step">2</span><div><b>Fuzzy dedupe</b><p>Drops stories already seen and near-identical titles
           (RapidFuzz string matching).</p></div></li>
         <li class="m enc"><span class="step">3</span><div><b>Semantic dedupe <em>Encoder</em></b><p>MiniLM turns each story into
@@ -62,12 +65,19 @@
         <li class="m llm"><span class="step">7</span><div><b>Concepts <em>LLM · decoder</em></b><p>The technical terms in the
           cards are merged into one index (spellings, plurals and acronyms like MoE become one entry), linked to every card
           that mentions them, and defined in plain words a few batches per run.</p></div></li>
-        <li class="m diff"><span class="step">8</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
+        <li class="m hype"><span class="step">8</span><div><b>Hype score <em>Fine-tuned encoder</em></b><p>A MiniLM
+          encoder fine-tuned on 32,000 labelled headlines rates every card for clickbait / hype: the outlet's original
+          title, and the LLM's rewritten headline, so you can see whether the LLM calmed it down. The same model runs in
+          your browser as part of the "Fact check" box.</p></div></li>
+        <li class="m diff"><span class="step">9</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
           SD-Turbo (one-step Stable Diffusion) on CPU to illustrate the most important new cards.</p></div></li>
         <li class="m dec"><span class="step">★</span><div><b>Weekly model comparison <em>Local decoder</em></b><p>Two small open models
           (Qwen2.5 0.5B and 1.5B) run locally on the same inputs and are scored against the 120B API model on four things: valid
           JSON rate, same category, stars within ±1, and TL;DR similarity (cosine similarity of the two summaries' MiniLM
           embeddings, where 1.0 means the same meaning).</p></div></li>
+        <li class="m nli"><span class="step">✓</span><div><b>Fact check, in your browser <em>Encoder + NLI Transformer</em></b><p>Paste
+          a claim. MiniLM finds the 5 closest stories, a DeBERTa NLI cross-encoder reads each of their sentences against
+          your claim (supports / contradicts / doesn't say), and the hype detector rates the wording. Nothing leaves your device.</p></div></li>
       </ol>
     </section>
 
@@ -84,6 +94,10 @@
           <p>Hugging Face transformers on CPU · compared against the API model</p></div>
         <div class="model diff"><b>Diffusion model</b><code id="imgModel">SD-Turbo</code>
           <p id="imgInfo">1 denoising step · 512×512 → 448×280 WebP</p></div>
+        <div class="model hype"><b>Fine-tuned encoder</b><code>Hype detector (MiniLM-L6)</code>
+          <p id="hypeModelInfo">22M params, every weight fine-tuned · int8 ONNX · pipeline <i>and</i> browser</p></div>
+        <div class="model nli"><b>NLI cross-encoder</b><code id="nliModel">DeBERTa-v3-xsmall</code>
+          <p id="nliInfo">Natural language inference (MNLI + SNLI) · int8 ONNX · runs in your browser for the fact checker</p></div>
       </div>
     </section>
 
@@ -94,6 +108,29 @@
         <div class="panel" id="dedupePanel"><h3>Duplicates caught by meaning</h3><p class="muted">Loading…</p></div>
       </div>
       <div class="panel wide" id="runsPanel"><h3>Recent runs</h3><p class="muted">Loading…</p></div>
+    </section>
+
+    <section id="factcheck">
+      <h2>Fact checker: does a trusted source back the claim?</h2>
+      <p class="muted lead">Retrieve, then verify. MiniLM finds the closest stories in the deck; an NLI model decides, sentence by
+        sentence, whether each one supports or contradicts the claim. Three browser-sized NLI models were measured on a test set
+        built from the deck itself.</p>
+      <div class="panel wide" id="fcTable"><p class="muted">Loading…</p></div>
+      <div class="results">
+        <div class="panel" id="fcConfusion"><h3>Where it goes wrong</h3><p class="muted">Loading…</p></div>
+        <div class="panel" id="fcExamples"><h3>Examples</h3><p class="muted">Loading…</p></div>
+      </div>
+    </section>
+
+    <section id="hype">
+      <h2>Hype detector: fine-tuning vs. frozen features</h2>
+      <p class="muted lead">Is a headline written to inform or to get clicks? Four models were trained on the same public
+        clickbait dataset and tested on headlines none of them saw during training. The fine-tuned MiniLM runs on the site.</p>
+      <div class="panel wide" id="hypeTable"><p class="muted">Loading…</p></div>
+      <div class="results">
+        <div class="panel" id="hypeSources"><h3>Hype by source</h3><p class="muted">Loading…</p></div>
+        <div class="panel" id="hypeCurve"><h3>Training</h3><p class="muted">Loading…</p></div>
+      </div>
     </section>
 
     <section id="compareSection" hidden>
@@ -117,6 +154,6 @@
         <b>Total cost: $0</b>. Everything runs on free tiers.</p>
     </section>
   </main>
-  <script src="about.js?v=8"></script>
+  <script src="about.js?v=9"></script>
 </body>
 </html>

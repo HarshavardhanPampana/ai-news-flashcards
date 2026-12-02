@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=39">
+  <link rel="stylesheet" href="style.css?v=40">
   <script>
     // apply saved theme before paint (no flash)
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
@@ -48,6 +48,10 @@
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
           <span>How it works</span>
         </a>
+        <button id="hypeOpen" class="btn" type="button" title="Fact-check a claim against trusted sources (F)">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="m7.7 10.7 1.9 1.9 3.3-3.4"/></svg>
+          <span>Fact<span class="hide-sm"> check</span></span>
+        </button>
         <button id="pick" class="btn" type="button" title="Swipe to pick the cards you want (P)">
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="12" height="16" rx="1.5"/><path d="M8.5 21H18a1.5 1.5 0 0 0 1.5-1.5V7"/><path d="m11 14.2-2.4-2.4a1.5 1.5 0 0 1 2.1-2.1l.3.3.3-.3a1.5 1.5 0 0 1 2.1 2.1z"/></svg>
           <span>Pick<span class="hide-sm"> cards</span></span>
@@ -124,6 +128,13 @@
               <option value="todo">Not reviewed</option>
               <option value="again">Review again</option>
               <option value="got">Got it</option>
+            </select>
+          </label>
+          <label class="sel"><span>Tone</span>
+            <select id="tone" title="Filter by the hype detector's verdict">
+              <option value="">Any</option>
+              <option value="calm">Calm only</option>
+              <option value="hype">Hype only</option>
             </select>
           </label>
           <label class="sel"><span>Sort</span>
@@ -205,6 +216,7 @@
             <dt><kbd>/</kbd></dt><dd>Search</dd>
             <dt><kbd>S</kbd></dt><dd>Study mode</dd>
             <dt><kbd>P</kbd></dt><dd>Pick cards</dd>
+            <dt><kbd>F</kbd></dt><dd>Fact check a claim</dd>
             <dt><kbd>?</kbd></dt><dd>Show this list</dd>
           </dl>
           <h3>Study mode</h3>
@@ -220,6 +232,33 @@
   </div>
 
   <!-- Study mode -->
+  <!-- Fact check: MiniLM retrieval + NLI verification + fine-tuned hype detector, all in the browser -->
+  <div id="hypeView" class="study hype-view" hidden role="dialog" aria-modal="true" aria-labelledby="hypeTitle">
+    <div class="hype-panel">
+      <div class="study-top">
+        <h2 id="hypeTitle">Fact check</h2>
+        <button id="hypeClose" class="btn icon" type="button" aria-label="Close (Esc)">✕</button>
+      </div>
+      <p class="muted hype-intro">Paste a claim or headline about AI. We look for it in recent stories from trusted outlets,
+        check whether they <b>support</b> or <b>contradict</b> it, and rate how hyped the wording is.</p>
+      <div class="fc-row">
+        <textarea id="hypeInput" rows="2" placeholder="e.g. Apple acquires OpenAI for $500 billion" aria-label="Claim to check"></textarea>
+        <button id="fcGo" class="btn primary" type="button">Check</button>
+      </div>
+      <div id="hypeExamples" class="hype-examples" aria-label="Example claims"></div>
+      <p id="hypeStatus" class="muted hype-status" aria-live="polite"></p>
+      <div id="fcResult" class="fc-result" hidden aria-live="polite"></div>
+      <div id="hypeResult" class="hype-result" hidden>
+        <div class="hype-read"><span id="hypeLabel"></span><b id="hypePct"></b></div>
+        <div class="hype-meter" aria-hidden="true"><span></span></div>
+      </div>
+      <p id="hypeDeck" class="hype-deck"></p>
+      <p class="muted hype-foot">How it works: MiniLM finds the 5 closest stories, a DeBERTa NLI model checks each sentence
+        against your claim, and our fine-tuned MiniLM rates the wording. It only knows the last 14 days of stories in this
+        deck, so "not found" means "not reported here", not "false". <a href="about.html#factcheck">Accuracy and details →</a></p>
+    </div>
+  </div>
+
   <div id="studyView" class="study" hidden role="dialog" aria-modal="true" aria-label="Study mode">
     <div class="study-top">
       <span id="studyPos" class="muted"></span>
@@ -251,6 +290,6 @@
     <p class="muted study-help">Swipe or drag: right = keep, left = skip · tap to peek at the back · ← → keys</p>
   </div>
 
-  <script src="app.js?v=28"></script>
+  <script src="app.js?v=29"></script>
 </body>
 </html>

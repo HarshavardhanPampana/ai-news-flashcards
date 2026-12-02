@@ -15,17 +15,17 @@ const store = {
 };
 let progress = store.get("progress", {});
 let picks = store.get("picks", {});          // id -> "keep" | "skip"
-const state = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top", semantic: false };
+const state = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top", semantic: false, tone: "" };
 Object.assign(state, store.get("filters", {}), { q: "" });
 if (state.time === "new") state.time = "foryou";    // "New for you" became "For you"
 
 // ---------- shareable URLs: filters and search live in the address bar ----------
 // A link like ?cat=policy&q=nvidia opens the same view; ?card=<id> opens one card.
-const DEFAULTS = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top" };
-const URL_KEYS = { cat: "cat", time: "time", q: "q", minImp: "imp", review: "status", sort: "sort" };
+const DEFAULTS = { cat: "", time: "all", q: "", minImp: 1, review: "", sort: "top", tone: "" };
+const URL_KEYS = { cat: "cat", time: "time", q: "q", minImp: "imp", review: "status", sort: "sort", tone: "tone" };
 const ALLOWED = {
   time: ["all", "foryou", "today", "week"], minImp: [1, 3, 4, 5],
-  review: ["", "picked", "due", "todo", "again", "got"], sort: ["top", "new"],
+  review: ["", "picked", "due", "todo", "again", "got"], sort: ["top", "new"], tone: ["", "calm", "hype"],
 };
 function urlToState() {
   const sp = new URLSearchParams(location.search);
@@ -50,6 +50,11 @@ function stateToURL() {
   if (u.href !== location.href) history[push ? "pushState" : "replaceState"](null, "", u);
 }
 urlToState();
+
+// Hype detector (fine-tuned MiniLM, run by the pipeline): card.hype = { score, headline, scored }
+const HYPE_MIN = 0.5;   // the hype detector's threshold (same as scraper/hype.py)
+const hypeOf = (c) => (c.hype ? c.hype.score : null);
+const pct = (p) => Math.round(p * 100) + "%";
 
 // "New since last visit": a visit = a session separated by 30+ minutes
 const now = Date.now();
@@ -278,6 +283,7 @@ function buildChips() {
 function syncControls() {
   $("importance").value = String(state.minImp);
   $("review").value = state.review;
+  $("tone").value = state.tone || "";
   $("sort").value = state.sort;
   document.querySelectorAll("#time button").forEach((b) => b.classList.toggle("on", b.dataset.v === state.time));
 }
@@ -293,6 +299,8 @@ function filtered(opts = {}) {
   return cards
     .filter((c) => !state.cat || c._cat === state.cat)
     .filter((c) => (c.importance || 1) >= state.minImp)
+    .filter((c) => !state.tone || (hypeOf(c) != null &&
+      (state.tone === "hype" ? hypeOf(c) >= HYPE_MIN : hypeOf(c) < HYPE_MIN)))
     .filter((c) => !review ||
       (review === "picked" ? picks[c.id] === "keep"
         : review === "due" ? isDue(c)
@@ -317,6 +325,7 @@ function becauseHTML(c) {
 }
 
 const ICON = {
+  hype: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 5V5L6 10zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>`,
   llm: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h3a2 2 0 0 1 2 2v3h2v6h-2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3H2V9h2V6a2 2 0 0 1 2-2h3zm0 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-6 5v2h6v-2z"/></svg>`,
   mlp: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 7a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm14-10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm0 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM6.6 5.6l11 2.6-.4 1.6-11-2.6zm0 6.9 11-3 .4 1.5-11 3zm0 1 11 1 .1 1.6-11-1zm0 5.4 11-3.4.5 1.5-11 3.4z"/></svg>`,
   link: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM8.5 20a4.5 4.5 0 0 1-3.2-7.7l2.1-2.1a1 1 0 1 1 1.4 1.4l-2.1 2.1a2.5 2.5 0 0 0 3.5 3.5l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1A4.5 4.5 0 0 1 8.5 20zm7.4-6.8a1 1 0 0 1-.7-1.7l2.1-2.1a2.5 2.5 0 0 0-3.5-3.5l-2.1 2.1a1 1 0 1 1-1.4-1.4l2.1-2.1a4.5 4.5 0 0 1 6.4 6.4l-2.1 2.1a1 1 0 0 1-.8.2z"/></svg>`,
@@ -350,6 +359,7 @@ function cardHTML(c, layout = "") {
           ${becauseHTML(c)}
           ${picks[c.id] === "keep" ? `<span class="picked-heart" title="In your picks">♥</span>` : ""}
           ${sim != null ? `<span class="match" title="How close this card is in meaning to your search">${Math.round(sim * 100)}% match</span>` : ""}
+          ${hypeOf(c) != null && hypeOf(c) >= HYPE_MIN ? `<span class="hype-badge" title="The hype detector (a fine-tuned MiniLM encoder) rates the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} ${pct(hypeOf(c))} clickbait / hype">Hype ${pct(hypeOf(c))}</span>` : ""}
           <span class="stars" title="Importance ${c.importance || 1}/5">${stars(c.importance)}</span>
         </div>
         <h3>${esc(c.headline)}</h3>
@@ -364,12 +374,14 @@ function cardHTML(c, layout = "") {
         <div class="scroll">
           ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
           ${c.why_it_matters ? `<h4>Why it matters</h4><p>${esc(c.why_it_matters)}</p>` : ""}
+          ${c.source_title ? `<h4>Original title</h4><p class="orig-title">${esc(c.source_title)}</p>` : ""}
           ${(c.companies || []).length ? `<p class="companies">${c.companies.map(esc).join(" · ")}</p>` : ""}
           <div class="concepts-slot"></div>
           ${rel.length ? `<h4>Related stories</h4><div class="rel">${rel.map((r) =>
             `<button type="button" data-rel="${esc(r.id)}" style="--c:var(--c-${r._cat})">${esc(r.headline)}</button>`).join("")}</div>` : ""}
           <div class="ai-labels">
             <span title="This card was written and rated by this LLM">${ICON.llm}${esc(shortModel(c.model))} · ★${c.importance || 1} · ${esc(catName(c._cat))}</span>
+            ${c.hype ? `<span title="Fine-tuned MiniLM hype detector: chance the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} is clickbait / hype${c.hype.scored === "title" ? ", then the LLM's rewritten headline" : ""}">${ICON.hype}Hype ${pct(c.hype.score)}${c.hype.scored === "title" ? ` → ${pct(c.hype.headline)} after LLM` : ""}</span>` : ""}
             ${c.mlp ? `<span title="Predicted by the MLP from the raw story, before the LLM saw it">${ICON.mlp}MLP · ★${c.mlp.importance} · ${esc(catName(c.mlp.category))}</span>` : ""}
           </div>
         </div>
@@ -487,7 +499,7 @@ function render(keepPage = false) {
   updateCount();
   updateProgress();
   updateFilterUI();
-  store.set("filters", { cat: state.cat, time: state.time, minImp: state.minImp, review: state.review, sort: state.sort, semantic: state.semantic });
+  store.set("filters", { cat: state.cat, time: state.time, minImp: state.minImp, review: state.review, sort: state.sort, semantic: state.semantic, tone: state.tone });
 }
 
 // Infinite scroll: the next page loads as the "Show more" row nears the viewport
@@ -529,14 +541,14 @@ function emptyHTML() {
 // Filters inside the "Filters & sort" panel are remembered between visits, so the panel
 // shows how many are on, and a "Clear filters" link appears whenever anything narrows the list
 function updateFilterUI() {
-  const hidden = (state.minImp > 1) + !!state.review;
+  const hidden = (state.minImp > 1) + !!state.review + !!state.tone;
   $("filterBadge").hidden = !hidden;
   $("filterBadge").textContent = hidden;
   $("clearAll").hidden = !(hidden || state.cat || state.time !== "all" || state.q.trim());
   $("gotFilter").setAttribute("aria-pressed", state.review === "got");
 }
 function resetFilters() {
-  Object.assign(state, { cat: "", time: "all", q: "", minImp: 1, review: "" });
+  Object.assign(state, { cat: "", time: "all", q: "", minImp: 1, review: "", tone: "" });
   $("search").value = ""; simById = new Map(); simQuery = "";
   buildChips(); syncControls(); render();
 }
@@ -664,6 +676,7 @@ $("search").addEventListener("input", (e) => {
 });
 $("importance").addEventListener("change", (e) => { state.minImp = +e.target.value; pushNext = true; render(); toResults(); });
 $("review").addEventListener("change", (e) => { state.review = e.target.value; pushNext = true; render(); toResults(); });
+$("tone").addEventListener("change", (e) => { state.tone = e.target.value; pushNext = true; render(); toResults(); });
 $("sort").addEventListener("change", (e) => { state.sort = e.target.value; pushNext = true; render(); toResults(); });
 $("clearAll").addEventListener("click", () => { pushNext = true; resetFilters(); $("search").focus(); });
 $("gotFilter").addEventListener("click", () => {      // one-click toggle for Status → Got it
@@ -817,6 +830,7 @@ document.addEventListener("keydown", (e) => {
     else if (e.key === "Tab") { e.preventDefault(); $("keysClose").focus(); }   // keep focus in the dialog
     return;
   }
+  if (!$("hypeView").hidden) { if (e.key === "Escape") closeHype(); return; }
   if (!$("pickView").hidden) {
     if (e.key === "Escape") closePick();
     else if (e.key === "ArrowRight") decide(1);
@@ -869,6 +883,7 @@ document.addEventListener("keydown", (e) => {
   else if (k === "?") { e.preventDefault(); openKeys(); }
   else if (k === "s") openStudy();
   else if (k === "p") openPick();
+  else if (k === "f") { e.preventDefault(); openHype(); }   // so the "f" isn't typed into the claim box
 });
 
 // ---------- keyboard navigation in the grid ----------
@@ -1178,16 +1193,26 @@ function forYouScores() {     // id -> { score, likeId }; recomputed only when y
   return forYou;
 }
 
+// transformers.js, shared by search and the fact checker. Models are looked up in ./models/ first
+// (the fine-tuned hype detector lives there), then on the Hugging Face hub.
+let tfLib = null;
+function loadTransformers() {
+  if (!tfLib) {
+    tfLib = import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1").then((lib) => {
+      lib.env.allowLocalModels = true;
+      lib.env.localModelPath = new URL("models/", location.href).href;
+      return lib;
+    }).catch((e) => { tfLib = null; throw e; });
+  }
+  return tfLib;
+}
+
 function ensureEncoder() {
   if (encoder) return Promise.resolve(encoder);
   if (!encLoading) {
     encLoading = (async () => {
       setSemStatus(SEM_LOADING);
-      const [lib, emb] = await Promise.all([
-        import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1"),
-        loadVectors(),
-      ]);
-      lib.env.allowLocalModels = false;
+      const [lib, emb] = await Promise.all([loadTransformers(), loadVectors()]);
       encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2", { dtype: "q8" });
       setSemStatus("");
       return encoder;
@@ -1260,3 +1285,212 @@ $("grid").addEventListener("animationend", (e) => {
 });
 
 load();
+
+
+// ---------- Fact check: retrieve evidence (MiniLM) -> verify it (NLI Transformer) -> verdict, plus a hype score ----------
+// Same rules and thresholds as eval/factcheck_eval.py, where they are measured.
+const NLI_MODEL = "Xenova/nli-deberta-v3-xsmall";
+const FC = { topK: 5, minSim: 0.36, pMin: 0.5, contraCardSim: 0.36, contraSim: 0.4, contraOverlap: 0.5 };
+const FC_STOP = new Set(("a an the of to in on for and or with by from at as is are was were be been its it this that these those " +
+  "than over into new up out via per vs").split(" "));
+const fcWords = (t) => new Set((String(t).toLowerCase().replace(/‑/g, "-").match(/[a-z0-9$.%]+/g) || [])
+  .filter((w) => w.length > 1 && !FC_STOP.has(w)));
+function overlap(claim, sentence) {          // share of the claim's words that the sentence also uses
+  const w = fcWords(claim), s = fcWords(sentence);
+  let n = 0; w.forEach((x) => { if (s.has(x)) n++; });
+  return w.size ? n / w.size : 0;
+}
+// numbers with a unit ("$81.3 billion", "12×"); a different number in the same unit is a contradiction
+const QUNIT = { b: "billion", bn: "billion", m: "million", k: "thousand", x: "x", "×": "x", times: "x", percent: "%",
+  tokens: "token", parameters: "parameter", gpus: "gpu", seconds: "second" };
+const QRE = /(\$)?(\d[\d,]*(?:\.\d+)?)\s?(billion|million|trillion|thousand|bn|b|m|k|%|x|×|times|percent|tokens?|parameters?|gpus?|seconds?)?(?![\w.])/gi;
+function quantities(t) {
+  const out = [];
+  for (const m of String(t).replace(/‑/g, "-").matchAll(QRE)) {
+    let u = (m[3] || "").toLowerCase(); u = QUNIT[u] || u;
+    if (m[1] || u) out.push([parseFloat(m[2].replace(/,/g, "")), (m[1] || "") + u]);
+  }
+  return out;
+}
+function numberConflict(claim, sentence) {
+  const sq = quantities(sentence);
+  return quantities(claim).some(([v, u]) => {
+    const same = sq.filter(([, y]) => y === u).map(([x]) => x);
+    return same.length && !same.some((x) => Math.abs(x - v) <= 0.01 * Math.max(Math.abs(v), 1e-9));
+  });
+}
+// a sentence may contradict the claim only if it is about the same thing (MNLI models call unrelated text "contradiction")
+const canContradict = (e, claim) => e.sim >= FC.contraCardSim && e.ssim >= FC.contraSim && overlap(claim, e.sentence) >= FC.contraOverlap;
+let hypeClf = null, nli = null, fcLoading = null, fcSeq = 0;
+const fcStatus = (t) => { $("hypeStatus").textContent = t; };
+function ensureChecker() {
+  if (hypeClf && nli && encoder) return Promise.resolve();
+  if (!fcLoading) {
+    fcLoading = (async () => {
+      fcStatus("Loading three AI models: search encoder, fact checker and hype detector (about 130 MB, first time only)…");
+      const lib = await loadTransformers();
+      const [, clf, tok, model] = await Promise.all([
+        ensureEncoder(),
+        lib.pipeline("text-classification", "hype-minilm", { dtype: "q8" }),
+        lib.AutoTokenizer.from_pretrained(NLI_MODEL),
+        lib.AutoModelForSequenceClassification.from_pretrained(NLI_MODEL, { dtype: "q8" }),
+      ]);
+      hypeClf = clf; nli = { tok, model, labels: model.config.id2label };
+      fcStatus("Models ready · everything runs on your device.");
+    })().catch((e) => {
+      console.warn("fact checker unavailable", e);
+      fcLoading = null;
+      fcStatus("Couldn't load the models. Check your connection and try again.");
+      throw e;
+    });
+  }
+  return fcLoading;
+}
+async function embedTexts(texts) {
+  const out = await encoder(texts, { pooling: "mean", normalize: true });
+  const d = out.dims[1];
+  return texts.map((_, i) => out.data.subarray(i * d, (i + 1) * d));
+}
+const dot = (a, b) => { let s = 0; for (let k = 0; k < a.length; k++) s += a[k] * b[k]; return s; };
+async function nliBatch(premises, claim) {
+  const enc = nli.tok(premises, { text_pair: premises.map(() => claim), padding: true, truncation: true, max_length: 256 });
+  const { logits } = await nli.model(enc);
+  const [n, k] = logits.dims, L = logits.data, out = [];
+  for (let i = 0; i < n; i++) {
+    const row = Array.from(L.slice(i * k, (i + 1) * k)), m = Math.max(...row);
+    const e = row.map((x) => Math.exp(x - m)), s = e.reduce((a, b) => a + b, 0);
+    const p = {}; e.forEach((x, j) => { p[String(nli.labels[j]).toLowerCase()] = x / s; });
+    out.push(p);
+  }
+  return out;
+}
+function sentencesOf(c) { return [c.headline, c.tldr, ...(c.key_points || [])].filter(Boolean); }
+async function factCheck(claim) {
+  // 1) retrieve: the most similar cards from trusted outlets
+  const [qv] = await embedTexts([claim]);
+  const sims = vecIds.map((id, r) => [id, dot(vecs.subarray(r * dim, (r + 1) * dim), qv)]);
+  const hits = sims.filter(([, s]) => s >= FC.minSim).sort((a, b) => b[1] - a[1]).slice(0, FC.topK)
+    .map(([id, s]) => ({ card: byId.get(id), sim: s })).filter((h) => h.card);
+  // 2) verify: NLI on every (sentence, claim) pair
+  const ev = [];
+  hits.forEach((h) => sentencesOf(h.card).forEach((s) => ev.push({ card: h.card, sim: h.sim, sentence: s })));
+  if (ev.length) {
+    const [probs, svecs] = await Promise.all([nliBatch(ev.map((e) => e.sentence), claim), embedTexts(ev.map((e) => e.sentence))]);
+    ev.forEach((e, i) => Object.assign(e, probs[i], { ssim: dot(svecs[i], qv) }));
+  }
+  // 3) verdict
+  let best = null, verdict = "unverified";
+  const be = ev.reduce((a, e) => (!a || e.entailment > a.entailment ? e : a), null);
+  if (be && be.entailment >= FC.pMin) { verdict = "supported"; best = be; }
+  else {
+    const bc = ev.filter((e) => canContradict(e, claim))
+      .reduce((a, e) => (!a || e.contradiction > a.contradiction ? e : a), null);
+    if (bc && bc.contradiction >= FC.pMin) { verdict = "contradicted"; best = bc; }
+    else {                                                 // rule: same thing, different number
+      const bn = ev.filter((e) => canContradict(e, claim) && numberConflict(claim, e.sentence))
+        .reduce((a, e) => (!a || overlap(claim, e.sentence) > overlap(claim, a.sentence) ? e : a), null);
+      if (bn) { verdict = "contradicted"; best = bn; best.byNumber = true; }
+    }
+  }
+  return { verdict, best, hits, ev };
+}
+async function hypeScore(text) {
+  const out = await hypeClf(text, { top_k: 2 });
+  return (out.find((o) => o.label === "hype") || { score: 0 }).score;
+}
+function fcExamples() {
+  // a real fact from the deck, and the same fact with its number changed (should be caught as a contradiction)
+  const ex = [];
+  const NUMRE = /(\$?)(\d+(?:\.\d+)?)(\s?(?:billion|million|%|B|M))/i;
+  const top = cards.filter((c) => !c.no_llm).slice().sort((a, b) => (b.importance || 1) - (a.importance || 1) || ts(b.added) - ts(a.added));
+  for (const c of top) {
+    const kp = (c.key_points || []).find((k) => NUMRE.test(k) && (c.companies || []).some((x) => k.includes(x)) && k.length < 110);
+    if (!kp) continue;
+    const m = NUMRE.exec(kp), v = parseFloat(m[2]);
+    const nv = v >= 50 ? Math.round(v / 8) : Math.round(v * 6 * 10) / 10;
+    ex.push(["True", kp], ["Wrong number", kp.slice(0, m.index) + m[1] + nv + m[3] + kp.slice(m.index + m[0].length)]);
+    break;
+  }
+  ex.push(["Made up", "Apple acquires OpenAI for $500 billion"], ["Clickbait", "You Won't Believe What This New AI Model Can Do"]);
+  return ex;
+}
+const VERDICT = {
+  supported: ["✓", "Supported by trusted sources", "A story in the deck states this."],
+  contradicted: ["✕", "Contradicted by trusted sources", "A story about the same thing says something different."],
+  unverified: ["?", "Not found in trusted sources", "No story in the last 14 days of coverage backs this up."],
+};
+async function runCheck() {
+  const text = $("hypeInput").value.trim();
+  const seq = ++fcSeq;
+  if (!text) { $("hypeResult").hidden = true; $("fcResult").hidden = true; return; }
+  $("fcGo").disabled = true;
+  try {
+    await ensureChecker();
+    fcStatus("Checking…");
+    const t = performance.now();
+    const [fc, p] = await Promise.all([factCheck(text), hypeScore(text)]);
+    if (seq !== fcSeq) return;                                  // a newer check started meanwhile
+    const [icon, title, sub] = VERDICT[fc.verdict];
+    const b = fc.best;
+    $("fcResult").hidden = false;
+    $("fcResult").className = "fc-result v-" + fc.verdict;
+    $("fcResult").innerHTML = `<div class="fc-verdict"><span class="fc-icon" aria-hidden="true">${icon}</span>
+        <div><b>${title}</b><span>${sub}${fc.verdict === "unverified" && p >= HYPE_MIN ? " It is also written like clickbait, so be extra careful." : ""}</span></div></div>
+      ${b ? `<blockquote class="fc-quote">“${esc(b.sentence)}”<cite>${esc(b.card.source)} · ${esc(ago(b.card.date) || ago(b.card.added))} ·
+        ${b.byNumber ? "different number" : `${pct(fc.verdict === "supported" ? b.entailment : b.contradiction)} ${fc.verdict === "supported" ? "entailment" : "contradiction"}`}</cite></blockquote>` : ""}
+      ${fc.hits.length ? `<p class="fc-h">Closest stories checked</p><ul class="fc-ev">${fc.hits.map((h) => {
+        const mine = fc.ev.filter((e) => e.card === h.card);
+        const e = Math.max(0, ...mine.map((x) => x.entailment)), c = Math.max(0, ...mine.filter((x) => canContradict(x, text)).map((x) => x.contradiction));
+        const num = mine.some((x) => canContradict(x, text) && numberConflict(text, x.sentence));
+        const tag = e >= FC.pMin ? ["sup", "supports"] : c >= FC.pMin || num ? ["con", "contradicts"] : ["neu", "doesn't say"];
+        return `<li><button type="button" data-fc-open="${esc(h.card.id)}" style="--c:var(--c-${h.card._cat})">${esc(h.card.headline)}</button>
+          <span class="fc-tag ${tag[0]}">${tag[1]}</span><small class="muted">${esc(h.card.source)} · ${Math.round(h.sim * 100)}% similar</small></li>`;
+      }).join("")}</ul>` : `<p class="muted fc-none">No story in the deck is close enough to this claim to check it against.</p>`}`;
+    const isHype = p >= HYPE_MIN, r = $("hypeResult");
+    r.hidden = false;
+    r.classList.toggle("is-hype", isHype);
+    r.style.setProperty("--p", (p * 100).toFixed(1) + "%");
+    $("hypePct").textContent = pct(p);
+    $("hypeLabel").textContent = "Hype: " + (isHype ? (p > 0.9 ? "pure clickbait" : "reads as hype") : (p < 0.1 ? "plain news" : "mostly neutral"));
+    fcStatus(`Checked against ${fc.hits.length} ${fc.hits.length === 1 ? "story" : "stories"} (${fc.ev.length} sentences) in ${Math.round(performance.now() - t)} ms on your device.`);
+  } catch (e) {
+    console.warn(e);
+  } finally {
+    if (seq === fcSeq) $("fcGo").disabled = false;
+  }
+}
+function hypeDeckSummary() {
+  const scored = cards.filter((c) => c.hype);
+  if (!scored.length) return "";
+  const n = scored.filter((c) => hypeOf(c) >= HYPE_MIN).length;
+  return `Hype in this deck: <b>${n}</b> of ${scored.length} cards (${pct(n / scored.length)}) read as hype.` +
+    (n ? ` <button type="button" class="linkbtn" id="hypeShow">Show them →</button>` : "");
+}
+function openHype() {
+  $("hypeView").hidden = false; document.body.classList.add("studying");
+  $("hypeDeck").innerHTML = hypeDeckSummary();
+  $("hypeExamples").innerHTML = fcExamples().map(([label, x]) =>
+    `<button type="button" class="fc-example" data-example="${esc(x)}"><b>${esc(label)}</b>${esc(x)}</button>`).join("");
+  $("hypeInput").focus();
+  ensureChecker().catch(() => {});
+}
+function closeHype() { $("hypeView").hidden = true; document.body.classList.remove("studying"); $("hypeOpen").focus(); }
+$("hypeOpen").addEventListener("click", openHype);
+$("hypeClose").addEventListener("click", closeHype);
+$("fcGo").addEventListener("click", runCheck);
+$("hypeInput").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); runCheck(); } });
+$("hypeView").addEventListener("click", (e) => {
+  if (e.target === $("hypeView")) return closeHype();
+  if (e.target.id === "hypeShow") {
+    closeHype(); state.tone = "hype"; pushNext = true; syncControls(); render(); toResults();
+    return;
+  }
+  const ex = e.target.closest("[data-example]");
+  if (ex) { $("hypeInput").value = ex.dataset.example; return runCheck(); }
+  const open = e.target.closest("[data-fc-open]");
+  if (open) {                                     // open the story (and its related ones) in study mode
+    const c = byId.get(open.dataset.fcOpen);
+    closeHype();
+    if (c) openStudy([c, ...(c.related || []).map((id) => byId.get(id)).filter(Boolean)]);
+  }
+});

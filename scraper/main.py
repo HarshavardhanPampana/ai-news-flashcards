@@ -3,7 +3,8 @@
 #      python -m scraper.main --no-ml    (skip the encoder + MLP steps)
 """Pipeline:
   fetch -> fuzzy dedupe -> [encoder] semantic dedupe -> [FNN] MLP scores -> rank top N
-  -> [LLM] write cards -> [encoder] embed cards + related cards -> save cards/embeddings/stats
+  -> [LLM] write cards -> [encoder] embed cards + related cards
+  -> [fine-tuned encoder] hype score per card -> save cards/embeddings/stats
   -> concepts: merge the cards' technical terms into docs/concepts.json, define a few more
 """
 import argparse
@@ -29,6 +30,7 @@ STATS = Path("docs/stats.json")
 COMPARE_INPUTS = Path("data/compare_inputs.json")   # recent LLM inputs, reused by gen/compare.py
 MAX_CARDS = int(os.environ.get("MAX_CARDS_PER_RUN", 40))
 KEEP_DAYS = 14
+MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", 10))   # skip stories published longer ago than this
 MAX_CARDS_TOTAL = 1000   # keeps cards.json small and the site fast
 MAX_FAILS_IN_A_ROW = 3
 EXPLORE = int(os.environ.get("EXPLORE_PER_RUN", 4))   # random lower-ranked stories the LLM labels anyway,
@@ -52,11 +54,33 @@ def collect():
         items += got
     for name, fn, args in (("arXiv", f.fetch_arxiv, (ARXIV_CATEGORIES,)),
                            ("HF Daily Papers", f.fetch_hf_daily, ()),
+                           ("HF Trending Models", f.fetch_hf_models, ()),
                            ("Hacker News", f.fetch_hn, (KEYWORDS,))):
         got = safe(fn, *args)
         print(f"  {name}: {len(got)}")
         items += got
     return items
+
+
+def published_at(it):
+    """Parse an item's date (RSS dates or ISO); None if missing or unreadable."""
+    from email.utils import parsedate_to_datetime
+    raw = str(it.get("published") or "").strip()
+    if not raw:
+        return None
+    for parse in (parsedate_to_datetime, lambda x: datetime.fromisoformat(x.replace("Z", "+00:00"))):
+        try:
+            d = parse(raw)
+            return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError, IndexError):
+            continue
+    return None
+
+
+def too_old(it, now=None):
+    """Feeds keep months of posts; only recent ones are news. Items without a readable date are kept."""
+    d = published_at(it)
+    return d is not None and d < (now or datetime.now(timezone.utc)) - timedelta(days=MAX_AGE_DAYS)
 
 
 class ML:
@@ -218,6 +242,10 @@ def main():
 
     print("fetching...")
     items = collect()
+    n_all = len(items)
+    items = [it for it in items if not too_old(it)]
+    if n_all - len(items):
+        print(f"[age] dropped {n_all - len(items)} items published more than {MAX_AGE_DAYS} days ago")
     items.sort(key=score, reverse=True)
     # 1) exact + fuzzy dedupe (already-seen ids, near-identical titles)
     fresh = dedupe(items, seen if use_llm else [],
@@ -288,6 +316,7 @@ def main():
     cards.sort(key=lambda c: c.get("added", ""), reverse=True)
     cards = cards[:MAX_CARDS_TOTAL]
     ml.finish(cards)
+    hype_info = None if args.no_ml else score_hype(cards, {it["id"]: it["title"] for it in picked})
     CARDS.write_text(json.dumps(cards, indent=1, ensure_ascii=False), encoding="utf-8")
     try:
         concepts.update(cards, ask if use_llm else None)
@@ -307,7 +336,7 @@ def main():
         "models": sorted({c.get("model", "") for c in new_cards if c.get("model")}),
         "seconds": round(time.time() - t0),
         "ml": ml.on,
-    }, ml, dup_examples)
+    }, ml, dup_examples, hype_info)
     print(f"added {len(new_cards)} cards, total {len(cards)}")
     if aborted and not new_cards:
         raise SystemExit(1)   # make the Actions run show red
@@ -332,6 +361,25 @@ def pick_with_exploration(items, n, explore, rng=None):
     return top + extra
 
 
+def score_hype(cards, titles):
+    """[Encoder, fine-tuned] hype detector: adds card["hype"]. Never breaks the run."""
+    try:
+        from . import hype
+        if not hype.available():
+            print("[hype] no model in docs/models/hype-minilm (run python -m train.hype); skipping")
+            return None
+        if COMPARE_INPUTS.exists():                      # original titles of older cards, when we still have them
+            for x in json.loads(COMPARE_INPUTS.read_text(encoding="utf-8")):
+                titles.setdefault(x["id"], x["title"])
+        t = time.time()
+        n = hype.annotate(cards, titles)
+        print(f"[hype] scored {n} cards in {time.time() - t:.1f}s")
+        return hype.summary(cards)
+    except Exception as e:
+        print(f"[hype] failed ({e}); continuing without it")
+        return None
+
+
 def save_compare_inputs(new_inputs, keep=100):
     old = json.loads(COMPARE_INPUTS.read_text(encoding="utf-8")) if COMPARE_INPUTS.exists() else []
     ids = {x["id"] for x in new_inputs}
@@ -339,9 +387,11 @@ def save_compare_inputs(new_inputs, keep=100):
     COMPARE_INPUTS.write_text(json.dumps(rows[:keep], indent=1, ensure_ascii=False), encoding="utf-8")
 
 
-def write_stats(cards, run, ml, dup_examples):
+def write_stats(cards, run, ml, dup_examples, hype_info=None):
     """docs/stats.json feeds the site's "How it works" page."""
     s = json.loads(STATS.read_text(encoding="utf-8")) if STATS.exists() else {}
+    if hype_info:
+        s["hype"] = hype_info
     s["runs"] = ([run] + s.get("runs", []))[:60]
     s["updated"] = run["time"]
     s["cards"] = len(cards)

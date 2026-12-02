@@ -1,8 +1,8 @@
 # AI News Flashcards
 
-A self-updating study deck of AI news, powered by **five kinds of AI models** and running entirely on free
-infrastructure. Every few hours GitHub Actions scans about 300 new stories from 14 sources, removes duplicates
-(by text *and* by meaning), predicts which ones matter, has an LLM write flashcards, illustrates the top ones with
+A self-updating study deck of AI news, powered by **seven kinds of AI models** and running entirely on free
+infrastructure. Every few hours GitHub Actions scans about 350 new stories from 25 sources, removes duplicates
+(by text *and* by meaning), predicts which ones matter, has an LLM write flashcards, flags hype and clickbait with a fine-tuned encoder, illustrates the top ones with
 a diffusion model, and publishes everything to a static site on GitHub Pages.
 
 **Live:** https://harshavardhanpampana.github.io/ai-news-flashcards/ · **How it works:** [`/about.html`](docs/about.html)
@@ -10,6 +10,8 @@ a diffusion model, and publishes everything to a static site on GitHub Pages.
 | Model family | Model | What it does here |
 |---|---|---|
 | **Encoder Transformer** | all-MiniLM-L6-v2 (22M params, fastembed/ONNX; transformers.js in the browser) | Semantic dedupe, related cards, search by meaning |
+| **Fine-tuned encoder** | MiniLM-L6 fine-tuned for clickbait/hype detection (PyTorch → int8 ONNX; onnxruntime + transformers.js) | Hype score on every card; style signal in the fact checker |
+| **NLI cross-encoder** | DeBERTa-v3-xsmall (MNLI + SNLI, int8 ONNX, transformers.js) | In-browser **fact checker**: does a trusted story support or contradict a claim? |
 | **Feedforward network** | MLP 384→128→classes (scikit-learn) | Predicts stars and category *before* the LLM; ranking uses it |
 | **LLM / Decoder Transformer** | gpt-oss-120b via Groq (Qwen, Gemini as automatic fallbacks) | Writes each card as strict JSON |
 | **Local decoders** | Qwen2.5-0.5B and 1.5B-Instruct (transformers, CPU) | Weekly head-to-head against the 120B API model |
@@ -19,7 +21,8 @@ a diffusion model, and publishes everything to a static site on GitHub Pages.
 
 ```
 fetch (RSS + APIs) ─▶ fuzzy dedupe ─▶ [Encoder] semantic dedupe ─▶ [FNN] MLP predicts stars/category
-   ─▶ rank top 36 + 4 random ─▶ [LLM] write cards ─▶ [Encoder] embed + related cards ─▶ cards.json / embeddings.json / stats.json
+   ─▶ rank top 36 + 4 random ─▶ [LLM] write cards ─▶ [Encoder] embed + related cards ─▶ [Fine-tuned encoder] hype score
+   ─▶ cards.json / embeddings.json / stats.json
                                                      └▶ (next job) [Diffusion] cover images ─▶ img/*.webp
 weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs ─▶ compare.json
 ```
@@ -29,7 +32,7 @@ weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs �
 | `update-flashcards` | every 6 h (GitHub runs it ~2×/day in practice) | fetch → ML → LLM → commit |
 | `generate-images` | after each successful update | SD-Turbo images for up to 8 new top cards |
 | `compare-models` | Mondays + on demand | 0.5B and 1.5B local decoders vs API model (15 new stories each per run, results accumulate) |
-| `tests` | every push | 18 unit tests (`pytest`) |
+| `tests` | every push | 27 unit tests (`pytest`) |
 
 **Design choices worth knowing**
 - **Exploration picks:** the MLP ranks stories before the LLM labels them, and is retrained on those labels. On its
@@ -49,6 +52,16 @@ weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs �
   re-enables all three scheduled workflows through the API.
 
 ## Results (measured on real data)
+
+- **Hype detector (fine-tuned):** on 3,200 held-out headlines, fine-tuned MiniLM gets
+  **99.4%** accuracy (F1 0.9941), vs 97.8% for an MLP on frozen
+  embeddings and 72.6% for a keyword list, so fine-tuning cuts errors by about 4×. Fine-tuned
+  DistilBERT (3× the size) reaches 99.3%, no better. The int8 ONNX export (23 MB) agrees with PyTorch on
+  99.5% of headlines.
+- **Fact checker:** on 36 hand-written claims (true paraphrases, wrong facts, made-up news) it gives the right verdict
+  **94%** of the time, and "supported" is right 100% of the time. On harder generated claims (long
+  technical key points, test half) it separates supported from not-supported 79% of the time with 82%
+  "supported" precision. DeBERTa beats MobileBERT and DistilBERT NLI. Details below.
 
 - **MLP vs LLM:** on a held-out 20% of ~980 cards, the MLP matches the LLM's category **80%** of the time
   (always-guess-most-common: 56%), its stars are exact **76%** and within ±1 **98%**. It has ~50K weights, about
@@ -81,6 +94,8 @@ pip install -r requirements-gen.txt
 | `python -m scraper.main --no-llm` / `--no-ml` | Test without the LLM / without the encoder and MLP |
 | `python -m gen.images` | Diffusion cover images (`IMAGES_PER_RUN`, default 8) |
 | `python -m gen.compare` | Local decoder vs API comparison (`COMPARE_N`, `LOCAL_MODEL`) |
+| `python -m train.hype` | Train the hype detector (needs torch + transformers), write `docs/hype.json`, export `docs/models/hype-minilm/` |
+| `python -m eval.factcheck_eval` | Measure the fact checker (3 NLI models) on claims built from the deck, write `docs/factcheck.json` |
 | `python -m eval.dedupe_eval` | Measure semantic vs fuzzy dedupe on live data |
 | `python -m pytest -q` | Unit tests |
 | `python -m http.server 8000 --directory docs` | Preview the site at http://localhost:8000 |
@@ -90,9 +105,17 @@ force a model; blank = auto-pick from what your key can use), `LLM_ORDER` (defau
 `MAX_CARDS_PER_RUN` (default 40). The site keeps the newest 1,000 cards from the last 14 days.
 
 ## Sources
-OpenAI, Google DeepMind, Google AI, Microsoft Research, NVIDIA, Hugging Face blog, BAIR, TechCrunch AI, The Verge AI,
-MIT Technology Review, Ars Technica (RSS) · arXiv cs.AI/LG/CL · HF Daily Papers · Hacker News (Algolia).
-Edit `scraper/config.py` to change them. (r/MachineLearning was dropped: Reddit now blocks automated feed access.)
+25 sources, all checked for fresh items in Nov 2026:
+- **Labs (RSS):** OpenAI, Google DeepMind, Google AI, Google Research, Microsoft Research, NVIDIA, Hugging Face blog,
+  Apple ML Research, Meta Engineering (ML), AWS Machine Learning, BAIR
+- **News (RSS):** TechCrunch AI, The Verge AI, Wired AI, MIT Technology Review, Ars Technica, IEEE Spectrum AI, The Decoder, Import AI
+- **Policy (RSS):** The Guardian AI, Politico Europe Tech (filtered to AI stories with `ai_only`)
+- **Research and open models (APIs):** arXiv cs.AI/LG/CL, HF Daily Papers, HF Trending Models (new original uploads from
+  the last 3 weeks; quantised, merged and "uncensored" re-uploads are skipped), Hacker News (Algolia)
+
+Edit `scraper/config.py` to change them. Not included: Anthropic and xAI disallow automated access in robots.txt, and
+the scraper respects it (their news still arrives via the outlets). Mistral's and Meta AI's pages have no dates, Qwen's
+blog stopped in 2025, and Reddit blocks automated feed access.
 
 ## Site features
 - **Magazine layout:** the top story is a large hero card (with its key points on the front), and 4–5 star stories
@@ -129,3 +152,66 @@ runs on CPU. SD-Turbo's license allows personal, non-commercial use.
 
 When you change `docs/style.css` or `docs/app.js`, bump the `?v=` number on their links in `docs/index.html`
 (GitHub Pages lets browsers cache files for 10 minutes).
+
+## Hype detector (fine-tuned encoder)
+
+**Question:** is a headline written to inform or to get clicks? AI news has a lot of hype, so every card gets a
+hype score, and the Fact check box (header button, or press `F`) also rates the wording of any claim you paste.
+
+- **Data:** the public clickbait corpus of Chakraborty et al. (2016): 16,000 clickbait headlines (BuzzFeed, Upworthy, …)
+  and 16,000 news headlines (NYT, Wikinews, …), split 80/10/10 with stratification and a fixed seed. Downloaded on first run
+  into `data/hype/`. `data/hype/ai_examples.json` holds 40 AI-news-style headlines we wrote ourselves (half hype, half plain)
+  as a small check outside the training domain. It's illustrative, not a benchmark.
+- **Models compared** on the same test split: a keyword list, an MLP on *frozen* MiniLM embeddings (the pipeline's
+  existing approach), and **full fine-tuning** of MiniLM-L6 (22M) and DistilBERT (66M) with AdamW, linear warm-up/decay,
+  and early stopping on validation F1.
+- **Shipped model:** fine-tuned MiniLM, exported to ONNX and quantised to int8 (~23 MB) in `docs/models/hype-minilm/`. The
+  pipeline runs it with onnxruntime (no PyTorch on the runner). The browser runs the same files with transformers.js.
+- **On every card:** `hype.score` is the probability that the outlet's original title is hype; `hype.headline` is the same for
+  the LLM's rewritten headline. That shows whether the LLM tones hype down.
+- **Limits:** it judges *style* (clickbait, sensational wording), not whether a story is true. Its training data is general
+  news, not AI news.
+
+Retrain: `pip install -r requirements.txt -r requirements-train.txt`, then `python -m train.hype` (about 15 min on an Apple M3,
+or `--skip distilbert` for a faster run). Cards keep their scores; delete the `hype` keys in `docs/cards.json` to rescore.
+
+## Fact checker (retrieval + NLI)
+
+**Question:** do trusted sources back a claim? Press **Fact check** (or `F`) on the site and paste a claim. Everything runs
+in the browser with transformers.js:
+
+1. **Retrieve.** MiniLM embeds the claim and takes the 5 most similar cards (cosine ≥ 0.36).
+2. **Verify.** Each card is split into sentences (headline, TL;DR, key points). A DeBERTa-v3-xsmall NLI cross-encoder reads
+   every (sentence, claim) pair: entailment / neutral / contradiction. Checking sentence by sentence (as FEVER-style fact
+   checkers do) works much better than feeding whole cards, because NLI models are trained on short premises.
+3. **Verdict.** If any sentence entails the claim (p ≥ 0.5), it's **Supported**. If not, and a sentence about the *same thing*
+   contradicts it, or gives a **different number in the same unit** ("$8 billion" vs "$81.3 billion"), it's **Contradicted**.
+   Otherwise it's **Not found in trusted sources**. "Same thing" means sentence similarity ≥ 0.4 and ≥ 50% shared words.
+   Without that check, MNLI models call any unrelated sentence a contradiction ("Apple acquires OpenAI" was "contradicted" by an
+   OpenAI charity story).
+4. **Style.** The fine-tuned hype detector rates the wording, so an unverified *and* clickbait-y claim gets an extra warning.
+
+**Evaluation** (`python -m eval.factcheck_eval`). Three claim sets:
+- **Generated** from the deck and split in half by card. Thresholds are chosen on the *dev* half and results reported on the *test* half.
+  *Supported* claims are key points whose facts also appear in the card's headline/TL;DR, with the key point hidden, so the
+  model has to match a paraphrase. *Contradicted* claims are the same with one number or company changed. *Made up* are
+  20 fake headlines (`data/factcheck_fabricated.json`).
+- **Hand-written** (`data/factcheck_real.json`): 36 claims typed the way a person would: 12 true paraphrases, 12 with a
+  wrong fact, 12 made-up news. This is the closest to real use, but we wrote them after reading the deck, so it's optimistic.
+
+| NLI model (int8) | Size | Supported vs not (test) | "Supported" precision (test) | Finds contradictions (test) | Hand-written, fully correct |
+|---|---|---|---|---|---|
+| MobileBERT (MNLI) | 27.0 MB | 70% | 59% | 29% | 89% |
+| DistilBERT (MNLI) | 67.6 MB | 67% | 55% | 26% | 92% |
+| DeBERTa-v3-xsmall (MNLI + SNLI) | 87.2 MB | 79% | 82% | 38% | 94% |
+
+**What changed when we tried to improve it** (DeBERTa, same claims): searching 5 stories instead of 3 raised retrieval
+recall from 71% to 79%. Searching by sentence instead of by card was worse (72%), so we didn't use it. Dropping the
+story-similarity rule (chosen on dev) improved generated-test accuracy from 49% to 51% and fake-claim handling from 80% to 90%.
+The wrong-number rule matters mostly when the NLI model reads a changed number as "neutral". The remaining misses are mostly
+retrieval: the right story isn't among the 5 found.
+
+**Limits:** it only knows the last 14 days of stories in the deck, so "not found" means "not reported here", not "false".
+It's tuned to be cautious: most mistakes are claims it couldn't confirm, not wrong verdicts. A changed number inside a long
+technical sentence is the hardest case. The claims come from the deck itself, so this is a sanity benchmark, not FEVER.
+The hand-written claims were written by us after reading the deck; claims from people who haven't seen it would be a fairer test.

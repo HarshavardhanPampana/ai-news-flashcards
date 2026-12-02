@@ -871,3 +871,72 @@ body.studying { overflow: hidden; }
 .seo-card h2 a { color: var(--text); text-decoration: none; }
 .seo-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .seo-meta { font-size: 12px !important; text-transform: capitalize; }
+
+/* ---------- Hype detector + fact check (from feature/fact-checker, restyled for paper cream) ---------- */
+.hype-badge { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 2px; white-space: nowrap;
+  color: var(--warn); background: color-mix(in srgb, var(--warn) 12%, transparent); }
+.orig-title { font-style: italic; color: var(--muted); }
+.hype-view { justify-content: center; }
+.hype-panel {
+  width: 100%; max-width: 600px; max-height: 100%; overflow: auto; overflow-x: hidden; padding: 20px 22px 18px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-hover);
+}
+.hype-panel h2 { margin: 0; font-family: var(--serif); font-size: 1.6rem; }
+.hype-intro { font-size: 14px; margin: 8px 0 14px; line-height: 1.5; }
+#hypeInput {
+  width: 100%; box-sizing: border-box; resize: vertical; min-height: 64px; padding: 10px 12px; font: inherit; font-size: 16px;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px;
+}
+#hypeInput:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.fc-row { display: flex; gap: 8px; align-items: stretch; }
+.fc-row textarea { flex: 1; }
+.fc-row .btn { height: auto; padding: 0 20px; }
+.fc-row .btn:disabled { opacity: .55; cursor: progress; }
+.hype-examples { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.fc-example { font: inherit; font-size: 12.5px; line-height: 1.35; text-align: left; max-width: 100%; padding: 5px 10px; cursor: pointer;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px; }
+.fc-example:hover { border-color: var(--accent); }
+.fc-example b { font-weight: 700; color: var(--muted); margin-right: 4px; }
+.hype-status { font-size: 12.5px; margin: 8px 0 0; min-height: 1em; }
+.fc-result { margin: 14px 0 4px; padding: 12px 14px; border-radius: 2px; --vc: var(--muted);
+  border: 1px solid color-mix(in srgb, var(--vc) 45%, var(--line)); background: color-mix(in srgb, var(--vc) 7%, var(--surface)); }
+.fc-result.v-supported { --vc: var(--good); }
+.fc-result.v-contradicted { --vc: var(--vermilion); }
+.fc-result.v-unverified { --vc: var(--star); }
+.fc-verdict { display: flex; gap: 12px; align-items: flex-start; }
+.fc-verdict .fc-icon { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  font-weight: 800; font-size: 15px; color: var(--surface); background: var(--vc); }
+.fc-verdict b { display: block; font-family: var(--serif); font-size: 1.15rem; color: var(--vc); }
+.fc-verdict span { font-size: 13.5px; color: var(--muted); }
+.fc-quote { margin: 12px 0 0; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 2px;
+  font-family: var(--serif); font-size: 15px; line-height: 1.45; }
+.fc-quote cite { display: block; margin-top: 6px; font-family: var(--sans); font-style: normal; font-size: 12px; color: var(--muted); }
+.fc-h { margin: 14px 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fc-ev { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.fc-ev li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; }
+.fc-ev button { display: flex; gap: 8px; align-items: baseline; text-align: left; font: inherit; font-size: 13px; line-height: 1.35;
+  padding: 7px 10px; border-radius: 2px; cursor: pointer; color: var(--text); border: 1px solid var(--line); background: var(--surface); }
+.fc-ev button::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c); transform: translateY(-1px); }
+.fc-ev button:hover { border-color: var(--c); }
+.fc-ev small { grid-column: 1 / -1; font-size: 11.5px; padding-left: 2px; }
+.fc-tag { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 2px; white-space: nowrap; color: var(--muted); background: var(--surface-2); }
+.fc-tag.sup { color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.fc-tag.con { color: var(--vermilion); background: color-mix(in srgb, var(--vermilion) 13%, transparent); }
+.fc-none { font-size: 13px; margin: 8px 0 0; }
+.hype-result { margin: 14px 0 4px; --p: 0%; --hc: var(--good); }
+.hype-result.is-hype { --hc: var(--warn); }
+.hype-read { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 6px; }
+.hype-read span { font-weight: 700; font-size: 13.5px; }
+.hype-read b { font-size: 1.1rem; color: var(--hc); font-variant-numeric: tabular-nums; }
+.hype-meter { height: 10px; border-radius: 2px; background: var(--surface-2); overflow: hidden; border: 1px solid var(--line); }
+.hype-meter span { display: block; height: 100%; width: var(--p); background: var(--hc); transition: width .45s ease, background .3s; }
+.hype-deck { font-size: 13.5px; margin: 12px 0 0; }
+.hype-deck:empty { display: none; }
+.hype-foot { font-size: 12.5px; margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); line-height: 1.5; }
+.hype-foot a { color: var(--accent); }
+@media (max-width: 640px) {
+  .top-actions #hypeOpen span { display: none; }
+  .fc-row { flex-direction: column; }
+  .fc-row .btn { height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .hype-meter span { transition: none; } }

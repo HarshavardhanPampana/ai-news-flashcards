@@ -1,13 +1,13 @@
 /* "How it works" page. Reuses the tokens and base styles from style.css. */
 
 /* one colour per model family (light / dark) */
-:root { --m-enc: #064f6e; --m-fnn: #71502f; --m-llm: #1c4286; --m-dec: #4f4086; --m-diff: #a62c37; }
+:root { --m-enc: #064f6e; --m-fnn: #71502f; --m-llm: #1c4286; --m-dec: #4f4086; --m-diff: #a62c37; --m-hype: #437742; --m-nli: #004f46; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; }
+  :root:not([data-theme="light"]) { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; --m-hype: #b5d98a; --m-nli: #7fd1c0; }
 }
-:root[data-theme="dark"] { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; }
+:root[data-theme="dark"] { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; --m-hype: #b5d98a; --m-nli: #7fd1c0; }
 .enc { --mc: var(--m-enc); } .fnn { --mc: var(--m-fnn); } .llm { --mc: var(--m-llm); }
-.dec { --mc: var(--m-dec); } .diff { --mc: var(--m-diff); }
+.dec { --mc: var(--m-dec); } .diff { --mc: var(--m-diff); } .hype { --mc: var(--m-hype); } .nli { --mc: var(--m-nli); }
 
 /* ---------- page and sections ---------- */
 .brand { text-decoration: none; color: inherit; }
@@ -122,3 +122,17 @@ table.runs tr.ref td { color: var(--muted); }
   }
   .about-dateline span:first-child, .about-dateline b { color: var(--text); font-weight: 700; }
 }
+
+/* ---------- fact checker + hype detector sections (from feature/fact-checker) ---------- */
+.runs tr.ship td { background: color-mix(in srgb, var(--m-hype) 10%, transparent); }
+.runs td.num, .runs th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.ship-tag { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 2px; margin-left: 6px;
+  color: var(--surface); background: var(--m-hype); }
+.table-scroll { overflow-x: auto; }
+.table-scroll table.runs th { white-space: normal; vertical-align: bottom; }
+.conf td.hit { background: color-mix(in srgb, var(--m-nli) 12%, transparent); font-weight: 700; }
+.fc-ex { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.fc-ex li { font-size: 13.5px; line-height: 1.4; }
+.fc-ex .v { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 2px; margin-right: 6px; background: var(--surface-2); }
+.fc-ex .v.ok { color: var(--good); } .fc-ex .v.bad { color: var(--vermilion); }
+.fc-ex q { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }
