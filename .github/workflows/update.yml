@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in docs/cards.json docs/embeddings.json docs/stats.json data/seen.json data/compare_inputs.json; do
+          for f in docs/cards.json docs/concepts.json docs/embeddings.json docs/stats.json data/seen.json data/compare_inputs.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           git diff --staged --quiet || git commit -m "chore: update flashcards"

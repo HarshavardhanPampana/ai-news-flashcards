@@ -1,47 +1,73 @@
-/* "How it works" page. Reuses the tokens from style.css */
-/* model colours, exact Wada colours: Vandar Poel's Blue, Pale Raw Umber, Deep Lyons Blue, Violet, Carmine Red
-   (dark: Calamine Blue, Yellow Ocher, Pale King's Blue 2, Grayish Lavender 1, Corinthian Pink) */
+/* "How it works" page. Reuses the tokens and base styles from style.css. */
+
+/* one colour per model family (light / dark) */
 :root { --m-enc: #064f6e; --m-fnn: #71502f; --m-llm: #1c4286; --m-dec: #4f4086; --m-diff: #a62c37; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; }
 }
 :root[data-theme="dark"] { --m-enc: #78cdd0; --m-fnn: #e2b540; --m-llm: #a7d4e4; --m-dec: #b5b1d8; --m-diff: #f8b6ba; }
-
-.about { padding-bottom: 48px; }
-.about section { margin-top: 34px; }
-.about h2 { font-size: 1.3rem; letter-spacing: -.01em; margin: 0 0 6px; }
-.about h3 { font-size: 1rem; margin: 0 0 10px; }
-.lead { margin: 0 0 16px; max-width: 760px; }
-
-.hero-stats { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 10px; }
-.hero-stats.small { margin: 0 0 16px; }
-.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow); }
-.stat b { display: block; font-size: 1.6rem; font-weight: 800; letter-spacing: -.02em; }
-.stat span { font-size: 12.5px; color: var(--muted); }
-
-.flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.flow li { display: flex; gap: 14px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line);
-  border-radius: 14px; padding: 12px 16px; box-shadow: var(--shadow); border-left: 4px solid var(--line); }
-.flow li p { margin: 3px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
-.flow li em { font-style: normal; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; margin-left: 6px;
-  vertical-align: 2px; color: var(--mc); background: color-mix(in srgb, var(--mc) 14%, transparent); }
-.step { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 800;
-  font-size: 13px; background: var(--surface-2); color: var(--muted); }
-.flow li.m { border-left-color: var(--mc); }
-.flow li.m .step { background: color-mix(in srgb, var(--mc) 16%, transparent); color: var(--mc); }
 .enc { --mc: var(--m-enc); } .fnn { --mc: var(--m-fnn); } .llm { --mc: var(--m-llm); }
 .dec { --mc: var(--m-dec); } .diff { --mc: var(--m-diff); }
 
+/* ---------- page and sections ---------- */
+.brand { text-decoration: none; color: inherit; }
+.about { padding-bottom: 48px; }
+.about section { margin-top: 28px; padding-top: 20px; border-top: 3px double var(--line); }
+.about > section:first-child { margin-top: 20px; padding-top: 0; border-top: 0; }   /* sits right under the header rule */
+.about h2 { font-family: var(--serif); font-size: 1.7rem; margin: 0 0 6px; }
+.about h3 { font-size: 1rem; margin: 0 0 10px; }
+.lead { margin: 0 0 16px; max-width: 70ch; }
+
+/* every box on the page: same paper surface, hairline border, square corners */
+.stat, .flow li, .model, .panel, .cmp .side, .sw {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 2px;
+}
+
+/* ---------- headline numbers ---------- */
+.hero-stats { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 10px; }
+.hero-stats.small { margin: 0 0 16px; }
+.stat { padding: 14px 16px; }
+.stat b { display: block; font-family: Georgia, serif; font-size: 2rem; font-weight: 800; letter-spacing: -.02em; }
+.stat span { font-size: 12.5px; color: var(--muted); }
+
+/* ---------- pipeline steps: the number and the pill carry the model colour ---------- */
+.flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.flow li { display: flex; gap: 14px; align-items: flex-start; padding: 12px 16px; }
+.flow li p { margin: 3px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.flow li em {
+  font-style: normal; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 2px; margin-left: 6px;
+  vertical-align: 2px; color: var(--mc); background: color-mix(in srgb, var(--mc) 14%, transparent);
+}
+.step {
+  flex: none; width: 28px; height: 28px; border-radius: 2px; display: grid; place-items: center;
+  font-weight: 800; font-size: 13px; font-variant-numeric: tabular-nums; background: var(--surface-2); color: var(--muted);
+}
+.flow li.m .step { background: color-mix(in srgb, var(--mc) 16%, transparent); color: var(--mc); }
+
+/* ---------- models: family as the heading, a colour dot, the model id as code ---------- */
 .models { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
-.model { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--mc); border-radius: 14px;
-  padding: 14px 16px; box-shadow: var(--shadow); }
-.model .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--mc); }
-.model b { display: block; margin: 4px 0; font-size: 15px; word-break: break-word; }
+.model { padding: 14px 16px; }
+.model b { display: flex; align-items: flex-start; gap: 8px; font-size: 16px; line-height: 1.3; }
+.model b::before { content: ""; flex: none; width: 10px; height: 10px; margin-top: .4em; border-radius: 50%; background: var(--mc); }
+.model code {
+  display: block; margin: 6px 0 4px; font-size: 13px; color: var(--text); word-break: break-word;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
 .model p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
 
+/* ---------- measured results ---------- */
 .results { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
-.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; box-shadow: var(--shadow); min-width: 0; }
-.panel.wide { margin-top: 12px; overflow-x: auto; }
+.panel { padding: 16px; min-width: 0; }
+.panel.wide {
+  margin-top: 12px; overflow-x: auto;
+  /* when the table is wider than the panel, a soft shadow shows there is more to scroll to */
+  background:
+    linear-gradient(to right, var(--surface) 30%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--surface) 30%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, .24), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, .24), transparent) right / 14px 100% no-repeat scroll,
+    var(--surface);
+}
 .bars { display: grid; gap: 10px; }
 .barrow { display: grid; grid-template-columns: minmax(110px, 38%) 1fr auto; gap: 10px; align-items: center; font-size: 13.5px; }
 .barrow .track { height: 10px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
@@ -50,7 +76,7 @@
 .barrow b { font-variant-numeric: tabular-nums; min-width: 3.2em; text-align: right; }
 .note { font-size: 12.5px; color: var(--muted); margin: 12px 0 0; line-height: 1.5; }
 .dups { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.dups li { font-size: 13px; line-height: 1.4; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); }
+.dups li { font-size: 13px; line-height: 1.4; padding: 8px 10px; border-radius: 2px; background: var(--surface-2); }
 .dups .sim { float: right; font-weight: 700; color: var(--m-enc); margin-left: 8px; }
 .dups .vs { display: block; color: var(--muted); }
 
@@ -59,27 +85,35 @@ table.runs th, table.runs td { text-align: right; padding: 7px 8px; border-botto
 table.runs th:first-child, table.runs td:first-child { text-align: left; }
 table.runs th { color: var(--muted); font-weight: 600; font-size: 12px; }
 
+/* ---------- the same story from two decoders ---------- */
 .cmp { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; margin-bottom: 16px; }
 .cmp-head { grid-column: 1 / -1; font-weight: 700; font-size: 14px; margin-top: 8px; }
 .cmp-head a { font-weight: 500; font-size: 12.5px; margin-left: 6px; }
-.cmp .side { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--mc); border-radius: 14px;
-  padding: 14px; box-shadow: var(--shadow); min-width: 0; }
-.cmp .side .who { font-size: 11.5px; font-weight: 700; color: var(--mc); text-transform: uppercase; letter-spacing: .04em; }
+.cmp .side { padding: 14px; min-width: 0; }
+.cmp .side .who { display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 700; color: var(--mc); }
+.cmp .side .who::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mc); }
 .cmp .side h4 { margin: 6px 0; font-size: 14.5px; line-height: 1.35; }
 .cmp .side p, .cmp .side li { font-size: 13px; line-height: 1.5; }
 .cmp .side ul { padding-left: 18px; margin: 6px 0; }
 .cmp .side .meta2 { font-size: 12px; color: var(--muted); }
 .cmp .bad { color: var(--warn); font-weight: 600; }
-.empty-note { padding: 18px; border: 1px dashed var(--line); border-radius: 14px; color: var(--muted); font-size: 14px; }
-@media (max-width: 640px) { .cmp { grid-template-columns: 1fr; } }
+.empty-note { padding: 18px; border: 1px dashed var(--line); border-radius: 2px; color: var(--muted); font-size: 14px; }
 
-/* Washi & Sumi */
-.stat, .flow li, .model, .panel, .cmp .side { border-radius: 10px; box-shadow: var(--shadow); }
-.flow li em, .model .tag { letter-spacing: .05em; }
-.dups li { border-radius: 7px; }
+/* ---------- colours, read live from the stylesheet ---------- */
 .swatches { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); }
-.sw { display: grid; grid-template-columns: 40px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px; }
-.sw .chip-c { grid-row: 1 / 3; width: 40px; height: 40px; border-radius: 7px; border: 1px solid var(--line); }
+.sw { display: grid; grid-template-columns: 40px 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 10px; }
+.sw .chip-c { grid-row: 1 / 3; width: 40px; height: 40px; border-radius: 2px; border: 1px solid var(--line); }
 .sw b { font-size: 13.5px; }
 .sw span:last-child { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) { .cmp { grid-template-columns: 1fr; } }
+
+/* desktop: the front page's masthead rules, a heavy rule over a dateline over a thin rule */
+@media (min-width: 641px) {
+  .about-mast { border-top: 3px solid var(--text); border-bottom: 1px solid var(--text); }
+  .about-dateline {
+    display: flex; justify-content: space-between; gap: 24px; margin: 0; padding: 7px 0 6px;
+    font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums;
+  }
+  .about-dateline span:first-child, .about-dateline b { color: var(--text); font-weight: 700; }
+}

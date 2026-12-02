@@ -9,23 +9,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
-  <link rel="stylesheet" href="about.css?v=4">
+  <link rel="stylesheet" href="style.css?v=38">
+  <link rel="stylesheet" href="about.css?v=8">
   <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
 </head>
 <body>
   <header class="top">
     <div class="wrap top-row">
-      <a class="brand" href="./" style="text-decoration:none;color:inherit">
+      <div class="brand">
         <img src="icon.svg" alt="" width="34" height="34">
         <div>
           <h1>How it works</h1>
           <p class="muted" id="updated">Five AI models, one self-updating pipeline</p>
         </div>
-      </a>
+      </div>
       <div class="top-actions"><a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a></div>
     </div>
   </header>
+  <div class="wrap hide-sm"><div class="about-mast"><p id="aboutDateline" class="about-dateline"></p></div></div>
 
   <main class="wrap about">
     <section class="hero-stats" id="heroStats"></section>
@@ -51,7 +52,10 @@
         <li class="m enc"><span class="step">6</span><div><b>Related cards + search index <em>Encoder</em></b><p>New cards are
           embedded. The 4 nearest neighbours become "Related stories", and the vectors power search by meaning in your
           browser.</p></div></li>
-        <li class="m diff"><span class="step">7</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
+        <li class="m llm"><span class="step">7</span><div><b>Concepts <em>LLM · decoder</em></b><p>The technical terms in the
+          cards are merged into one index (spellings, plurals and acronyms like MoE become one entry), linked to every card
+          that mentions them, and defined in plain words a few batches per run.</p></div></li>
+        <li class="m diff"><span class="step">8</span><div><b>Cover images <em>Diffusion</em></b><p>A follow-up job runs
           SD-Turbo (one-step Stable Diffusion) on CPU to illustrate the most important new cards.</p></div></li>
         <li class="m dec"><span class="step">★</span><div><b>Weekly model comparison <em>Local decoder</em></b><p>A 0.5B-parameter
           open model (Qwen2.5) runs locally on the same inputs, and we measure how close it gets to the 120B API model.</p></div></li>
@@ -61,15 +65,15 @@
     <section>
       <h2>Models</h2>
       <div class="models">
-        <div class="model enc"><span class="tag">Encoder Transformer</span><b>all-MiniLM-L6-v2</b>
+        <div class="model enc"><b>Encoder Transformer</b><code>all-MiniLM-L6-v2</code>
           <p>22M params · 384-d embeddings · runs in the pipeline <i>and</i> in your browser (transformers.js)</p></div>
-        <div class="model fnn"><span class="tag">Feedforward network</span><b>MLP (384 → 128 → classes)</b>
+        <div class="model fnn"><b>Feedforward network</b><code>MLP (384 → 128 → classes)</code>
           <p id="mlpParams">scikit-learn · retrained every run on the LLM's own labels</p></div>
-        <div class="model llm"><span class="tag">LLM · Decoder Transformer</span><b id="apiModel">gpt-oss-120b</b>
+        <div class="model llm"><b>LLM (decoder Transformer)</b><code id="apiModel">gpt-oss-120b</code>
           <p>via Groq's free API · Gemini as backup · JSON output mode</p></div>
-        <div class="model dec"><span class="tag">Local decoder</span><b id="localModel">Qwen2.5-0.5B-Instruct</b>
+        <div class="model dec"><b>Local decoder</b><code id="localModel">Qwen2.5-0.5B-Instruct</code>
           <p>Hugging Face transformers on CPU · compared against the API model</p></div>
-        <div class="model diff"><span class="tag">Diffusion model</span><b id="imgModel">SD-Turbo</b>
+        <div class="model diff"><b>Diffusion model</b><code id="imgModel">SD-Turbo</code>
           <p id="imgInfo">1 denoising step · 512×512 → 448×280 WebP</p></div>
       </div>
     </section>
@@ -83,7 +87,7 @@
       <div class="panel wide" id="runsPanel"><h3>Recent runs</h3><p class="muted">Loading…</p></div>
     </section>
 
-    <section id="compareSection">
+    <section id="compareSection" hidden>
       <h2>Same story, two decoders</h2>
       <p class="muted lead">Identical prompt and input. On the left, the 120B model the site uses; on the right, a 0.5B model
         running on a laptop-class CPU.</p>
@@ -93,11 +97,7 @@
 
     <section>
       <h2>Colours</h2>
-      <p class="muted lead">Every colour on this site comes from <b>Sanzo Wada's <i>A Dictionary of Color
-        Combinations</i></b> (1933–34), a classic Japanese study of colour harmony, using the values published at
-        <a href="https://www.wada-sanzo-colors.com/combinations/classic/all" target="_blank" rel="noopener">wada-sanzo-colors.com</a>.
-        Light mode is built on Ivory Buff paper with Deep Lyons Blue (in the spirit of combination #126); dark mode is a forest
-        night of Deep Slate Green with Naples Yellow text and Coral Red (combination #166). Each colour was checked for WCAG AA contrast.</p>
+      <p class="muted lead">The colours the site uses right now, read live from its stylesheet: paper, ink and accent, then one colour per story category. Switch your system to dark mode to see the night edition.</p>
       <div class="swatches" id="swatches"></div>
     </section>
 
@@ -108,6 +108,6 @@
         <b>Total cost: $0</b>. Everything runs on free tiers.</p>
     </section>
   </main>
-  <script src="about.js?v=3"></script>
+  <script src="about.js?v=5"></script>
 </body>
 </html>

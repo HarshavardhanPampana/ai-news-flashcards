@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>AI News Flashcards</title>
   <meta name="description" content="Self-updating flashcards of the latest AI research, model releases and industry news.">
-  <meta name="theme-color" content="#f7edd8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#112f2c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#E6ECE7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121A16" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=38">
   <script>
     // apply saved theme before paint (no flash)
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
@@ -28,21 +28,21 @@
         <div>
           <h1>AI News Flashcards</h1>
           <p id="updated" class="muted">Loading…</p>
-          <a class="how-sm" href="about.html">How it works →</a>
+          <a class="how-sm" href="about.html">How it works</a>
         </div>
       </div>
       <div class="top-actions">
         <a class="btn how-lg" href="about.html" title="How the AI pipeline works">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg>
           <span>How it works</span>
         </a>
         <button id="pick" class="btn" type="button" title="Swipe to pick the cards you want (P)">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm5 13.5 3.6-3.6a2.2 2.2 0 0 0-3.1-3.1l-.5.5-.5-.5a2.2 2.2 0 0 0-3.1 3.1z"/></svg>
-          <span>Pick</span>
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="12" height="16" rx="1.5"/><path d="M8.5 21H18a1.5 1.5 0 0 0 1.5-1.5V7"/><path d="m11 14.2-2.4-2.4a1.5 1.5 0 0 1 2.1-2.1l.3.3.3-.3a1.5 1.5 0 0 1 2.1 2.1z"/></svg>
+          <span>Pick<span class="hide-sm"> cards</span></span>
         </button>
         <button id="study" class="btn primary" type="button" title="Study one card at a time (S)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          <span>Study</span>
+          <span>Study<span class="hide-sm"> mode</span></span>
         </button>
         <button id="theme" class="btn icon" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">
           <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
@@ -52,24 +52,50 @@
     </div>
 
     <div class="wrap">
+      <section class="edition" aria-label="Latest edition">
+        <p id="dateline" class="dateline hide-sm"></p>
+        <div class="edition-main">
+          <h2 id="editionTitle" class="hide-lg">The latest in AI.</h2>
+          <p class="hide-lg">Each story is a flashcard. Read the summary, then flip it for the key points and why it matters.</p>
+          <h2 id="editionName" class="hide-sm"></h2>
+          <p id="editionFacts" class="edition-facts hide-sm"></p>
+        </div>
+        <aside class="edition-note hide-lg"><span>Latest edition</span><strong id="editionDate"></strong><small id="editionCount"></small></aside>
+        <aside class="deck-box hide-sm" id="deckBox" aria-label="Your deck" aria-live="polite"></aside>
+        <div id="editionMix" class="mix mix-lg hide-sm" role="img"></div>
+      </section>
+    </div>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <div class="wrap">
       <div class="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke-width="2"/><path d="m20 20-4-4" stroke-width="2" stroke-linecap="round"/></svg>
-        <input id="search" type="search" placeholder="Search headlines, companies, tags…  ( / )" aria-label="Search cards" autocomplete="off">
-        <button id="semToggle" class="sem" type="button" aria-pressed="false"
-                title="Search by meaning with an AI encoder model (MiniLM) that runs in your browser">✨ <span>Meaning</span></button>
+        <input id="search" type="search" placeholder="Search headlines, companies, tags…" aria-label="Search cards" autocomplete="off">
+        <kbd class="slash-hint" aria-hidden="true">/</kbd>
+        <div class="search-mode" role="group" aria-label="Search mode">
+          <button id="kwToggle" class="kw" type="button" aria-pressed="true"
+                  title="Find cards that contain these exact words">Keywords</button>
+          <button id="semToggle" class="sem" type="button" aria-pressed="false"
+                  title="Find cards about a topic, even if they use different words (an AI model that runs in your browser)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg><span>AI search</span></button>
+        </div>
       </div>
       <p id="semStatus" class="sem-status muted" hidden aria-live="polite"></p>
 
       <div id="chips" class="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+  </div>
 
+  <div class="wrap controls">
       <div class="filters">
         <div class="seg" role="group" aria-label="Time range" id="time">
           <button type="button" data-v="all" class="on">All</button>
-          <button type="button" data-v="new">New</button>
-          <button type="button" data-v="today">Today</button>
-          <button type="button" data-v="week">This week</button>
+          <button type="button" data-v="foryou" title="Stories like the ones you marked “Got it” or kept">For you</button>
+          <button type="button" data-v="today" title="Cards added in the 24 hours before the latest update"><span class="hide-sm">Last </span>24 hours</button>
+          <button type="button" data-v="week" title="Cards added in the 7 days before the latest update">This week</button>
         </div>
-        <div class="selects">
+        <button id="gotFilter" class="btn quick" type="button" aria-pressed="false" title="Show only the cards you marked “Got it”">✓ Got it <span class="n">0</span></button>
+        <details class="filter-panel" id="filterPanel"><summary>Filters &amp; sort <span id="filterBadge" class="filter-badge" hidden></span></summary><div class="selects">
           <label class="sel"><span>Importance</span>
             <select id="importance">
               <option value="1">Any</option>
@@ -82,6 +108,7 @@
             <select id="review">
               <option value="">All cards</option>
               <option value="picked">♥ My picks</option>
+              <option value="due">Due for review</option>
               <option value="todo">Not reviewed</option>
               <option value="again">Review again</option>
               <option value="got">Got it</option>
@@ -93,26 +120,88 @@
               <option value="new">Newest first</option>
             </select>
           </label>
-        </div>
+        </div></details>
       </div>
 
       <div class="status-row">
-        <p id="count" class="muted" aria-live="polite"></p>
+        <div class="count-wrap"><p id="count" class="muted" aria-live="polite"></p><button id="clearAll" class="linkbtn" type="button" hidden>Clear filters</button></div>
+        <button id="dueLink" class="linkbtn due-link" type="button" hidden></button>
         <div class="progress" title="Cards you've marked “Got it”">
           <div class="bar"><span id="bar"></span></div>
           <span id="progress" class="muted"></span>
         </div>
       </div>
-    </div>
-  </header>
+      <p id="firstTip" class="first-tip" hidden>
+        <span>New here? Tap any card to flip it for the key points. Mark it <b>Got it</b> or <b>Again</b> to track what you've learned.</span>
+        <button type="button" id="firstTipClose" class="linkbtn">Dismiss</button>
+      </p>
+  </div>
 
   <main id="grid" class="wrap grid"></main>
-  <p class="wrap hint muted">Tip: click a card to flip it · <kbd>P</kbd> to swipe-pick cards · <kbd>S</kbd> for study mode · <kbd>/</kbd> to search</p>
+  <p class="wrap hint muted">Move between cards with the arrow keys, flip with <kbd>Enter</kbd>. Press <kbd>?</kbd> for all keyboard shortcuts.</p>
+
+  <!-- Concept explorer: one technical term, explained, with the cards that mention it -->
+  <div id="conceptView" class="keys concept" hidden role="dialog" aria-modal="true" aria-labelledby="conceptTitle">
+    <div class="keys-panel">
+      <div class="keys-head">
+        <h2 id="conceptTitle"></h2>
+        <button id="conceptClose" class="btn icon" type="button" aria-label="Close (Esc)">✕</button>
+      </div>
+      <p id="conceptAlias" class="concept-alias" hidden></p>
+      <p id="conceptDef" class="concept-def"></p>
+      <p id="conceptMeta" class="concept-meta"></p>
+      <h3>Stories that mention it</h3>
+      <div id="conceptCards" class="concept-cards"></div>
+      <div class="concept-actions"><button type="button" class="btn primary" data-do="study-concept"></button></div>
+    </div>
+  </div>
+
+  <!-- Keyboard shortcuts -->
+  <div id="keysView" class="keys" hidden role="dialog" aria-modal="true" aria-labelledby="keysTitle">
+    <div class="keys-panel">
+      <div class="keys-head">
+        <h2 id="keysTitle">Keyboard shortcuts</h2>
+        <button id="keysClose" class="btn icon" type="button" aria-label="Close (Esc)">✕</button>
+      </div>
+      <div class="keys-cols">
+        <section>
+          <h3>Browsing cards</h3>
+          <dl>
+            <dt><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Move between cards</dd>
+            <dt><kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></dt><dd>Move between cards</dd>
+            <dt><kbd>Enter</kbd> or <kbd>Space</kbd></dt><dd>Flip the card</dd>
+            <dt><kbd>G</kbd> or <kbd>1</kbd></dt><dd>Mark “Got it”</dd>
+            <dt><kbd>A</kbd> or <kbd>2</kbd></dt><dd>Mark “Again”</dd>
+            <dt><kbd>O</kbd></dt><dd>Open the source article</dd>
+            <dt><kbd>C</kbd></dt><dd>Copy a link to the card</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Flip back, or leave the card</dd>
+          </dl>
+        </section>
+        <section>
+          <h3>Anywhere</h3>
+          <dl>
+            <dt><kbd>/</kbd></dt><dd>Search</dd>
+            <dt><kbd>S</kbd></dt><dd>Study mode</dd>
+            <dt><kbd>P</kbd></dt><dd>Pick cards</dd>
+            <dt><kbd>?</kbd></dt><dd>Show this list</dd>
+          </dl>
+          <h3>Study mode</h3>
+          <dl>
+            <dt><kbd>Space</kbd></dt><dd>Flip the card</dd>
+            <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous or next card</dd>
+            <dt><kbd>1</kbd> / <kbd>2</kbd></dt><dd>Got it / Again</dd>
+            <dt><kbd>Esc</kbd></dt><dd>Close</dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </div>
 
   <!-- Study mode -->
   <div id="studyView" class="study" hidden role="dialog" aria-modal="true" aria-label="Study mode">
     <div class="study-top">
       <span id="studyPos" class="muted"></span>
+      <div class="study-progress" aria-hidden="true"><span id="studyBar"></span></div>
       <button id="studyClose" class="btn icon" type="button" aria-label="Close study mode (Esc)">✕</button>
     </div>
     <div id="studyStage" class="study-stage"></div>
@@ -140,6 +229,6 @@
     <p class="muted study-help">Swipe or drag: right = keep, left = skip · tap to peek at the back · ← → keys</p>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=28"></script>
 </body>
 </html>

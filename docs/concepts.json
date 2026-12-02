@@ -1,0 +1,6315 @@
+{
+ "updated": "2026-11-30T05:03:21+00:00",
+ "concepts": [
+  {
+   "id": "large-language-model",
+   "term": "Large language models",
+   "aliases": [
+    "LLM"
+   ],
+   "definition": "",
+   "cards": [
+    "774d9e56b7ae53aa",
+    "b5a755e51d76fef3",
+    "b6bef84628be4aee",
+    "5ac53a30c09021a1",
+    "83fe5430a4ee5df0",
+    "4582cc8882c12f70",
+    "a7a0eb1741bb7fca",
+    "ab0cd7e6b2841f09",
+    "bba2c81dd6b2ce18",
+    "cc36a14ae281daa9",
+    "e930ca6c02d4ca5d",
+    "1c013b363c30d60c",
+    "b75cf0f82f2942cf",
+    "7b3febd5b7776b0c",
+    "6717576b9778057c",
+    "ce423dc885520d15",
+    "8ee50572f79b5048",
+    "1729f775f6187ada",
+    "c42ca8f219e62b8c",
+    "a60a79137558956a",
+    "30d463386b152b16",
+    "790b2e1d548e5cac",
+    "99849f769c13af32",
+    "5e57d423bc79ab67",
+    "9ff08b6f7f73b85a",
+    "71d7a8ddbc528130",
+    "80b6d0407b0410e7",
+    "c9294b80ec1c2553",
+    "33676c13f305abc9",
+    "86ca62b70587c03e",
+    "3169e03151a4361e",
+    "15545c0e8aff21c7",
+    "02e91c69886aa68e",
+    "7655b154f433b6c9",
+    "97d3633bdcb38575",
+    "3c4f4993adcaa465",
+    "89ccf4ed8f1ba61e",
+    "fa8c587dca267802",
+    "c2eb21d93e7a9ba0",
+    "ed15daefee211dec",
+    "7d92970fba35bd74",
+    "9d28b97a9c7b1e93",
+    "1e2cfe3c8e8aa902",
+    "febede2eb69795c6",
+    "aaacea95c7721ed3",
+    "399e786b295dfb8e",
+    "107a1136714dcf84",
+    "7cf064159bf95f42",
+    "5b35519867ea111a",
+    "b014c2bf13f4b6d6",
+    "f00d83341f65cba8",
+    "1e691e4e9e009867",
+    "ae40aefe8ddf6023",
+    "694c53c6c7341f2b",
+    "46b23216abae332a",
+    "f689168723dc030d",
+    "36154cf86ff08e24",
+    "dadbf252c424fc66",
+    "e1a5ad928bbd2e8f",
+    "496ff8a0ac126192",
+    "5cea63d09933ac34",
+    "56f97d3b31580f3f",
+    "a036bb1a5f383372",
+    "62671662bfc59c1e",
+    "b5c8370aae01dd98",
+    "1c343af691bcf876",
+    "49221946abd3ac9a",
+    "b05d343c10cc2e5d",
+    "15712514dcdfa437",
+    "014e32d15c159478",
+    "e1f0b026991195d1",
+    "84417c012de9e02b",
+    "4b6efe4e39bbfb9c",
+    "979c445d2a85e8c9",
+    "718c87c9a039ea20",
+    "2ab8c10b884caf35",
+    "758d12d47041d506",
+    "810174789d076d69",
+    "499976ca057bb90b",
+    "950ac38f23f2d5a7",
+    "3b0f28bc12a6e3ed",
+    "c31b767205357ad2",
+    "aea9277550c47ad7",
+    "ab2819953b58dc32",
+    "eb6c6ac62da451f0"
+   ],
+   "count": 85,
+   "first_seen": "2026-11-13T19:55:09.218008+00:00",
+   "last_seen": "2026-11-26T22:25:51.641607+00:00"
+  },
+  {
+   "id": "reinforcement-learning",
+   "term": "Reinforcement learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e2aca7c0bded90b3",
+    "f7ae15b5d98cc10d",
+    "a2124464d7a0a7b0",
+    "0244f1ae7e45a07c",
+    "eac633f2060a9c9c",
+    "b15396b236db2a0c",
+    "b6d8986dac67a474",
+    "cb815125828299a9",
+    "def95eb3892b8320",
+    "c01600d4160315a4",
+    "df180c06dc6caa72",
+    "4b0509310e9e561a",
+    "63edcc35cf241a29",
+    "f37a914567128be7",
+    "770fedf6fe7a73a6",
+    "66c76a27a7166cf5",
+    "f717d7d51a9f2328",
+    "a5da1cd3fabed826",
+    "5ed4e8911b4bb11b",
+    "99849f769c13af32",
+    "3cb6f8957f1309aa",
+    "9ff08b6f7f73b85a",
+    "22dd9012d9d3f330",
+    "a1bab071a14f561f",
+    "b03c94474886f6eb",
+    "b105c1327912640b",
+    "67102c2e5d7a38fa",
+    "18035299a75f5962",
+    "279185ff611e2406",
+    "5c37229c595324bf",
+    "1e060931f4b40f09",
+    "e92b96b00887cdea",
+    "47ddbf71e00ceb23",
+    "ab298121176b2f09",
+    "63f0f7ee2cf50c46",
+    "1e691e4e9e009867",
+    "6b2104dfb87053c4",
+    "bec2bf62ad1fcaaa",
+    "7057ef2f122819e2",
+    "9d04df52e96cbcfe",
+    "1711dfbcefcd2e40",
+    "70ee11332df2f44d",
+    "4495b5019a891c25",
+    "c90b67eab9aeb8d9",
+    "e5dc97b072d734e3",
+    "3571f310e38db4f8",
+    "2696a13a373f0122"
+   ],
+   "count": 47,
+   "first_seen": "2026-11-14T06:38:09.301141+00:00",
+   "last_seen": "2026-11-26T22:22:39.245121+00:00"
+  },
+  {
+   "id": "multimodal",
+   "term": "Multimodal",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "57017ac735e46aec",
+    "16f0b60da1ddcdc3",
+    "6717576b9778057c",
+    "bac0ca0a625efd79",
+    "437ba97640cd8007",
+    "50feeb157090174b",
+    "86f67f24e8a381f6",
+    "5f2128d111ed145a",
+    "00b1dbe5a0c29055",
+    "fdd45df45b7d7ead",
+    "4d53726a4244438f",
+    "60e40361655d6751",
+    "82ab1241fac3e48a",
+    "20846ea7ff45137b",
+    "80b6d0407b0410e7",
+    "b7b630b2fe964f78",
+    "4b17f79747b00f07",
+    "b105c1327912640b",
+    "15545c0e8aff21c7",
+    "7fe8cccac47143a5",
+    "a329da690f58fbc4",
+    "c2eb21d93e7a9ba0",
+    "d48bd8c2551a0146",
+    "763260d43b5a1a14",
+    "1e2cfe3c8e8aa902",
+    "eb4d2df7b7187bdc",
+    "3b627af7791cfed8",
+    "5fb85d77dd564180",
+    "77e0a0e89a0e9524",
+    "ee39fc71f328b43e",
+    "0cdac5c6e4a67a41",
+    "63dbb81e2a2d11bd",
+    "98fe335335aa7e57",
+    "720286b4961b1931",
+    "16e0f52e6513b68f",
+    "afd27e183f629e39",
+    "4583d7c7c1c11e80",
+    "e87a4535763a3f27",
+    "cdf4593682f9d3d6",
+    "4222a880b859317a",
+    "121bd2762da89733",
+    "bc15f7248029aa22",
+    "3ae07814cc15c93f",
+    "3e2b76e4617cbecc",
+    "e9317a5007f5cb9c",
+    "fed9e04f33fc05ee"
+   ],
+   "count": 46,
+   "first_seen": "2026-11-13T19:57:45.448614+00:00",
+   "last_seen": "2026-11-26T08:37:51.868602+00:00"
+  },
+  {
+   "id": "robotics",
+   "term": "Robotics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5d9edf20f6313367",
+    "07aff8529387b3ae",
+    "231bf705081bf09e",
+    "2a158353075b7c16",
+    "4b0509310e9e561a",
+    "aa45753f2e7f3e06",
+    "1433dd7803a4bb8c",
+    "00164f311d41670a",
+    "d524a36a0c03b203",
+    "279a073e0c692f17",
+    "6cb54b6e74313597",
+    "284a8b8a895b029a",
+    "853993777f319fd1",
+    "f1bffa96e54ae191",
+    "437ba97640cd8007",
+    "5bdf8def5044ea19",
+    "95b9273cc84912f4",
+    "16565a3f5dc091b0",
+    "52f09809260e978d",
+    "0c3b5d46ca21a519",
+    "ce9f110ff065ce6a",
+    "db5a7352d8a8f936",
+    "935b5430b854deb8",
+    "3c2b00179f4c2cf9",
+    "13a6b8013ec3564c",
+    "42763143557a1296",
+    "4dd75576157e6673",
+    "316e6b12da0b19df",
+    "4b17f79747b00f07",
+    "ca38829e73128713",
+    "11267d9d78144302",
+    "4fad1f8cacf14579",
+    "7d92970fba35bd74",
+    "1819d8b854c8a63a",
+    "68af699b42e962c7",
+    "46b31e0cbd48e780",
+    "63dbb81e2a2d11bd",
+    "996c920e2c06362c",
+    "64d40a84782e1014",
+    "9341e04f1ac7831b",
+    "5ed8080e8d3e8beb",
+    "0904df37e969bdc1",
+    "0ea5fbe79c2f43ea",
+    "9d04df52e96cbcfe",
+    "1e29d1d9344de543",
+    "2427bacb74a96b4b"
+   ],
+   "count": 46,
+   "first_seen": "2026-11-13T19:53:32.768502+00:00",
+   "last_seen": "2026-11-26T22:25:03.408445+00:00"
+  },
+  {
+   "id": "ai-agent",
+   "term": "AI agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e6b37f5da94e2fd1",
+    "6cfbaf9eebee60c8",
+    "4c5b30e40ea1e489",
+    "57017ac735e46aec",
+    "a556368df1d24692",
+    "27b0129b73da0b19",
+    "37b5c9ba93266751",
+    "e1845ee0b548d25f",
+    "61cb6e1f95ec64ca",
+    "6e5f032fb046721a",
+    "197dc8b3ac4dbd20",
+    "17137b360eb5d0c0",
+    "0d63fb1e6c01db65",
+    "27065c561fbc5a7f",
+    "01945f6a907c7618",
+    "18035299a75f5962",
+    "0115555b39344353",
+    "a22c687c439c6aed",
+    "f2dddf2ea7d8bc56",
+    "8f4728ffc5b95bfc",
+    "f6990214f0b638d6",
+    "b0341a0ae375085e",
+    "2919f418f3f51682",
+    "1054662f25c3d852",
+    "f7885a7f892bd839",
+    "620756f297e99f3c",
+    "708e52618cd98258",
+    "7222d21645ca449d",
+    "4b4d3a0ffc5c6069",
+    "0355b130fa7b225c",
+    "f70b9be328657a7e",
+    "d9a047affb028160",
+    "b198e88d7ab77bde",
+    "01af437af6512847",
+    "13aacf9f27d87578",
+    "7ffe4f27310feb57",
+    "b0ded74e06b06613",
+    "b20060722a6fcdb8",
+    "ea30e210a014694b",
+    "951c84561943a913",
+    "645e798427f902eb",
+    "3ba8292d6ac0d74e",
+    "c231d25e54b9ad3f"
+   ],
+   "count": 43,
+   "first_seen": "2026-11-13T19:54:08.771369+00:00",
+   "last_seen": "2026-11-26T22:20:39.334650+00:00"
+  },
+  {
+   "id": "vision-language",
+   "term": "Vision-language",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8ef183033608f885",
+    "1433dd7803a4bb8c",
+    "49f0104ed04b09d4",
+    "15e650823a7d2506",
+    "6e19181ac9644dd4",
+    "c89f98881007042b",
+    "c6ec50dd26e53021",
+    "a755a0657f08ea86",
+    "50feeb157090174b",
+    "f717d7d51a9f2328",
+    "13a6b8013ec3564c",
+    "14bdada91054ba98",
+    "ff5e010f2bb4373b",
+    "4dd75576157e6673",
+    "ca152729c5ba6c2f",
+    "2673c17362647d47",
+    "1d3a925c2ed7c52d",
+    "eb4d2df7b7187bdc",
+    "3b627af7791cfed8",
+    "41c8064b0522ade9",
+    "769d6247ab3b414f",
+    "132e8d009f1edfc9",
+    "eba1ef6c1e98b332",
+    "cdf4593682f9d3d6",
+    "b88c69fd1f65e6b1",
+    "83f05cbf50f33550",
+    "0904df37e969bdc1",
+    "121bd2762da89733",
+    "ef27ea1143179f3c",
+    "1711dfbcefcd2e40",
+    "2522511af4749b44"
+   ],
+   "count": 31,
+   "first_seen": "2026-11-14T06:42:56.951928+00:00",
+   "last_seen": "2026-11-26T22:25:15.768604+00:00"
+  },
+  {
+   "id": "transformer",
+   "term": "Transformer",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4633f7ca3bea50cd",
+    "e5cf168d333e59d3",
+    "94593b7e27319716",
+    "f102f2570abba065",
+    "7fc61acd4d15604b",
+    "2e6f0f3077d24a40",
+    "e510b5e93646bc74",
+    "f76b405a79505b9d",
+    "f1bffa96e54ae191",
+    "86f67f24e8a381f6",
+    "6d4a47c2eb45424c",
+    "26ddf51f9dd415ad",
+    "3a487cb157f7f817",
+    "5094532b4e2e63d2",
+    "4584b3d202ced805",
+    "8e485c1c148701e4",
+    "0ced0c0f46752b2c",
+    "ad0cccf26e909961",
+    "e92b96b00887cdea",
+    "c750175dcfd6ff94",
+    "af1852b4c46dc30e",
+    "7047e076bccaf85c",
+    "20163f0376f0e415",
+    "bf014626c05950a0",
+    "7057ef2f122819e2",
+    "2ecd977eeb15a9c9",
+    "59c578bf213c6d53",
+    "b23489aeb6f1af79",
+    "63e770c56cc1e04e",
+    "82f3c56554875b40"
+   ],
+   "count": 30,
+   "first_seen": "2026-11-14T06:40:20.756125+00:00",
+   "last_seen": "2026-11-26T21:46:10.121632+00:00"
+  },
+  {
+   "id": "diffusion",
+   "term": "Diffusion",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cd6505f044a983c4",
+    "57017ac735e46aec",
+    "2e6f0f3077d24a40",
+    "00cdf1ae84497058",
+    "1617bf7741bb4be8",
+    "e510b5e93646bc74",
+    "66c76a27a7166cf5",
+    "6ab67ac03b407a5f",
+    "a7d0f7222e04dbb3",
+    "26ddf51f9dd415ad",
+    "3f0202fb9b3062e9",
+    "a90a868b5e0ff1de",
+    "8780feaa752a0e9d",
+    "d8a3338ebd25d234",
+    "9f45e6d852518099",
+    "ad0cccf26e909961",
+    "e92b96b00887cdea",
+    "a3bdd56a3a313bf2",
+    "16e0f52e6513b68f",
+    "c750175dcfd6ff94",
+    "4583d7c7c1c11e80",
+    "8dfc20d232c82098",
+    "9341e04f1ac7831b",
+    "984be6e13d67cbe3",
+    "49676e2ddf6b7456",
+    "3e2b76e4617cbecc",
+    "03e1ce70f1125e7d"
+   ],
+   "count": 27,
+   "first_seen": "2026-11-14T06:43:44.717080+00:00",
+   "last_seen": "2026-11-26T21:29:11.144444+00:00"
+  },
+  {
+   "id": "coding-agents",
+   "term": "Coding agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0ec0be1e7f2dd51c",
+    "66fe800a733bf4d4",
+    "de55fe526105de3b",
+    "6cb54b6e74313597",
+    "964abff5bf4e7cc8",
+    "4c1426fd24e98305",
+    "95b9273cc84912f4",
+    "7a6462e387eb267a",
+    "a1bab071a14f561f",
+    "808785e0ce7d2f2d",
+    "86ca62b70587c03e",
+    "1e600adf92575813",
+    "3ded89e2e5f95acf",
+    "9fa731b0ef6c1da9",
+    "295fba47d8414500",
+    "85b4b15a2534b28f",
+    "e337e8608e1e9412",
+    "bec2bf62ad1fcaaa",
+    "b88709aa5efa153c",
+    "887a9d54e326095b",
+    "b832d2222a255484",
+    "8451eda18f3aa606",
+    "19becf065be41ef0",
+    "0ca25edadd1d7b98"
+   ],
+   "count": 24,
+   "first_seen": "2026-11-14T18:18:30.293196+00:00",
+   "last_seen": "2026-11-26T21:28:59.245769+00:00"
+  },
+  {
+   "id": "language-model",
+   "term": "Language models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1b3746fc216615b2",
+    "95a3d283c043027b",
+    "28f9393549e333f8",
+    "850f6865c91bcf15",
+    "baef446fd6daa04e",
+    "794fa313b8d6325c",
+    "1da6abe8d610a7f4",
+    "541035c3aa2cc525",
+    "d8a3338ebd25d234",
+    "ce6471665a22d7ee",
+    "eb5ccbae4c065d16",
+    "4b98fb88628a101d",
+    "3976a6719c927750",
+    "48efd5e916d39678",
+    "725c967606cef490",
+    "020406cb2348e5d8",
+    "591548ee0aac8876",
+    "b486ff10600da6a6",
+    "e12b85a84eed34ac",
+    "03e1ce70f1125e7d"
+   ],
+   "count": 20,
+   "first_seen": "2026-11-14T06:43:44.717080+00:00",
+   "last_seen": "2026-11-26T21:46:34.071296+00:00"
+  },
+  {
+   "id": "computer-vision",
+   "term": "Computer vision",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d57d26fab13321ba",
+    "361524a69369e95e",
+    "0847dde62f837b47",
+    "84d461fa64c7f869",
+    "28e902f8909ffada",
+    "f102f2570abba065",
+    "24e5acf7b30f3384",
+    "a7d0f7222e04dbb3",
+    "ca38829e73128713",
+    "acee8bd0a8a36fc5",
+    "d76b6bd86c8da995",
+    "88358fddecc3dfa9",
+    "db4bd6cbca203078",
+    "28a468536f32c3ad",
+    "d459aa6319b1a402",
+    "9e388702d29bb82e",
+    "8b93cc6cd9378e2a",
+    "58237c134a3a60ea"
+   ],
+   "count": 18,
+   "first_seen": "2026-11-14T06:38:32.856807+00:00",
+   "last_seen": "2026-11-26T21:45:22.058335+00:00"
+  },
+  {
+   "id": "ai-safety",
+   "term": "AI safety",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99727b65c29013d0",
+    "adba844aff176e0b",
+    "a18d40e53c3a1f38",
+    "ab328cdaa522dc1f",
+    "42763143557a1296",
+    "6fd4c32fe34a4cba",
+    "a9f34b76fcc6d54c",
+    "0b3a38ae0a194f39",
+    "3439be5ca6040b72",
+    "d4ec4820484976f5",
+    "8b6ac2940fdc0d0e",
+    "447a475adcedf3c1",
+    "5f72fbdc79b9385d",
+    "6fbb892b6c12f639",
+    "6d05b4dbd591c899",
+    "515dc592fc864dfe"
+   ],
+   "count": 16,
+   "first_seen": "2026-11-16T06:48:07.201706+00:00",
+   "last_seen": "2026-11-26T22:26:27.383561+00:00"
+  },
+  {
+   "id": "llm-agents",
+   "term": "LLM agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d524a36a0c03b203",
+    "676bccdabb367bf4",
+    "770fedf6fe7a73a6",
+    "cdce8b014d55d776",
+    "8b0327eb0ad9274a",
+    "70fecf1d20c928d6",
+    "8656577bc6f00f0e",
+    "65fcbb33a051a304",
+    "63f0f7ee2cf50c46",
+    "001e886f942f0163",
+    "ca3d64679d408cc4",
+    "24817791f262e8b7",
+    "b45831626333d173",
+    "a2aa3f3e40baae52",
+    "6e63ef81234dd62b",
+    "4f659257ca036ff9"
+   ],
+   "count": 16,
+   "first_seen": "2026-11-13T19:55:20.731245+00:00",
+   "last_seen": "2026-11-26T08:36:15.879094+00:00"
+  },
+  {
+   "id": "simulation",
+   "term": "Simulation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "afb6e19cde341652",
+    "231bf705081bf09e",
+    "4b0509310e9e561a",
+    "00164f311d41670a",
+    "a5da1cd3fabed826",
+    "16565a3f5dc091b0",
+    "bf5d9ebd92833919",
+    "f7443cad77b05a15",
+    "f6990214f0b638d6",
+    "dda73f1f63874c22",
+    "35abad2cd0b4a818",
+    "84d2fa603ef696ee",
+    "64d40a84782e1014",
+    "13aacf9f27d87578",
+    "9d04df52e96cbcfe",
+    "2427bacb74a96b4b"
+   ],
+   "count": 16,
+   "first_seen": "2026-11-13T19:53:32.768502+00:00",
+   "last_seen": "2026-11-26T21:28:23.028018+00:00"
+  },
+  {
+   "id": "data-center",
+   "term": "Data centers",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c4b0222f29f2f6ae",
+    "75c7ee7437ec7c0d",
+    "148a75b422c2ea8b",
+    "b47f021e12d7c019",
+    "6359c2ce09004373",
+    "8a546b15d29e6902",
+    "0cd17937bdc8feaa",
+    "74f939e081ec8d04",
+    "3a0cb236fd3220da",
+    "079373956374b3c3",
+    "5d3a453ab03ddae1",
+    "cb8293f821d94f0d",
+    "94e979efd7382a51",
+    "0873131c018e5da5",
+    "31f6c644d82c9389"
+   ],
+   "count": 15,
+   "first_seen": "2026-11-14T22:35:14.699232+00:00",
+   "last_seen": "2026-11-26T22:24:39.224098+00:00"
+  },
+  {
+   "id": "gemini",
+   "term": "Gemini",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a513c3b2bdeaedaa",
+    "0c3c8b23c6caec3f",
+    "dd3a17fb7bd18687",
+    "a628e3d51eab8a75",
+    "1054662f25c3d852",
+    "57728669e04868ae",
+    "b429cb510b698793",
+    "63c3d56bc72bc9e8",
+    "03ca256a4adf4087",
+    "c1e94fc831365c13",
+    "560e703561a25cd9",
+    "0fc744e43d6095d8",
+    "357d085ae06f4ca2",
+    "72284a47c9d975a2",
+    "dd02c35afc864bbe"
+   ],
+   "count": 15,
+   "first_seen": "2026-11-16T22:20:45.861685+00:00",
+   "last_seen": "2026-11-26T22:21:15.665463+00:00"
+  },
+  {
+   "id": "inference",
+   "term": "Inference",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "83fe5430a4ee5df0",
+    "d3aa48daa62df585",
+    "ce423dc885520d15",
+    "d8d6777ecf090783",
+    "30d463386b152b16",
+    "7893687ce6315731",
+    "34228e82130bae4a",
+    "eb5ccbae4c065d16",
+    "be8226d8a1bbe226",
+    "3976a6719c927750",
+    "b014c2bf13f4b6d6",
+    "af1852b4c46dc30e",
+    "36154cf86ff08e24",
+    "23a6e8d38fa0e0cc",
+    "3197bf91500d6695"
+   ],
+   "count": 15,
+   "first_seen": "2026-11-16T22:18:57.429810+00:00",
+   "last_seen": "2026-11-26T21:43:34.279177+00:00"
+  },
+  {
+   "id": "reasoning",
+   "term": "Reasoning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "eac633f2060a9c9c",
+    "bba2c81dd6b2ce18",
+    "493f9f9e6ff846ba",
+    "16f0b60da1ddcdc3",
+    "fcbadb5e4e74b6f8",
+    "00b1dbe5a0c29055",
+    "3c6728c1bfd19879",
+    "850f6865c91bcf15",
+    "f53eb54da6e824d2",
+    "5fb85d77dd564180",
+    "ae40aefe8ddf6023",
+    "23a6e8d38fa0e0cc",
+    "cf77ef770c4ca97c",
+    "1a051245aa5e4a68"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-14T06:44:08.780376+00:00",
+   "last_seen": "2026-11-26T21:43:57.978171+00:00"
+  },
+  {
+   "id": "video-generation",
+   "term": "Video generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4d8c44c3f29eaf5d",
+    "2a158353075b7c16",
+    "f37a914567128be7",
+    "b75cf0f82f2942cf",
+    "e44c65cf42c4c921",
+    "4d8a65ee821b51c5",
+    "00cdf1ae84497058",
+    "acee8bd0a8a36fc5",
+    "f6990214f0b638d6",
+    "afd27e183f629e39",
+    "8dfc20d232c82098",
+    "33ad5a542f93da51",
+    "770e1ac61b961d40",
+    "a683e7acfe154298"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-14T06:37:56.629151+00:00",
+   "last_seen": "2026-11-26T21:27:11.119007+00:00"
+  },
+  {
+   "id": "world-model",
+   "term": "World models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "988e365297de4536",
+    "6b9693cfecf6329a",
+    "b9848a6debdf7ee4",
+    "b6d8986dac67a474",
+    "afb6e19cde341652",
+    "00164f311d41670a",
+    "6e8dbe3788a3467a",
+    "93e90517ac8ed1c1",
+    "3174dce13f9dbbdd",
+    "46b31e0cbd48e780",
+    "ee39fc71f328b43e",
+    "d6624a4f03c35acf",
+    "513fc5777d367508",
+    "29a9c85c7593d4f1"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-16T06:46:31.360970+00:00",
+   "last_seen": "2026-11-26T22:20:15.448231+00:00"
+  },
+  {
+   "id": "distillation",
+   "term": "Distillation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1b3746fc216615b2",
+    "e510b5e93646bc74",
+    "ee2f14a27f5d7842",
+    "634347b2b58c8946",
+    "22dd9012d9d3f330",
+    "2ba3d7fe9580a77f",
+    "5c37c83cea812a23",
+    "3ea993db7e3c60d1",
+    "5c37229c595324bf",
+    "a3bdd56a3a313bf2",
+    "cdf4593682f9d3d6",
+    "770e1ac61b961d40",
+    "0aae5f17459bae16"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-16T06:44:55.510259+00:00",
+   "last_seen": "2026-11-26T21:46:34.071296+00:00"
+  },
+  {
+   "id": "foundation-model",
+   "term": "Foundation-models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5816a807cbde950c",
+    "d1dd49b4f83d7a93",
+    "6d7131db35491842",
+    "1433dd7803a4bb8c",
+    "3c2b00179f4c2cf9",
+    "4dd75576157e6673",
+    "d7082aae2718d8d4",
+    "0cdac5c6e4a67a41",
+    "9e388702d29bb82e",
+    "94cc635757665772",
+    "9d04df52e96cbcfe",
+    "1e29d1d9344de543",
+    "284d467a0171dbf2"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-14T06:40:56.567706+00:00",
+   "last_seen": "2026-11-26T22:25:27.485417+00:00"
+  },
+  {
+   "id": "memory",
+   "term": "Memory",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8ef183033608f885",
+    "6cfbaf9eebee60c8",
+    "cc36a14ae281daa9",
+    "b75cf0f82f2942cf",
+    "7fc61acd4d15604b",
+    "97d3633bdcb38575",
+    "84d2fa603ef696ee",
+    "95d9bfc8f4c84586",
+    "979c445d2a85e8c9",
+    "f9b2c6d1b672b959",
+    "0457569a4f418f55",
+    "254acb1cf38ba08b",
+    "fed9e04f33fc05ee"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-13T19:57:45.448614+00:00",
+   "last_seen": "2026-11-26T22:25:15.768604+00:00"
+  },
+  {
+   "id": "agent",
+   "term": "Agent",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a00b3f14f5f73240",
+    "d0a3a7f662b58965",
+    "5e57d423bc79ab67",
+    "b7b630b2fe964f78",
+    "bf1c5aa19e699bfb",
+    "d8a3338ebd25d234",
+    "08354571471bdbfb",
+    "c618f0b74f32ed02",
+    "e85847e7b6613d4d",
+    "e9317a5007f5cb9c",
+    "fed9e04f33fc05ee"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-13T19:57:45.448614+00:00",
+   "last_seen": "2026-11-26T22:20:03.438508+00:00"
+  },
+  {
+   "id": "ai-hardware",
+   "term": "AI hardware",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7a5947019eec714b",
+    "90f831b4fd3ecc8c",
+    "de36b121eed67039",
+    "8ab70d6f89cfc96b",
+    "d0d45b2248dd790b",
+    "cb8293f821d94f0d",
+    "4c525e5e54fa3645",
+    "768d7342d58866f1",
+    "567fa298898a17ca",
+    "627c324df106de1b",
+    "f240bb31094b1ee3"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-13T19:54:32.785505+00:00",
+   "last_seen": "2026-11-24T22:38:03.582944+00:00"
+  },
+  {
+   "id": "cybersecurity",
+   "term": "Cybersecurity",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "21c67f84759f6dc5",
+    "774d9e56b7ae53aa",
+    "148a75b422c2ea8b",
+    "cb0d7372f9a0d9c6",
+    "f2dddf2ea7d8bc56",
+    "48feb3ab27c887a6",
+    "44255eb49d7cccbd",
+    "708e52618cd98258",
+    "aae8c4832e631e5c",
+    "590cb0b9c5dd23f2",
+    "690a9aa8938dfa2f"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-16T22:22:09.094002+00:00",
+   "last_seen": "2026-11-26T22:26:15.462079+00:00"
+  },
+  {
+   "id": "decision-model",
+   "term": "Decision models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cb53a5e3e59bc994",
+    "f636180cf9bde906",
+    "2424137b9307ca5a",
+    "cb09c730a0eb9b25",
+    "5c37c83cea812a23",
+    "d48bd8c2551a0146",
+    "db90f852819508af",
+    "720286b4961b1931",
+    "b88c69fd1f65e6b1",
+    "f4982bcb3ccbe841",
+    "ab2819953b58dc32"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-14T06:39:21.259245+00:00",
+   "last_seen": "2026-11-26T21:23:23.123590+00:00"
+  },
+  {
+   "id": "diffusion-model",
+   "term": "Diffusion models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6302fdf80095ab35",
+    "4d8c44c3f29eaf5d",
+    "96ad562d9987a4dd",
+    "b6fa8972499d30af",
+    "f102f2570abba065",
+    "79b8f27116994616",
+    "acee8bd0a8a36fc5",
+    "29197009af217b58",
+    "d459aa6319b1a402",
+    "e1f023bc0da0d3fb",
+    "a683e7acfe154298"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-14T06:37:56.629151+00:00",
+   "last_seen": "2026-11-26T21:44:33.900605+00:00"
+  },
+  {
+   "id": "image-generation",
+   "term": "Image generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "606c9eca0385ab92",
+    "2e6f0f3077d24a40",
+    "43fa0a750af887e7",
+    "6ab67ac03b407a5f",
+    "50feeb157090174b",
+    "26ddf51f9dd415ad",
+    "598853ef8c21e01e",
+    "b15996e74022fea1",
+    "ee39fc71f328b43e",
+    "eba1ef6c1e98b332",
+    "c750175dcfd6ff94"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-19T07:35:22.632591+00:00",
+   "last_seen": "2026-11-26T08:33:51.661295+00:00"
+  },
+  {
+   "id": "multi-agent",
+   "term": "Multi-agent",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b15396b236db2a0c",
+    "c01600d4160315a4",
+    "28f9393549e333f8",
+    "790b2e1d548e5cac",
+    "b03c94474886f6eb",
+    "02e91c69886aa68e",
+    "e1a5ad928bbd2e8f",
+    "5cea63d09933ac34",
+    "979c445d2a85e8c9",
+    "499976ca057bb90b",
+    "254acb1cf38ba08b"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-14T06:37:33.376760+00:00",
+   "last_seen": "2026-11-26T21:43:09.900169+00:00"
+  },
+  {
+   "id": "productivity",
+   "term": "Productivity",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ab50b7af668be0ea",
+    "99b93f3e10984935",
+    "ec442b764e041cd2",
+    "7d8981ef54762173",
+    "a628e3d51eab8a75",
+    "1501adb883e7f84c",
+    "7e3d6248c012bcd4",
+    "055a12ed15be38a2",
+    "c6c361c53bc4ce2d",
+    "f891bd93f3d21469",
+    "3899b6e8ee3cc1f1"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-16T22:17:33.155688+00:00",
+   "last_seen": "2026-11-26T22:22:51.512633+00:00"
+  },
+  {
+   "id": "search",
+   "term": "Search",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f37a914567128be7",
+    "60e40361655d6751",
+    "7601f68fa236425c",
+    "c5903c8754bbbfd5",
+    "baef446fd6daa04e",
+    "0077f0e57a635e52",
+    "b105c1327912640b",
+    "6900f6014b2aa0cd",
+    "b429cb510b698793",
+    "890e2f7b3ac9f81c",
+    "a036bb1a5f383372"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-18T07:41:41.768460+00:00",
+   "last_seen": "2026-11-26T08:35:39.677516+00:00"
+  },
+  {
+   "id": "ai-assistant",
+   "term": "AI assistant",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6014a04f08fa1462",
+    "eaadf2423721fd74",
+    "ec442b764e041cd2",
+    "a628e3d51eab8a75",
+    "93ec3dad35d6b3e6",
+    "42c4fd05f3f446d0",
+    "0fc744e43d6095d8",
+    "72284a47c9d975a2",
+    "cc64e684881ce257",
+    "3899b6e8ee3cc1f1"
+   ],
+   "count": 10,
+   "first_seen": "2026-11-16T22:17:33.155688+00:00",
+   "last_seen": "2026-11-25T08:48:13.732456+00:00"
+  },
+  {
+   "id": "chatgpt",
+   "term": "ChatGPT",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dc85126b0ac71765",
+    "2600860578f34aa5",
+    "6687f7be62c34e4a",
+    "6cab9c8cd38347e3",
+    "63e5e5cd26566702",
+    "cfcc7acb02e9ca79",
+    "91e58e2ea930c2fa",
+    "f891bd93f3d21469",
+    "951c84561943a913",
+    "c231d25e54b9ad3f"
+   ],
+   "count": 10,
+   "first_seen": "2026-11-13T19:54:08.771369+00:00",
+   "last_seen": "2026-11-25T21:52:36.559474+00:00"
+  },
+  {
+   "id": "self-improvement",
+   "term": "Self-improvement",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "66fe800a733bf4d4",
+    "279a073e0c692f17",
+    "fda63a0aaa2cd3d9",
+    "5d02e171408cd9c4",
+    "13a6b8013ec3564c",
+    "b105c1327912640b",
+    "2673c17362647d47",
+    "001e886f942f0163",
+    "06a3dfba7c273df0",
+    "3571f310e38db4f8"
+   ],
+   "count": 10,
+   "first_seen": "2026-11-14T06:38:56.633530+00:00",
+   "last_seen": "2026-11-26T21:23:11.150635+00:00"
+  },
+  {
+   "id": "embodied-ai",
+   "term": "embodied AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "49f0104ed04b09d4",
+    "787fa971724176c1",
+    "5bdf8def5044ea19",
+    "52f09809260e978d",
+    "2ba3d7fe9580a77f",
+    "316e6b12da0b19df",
+    "1f48ec4b503fbb71",
+    "63dbb81e2a2d11bd",
+    "897a171ce7d5e53b"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-14T18:16:30.261029+00:00",
+   "last_seen": "2026-11-26T08:37:16.079721+00:00"
+  },
+  {
+   "id": "gaming",
+   "term": "Gaming",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e5c5d8632474a2a0",
+    "99043acd3b6a9c06",
+    "4c1426fd24e98305",
+    "5080a13c0be9c9f6",
+    "265c68ec3a4cc76b",
+    "e74727ec8af70116",
+    "b6fd646548695355",
+    "84d2fa603ef696ee",
+    "29a9c85c7593d4f1"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-16T06:46:31.360970+00:00",
+   "last_seen": "2026-11-26T21:25:11.159480+00:00"
+  },
+  {
+   "id": "generative-ai",
+   "term": "generative AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a556368df1d24692",
+    "3e9a37054bc90542",
+    "94590bef9d5c6835",
+    "a3bdd56a3a313bf2",
+    "fdfefb89d61360e3",
+    "35abad2cd0b4a818",
+    "da6c827addce47a1",
+    "5598c2bcc29aae07",
+    "59c578bf213c6d53"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-16T06:44:19.137884+00:00",
+   "last_seen": "2026-11-26T08:36:27.973406+00:00"
+  },
+  {
+   "id": "mixture-of-experts",
+   "term": "Mixture-of-Experts",
+   "aliases": [
+    "MoE"
+   ],
+   "definition": "",
+   "cards": [
+    "107d92ed2d8e1552",
+    "2e6f0f3077d24a40",
+    "a4115a03062782cf",
+    "d8a3338ebd25d234",
+    "875022353549216c",
+    "af1852b4c46dc30e",
+    "c618f0b74f32ed02",
+    "e1f0b026991195d1",
+    "df267d7f735c49c2"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-13T19:54:57.482984+00:00",
+   "last_seen": "2026-11-26T21:46:58.157616+00:00"
+  },
+  {
+   "id": "optimization",
+   "term": "Optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8318c2012c8f94e8",
+    "9ec3d15976b2c361",
+    "b50f072970c9d0fb",
+    "b9febf10223de763",
+    "6687f7be62c34e4a",
+    "06a3dfba7c273df0",
+    "d10e605ceb8f0f65",
+    "cb92888c46cfce85",
+    "c31b767205357ad2"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-14T06:45:08.688228+00:00",
+   "last_seen": "2026-11-26T22:25:39.365002+00:00"
+  },
+  {
+   "id": "real-time",
+   "term": "Real-time",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b75cf0f82f2942cf",
+    "4d8a65ee821b51c5",
+    "576bdfffc7bca566",
+    "b7b630b2fe964f78",
+    "a329da690f58fbc4",
+    "2d52a4076de31726",
+    "0c3a2b64bbe38292",
+    "ec2b5ac6e56a6ff8",
+    "2867ce4c38e61b91"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-14T18:18:54.296131+00:00",
+   "last_seen": "2026-11-26T08:34:52.547633+00:00"
+  },
+  {
+   "id": "video-diffusion",
+   "term": "Video diffusion",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "aa45753f2e7f3e06",
+    "db5a7352d8a8f936",
+    "935b5430b854deb8",
+    "f53eb54da6e824d2",
+    "2d52a4076de31726",
+    "1819d8b854c8a63a",
+    "71047f93c53296d7",
+    "0aae5f17459bae16",
+    "59c578bf213c6d53"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-16T06:44:19.137884+00:00",
+   "last_seen": "2026-11-26T08:38:40.840160+00:00"
+  },
+  {
+   "id": "ai-research",
+   "term": "AI research",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3f6c58621a366d1b",
+    "96ad562d9987a4dd",
+    "66fe800a733bf4d4",
+    "ef890fa13d4be292",
+    "f53eb54da6e824d2",
+    "340614cb1d4599fc",
+    "23e0c35a1797098e",
+    "0ca25edadd1d7b98"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-14T18:18:30.293196+00:00",
+   "last_seen": "2026-11-26T22:21:27.295153+00:00"
+  },
+  {
+   "id": "gpu",
+   "term": "GPU",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cae0bbabd1576fc0",
+    "5a38c81d0fbc2d61",
+    "875022353549216c",
+    "b198e88d7ab77bde",
+    "13aacf9f27d87578",
+    "7da932b5ba3aed8b",
+    "0322d2a0d024b300",
+    "c6caa4d4f0b0e545"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-14T06:37:44.623793+00:00",
+   "last_seen": "2026-11-25T08:48:49.772699+00:00"
+  },
+  {
+   "id": "interpretability",
+   "term": "Interpretability",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b5a755e51d76fef3",
+    "45edb7a9088fd6d9",
+    "8aefea9a56a25c65",
+    "fa8c587dca267802",
+    "eb4d2df7b7187bdc",
+    "16e0f52e6513b68f",
+    "496ff8a0ac126192",
+    "014e32d15c159478"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-17T08:05:21.258132+00:00",
+   "last_seen": "2026-11-26T22:20:51.297813+00:00"
+  },
+  {
+   "id": "multilingual",
+   "term": "Multilingual",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1456693a87f2636b",
+    "cb53a5e3e59bc994",
+    "a716e3fb18fec28b",
+    "cb09c730a0eb9b25",
+    "2ac73d3052ef4ab5",
+    "679cee5ea1466f1f",
+    "e85c88162b2e7984",
+    "ba8d8327e32765c2"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-14T06:42:20.581556+00:00",
+   "last_seen": "2026-11-26T21:47:46.114487+00:00"
+  },
+  {
+   "id": "agentic-ai",
+   "term": "agentic AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "43fa0a750af887e7",
+    "5f2128d111ed145a",
+    "a694b922c91bd1db",
+    "c13b96ceff548f90",
+    "dda73f1f63874c22",
+    "b5c8370aae01dd98",
+    "b145ab91c01065c7"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-17T21:07:52.606853+00:00",
+   "last_seen": "2026-11-25T08:51:49.567149+00:00"
+  },
+  {
+   "id": "benchmarking",
+   "term": "Benchmarking",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9090f2c5d4193c12",
+    "84c6372a6bbd68af",
+    "790b2e1d548e5cac",
+    "5a831e0a7294769f",
+    "7d92970fba35bd74",
+    "0831ea7948f8cd31",
+    "c90b67eab9aeb8d9"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-14T18:19:18.306227+00:00",
+   "last_seen": "2026-11-26T21:41:10.323098+00:00"
+  },
+  {
+   "id": "continual-learning",
+   "term": "Continual learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "fda63a0aaa2cd3d9",
+    "22dd9012d9d3f330",
+    "67102c2e5d7a38fa",
+    "06a3dfba7c273df0",
+    "020406cb2348e5d8",
+    "4b6efe4e39bbfb9c",
+    "af6f2d174a9a7526"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-14T18:21:07.122969+00:00",
+   "last_seen": "2026-11-24T22:37:15.354381+00:00"
+  },
+  {
+   "id": "deepfake",
+   "term": "Deepfake",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bac0ca0a625efd79",
+    "c82ab5c574080217",
+    "786a4f32021c11f8",
+    "d7082aae2718d8d4",
+    "a19f9e7086b4fb8d",
+    "859fe7425ca0830b",
+    "5f72fbdc79b9385d"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-17T08:07:45.026659+00:00",
+   "last_seen": "2026-11-25T21:49:00.632879+00:00"
+  },
+  {
+   "id": "fine-tuning",
+   "term": "Fine-tuning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1dcc8d8f1fb2b307",
+    "d3aa48daa62df585",
+    "dfeadb7150d8b14e",
+    "598853ef8c21e01e",
+    "b263b6761d4ae6b3",
+    "5b35519867ea111a",
+    "75623b38e68bd27d"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-18T20:45:08.365176+00:00",
+   "last_seen": "2026-11-26T21:43:46.059104+00:00"
+  },
+  {
+   "id": "graph-neural-networks",
+   "term": "Graph neural networks",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e5cf168d333e59d3",
+    "ce9f110ff065ce6a",
+    "29197009af217b58",
+    "e1f023bc0da0d3fb",
+    "0aee2a94cb78ad39",
+    "aee2db4029bdc238",
+    "35a1924a695bfc50"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-14T06:42:08.654084+00:00",
+   "last_seen": "2026-11-26T21:44:22.211701+00:00"
+  },
+  {
+   "id": "long-horizon",
+   "term": "Long-horizon",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e2aca7c0bded90b3",
+    "988e365297de4536",
+    "0e3fc748cb483986",
+    "df180c06dc6caa72",
+    "ee2f14a27f5d7842",
+    "770e1ac61b961d40",
+    "0aae5f17459bae16"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-16T06:44:55.510259+00:00",
+   "last_seen": "2026-11-26T22:22:39.245121+00:00"
+  },
+  {
+   "id": "speculative-decoding",
+   "term": "Speculative decoding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c73b0da3ab05e071",
+    "a60a79137558956a",
+    "3a487cb157f7f817",
+    "1da6abe8d610a7f4",
+    "594acaf6a68ab598",
+    "68af699b42e962c7",
+    "ef27ea1143179f3c"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-16T06:43:55.098572+00:00",
+   "last_seen": "2026-11-26T21:48:22.149639+00:00"
+  },
+  {
+   "id": "vision-language-action",
+   "term": "Vision-language-action",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "07aff8529387b3ae",
+    "ce9f110ff065ce6a",
+    "db5a7352d8a8f936",
+    "21d7cc6940b806a8",
+    "11267d9d78144302",
+    "4fad1f8cacf14579",
+    "68af699b42e962c7"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-20T07:31:24.179371+00:00",
+   "last_seen": "2026-11-26T21:41:34.036638+00:00"
+  },
+  {
+   "id": "ai-governance",
+   "term": "AI governance",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "00d3c793baf99b8f",
+    "716c53fa8fcebb04",
+    "b80c1a82c17c2552",
+    "e683d40fba103b5f",
+    "bd04dc847bd5db6d",
+    "d46b516a4c8344dc"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-14T18:14:30.134867+00:00",
+   "last_seen": "2026-11-25T21:50:48.198912+00:00"
+  },
+  {
+   "id": "calibration",
+   "term": "Calibration",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5816a807cbde950c",
+    "cb53a5e3e59bc994",
+    "c42ca8f219e62b8c",
+    "a60a79137558956a",
+    "5c37c83cea812a23",
+    "ae40aefe8ddf6023"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-19T07:36:35.014226+00:00",
+   "last_seen": "2026-11-26T22:25:27.485417+00:00"
+  },
+  {
+   "id": "chip",
+   "term": "Chip",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6a7990e1ad10d3b0",
+    "be8226d8a1bbe226",
+    "92c1cc867c014247",
+    "079373956374b3c3",
+    "74e2df77898470ff",
+    "3dc626ea28ff3a7d"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-13T19:53:56.857587+00:00",
+   "last_seen": "2026-11-24T00:05:24.306764+00:00"
+  },
+  {
+   "id": "conference",
+   "term": "Conference",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5d9edf20f6313367",
+    "41f0740fdcf90cbf",
+    "8441de704aa54573",
+    "b6d1a63a9907798c",
+    "a69f240b4c0f0960",
+    "6f356a114877e95b"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-13T19:56:44.891640+00:00",
+   "last_seen": "2026-11-26T22:25:03.408445+00:00"
+  },
+  {
+   "id": "gpt-6",
+   "term": "GPT-6",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99b93f3e10984935",
+    "3c6728c1bfd19879",
+    "680b35173b971311",
+    "d15c45643214b444",
+    "c7d3ecb006439a13",
+    "87d7014c15ee68a3"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-16T06:45:31.080843+00:00",
+   "last_seen": "2026-11-25T08:48:25.442614+00:00"
+  },
+  {
+   "id": "multimodal-llm",
+   "term": "multimodal LLM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "48dc834320749afe",
+    "077753344d38f542",
+    "5ed4e8911b4bb11b",
+    "5153e6ba27113aec",
+    "41560a4199f13364",
+    "b76cb2dfc7fd708f"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-20T07:26:48.015272+00:00",
+   "last_seen": "2026-11-26T08:38:51.894216+00:00"
+  },
+  {
+   "id": "software-engineering",
+   "term": "Software engineering",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "00cd9507513c7283",
+    "e2b6407cfa6894d3",
+    "b88709aa5efa153c",
+    "b832d2222a255484",
+    "b20060722a6fcdb8",
+    "0ca25edadd1d7b98"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-14T18:18:30.293196+00:00",
+   "last_seen": "2026-11-21T19:27:27.416247+00:00"
+  },
+  {
+   "id": "supply-chain",
+   "term": "Supply chain",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99727b65c29013d0",
+    "94305b427e5aac0a",
+    "958b4d502f59f32f",
+    "a5da1cd3fabed826",
+    "b145ab91c01065c7",
+    "66395cf5113bd2bc"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-16T22:20:57.255580+00:00",
+   "last_seen": "2026-11-26T22:26:27.383561+00:00"
+  },
+  {
+   "id": "zero-shot",
+   "term": "Zero-shot",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "493f9f9e6ff846ba",
+    "28e902f8909ffada",
+    "cb09c730a0eb9b25",
+    "279185ff611e2406",
+    "5ed8080e8d3e8beb",
+    "56178e1b3623db54"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-15T18:57:33.693236+00:00",
+   "last_seen": "2026-11-26T21:23:46.752469+00:00"
+  },
+  {
+   "id": "ai-evaluation",
+   "term": "AI evaluation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e44c65cf42c4c921",
+    "853993777f319fd1",
+    "1f3f73bf8ba38b1c",
+    "15712514dcdfa437",
+    "b832d2222a255484"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-17T08:03:57.101962+00:00",
+   "last_seen": "2026-11-26T08:31:15.962651+00:00"
+  },
+  {
+   "id": "ai-industry",
+   "term": "AI industry",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b7579835e4e7c6dd",
+    "9d1f6a725104cec1",
+    "f816757e046db752",
+    "0b5fe7dce536bb45",
+    "9e3d554c6cb56d83"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-16T06:47:31.063434+00:00",
+   "last_seen": "2026-11-24T00:05:35.926604+00:00"
+  },
+  {
+   "id": "ai-infrastructure",
+   "term": "AI infrastructure",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "75c7ee7437ec7c0d",
+    "b47f021e12d7c019",
+    "3a0cb236fd3220da",
+    "66395cf5113bd2bc",
+    "31f6c644d82c9389"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-14T22:35:14.699232+00:00",
+   "last_seen": "2026-11-26T22:24:27.351470+00:00"
+  },
+  {
+   "id": "alignment",
+   "term": "Alignment",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "adba844aff176e0b",
+    "eb5ccbae4c065d16",
+    "ebd9eb94963902d2",
+    "515dc592fc864dfe",
+    "499976ca057bb90b"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-16T06:45:19.237839+00:00",
+   "last_seen": "2026-11-26T22:23:27.234671+00:00"
+  },
+  {
+   "id": "e-commerce",
+   "term": "E-commerce",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "80b6d0407b0410e7",
+    "7fe8cccac47143a5",
+    "4b6efe4e39bbfb9c",
+    "04367a7d0b10c58a",
+    "c231d25e54b9ad3f"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-13T19:54:08.771369+00:00",
+   "last_seen": "2026-11-24T10:02:23.239833+00:00"
+  },
+  {
+   "id": "export-control",
+   "term": "Export controls",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94305b427e5aac0a",
+    "aa93777566bc104e",
+    "43465bb556008cf4",
+    "1207b5c1c70bbc64",
+    "acaf00569e865f08"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-15T06:44:23.108536+00:00",
+   "last_seen": "2026-11-26T21:24:47.212851+00:00"
+  },
+  {
+   "id": "forecasting",
+   "term": "Forecasting",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "329a8f2fe2240e7a",
+    "0ced0c0f46752b2c",
+    "bf5d9ebd92833919",
+    "a036bb1a5f383372",
+    "1bc3b9cc0ad97365"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-14T18:14:54.166396+00:00",
+   "last_seen": "2026-11-23T07:53:24.901027+00:00"
+  },
+  {
+   "id": "generative-models",
+   "term": "Generative-models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cd6505f044a983c4",
+    "66c76a27a7166cf5",
+    "19083df15e187b0c",
+    "8780feaa752a0e9d",
+    "a8c14f29285de7fb"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-21T07:27:24.604273+00:00",
+   "last_seen": "2026-11-26T21:29:11.144444+00:00"
+  },
+  {
+   "id": "governance",
+   "term": "Governance",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e6b37f5da94e2fd1",
+    "707319c903aa5aba",
+    "47b1648bdb930a3d",
+    "b7579835e4e7c6dd",
+    "3439be5ca6040b72"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-18T20:46:08.161902+00:00",
+   "last_seen": "2026-11-26T22:20:39.334650+00:00"
+  },
+  {
+   "id": "medical-ai",
+   "term": "medical AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6717576b9778057c",
+    "24e5acf7b30f3384",
+    "b291739a17bf36d9",
+    "3169e03151a4361e",
+    "2522511af4749b44"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-14T06:42:56.951928+00:00",
+   "last_seen": "2026-11-26T08:31:04.080166+00:00"
+  },
+  {
+   "id": "peer-review",
+   "term": "Peer review",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "aaacea95c7721ed3",
+    "7156825ae33dd830",
+    "41f0740fdcf90cbf",
+    "8c2b2d63712a7532",
+    "7e31ae19a116df84"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-15T18:57:45.516590+00:00",
+   "last_seen": "2026-11-20T20:29:59.962098+00:00"
+  },
+  {
+   "id": "personalization",
+   "term": "Personalization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ceecf9e348f1c1f1",
+    "7601f68fa236425c",
+    "c5903c8754bbbfd5",
+    "7655b154f433b6c9",
+    "132e8d009f1edfc9"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-19T20:46:59.909700+00:00",
+   "last_seen": "2026-11-26T08:34:27.563245+00:00"
+  },
+  {
+   "id": "pretraining",
+   "term": "Pretraining",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7fc61acd4d15604b",
+    "00b1dbe5a0c29055",
+    "a9deb156f023a43f",
+    "baef446fd6daa04e",
+    "4584b3d202ced805"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-23T07:56:19.179567+00:00",
+   "last_seen": "2026-11-26T08:31:39.852728+00:00"
+  },
+  {
+   "id": "retrieval",
+   "term": "Retrieval",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "82ab1241fac3e48a",
+    "0077f0e57a635e52",
+    "c6266d92b323a68c",
+    "0457569a4f418f55",
+    "fed9e04f33fc05ee"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-13T19:57:45.448614+00:00",
+   "last_seen": "2026-11-24T10:07:11.398352+00:00"
+  },
+  {
+   "id": "robot-manipulation",
+   "term": "Robot manipulation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "afb6e19cde341652",
+    "63437884c9c25089",
+    "7334b8c860093761",
+    "ab298121176b2f09",
+    "9dbb7a6ae9fe4f78"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-18T07:40:30.477517+00:00",
+   "last_seen": "2026-11-26T21:28:23.028018+00:00"
+  },
+  {
+   "id": "robustness",
+   "term": "Robustness",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c87f48b343097e78",
+    "c216fe867cbdf75d",
+    "1345ded37ce4183e",
+    "f1563f631dbe08f6",
+    "5a42b757c7e16d43"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-13T19:57:32.753269+00:00",
+   "last_seen": "2026-11-26T08:33:03.593672+00:00"
+  },
+  {
+   "id": "streaming",
+   "term": "Streaming",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "09ae542b3f916524",
+    "3174dce13f9dbbdd",
+    "41c8064b0522ade9",
+    "770e1ac61b961d40",
+    "a479640393b667dd"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-16T06:49:55.208547+00:00",
+   "last_seen": "2026-11-26T21:23:59.102532+00:00"
+  },
+  {
+   "id": "theory",
+   "term": "Theory",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bba2c81dd6b2ce18",
+    "a08f9a52c37a53b4",
+    "34228e82130bae4a",
+    "70ee11332df2f44d",
+    "f7713d0adf738d8a"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-14T18:20:18.257491+00:00",
+   "last_seen": "2026-11-26T21:29:35.445205+00:00"
+  },
+  {
+   "id": "vision-language-model",
+   "term": "Vision-language-model",
+   "aliases": [
+    "VLM"
+   ],
+   "definition": "",
+   "cards": [
+    "5f705d3f5490e944",
+    "ccb9331ad40681b7",
+    "60e40361655d6751",
+    "7fc09e03d574cdbc",
+    "5abb3015bb936ecd"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-14T22:34:50.430220+00:00",
+   "last_seen": "2026-11-26T21:27:35.348790+00:00"
+  },
+  {
+   "id": "weight-space-programming",
+   "term": "Weight-space programming",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c216fe867cbdf75d",
+    "5d02e171408cd9c4",
+    "ffb0dde8d8967242",
+    "62671662bfc59c1e",
+    "014e32d15c159478"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-17T08:05:21.258132+00:00",
+   "last_seen": "2026-11-24T10:07:47.691291+00:00"
+  },
+  {
+   "id": "ai-chips",
+   "term": "AI chips",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94305b427e5aac0a",
+    "ce416493dbd77e39",
+    "43465bb556008cf4",
+    "1207b5c1c70bbc64"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T06:48:43.260763+00:00",
+   "last_seen": "2026-11-26T21:24:47.212851+00:00"
+  },
+  {
+   "id": "ai-tools",
+   "term": "AI tools",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dc85126b0ac71765",
+    "f3aa9260f1094b37",
+    "887a9d54e326095b",
+    "690a9aa8938dfa2f"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:22:09.094002+00:00",
+   "last_seen": "2026-11-25T21:52:36.559474+00:00"
+  },
+  {
+   "id": "architecture",
+   "term": "Architecture",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9ec3d15976b2c361",
+    "97d3633bdcb38575",
+    "4b08ec50268e04a4",
+    "62671662bfc59c1e"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T07:39:18.105233+00:00",
+   "last_seen": "2026-11-26T21:43:22.147958+00:00"
+  },
+  {
+   "id": "attention",
+   "term": "Attention",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e0d5212ab487d51c",
+    "6d4a47c2eb45424c",
+    "9ff08b6f7f73b85a",
+    "64ce525b98a5ff26"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:09:21.052554+00:00",
+   "last_seen": "2026-11-25T21:55:36.765403+00:00"
+  },
+  {
+   "id": "audio",
+   "term": "Audio",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6b1c4ab3d056003c",
+    "794fa313b8d6325c",
+    "9e9229586485a20f",
+    "56178e1b3623db54"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-15T18:57:33.693236+00:00",
+   "last_seen": "2026-11-25T21:52:00.377120+00:00"
+  },
+  {
+   "id": "autonomous-driving",
+   "term": "Autonomous driving",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "aa45753f2e7f3e06",
+    "6e6050d9bee0cbba",
+    "21c9f2348ecf8d36",
+    "9b1fe3a51eec2caf"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T06:50:19.355883+00:00",
+   "last_seen": "2026-11-26T08:38:40.840160+00:00"
+  },
+  {
+   "id": "clinical-ai",
+   "term": "clinical AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "808785e0ce7d2f2d",
+    "c05f375e354cdb42",
+    "cfcc7acb02e9ca79",
+    "513fc5777d367508"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T06:51:19.176214+00:00",
+   "last_seen": "2026-11-23T07:56:43.710738+00:00"
+  },
+  {
+   "id": "code-review",
+   "term": "Code review",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "49ef9cf5084cd81b",
+    "27065c561fbc5a7f",
+    "cb99e2baa62e7866",
+    "5c441d68610c0b14"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T07:40:53.874253+00:00",
+   "last_seen": "2026-11-24T00:03:35.972140+00:00"
+  },
+  {
+   "id": "competition",
+   "term": "Competition",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8f4728ffc5b95bfc",
+    "cb8293f821d94f0d",
+    "8184825aa8cdb620",
+    "04367a7d0b10c58a"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:41:08.723214+00:00",
+   "last_seen": "2026-11-20T07:28:59.717737+00:00"
+  },
+  {
+   "id": "control",
+   "term": "Control",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "95b9273cc84912f4",
+    "3c69fd56490c1622",
+    "8780feaa752a0e9d",
+    "49676e2ddf6b7456"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:16:45.453354+00:00",
+   "last_seen": "2026-11-25T08:45:38.114519+00:00"
+  },
+  {
+   "id": "developer-tool",
+   "term": "Developer-tool",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "27065c561fbc5a7f",
+    "5d7ae07855bb5adc",
+    "93ec3dad35d6b3e6",
+    "01af437af6512847"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:04:21.223679+00:00",
+   "last_seen": "2026-11-24T00:03:11.743108+00:00"
+  },
+  {
+   "id": "edge-ai",
+   "term": "edge AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "890b3b5545c8fcb4",
+    "0ea5fbe79c2f43ea",
+    "08ed48a4f285636e",
+    "a0af3573cd84b0c3"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T18:15:06.264729+00:00",
+   "last_seen": "2026-11-16T22:16:21.322602+00:00"
+  },
+  {
+   "id": "embedding",
+   "term": "Embeddings",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7740893bf19b25c8",
+    "82ab1241fac3e48a",
+    "d491de3e1dec0873",
+    "9b71478483e124db"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T18:17:43.380224+00:00",
+   "last_seen": "2026-11-26T21:40:46.029871+00:00"
+  },
+  {
+   "id": "financing",
+   "term": "Financing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b47f021e12d7c019",
+    "079373956374b3c3",
+    "c990fb12100073c5",
+    "5d3a453ab03ddae1"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T20:46:32.342840+00:00",
+   "last_seen": "2026-11-25T21:53:24.619333+00:00"
+  },
+  {
+   "id": "frontier-models",
+   "term": "Frontier models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3a7d802db1ff6d32",
+    "4b17f79747b00f07",
+    "d4ec4820484976f5",
+    "f26f2a4dfd6b9b95"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:17:45.178912+00:00",
+   "last_seen": "2026-11-24T22:35:03.924557+00:00"
+  },
+  {
+   "id": "hpc",
+   "term": "HPC",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b198e88d7ab77bde",
+    "23e0c35a1797098e",
+    "cd6b6d848fb09bad",
+    "13aacf9f27d87578"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:20:09.759479+00:00",
+   "last_seen": "2026-11-17T21:06:05.045042+00:00"
+  },
+  {
+   "id": "iclr",
+   "term": "ICLR",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "41f0740fdcf90cbf",
+    "8441de704aa54573",
+    "454e7e82a5f5dead",
+    "18e4cf77c20da662"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-13T19:57:08.989933+00:00",
+   "last_seen": "2026-11-16T06:48:55.112327+00:00"
+  },
+  {
+   "id": "investigation",
+   "term": "Investigation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "958b4d502f59f32f",
+    "6e2564c29c662909",
+    "cb8293f821d94f0d",
+    "bd7cc537cd570a59"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:07:57.114557+00:00",
+   "last_seen": "2026-11-25T21:53:36.396570+00:00"
+  },
+  {
+   "id": "llm-inference",
+   "term": "LLM inference",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b63023bfb9fc2173",
+    "5e93d3e105c8487c",
+    "c741354a44283ad9",
+    "0525a26a50a71e46"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T20:40:20.371670+00:00",
+   "last_seen": "2026-11-26T22:19:27.432982+00:00"
+  },
+  {
+   "id": "lora",
+   "term": "LoRA",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "af6f2d174a9a7526",
+    "306615f6331fb1be",
+    "25e5844803d38619",
+    "82f3c56554875b40"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:40:20.756125+00:00",
+   "last_seen": "2026-11-14T18:21:07.122969+00:00"
+  },
+  {
+   "id": "manipulation",
+   "term": "Manipulation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d524a36a0c03b203",
+    "13a6b8013ec3564c",
+    "ca38829e73128713",
+    "63e770c56cc1e04e"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:42:44.862576+00:00",
+   "last_seen": "2026-11-26T08:36:15.879094+00:00"
+  },
+  {
+   "id": "mathematics",
+   "term": "Mathematics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "30d256445c7cbe36",
+    "d6bff5841b5a64e7",
+    "859ee3ec8c206bcf",
+    "3ded89e2e5f95acf"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-20T07:29:59.787408+00:00",
+   "last_seen": "2026-11-26T22:23:03.231833+00:00"
+  },
+  {
+   "id": "model-scaling",
+   "term": "Model scaling",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b8477994b9d0bbec",
+    "d88c5631b7f06aa6",
+    "7047e076bccaf85c",
+    "20163f0376f0e415"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T21:08:16.654543+00:00",
+   "last_seen": "2026-11-23T07:50:07.956267+00:00"
+  },
+  {
+   "id": "muse",
+   "term": "Muse",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "be28d25a0e42e5e3",
+    "61cb6e1f95ec64ca",
+    "42cb577d7e7884cb",
+    "b0341a0ae375085e"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-19T20:48:59.936684+00:00",
+   "last_seen": "2026-11-26T22:26:39.981856+00:00"
+  },
+  {
+   "id": "nlp",
+   "term": "NLP",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "aa2ae51b7bdf3e44",
+    "8c2b2d63712a7532",
+    "1345ded37ce4183e",
+    "f07b8b7953eaebb1"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-13T19:56:20.952615+00:00",
+   "last_seen": "2026-11-26T21:44:57.806902+00:00"
+  },
+  {
+   "id": "outage",
+   "term": "Outage",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e7090200216ed533",
+    "299291fdd5181a56",
+    "f2dddf2ea7d8bc56",
+    "320959dca20ca092"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T07:44:17.757207+00:00",
+   "last_seen": "2026-11-23T07:52:43.288853+00:00"
+  },
+  {
+   "id": "planning",
+   "term": "Planning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "988e365297de4536",
+    "f53eb54da6e824d2",
+    "b71151d25d0e004d",
+    "ea30e210a014694b"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:41:56.528482+00:00",
+   "last_seen": "2026-11-26T22:20:15.448231+00:00"
+  },
+  {
+   "id": "quantization",
+   "term": "Quantization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ce423dc885520d15",
+    "3d06ea2936690de5",
+    "46b23216abae332a",
+    "b05d343c10cc2e5d"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T21:08:29.177684+00:00",
+   "last_seen": "2026-11-25T21:51:36.572328+00:00"
+  },
+  {
+   "id": "quantum-computing",
+   "term": "Quantum computing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c9294b80ec1c2553",
+    "09dd952b33f8cdcc",
+    "cd6b6d848fb09bad",
+    "aea9277550c47ad7"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:44:56.481420+00:00",
+   "last_seen": "2026-11-23T07:55:31.336720+00:00"
+  },
+  {
+   "id": "reproducibility",
+   "term": "Reproducibility",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6ddc0d442f5ced93",
+    "5ddf849798264f92",
+    "3ae07814cc15c93f",
+    "06239ace7a0c3fa4"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T18:15:54.050283+00:00",
+   "last_seen": "2026-11-24T10:09:35.238334+00:00"
+  },
+  {
+   "id": "reverse-engineering",
+   "term": "Reverse engineering",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8ee50572f79b5048",
+    "f00d83341f65cba8",
+    "b48b5963fad98cc0",
+    "95021f2d6b065b75"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-15T18:56:33.556361+00:00",
+   "last_seen": "2026-11-25T21:50:00.564454+00:00"
+  },
+  {
+   "id": "scandal",
+   "term": "Scandal",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ada2460a24f685eb",
+    "92c1cc867c014247",
+    "f816757e046db752",
+    "a59424729711a810"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:06:45.984868+00:00",
+   "last_seen": "2026-11-24T00:04:36.071221+00:00"
+  },
+  {
+   "id": "time-series",
+   "term": "Time series",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a7a0eb1741bb7fca",
+    "25d10c482852f3e4",
+    "bf1424b145e4fc73",
+    "c05f375e354cdb42"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-18T07:46:17.961834+00:00",
+   "last_seen": "2026-11-26T21:42:10.329588+00:00"
+  },
+  {
+   "id": "transfer-learning",
+   "term": "Transfer learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d89d47a6bc7d4bb2",
+    "9ec3d15976b2c361",
+    "56f97d3b31580f3f",
+    "a5d24378bb623512"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T18:16:54.146866+00:00",
+   "last_seen": "2026-11-26T21:44:47.950091+00:00"
+  },
+  {
+   "id": "travel",
+   "term": "Travel",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "66574755f6b392c2",
+    "27f55ceac5142fd1",
+    "cc64e684881ce257",
+    "717626b76ea030ce"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:19:09.066267+00:00",
+   "last_seen": "2026-11-19T07:40:34.445798+00:00"
+  },
+  {
+   "id": "trump",
+   "term": "Trump",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1cb78417896f91c9",
+    "81a464b2bd018e0d",
+    "66574755f6b392c2",
+    "d1bee759e86a69db"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-16T22:21:45.253226+00:00",
+   "last_seen": "2026-11-24T00:07:11.840303+00:00"
+  },
+  {
+   "id": "uav",
+   "term": "UAV",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b15396b236db2a0c",
+    "e1360c67afed65d9",
+    "2673c17362647d47",
+    "58237c134a3a60ea"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:38:32.856807+00:00",
+   "last_seen": "2026-11-26T21:43:09.900169+00:00"
+  },
+  {
+   "id": "verification",
+   "term": "Verification",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3174dce13f9dbbdd",
+    "febede2eb69795c6",
+    "718c87c9a039ea20",
+    "03e1ce70f1125e7d"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-14T06:43:44.717080+00:00",
+   "last_seen": "2026-11-21T07:20:12.123847+00:00"
+  },
+  {
+   "id": "video",
+   "term": "Video",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "09ae542b3f916524",
+    "ca152729c5ba6c2f",
+    "41c8064b0522ade9",
+    "2f9acdc9999b1f43"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:09:57.986943+00:00",
+   "last_seen": "2026-11-26T21:23:59.102532+00:00"
+  },
+  {
+   "id": "video-editing",
+   "term": "Video editing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "79b8f27116994616",
+    "ef890fa13d4be292",
+    "beb9a91d1ee7c71c",
+    "8867e3714bbc591c"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-19T07:42:34.889483+00:00",
+   "last_seen": "2026-11-26T08:35:03.759002+00:00"
+  },
+  {
+   "id": "vision-transformer",
+   "term": "Vision transformer",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ad719e8a38ff6ab2",
+    "c216fe867cbdf75d",
+    "57a5ba0acc697998",
+    "64ce525b98a5ff26"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-17T08:09:21.052554+00:00",
+   "last_seen": "2026-11-26T21:45:58.443593+00:00"
+  },
+  {
+   "id": "world-action-models",
+   "term": "World-action models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2a158353075b7c16",
+    "284a8b8a895b029a",
+    "f1bffa96e54ae191",
+    "ab298121176b2f09"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-19T20:46:47.863351+00:00",
+   "last_seen": "2026-11-26T21:26:35.220414+00:00"
+  },
+  {
+   "id": "3d-generation",
+   "term": "3D generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0847dde62f837b47",
+    "b6fa8972499d30af",
+    "ad0cccf26e909961"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T20:34:23.780265+00:00",
+   "last_seen": "2026-11-26T21:27:23.279946+00:00"
+  },
+  {
+   "id": "agent-evaluation",
+   "term": "Agent evaluation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6cddee6c4da0e741",
+    "718c87c9a039ea20",
+    "624c1d20c3486007"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-13T19:56:09.208192+00:00",
+   "last_seen": "2026-11-17T08:06:32.836233+00:00"
+  },
+  {
+   "id": "agentic",
+   "term": "Agentic",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6fd4c32fe34a4cba",
+    "1e29d1d9344de543",
+    "3571f310e38db4f8"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T06:38:56.633530+00:00",
+   "last_seen": "2026-11-24T00:04:12.879616+00:00"
+  },
+  {
+   "id": "ai-adoption",
+   "term": "AI adoption",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bb3ee1cf50e29f40",
+    "b527b6f0ddceafec",
+    "58da9c66b1456ac9"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:05:28.739613+00:00",
+   "last_seen": "2026-11-26T22:23:51.189288+00:00"
+  },
+  {
+   "id": "ai-coding",
+   "term": "AI coding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "49ef9cf5084cd81b",
+    "d5eeee1878b570ec",
+    "5c441d68610c0b14"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T07:40:53.874253+00:00",
+   "last_seen": "2026-11-24T00:03:35.972140+00:00"
+  },
+  {
+   "id": "ai-integration",
+   "term": "AI integration",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ab50b7af668be0ea",
+    "99b93f3e10984935",
+    "f054a54f8228cfac"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:04:57.654325+00:00",
+   "last_seen": "2026-11-26T22:22:51.512633+00:00"
+  },
+  {
+   "id": "ai-generated-content",
+   "term": "AI-generated content",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "26c3ceae08944feb",
+    "88358fddecc3dfa9",
+    "47ddbf71e00ceb23"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:26:11.865886+00:00",
+   "last_seen": "2026-11-24T22:39:03.023362+00:00"
+  },
+  {
+   "id": "algorithm",
+   "term": "Algorithm",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9dddeb89e408dae0",
+    "2b68ab9a586c8723",
+    "9b544368c2c56691"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:19:42.357858+00:00",
+   "last_seen": "2026-11-24T00:01:48.356235+00:00"
+  },
+  {
+   "id": "assistant",
+   "term": "Assistant",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a22c687c439c6aed",
+    "1501adb883e7f84c",
+    "27f55ceac5142fd1"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T07:44:41.760215+00:00",
+   "last_seen": "2026-11-20T07:29:35.825803+00:00"
+  },
+  {
+   "id": "astra",
+   "term": "Astra",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "244a3e8cb4f170fa",
+    "549a77347d5e1e5f",
+    "725c967606cef490"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:02:53.030753+00:00",
+   "last_seen": "2026-11-26T08:33:15.730372+00:00"
+  },
+  {
+   "id": "audit",
+   "term": "Audit",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "84c6372a6bbd68af",
+    "a694b922c91bd1db",
+    "7222d21645ca449d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:42:32.230179+00:00",
+   "last_seen": "2026-11-26T08:34:03.747697+00:00"
+  },
+  {
+   "id": "autoregressive",
+   "term": "Autoregressive",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6ab67ac03b407a5f",
+    "86464306a36ac36d",
+    "0aae5f17459bae16"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:44:55.510259+00:00",
+   "last_seen": "2026-11-25T08:51:26.666344+00:00"
+  },
+  {
+   "id": "chain-of-thought",
+   "term": "Chain-of-thought",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ee2f14a27f5d7842",
+    "b6d10f5dbc5e9f87",
+    "83f05cbf50f33550"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:09:40.918748+00:00",
+   "last_seen": "2026-11-25T21:48:00.233091+00:00"
+  },
+  {
+   "id": "codex",
+   "term": "Codex",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f3aa9260f1094b37",
+    "e29ac258c013c12c",
+    "53f2a14376dda94d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:43:08.385533+00:00",
+   "last_seen": "2026-11-24T22:35:51.215541+00:00"
+  },
+  {
+   "id": "coding",
+   "term": "Coding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "01449c61c8b86a22",
+    "5094532b4e2e63d2",
+    "549a77347d5e1e5f"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:04:53.069447+00:00",
+   "last_seen": "2026-11-26T22:22:27.447477+00:00"
+  },
+  {
+   "id": "cuda",
+   "term": "CUDA",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9939bfd922ed189c",
+    "ed06a68081ab0f32",
+    "7da932b5ba3aed8b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-15T18:57:21.585037+00:00",
+   "last_seen": "2026-11-26T22:24:51.624952+00:00"
+  },
+  {
+   "id": "culture",
+   "term": "Culture",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "fb5a7d58c9a946b0",
+    "2475b067992dd4ab",
+    "d9bb72c7b4b43418"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:47:42.877412+00:00",
+   "last_seen": "2026-11-25T21:52:48.487898+00:00"
+  },
+  {
+   "id": "depth",
+   "term": "Depth",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3f0202fb9b3062e9",
+    "d03dc3e7aff4873f",
+    "4584b3d202ced805"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-23T07:56:19.179567+00:00",
+   "last_seen": "2026-11-24T10:05:59.149705+00:00"
+  },
+  {
+   "id": "eeg",
+   "term": "EEG",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2424137b9307ca5a",
+    "f12df7b5b42ac0a6",
+    "43282e5a0fec5cbc"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:17:30.016140+00:00",
+   "last_seen": "2026-11-25T21:55:01.121815+00:00"
+  },
+  {
+   "id": "geometry",
+   "term": "Geometry",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a7d0f7222e04dbb3",
+    "fdd45df45b7d7ead",
+    "4b4d3a0ffc5c6069"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:41:20.636746+00:00",
+   "last_seen": "2026-11-25T08:50:13.920493+00:00"
+  },
+  {
+   "id": "gpt-6.2",
+   "term": "GPT-6.2",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "244a3e8cb4f170fa",
+    "549a77347d5e1e5f",
+    "725c967606cef490"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:02:53.030753+00:00",
+   "last_seen": "2026-11-26T08:33:15.730372+00:00"
+  },
+  {
+   "id": "hallucination",
+   "term": "Hallucination",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cc36a14ae281daa9",
+    "3cb6f8957f1309aa",
+    "6e63ef81234dd62b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:50:31.223374+00:00",
+   "last_seen": "2026-11-26T21:29:23.224663+00:00"
+  },
+  {
+   "id": "humanoid-robotics",
+   "term": "Humanoid robotics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a90a868b5e0ff1de",
+    "21d7cc6940b806a8",
+    "49676e2ddf6b7456"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:16:45.453354+00:00",
+   "last_seen": "2026-11-24T10:01:48.105545+00:00"
+  },
+  {
+   "id": "inference-efficiency",
+   "term": "Inference efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a60a79137558956a",
+    "ed025d4d62d54415",
+    "7047e076bccaf85c"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T07:40:06.027969+00:00",
+   "last_seen": "2026-11-25T08:49:13.655254+00:00"
+  },
+  {
+   "id": "inference-optimization",
+   "term": "Inference optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1d45997e4997625f",
+    "e930ca6c02d4ca5d",
+    "b45831626333d173"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:02:21.385584+00:00",
+   "last_seen": "2026-11-26T21:22:35.108587+00:00"
+  },
+  {
+   "id": "infrastructure",
+   "term": "Infrastructure",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e7090200216ed533",
+    "299291fdd5181a56",
+    "b563d314a26cfbc5"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:04:16.549478+00:00",
+   "last_seen": "2026-11-23T07:52:43.288853+00:00"
+  },
+  {
+   "id": "jensen-huang",
+   "term": "Jensen Huang",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "32af257829de9696",
+    "ae30c6152bf9ca30",
+    "0b5fe7dce536bb45"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:21:57.053449+00:00",
+   "last_seen": "2026-11-24T22:39:27.487457+00:00"
+  },
+  {
+   "id": "kv-cache",
+   "term": "KV-cache",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cae0bbabd1576fc0",
+    "b97c1be35e8ae6c3",
+    "7047e076bccaf85c"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T07:40:06.027969+00:00",
+   "last_seen": "2026-11-25T08:48:49.772699+00:00"
+  },
+  {
+   "id": "legislation",
+   "term": "Legislation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "07356858caea4ddc",
+    "a19f9e7086b4fb8d",
+    "1207b5c1c70bbc64"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:48:43.260763+00:00",
+   "last_seen": "2026-11-26T22:19:51.458789+00:00"
+  },
+  {
+   "id": "llm-efficiency",
+   "term": "LLM efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0e3fc748cb483986",
+    "b97c1be35e8ae6c3",
+    "594acaf6a68ab598"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T20:36:35.908800+00:00",
+   "last_seen": "2026-11-26T22:19:39.706514+00:00"
+  },
+  {
+   "id": "long-context",
+   "term": "Long-context",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c73b0da3ab05e071",
+    "e0d5212ab487d51c",
+    "0457569a4f418f55"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-15T06:44:47.548038+00:00",
+   "last_seen": "2026-11-26T21:48:22.149639+00:00"
+  },
+  {
+   "id": "low-resource",
+   "term": "Low-resource",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "95a3d283c043027b",
+    "4222a880b859317a",
+    "43282e5a0fec5cbc"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:17:30.016140+00:00",
+   "last_seen": "2026-11-26T21:42:57.983075+00:00"
+  },
+  {
+   "id": "maps",
+   "term": "Maps",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cc64e684881ce257",
+    "dd02c35afc864bbe",
+    "717626b76ea030ce"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:19:09.066267+00:00",
+   "last_seen": "2026-11-17T08:06:09.495575+00:00"
+  },
+  {
+   "id": "memory-management",
+   "term": "Memory management",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5a831e0a7294769f",
+    "875022353549216c",
+    "0ca25edadd1d7b98"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:18:30.293196+00:00",
+   "last_seen": "2026-11-21T07:26:36.050824+00:00"
+  },
+  {
+   "id": "model-evaluation",
+   "term": "Model evaluation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "981450b48cdfa502",
+    "e5cf168d333e59d3",
+    "118f3d692dd642c2"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-19T07:40:22.574847+00:00",
+   "last_seen": "2026-11-26T21:47:58.177801+00:00"
+  },
+  {
+   "id": "model-optimization",
+   "term": "Model optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8e485c1c148701e4",
+    "211fbe8009a45ecd",
+    "890b3b5545c8fcb4"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:16:21.322602+00:00",
+   "last_seen": "2026-11-23T07:53:31.559096+00:00"
+  },
+  {
+   "id": "model-efficiency",
+   "term": "Model-efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94593b7e27319716",
+    "a4115a03062782cf",
+    "a2aa3f3e40baae52"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:15:57.477982+00:00",
+   "last_seen": "2026-11-26T21:29:47.093901+00:00"
+  },
+  {
+   "id": "monitoring",
+   "term": "Monitoring",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "adba844aff176e0b",
+    "4b08ec50268e04a4",
+    "ebd9eb94963902d2"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:17:09.515683+00:00",
+   "last_seen": "2026-11-26T22:23:27.234671+00:00"
+  },
+  {
+   "id": "multimodal-ai",
+   "term": "multimodal AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "11ac1d25eb0e562b",
+    "5ed8080e8d3e8beb",
+    "591548ee0aac8876"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:02:45.401345+00:00",
+   "last_seen": "2026-11-24T10:05:11.379443+00:00"
+  },
+  {
+   "id": "ocr",
+   "term": "OCR",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c89f98881007042b",
+    "c6ec50dd26e53021",
+    "a716e3fb18fec28b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-24T10:08:46.971659+00:00",
+   "last_seen": "2026-11-25T21:54:24.877517+00:00"
+  },
+  {
+   "id": "offline-rl",
+   "term": "Offline rl",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a2124464d7a0a7b0",
+    "def95eb3892b8320",
+    "60701631dbd5072b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:21:30.364287+00:00",
+   "last_seen": "2026-11-26T21:47:33.957804+00:00"
+  },
+  {
+   "id": "online-learning",
+   "term": "Online learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0e7f51cda4fbf2e7",
+    "4495b5019a891c25",
+    "cca605336e671312"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T06:44:32.675405+00:00",
+   "last_seen": "2026-11-14T22:34:27.000968+00:00"
+  },
+  {
+   "id": "open-weight",
+   "term": "Open-weight",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "82dccdff1c4b48dc",
+    "853b24ff0d6ecd3f",
+    "f07b8b7953eaebb1"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-13T19:56:20.952615+00:00",
+   "last_seen": "2026-11-19T20:47:35.801985+00:00"
+  },
+  {
+   "id": "perplexity",
+   "term": "Perplexity",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b97c1be35e8ae6c3",
+    "de5cd1a6d51dc917",
+    "20163f0376f0e415"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:08:16.654543+00:00",
+   "last_seen": "2026-11-24T22:41:03.384329+00:00"
+  },
+  {
+   "id": "plugin",
+   "term": "Plugin",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e29ac258c013c12c",
+    "c6c361c53bc4ce2d",
+    "cfcc7acb02e9ca79"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:18:45.144110+00:00",
+   "last_seen": "2026-11-20T07:28:35.697736+00:00"
+  },
+  {
+   "id": "post-training",
+   "term": "Post-training",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ce6471665a22d7ee",
+    "5b35519867ea111a",
+    "f689168723dc030d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:44:56.078005+00:00",
+   "last_seen": "2026-11-21T07:25:12.096147+00:00"
+  },
+  {
+   "id": "program-synthesis",
+   "term": "Program synthesis",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0ec0be1e7f2dd51c",
+    "1d3a925c2ed7c52d",
+    "5551097f06d87d76"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:18:18.618285+00:00",
+   "last_seen": "2026-11-26T21:28:59.245769+00:00"
+  },
+  {
+   "id": "prompt-injection",
+   "term": "Prompt injection",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8656577bc6f00f0e",
+    "6fbb892b6c12f639",
+    "e85847e7b6613d4d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T06:43:20.662021+00:00",
+   "last_seen": "2026-11-19T20:46:23.737138+00:00"
+  },
+  {
+   "id": "real-time-ai",
+   "term": "real-time AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "33ad5a542f93da51",
+    "71047f93c53296d7",
+    "7a78ef5ca6958086"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:08:57.035690+00:00",
+   "last_seen": "2026-11-18T07:45:06.016851+00:00"
+  },
+  {
+   "id": "recursive-self-improvement",
+   "term": "Recursive self-improvement",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7b3febd5b7776b0c",
+    "720286b4961b1931",
+    "9fa731b0ef6c1da9"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-19T07:37:22.456077+00:00",
+   "last_seen": "2026-11-26T08:32:03.616601+00:00"
+  },
+  {
+   "id": "reliability",
+   "term": "Reliability",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f7ae15b5d98cc10d",
+    "299291fdd5181a56",
+    "892acbafa60c8531"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T20:33:23.795359+00:00",
+   "last_seen": "2026-11-26T21:48:11.109060+00:00"
+  },
+  {
+   "id": "resignation",
+   "term": "Resignation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5fbc7d8ce285cc02",
+    "f8045fa626e2c02a",
+    "4c525e5e54fa3645"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-15T18:57:10.090576+00:00",
+   "last_seen": "2026-11-18T07:44:30.099147+00:00"
+  },
+  {
+   "id": "risk",
+   "term": "Risk",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "707319c903aa5aba",
+    "e7090200216ed533",
+    "3439be5ca6040b72"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:46:08.161902+00:00",
+   "last_seen": "2026-11-26T08:34:15.567242+00:00"
+  },
+  {
+   "id": "scaling",
+   "term": "Scaling",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d491de3e1dec0873",
+    "897a171ce7d5e53b",
+    "df267d7f735c49c2"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-13T19:54:57.482984+00:00",
+   "last_seen": "2026-11-20T07:33:36.065573+00:00"
+  },
+  {
+   "id": "scientific-computing",
+   "term": "Scientific computing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c9294b80ec1c2553",
+    "ed06a68081ab0f32",
+    "7ffe4f27310feb57"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T22:19:45.650113+00:00",
+   "last_seen": "2026-11-23T07:55:31.336720+00:00"
+  },
+  {
+   "id": "segmentation",
+   "term": "Segmentation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a7d0f7222e04dbb3",
+    "3f0202fb9b3062e9",
+    "28a468536f32c3ad"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:27:36.134913+00:00",
+   "last_seen": "2026-11-25T08:50:13.920493+00:00"
+  },
+  {
+   "id": "self-distillation",
+   "term": "Self-distillation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "00cdf1ae84497058",
+    "ca152729c5ba6c2f",
+    "ab298121176b2f09"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-19T20:46:47.863351+00:00",
+   "last_seen": "2026-11-25T21:49:48.504297+00:00"
+  },
+  {
+   "id": "self-supervised",
+   "term": "Self-supervised",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "00b1dbe5a0c29055",
+    "1819d8b854c8a63a",
+    "4583d7c7c1c11e80"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:47:20.181730+00:00",
+   "last_seen": "2026-11-25T08:46:25.675483+00:00"
+  },
+  {
+   "id": "small-language-models",
+   "term": "Small language models",
+   "aliases": [
+    "SLM"
+   ],
+   "definition": "",
+   "cards": [
+    "890b3b5545c8fcb4",
+    "f56b78634e1495d6",
+    "e85847e7b6613d4d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T06:43:20.662021+00:00",
+   "last_seen": "2026-11-16T22:16:21.322602+00:00"
+  },
+  {
+   "id": "sol",
+   "term": "Sol",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "244a3e8cb4f170fa",
+    "549a77347d5e1e5f",
+    "725c967606cef490"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T21:02:53.030753+00:00",
+   "last_seen": "2026-11-26T08:33:15.730372+00:00"
+  },
+  {
+   "id": "space",
+   "term": "Space",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6359c2ce09004373",
+    "079373956374b3c3",
+    "95d9bfc8f4c84586"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:42:20.442429+00:00",
+   "last_seen": "2026-11-25T21:51:48.343457+00:00"
+  },
+  {
+   "id": "spatial-reasoning",
+   "term": "Spatial reasoning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "49f0104ed04b09d4",
+    "ff5e010f2bb4373b",
+    "b76cb2dfc7fd708f"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:26:48.015272+00:00",
+   "last_seen": "2026-11-26T08:37:16.079721+00:00"
+  },
+  {
+   "id": "streaming-video",
+   "term": "Streaming video",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "787fa971724176c1",
+    "1e691e4e9e009867",
+    "dadbf252c424fc66"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-18T20:39:56.431985+00:00",
+   "last_seen": "2026-11-26T08:34:39.656255+00:00"
+  },
+  {
+   "id": "synthetic-data",
+   "term": "Synthetic data",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1456693a87f2636b",
+    "3a8b4233a7737556",
+    "e1f0b026991195d1"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:02:32.954088+00:00",
+   "last_seen": "2026-11-26T21:47:46.114487+00:00"
+  },
+  {
+   "id": "text-to-sql",
+   "term": "Text-to-sql",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cb815125828299a9",
+    "a2aa3f3e40baae52",
+    "f9b2c6d1b672b959"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:44:43.300426+00:00",
+   "last_seen": "2026-11-26T21:26:11.134840+00:00"
+  },
+  {
+   "id": "tool-use",
+   "term": "Tool use",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f2064448056d990a",
+    "769d6247ab3b414f",
+    "ea30e210a014694b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T06:41:56.528482+00:00",
+   "last_seen": "2026-11-24T00:00:36.336774+00:00"
+  },
+  {
+   "id": "transcription",
+   "term": "Transcription",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6b1c4ab3d056003c",
+    "44fe677fd46c23c4",
+    "2600860578f34aa5"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-19T20:51:47.844957+00:00",
+   "last_seen": "2026-11-25T21:52:00.377120+00:00"
+  },
+  {
+   "id": "tutorial",
+   "term": "Tutorial",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c01600d4160315a4",
+    "a2fb00344062975f",
+    "3b68690883e4edda"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-16T06:49:19.124325+00:00",
+   "last_seen": "2026-11-26T21:24:34.906072+00:00"
+  },
+  {
+   "id": "usage-limits",
+   "term": "Usage limits",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "244a3e8cb4f170fa",
+    "dc85126b0ac71765",
+    "cd9a297fa8a4dcbf"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:07:33.545023+00:00",
+   "last_seen": "2026-11-26T08:33:15.730372+00:00"
+  },
+  {
+   "id": "video-understanding",
+   "term": "Video-understanding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "389b844f0817ceca",
+    "6728be4729acd929",
+    "0cdac5c6e4a67a41"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:26:24.186137+00:00",
+   "last_seen": "2026-11-26T21:26:23.003429+00:00"
+  },
+  {
+   "id": "vision",
+   "term": "Vision",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9a9169c3fa481349",
+    "3f0202fb9b3062e9",
+    "a5d24378bb623512"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-14T18:16:54.146866+00:00",
+   "last_seen": "2026-11-26T21:40:58.102974+00:00"
+  },
+  {
+   "id": "wearables",
+   "term": "Wearables",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "87a1cf2bb4958a33",
+    "44fe677fd46c23c4",
+    "029ded4e9a8f172f"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-19T20:52:11.902797+00:00",
+   "last_seen": "2026-11-26T08:37:03.458546+00:00"
+  },
+  {
+   "id": "weight-editing",
+   "term": "Weight editing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "fcbadb5e4e74b6f8",
+    "fda63a0aaa2cd3d9",
+    "3976a6719c927750"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T20:29:47.760248+00:00",
+   "last_seen": "2026-11-25T08:49:02.199885+00:00"
+  },
+  {
+   "id": "workflow-automation",
+   "term": "Workflow automation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e6b37f5da94e2fd1",
+    "65fcbb33a051a304",
+    "887a9d54e326095b"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-17T08:04:33.426351+00:00",
+   "last_seen": "2026-11-26T22:20:39.334650+00:00"
+  },
+  {
+   "id": "3d-grounding",
+   "term": "3D grounding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "15e650823a7d2506",
+    "ce9f110ff065ce6a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:09:00.750701+00:00",
+   "last_seen": "2026-11-26T08:33:27.548088+00:00"
+  },
+  {
+   "id": "3d-reconstruction",
+   "term": "3D reconstruction",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "28e902f8909ffada",
+    "935b5430b854deb8"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:08:11.298881+00:00",
+   "last_seen": "2026-11-26T08:35:51.628165+00:00"
+  },
+  {
+   "id": "accelerated-computing",
+   "term": "Accelerated computing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "fe6303fbf7c42e1c",
+    "7ffe4f27310feb57"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:19:45.650113+00:00",
+   "last_seen": "2026-11-19T20:49:23.844956+00:00"
+  },
+  {
+   "id": "activation-steering",
+   "term": "Activation steering",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cc36a14ae281daa9",
+    "e92b96b00887cdea"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:30:23.898504+00:00",
+   "last_seen": "2026-11-26T21:29:23.224663+00:00"
+  },
+  {
+   "id": "adaptive-computation",
+   "term": "Adaptive computation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b63023bfb9fc2173",
+    "ab2819953b58dc32"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:39:21.259245+00:00",
+   "last_seen": "2026-11-26T22:19:27.432982+00:00"
+  },
+  {
+   "id": "adversarial-training",
+   "term": "Adversarial training",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8656577bc6f00f0e",
+    "f1563f631dbe08f6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:39:08.701177+00:00",
+   "last_seen": "2026-11-19T20:46:23.737138+00:00"
+  },
+  {
+   "id": "aerodynamics",
+   "term": "Aerodynamics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b23489aeb6f1af79",
+    "284d467a0171dbf2"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:40:56.567706+00:00",
+   "last_seen": "2026-11-14T06:43:08.699462+00:00"
+  },
+  {
+   "id": "ai-efficiency",
+   "term": "AI efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e5c5d8632474a2a0",
+    "cf77ef770c4ca97c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:45:30.288577+00:00",
+   "last_seen": "2026-11-26T21:25:11.159480+00:00"
+  },
+  {
+   "id": "ai-leadership",
+   "term": "AI leadership",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d7174b90d189e047",
+    "ae30c6152bf9ca30"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:38:58.545793+00:00",
+   "last_seen": "2026-11-19T07:41:10.970339+00:00"
+  },
+  {
+   "id": "ai-startup",
+   "term": "AI startup",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f1dd0bea0b97e4ab",
+    "c6caa4d4f0b0e545"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:37:44.623793+00:00",
+   "last_seen": "2026-11-20T07:30:11.665444+00:00"
+  },
+  {
+   "id": "ai-threats",
+   "term": "AI threats",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cb0d7372f9a0d9c6",
+    "48feb3ab27c887a6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:39:58.342896+00:00",
+   "last_seen": "2026-11-24T22:38:51.082468+00:00"
+  },
+  {
+   "id": "ai-training",
+   "term": "AI training",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f4982bcb3ccbe841",
+    "f149dc1a48ff445d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:19:33.333831+00:00",
+   "last_seen": "2026-11-17T21:06:52.645516+00:00"
+  },
+  {
+   "id": "annotation",
+   "term": "Annotation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "399e786b295dfb8e",
+    "1b9395ded4f464c6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-15T06:44:35.065377+00:00",
+   "last_seen": "2026-11-20T20:29:35.829431+00:00"
+  },
+  {
+   "id": "api",
+   "term": "API",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "57728669e04868ae",
+    "36154cf86ff08e24"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:41:32.261605+00:00",
+   "last_seen": "2026-11-19T20:47:59.772567+00:00"
+  },
+  {
+   "id": "app",
+   "term": "App",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "03ca256a4adf4087",
+    "77828770ffb5c4ae"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:47:19.004752+00:00",
+   "last_seen": "2026-11-18T20:43:44.255832+00:00"
+  },
+  {
+   "id": "audiobook",
+   "term": "Audiobook",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "29a19e1aacc64ded",
+    "7163ff8dd6d11077"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:22:57.834124+00:00",
+   "last_seen": "2026-11-17T08:08:09.115811+00:00"
+  },
+  {
+   "id": "autoencoder",
+   "term": "Autoencoder",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d89d47a6bc7d4bb2",
+    "04916041daa63a78"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:24:24.291274+00:00",
+   "last_seen": "2026-11-26T21:44:47.950091+00:00"
+  },
+  {
+   "id": "automl",
+   "term": "AutoML",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8b0327eb0ad9274a",
+    "5551097f06d87d76"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:18:18.618285+00:00",
+   "last_seen": "2026-11-23T23:59:48.085581+00:00"
+  },
+  {
+   "id": "autonomous-agents",
+   "term": "Autonomous agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a34d7316442f46f6",
+    "bd04dc847bd5db6d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:34:14.541153+00:00",
+   "last_seen": "2026-11-17T08:04:08.994025+00:00"
+  },
+  {
+   "id": "autonomous-weapons",
+   "term": "Autonomous weapons",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "234da3fc18675af9",
+    "447a475adcedf3c1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:08:04.916819+00:00",
+   "last_seen": "2026-11-22T07:00:59.033641+00:00"
+  },
+  {
+   "id": "backdoor-detection",
+   "term": "Backdoor detection",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1dcc8d8f1fb2b307",
+    "01995458ab323d07"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:53:00.315968+00:00",
+   "last_seen": "2026-11-26T21:43:46.059104+00:00"
+  },
+  {
+   "id": "bair",
+   "term": "BAIR",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5d9edf20f6313367",
+    "3f6c58621a366d1b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T22:21:27.295153+00:00",
+   "last_seen": "2026-11-26T22:25:03.408445+00:00"
+  },
+  {
+   "id": "bankruptcy",
+   "term": "Bankruptcy",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c0f2de19f05669ce",
+    "16ddaf7683c8da25"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T21:53:12.238534+00:00",
+   "last_seen": "2026-11-26T21:25:59.150118+00:00"
+  },
+  {
+   "id": "bias",
+   "term": "Bias",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9a9169c3fa481349",
+    "d48bd8c2551a0146"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:22:24.167055+00:00",
+   "last_seen": "2026-11-26T21:40:58.102974+00:00"
+  },
+  {
+   "id": "bioinformatics",
+   "term": "Bioinformatics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6d7131db35491842",
+    "591548ee0aac8876"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:02:45.401345+00:00",
+   "last_seen": "2026-11-26T21:25:23.315576+00:00"
+  },
+  {
+   "id": "black-friday",
+   "term": "Black Friday",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "42cb577d7e7884cb",
+    "b6fd646548695355"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:49:35.839174+00:00",
+   "last_seen": "2026-11-24T22:36:51.072369+00:00"
+  },
+  {
+   "id": "blender",
+   "term": "Blender",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "43fa0a750af887e7",
+    "19becf065be41ef0"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:15:09.910312+00:00",
+   "last_seen": "2026-11-25T08:51:49.567149+00:00"
+  },
+  {
+   "id": "board",
+   "term": "Board",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "81a464b2bd018e0d",
+    "bd7cc537cd570a59"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:07:57.114557+00:00",
+   "last_seen": "2026-11-24T00:05:47.891618+00:00"
+  },
+  {
+   "id": "brain-computer-interface",
+   "term": "Brain-computer interface",
+   "aliases": [
+    "BCI"
+   ],
+   "definition": "",
+   "cards": [
+    "2424137b9307ca5a",
+    "f12df7b5b42ac0a6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:35:02.437919+00:00",
+   "last_seen": "2026-11-25T21:55:01.121815+00:00"
+  },
+  {
+   "id": "cad",
+   "term": "CAD",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4b4d3a0ffc5c6069",
+    "b48b5963fad98cc0"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:39:44.411883+00:00",
+   "last_seen": "2026-11-18T20:41:20.636746+00:00"
+  },
+  {
+   "id": "causal-discovery",
+   "term": "Causal discovery",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2b68ab9a586c8723",
+    "25d10c482852f3e4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:21:36.263219+00:00",
+   "last_seen": "2026-11-21T07:27:36.162659+00:00"
+  },
+  {
+   "id": "cfd",
+   "term": "CFD",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "284d467a0171dbf2",
+    "dcf061d1c31f312e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:38:20.850115+00:00",
+   "last_seen": "2026-11-14T06:40:56.567706+00:00"
+  },
+  {
+   "id": "chemistry",
+   "term": "Chemistry",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dd94f7af62fb3fa3",
+    "f4784c30400364a2"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:31:11.589927+00:00",
+   "last_seen": "2026-11-25T21:50:12.253584+00:00"
+  },
+  {
+   "id": "child-safety",
+   "term": "Child safety",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4f0b7bfbd5a5d08e",
+    "b1c71d07875ac772"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:17:57.203633+00:00",
+   "last_seen": "2026-11-25T21:53:00.490718+00:00"
+  },
+  {
+   "id": "claude",
+   "term": "Claude",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d5eeee1878b570ec",
+    "567d2c83df20a534"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:04:28.547002+00:00",
+   "last_seen": "2026-11-21T19:24:51.095425+00:00"
+  },
+  {
+   "id": "clinical",
+   "term": "Clinical",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "077753344d38f542",
+    "794fa313b8d6325c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-23T07:54:55.380720+00:00",
+   "last_seen": "2026-11-25T08:52:49.824564+00:00"
+  },
+  {
+   "id": "code-generation",
+   "term": "Code generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9090f2c5d4193c12",
+    "567d2c83df20a534"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:04:28.547002+00:00",
+   "last_seen": "2026-11-26T21:41:10.323098+00:00"
+  },
+  {
+   "id": "communication",
+   "term": "Communication",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d89d47a6bc7d4bb2",
+    "320959dca20ca092"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:44:17.757207+00:00",
+   "last_seen": "2026-11-26T21:44:47.950091+00:00"
+  },
+  {
+   "id": "community",
+   "term": "Community",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99043acd3b6a9c06",
+    "e50d423309d1814e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:09:44.942344+00:00",
+   "last_seen": "2026-11-26T21:24:58.995615+00:00"
+  },
+  {
+   "id": "compliance",
+   "term": "Compliance",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bacb13a090d13d20",
+    "3ba8292d6ac0d74e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:39:32.794047+00:00",
+   "last_seen": "2026-11-16T06:49:07.104223+00:00"
+  },
+  {
+   "id": "compression",
+   "term": "Compression",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cae0bbabd1576fc0",
+    "04916041daa63a78"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:24:24.291274+00:00",
+   "last_seen": "2026-11-25T08:48:49.772699+00:00"
+  },
+  {
+   "id": "computational-pathology",
+   "term": "Computational pathology",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94cc635757665772",
+    "5abb3015bb936ecd"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:34:50.430220+00:00",
+   "last_seen": "2026-11-17T08:05:09.323563+00:00"
+  },
+  {
+   "id": "compute",
+   "term": "Compute",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c990fb12100073c5",
+    "43465bb556008cf4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:20:33.197338+00:00",
+   "last_seen": "2026-11-19T20:50:36.301571+00:00"
+  },
+  {
+   "id": "computer-use-agents",
+   "term": "Computer-use agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "84084d872d88964e",
+    "ccb9331ad40681b7"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:46:38.260052+00:00",
+   "last_seen": "2026-11-25T08:47:13.744492+00:00"
+  },
+  {
+   "id": "consumer",
+   "term": "Consumer",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5080a13c0be9c9f6",
+    "6dc341b82897f439"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:06:56.920837+00:00",
+   "last_seen": "2026-11-24T00:03:47.846440+00:00"
+  },
+  {
+   "id": "content-moderation",
+   "term": "Content moderation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c7d2da5c582fe3f0",
+    "5f72fbdc79b9385d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:07:45.026659+00:00",
+   "last_seen": "2026-11-24T22:39:51.188822+00:00"
+  },
+  {
+   "id": "content-policy",
+   "term": "Content policy",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dd3a17fb7bd18687",
+    "26c3ceae08944feb"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T22:39:03.023362+00:00",
+   "last_seen": "2026-11-25T08:48:01.381179+00:00"
+  },
+  {
+   "id": "context-compaction",
+   "term": "Context compaction",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0e3fc748cb483986",
+    "770fedf6fe7a73a6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T21:49:24.403389+00:00",
+   "last_seen": "2026-11-26T22:19:39.706514+00:00"
+  },
+  {
+   "id": "context-management",
+   "term": "Context-management",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a3283495e55e5c42",
+    "e930ca6c02d4ca5d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:22:11.231979+00:00",
+   "last_seen": "2026-11-26T21:22:59.120823+00:00"
+  },
+  {
+   "id": "conversational-ai",
+   "term": "conversational AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "01945f6a907c7618",
+    "f7214e14d1e100a3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:48:19.528369+00:00",
+   "last_seen": "2026-11-21T19:25:27.207303+00:00"
+  },
+  {
+   "id": "convex-optimization",
+   "term": "Convex optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a08f9a52c37a53b4",
+    "37478186fc539f28"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:21:18.937085+00:00",
+   "last_seen": "2026-11-21T19:26:51.521745+00:00"
+  },
+  {
+   "id": "corporate-governance",
+   "term": "Corporate governance",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7a5947019eec714b",
+    "6e2564c29c662909"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:44:05.963720+00:00",
+   "last_seen": "2026-11-24T22:38:03.582944+00:00"
+  },
+  {
+   "id": "cost-efficiency",
+   "term": "Cost efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "211fbe8009a45ecd",
+    "28646e127b60ac77"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:51:11.907214+00:00",
+   "last_seen": "2026-11-20T20:31:23.580630+00:00"
+  },
+  {
+   "id": "cost-reduction",
+   "term": "Cost reduction",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "28f9393549e333f8",
+    "a2aa3f3e40baae52"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:15:57.477982+00:00",
+   "last_seen": "2026-11-25T21:51:12.451092+00:00"
+  },
+  {
+   "id": "counterfactual",
+   "term": "Counterfactual",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b6d8986dac67a474",
+    "cb815125828299a9"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:26:11.134840+00:00",
+   "last_seen": "2026-11-26T21:28:34.997035+00:00"
+  },
+  {
+   "id": "crm",
+   "term": "CRM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c6c361c53bc4ce2d",
+    "8cd345b9ca86f67c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:06:21.101462+00:00",
+   "last_seen": "2026-11-18T07:41:05.937504+00:00"
+  },
+  {
+   "id": "cross-embodiment",
+   "term": "Cross-embodiment",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9dbb7a6ae9fe4f78",
+    "63e770c56cc1e04e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:42:44.862576+00:00",
+   "last_seen": "2026-11-18T07:40:30.477517+00:00"
+  },
+  {
+   "id": "csam",
+   "term": "CSAM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "afbf4ed7c77ae2c8",
+    "63e5e5cd26566702"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:22:45.330866+00:00",
+   "last_seen": "2026-11-26T22:22:15.338023+00:00"
+  },
+  {
+   "id": "curriculum-learning",
+   "term": "Curriculum learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5c37229c595324bf",
+    "63f0f7ee2cf50c46"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:38:10.946959+00:00",
+   "last_seen": "2026-11-20T07:33:11.925240+00:00"
+  },
+  {
+   "id": "data-collection",
+   "term": "Data collection",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7fc09e03d574cdbc",
+    "bdde1efbe4cce493"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:49:31.152399+00:00",
+   "last_seen": "2026-11-19T07:42:10.590859+00:00"
+  },
+  {
+   "id": "depth-estimation",
+   "term": "Depth estimation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "15e650823a7d2506",
+    "725425a0db170dfd"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:30:23.878200+00:00",
+   "last_seen": "2026-11-26T08:33:27.548088+00:00"
+  },
+  {
+   "id": "devtools",
+   "term": "Devtools",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cb99e2baa62e7866",
+    "53f2a14376dda94d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:43:08.385533+00:00",
+   "last_seen": "2026-11-20T07:28:23.644046+00:00"
+  },
+  {
+   "id": "dexterous-manipulation",
+   "term": "Dexterous manipulation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4b0509310e9e561a",
+    "6cb54b6e74313597"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T08:32:16.010656+00:00",
+   "last_seen": "2026-11-26T21:22:23.046875+00:00"
+  },
+  {
+   "id": "dgx",
+   "term": "DGX",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "23e0c35a1797098e",
+    "dbb6a7059ae0b9fb"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:13:54.610079+00:00",
+   "last_seen": "2026-11-17T08:05:45.277770+00:00"
+  },
+  {
+   "id": "diffusion-transformer",
+   "term": "Diffusion-transformer",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "93e90517ac8ed1c1",
+    "29a9c85c7593d4f1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:46:31.360970+00:00",
+   "last_seen": "2026-11-23T07:49:43.880528+00:00"
+  },
+  {
+   "id": "dimensionality-reduction",
+   "term": "Dimensionality reduction",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4a293ae049fe51df",
+    "98fe335335aa7e57"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:46:00.436970+00:00",
+   "last_seen": "2026-11-21T19:28:03.279171+00:00"
+  },
+  {
+   "id": "discovery",
+   "term": "Discovery",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "29a19e1aacc64ded",
+    "7163ff8dd6d11077"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:22:57.834124+00:00",
+   "last_seen": "2026-11-17T08:08:09.115811+00:00"
+  },
+  {
+   "id": "document-understanding",
+   "term": "Document-understanding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6e19181ac9644dd4",
+    "a716e3fb18fec28b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:08:46.971659+00:00",
+   "last_seen": "2026-11-26T08:32:51.543172+00:00"
+  },
+  {
+   "id": "drone",
+   "term": "Drone",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "75c7ee7437ec7c0d",
+    "11c9e9b6eedcb890"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T22:24:03.199494+00:00",
+   "last_seen": "2026-11-26T22:24:27.351470+00:00"
+  },
+  {
+   "id": "drug-discovery",
+   "term": "Drug discovery",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dd94f7af62fb3fa3",
+    "f4784c30400364a2"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:31:11.589927+00:00",
+   "last_seen": "2026-11-25T21:50:12.253584+00:00"
+  },
+  {
+   "id": "earbuds",
+   "term": "Earbuds",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6b1c4ab3d056003c",
+    "44fe677fd46c23c4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:06:47.994868+00:00",
+   "last_seen": "2026-11-25T21:52:00.377120+00:00"
+  },
+  {
+   "id": "edge-computing",
+   "term": "Edge computing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cdce8b014d55d776",
+    "82dccdff1c4b48dc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:47:35.801985+00:00",
+   "last_seen": "2026-11-24T10:06:35.429148+00:00"
+  },
+  {
+   "id": "egocentric-video",
+   "term": "Egocentric video",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0c3a2b64bbe38292",
+    "77e0a0e89a0e9524"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:30:59.871763+00:00",
+   "last_seen": "2026-11-20T20:34:35.802086+00:00"
+  },
+  {
+   "id": "energy-management",
+   "term": "Energy management",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b50f072970c9d0fb",
+    "88c8320a5431f61c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T19:28:27.233123+00:00",
+   "last_seen": "2026-11-21T19:29:03.410242+00:00"
+  },
+  {
+   "id": "enterprise-ai",
+   "term": "enterprise AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e6b37f5da94e2fd1",
+    "b527b6f0ddceafec"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:37:34.485867+00:00",
+   "last_seen": "2026-11-26T22:20:39.334650+00:00"
+  },
+  {
+   "id": "fairness",
+   "term": "Fairness",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3369fbb4342d5691",
+    "d2165c64cfb7b5c8"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:23:00.338716+00:00",
+   "last_seen": "2026-11-23T07:56:55.219012+00:00"
+  },
+  {
+   "id": "federated-learning",
+   "term": "Federated learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "06239ace7a0c3fa4",
+    "b82a98db07910b2d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:40:33.847290+00:00",
+   "last_seen": "2026-11-14T18:15:54.050283+00:00"
+  },
+  {
+   "id": "forensics",
+   "term": "Forensics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "88358fddecc3dfa9",
+    "47ddbf71e00ceb23"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:26:11.865886+00:00",
+   "last_seen": "2026-11-21T07:21:48.491131+00:00"
+  },
+  {
+   "id": "free",
+   "term": "Free",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "72284a47c9d975a2",
+    "f26f2a4dfd6b9b95"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:17:45.178912+00:00",
+   "last_seen": "2026-11-17T21:05:18.572153+00:00"
+  },
+  {
+   "id": "fundraising",
+   "term": "Fundraising",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b145ab91c01065c7",
+    "d9a047affb028160"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:06:17.024110+00:00",
+   "last_seen": "2026-11-17T21:07:52.606853+00:00"
+  },
+  {
+   "id": "gadgets",
+   "term": "Gadgets",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0f50037c76f25ff3",
+    "7d8981ef54762173"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:32:59.650653+00:00",
+   "last_seen": "2026-11-22T19:48:49.935126+00:00"
+  },
+  {
+   "id": "game-ai",
+   "term": "game AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "576bdfffc7bca566",
+    "7fc09e03d574cdbc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:42:10.590859+00:00",
+   "last_seen": "2026-11-24T10:05:47.093461+00:00"
+  },
+  {
+   "id": "game-development",
+   "term": "Game development",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a556368df1d24692",
+    "11ac1d25eb0e562b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:05:11.379443+00:00",
+   "last_seen": "2026-11-26T08:36:27.973406+00:00"
+  },
+  {
+   "id": "gaussian-splatting",
+   "term": "Gaussian-splatting",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e1360c67afed65d9",
+    "84d461fa64c7f869"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:26:59.605680+00:00",
+   "last_seen": "2026-11-26T21:28:47.150151+00:00"
+  },
+  {
+   "id": "geforce-now",
+   "term": "GeForce NOW",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99043acd3b6a9c06",
+    "b6fd646548695355"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:49:35.839174+00:00",
+   "last_seen": "2026-11-26T21:24:58.995615+00:00"
+  },
+  {
+   "id": "generative-video",
+   "term": "Generative video",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d03dc3e7aff4873f",
+    "6e8dbe3788a3467a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:02:00.341234+00:00",
+   "last_seen": "2026-11-24T10:03:11.285789+00:00"
+  },
+  {
+   "id": "geopolitics",
+   "term": "Geopolitics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ce416493dbd77e39",
+    "8ad47877f742298c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:40:10.556265+00:00",
+   "last_seen": "2026-11-19T07:41:46.595438+00:00"
+  },
+  {
+   "id": "hallucination-mitigation",
+   "term": "Hallucination mitigation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "48dc834320749afe",
+    "3e2b76e4617cbecc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:45:07.086913+00:00",
+   "last_seen": "2026-11-26T08:38:51.894216+00:00"
+  },
+  {
+   "id": "handwriting",
+   "term": "Handwriting",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c89f98881007042b",
+    "86f67f24e8a381f6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:47:37.643949+00:00",
+   "last_seen": "2026-11-25T21:54:24.877517+00:00"
+  },
+  {
+   "id": "hardware-acceleration",
+   "term": "Hardware acceleration",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b8477994b9d0bbec",
+    "b5c8370aae01dd98"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:39:06.193754+00:00",
+   "last_seen": "2026-11-23T07:50:07.956267+00:00"
+  },
+  {
+   "id": "holiday",
+   "term": "Holiday",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5080a13c0be9c9f6",
+    "717626b76ea030ce"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:19:09.066267+00:00",
+   "last_seen": "2026-11-24T00:03:47.846440+00:00"
+  },
+  {
+   "id": "humanoid",
+   "term": "Humanoid",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "11267d9d78144302",
+    "b71151d25d0e004d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:40:18.155415+00:00",
+   "last_seen": "2026-11-21T07:24:48.212847+00:00"
+  },
+  {
+   "id": "image-editing",
+   "term": "Image editing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "96ad562d9987a4dd",
+    "763260d43b5a1a14"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:22:12.287870+00:00",
+   "last_seen": "2026-11-26T21:24:11.018207+00:00"
+  },
+  {
+   "id": "imitation-learning",
+   "term": "Imitation learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0c3b5d46ca21a519",
+    "4fad1f8cacf14579"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:21:24.175946+00:00",
+   "last_seen": "2026-11-24T22:34:27.268900+00:00"
+  },
+  {
+   "id": "in-context-learning",
+   "term": "In-context learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2a158353075b7c16",
+    "853993777f319fd1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T21:47:48.769629+00:00",
+   "last_seen": "2026-11-26T21:26:35.220414+00:00"
+  },
+  {
+   "id": "inference-speedup",
+   "term": "Inference speedup",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "594acaf6a68ab598",
+    "c19513a66c824328"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:47:12.116823+00:00",
+   "last_seen": "2026-11-20T20:36:35.908800+00:00"
+  },
+  {
+   "id": "instagram",
+   "term": "Instagram",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "eaadf2423721fd74",
+    "859fe7425ca0830b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:42:30.422794+00:00",
+   "last_seen": "2026-11-24T22:37:02.834639+00:00"
+  },
+  {
+   "id": "insurance",
+   "term": "Insurance",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b527b6f0ddceafec",
+    "3b9ad924f3c2ec5f"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:44:20.870204+00:00",
+   "last_seen": "2026-11-19T07:37:34.485867+00:00"
+  },
+  {
+   "id": "integration",
+   "term": "Integration",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "eaadf2423721fd74",
+    "1501adb883e7f84c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:48:47.677959+00:00",
+   "last_seen": "2026-11-24T22:37:02.834639+00:00"
+  },
+  {
+   "id": "interactive-ai",
+   "term": "interactive AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6e8dbe3788a3467a",
+    "dadbf252c424fc66"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:39:56.431985+00:00",
+   "last_seen": "2026-11-24T00:02:00.341234+00:00"
+  },
+  {
+   "id": "kernel-optimization",
+   "term": "Kernel optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9939bfd922ed189c",
+    "1c343af691bcf876"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:38:54.443892+00:00",
+   "last_seen": "2026-11-26T22:24:51.624952+00:00"
+  },
+  {
+   "id": "knowledge-graph",
+   "term": "Knowledge-graph",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cc282ab72e6b1735",
+    "bf1c5aa19e699bfb"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-23T07:55:43.532904+00:00",
+   "last_seen": "2026-11-26T21:45:46.082856+00:00"
+  },
+  {
+   "id": "latent-feedback",
+   "term": "Latent feedback",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3a487cb157f7f817",
+    "bf014626c05950a0"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:03:40.767287+00:00",
+   "last_seen": "2026-11-24T10:08:23.298766+00:00"
+  },
+  {
+   "id": "leadership-change",
+   "term": "Leadership change",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "28509d8a3a743ac7",
+    "075bbfb634c2a8a5"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:14:17.944168+00:00",
+   "last_seen": "2026-11-18T07:43:17.760274+00:00"
+  },
+  {
+   "id": "learning",
+   "term": "Learning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5d9edf20f6313367",
+    "437ba97640cd8007"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:52:01.806458+00:00",
+   "last_seen": "2026-11-26T22:25:03.408445+00:00"
+  },
+  {
+   "id": "lidar",
+   "term": "LiDAR",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6302fdf80095ab35",
+    "e1360c67afed65d9"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:28:47.150151+00:00",
+   "last_seen": "2026-11-26T21:44:33.900605+00:00"
+  },
+  {
+   "id": "linear-probe",
+   "term": "Linear probe",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ed15daefee211dec",
+    "a7fb52666c606df9"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:46:43.062642+00:00",
+   "last_seen": "2026-11-21T07:22:36.232473+00:00"
+  },
+  {
+   "id": "llama.cpp",
+   "term": "Llama.cpp",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "02a088434703556c",
+    "1d45997e4997625f"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:22:35.108587+00:00",
+   "last_seen": "2026-11-26T21:24:23.012466+00:00"
+  },
+  {
+   "id": "llm-compression",
+   "term": "LLM compression",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c88399138b972b0a",
+    "08ed48a4f285636e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:16:42.243029+00:00",
+   "last_seen": "2026-11-25T21:55:24.761021+00:00"
+  },
+  {
+   "id": "llm-safety",
+   "term": "LLM safety",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b6d10f5dbc5e9f87",
+    "ed15daefee211dec"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:22:36.232473+00:00",
+   "last_seen": "2026-11-24T22:33:27.254846+00:00"
+  },
+  {
+   "id": "llm-serving",
+   "term": "LLM serving",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cae0bbabd1576fc0",
+    "46f55462cad8880c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:30:36.878489+00:00",
+   "last_seen": "2026-11-25T08:48:49.772699+00:00"
+  },
+  {
+   "id": "local-ai",
+   "term": "local AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "70a4447641e06e31",
+    "82dccdff1c4b48dc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:47:35.801985+00:00",
+   "last_seen": "2026-11-26T22:23:39.699444+00:00"
+  },
+  {
+   "id": "loco-manipulation",
+   "term": "Loco-manipulation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "11267d9d78144302",
+    "1e060931f4b40f09"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:31:47.835666+00:00",
+   "last_seen": "2026-11-21T07:24:48.212847+00:00"
+  },
+  {
+   "id": "looped-models",
+   "term": "Looped-models",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e510b5e93646bc74",
+    "c19513a66c824328"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:47:12.116823+00:00",
+   "last_seen": "2026-11-25T21:48:24.414220+00:00"
+  },
+  {
+   "id": "mac",
+   "term": "Mac",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8f4728ffc5b95bfc",
+    "1054662f25c3d852"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:48:11.830860+00:00",
+   "last_seen": "2026-11-20T07:28:59.717737+00:00"
+  },
+  {
+   "id": "materials-science",
+   "term": "Materials science",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e1f023bc0da0d3fb",
+    "624c1d20c3486007"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:56:09.208192+00:00",
+   "last_seen": "2026-11-16T06:46:55.214202+00:00"
+  },
+  {
+   "id": "midi",
+   "term": "MIDI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9e9229586485a20f",
+    "7a78ef5ca6958086"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:08:57.035690+00:00",
+   "last_seen": "2026-11-20T20:30:35.866346+00:00"
+  },
+  {
+   "id": "mini",
+   "term": "Mini",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d8d6777ecf090783",
+    "80d31a6dee298bbd"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:31:59.656159+00:00",
+   "last_seen": "2026-11-25T21:50:36.447857+00:00"
+  },
+  {
+   "id": "misinformation",
+   "term": "Misinformation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c82ab5c574080217",
+    "859fe7425ca0830b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:42:30.422794+00:00",
+   "last_seen": "2026-11-24T22:40:03.609457+00:00"
+  },
+  {
+   "id": "mllm",
+   "term": "MLLM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "fdd45df45b7d7ead",
+    "2ac73d3052ef4ab5"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:52:36.277691+00:00",
+   "last_seen": "2026-11-25T08:45:49.480386+00:00"
+  },
+  {
+   "id": "mmd",
+   "term": "MMD",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "33676c13f305abc9",
+    "70ee11332df2f44d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:34:02.486196+00:00",
+   "last_seen": "2026-11-23T07:54:43.962155+00:00"
+  },
+  {
+   "id": "mobile",
+   "term": "Mobile",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "779ccf54081cfd88",
+    "890b3b5545c8fcb4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:16:21.322602+00:00",
+   "last_seen": "2026-11-20T20:31:48.270978+00:00"
+  },
+  {
+   "id": "model-alignment",
+   "term": "Model alignment",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "42763143557a1296",
+    "8b6ac2940fdc0d0e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:42:55.983164+00:00",
+   "last_seen": "2026-11-24T10:04:23.245779+00:00"
+  },
+  {
+   "id": "model-auditing",
+   "term": "Model auditing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "64d40a84782e1014",
+    "014e32d15c159478"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:05:21.258132+00:00",
+   "last_seen": "2026-11-18T07:42:06.374454+00:00"
+  },
+  {
+   "id": "model-deployment",
+   "term": "Model deployment",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b563d314a26cfbc5",
+    "853b24ff0d6ecd3f"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:21:21.242212+00:00",
+   "last_seen": "2026-11-17T21:04:16.549478+00:00"
+  },
+  {
+   "id": "model-distillation",
+   "term": "Model distillation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "86464306a36ac36d",
+    "984be6e13d67cbe3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:03:09.048982+00:00",
+   "last_seen": "2026-11-17T21:03:53.069108+00:00"
+  },
+  {
+   "id": "model-editing",
+   "term": "Model editing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c216fe867cbdf75d",
+    "5d02e171408cd9c4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:07:35.125991+00:00",
+   "last_seen": "2026-11-24T10:07:47.691291+00:00"
+  },
+  {
+   "id": "model-fine-tuning",
+   "term": "Model fine tuning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3cb6f8957f1309aa",
+    "306615f6331fb1be"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:43:32.768807+00:00",
+   "last_seen": "2026-11-24T22:35:26.961496+00:00"
+  },
+  {
+   "id": "model-architecture",
+   "term": "Model-architecture",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "107d92ed2d8e1552",
+    "64ce525b98a5ff26"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:09:21.052554+00:00",
+   "last_seen": "2026-11-26T21:46:58.157616+00:00"
+  },
+  {
+   "id": "motion-generation",
+   "term": "Motion generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "71d7a8ddbc528130",
+    "a90a868b5e0ff1de"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:01:48.105545+00:00",
+   "last_seen": "2026-11-24T10:02:47.031891+00:00"
+  },
+  {
+   "id": "music-streaming",
+   "term": "Music streaming",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c7d2da5c582fe3f0",
+    "26c3ceae08944feb"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T22:39:03.023362+00:00",
+   "last_seen": "2026-11-24T22:39:51.188822+00:00"
+  },
+  {
+   "id": "nasdaq",
+   "term": "Nasdaq",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d0946e26531ae61b",
+    "b80c1a82c17c2552"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:50:23.738563+00:00",
+   "last_seen": "2026-11-19T20:51:36.347430+00:00"
+  },
+  {
+   "id": "navigation",
+   "term": "Navigation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6b9693cfecf6329a",
+    "437ba97640cd8007"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:52:01.806458+00:00",
+   "last_seen": "2026-11-26T21:44:09.952244+00:00"
+  },
+  {
+   "id": "npu",
+   "term": "NPU",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c741354a44283ad9",
+    "1c343af691bcf876"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:38:54.443892+00:00",
+   "last_seen": "2026-11-19T07:36:22.584440+00:00"
+  },
+  {
+   "id": "on-policy-distillation",
+   "term": "On-policy distillation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "119c3112f4241aa1",
+    "56f97d3b31580f3f"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:45:18.293308+00:00",
+   "last_seen": "2026-11-26T21:26:47.239612+00:00"
+  },
+  {
+   "id": "openreview",
+   "term": "OpenReview",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "18e4cf77c20da662",
+    "7cb2da0274ff01a5"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:56:57.875543+00:00",
+   "last_seen": "2026-11-13T19:57:08.989933+00:00"
+  },
+  {
+   "id": "optimizer",
+   "term": "Optimizer",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "107d92ed2d8e1552",
+    "35a1924a695bfc50"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:42:08.654084+00:00",
+   "last_seen": "2026-11-26T21:46:58.157616+00:00"
+  },
+  {
+   "id": "parameter-efficient-fine-tuning",
+   "term": "Parameter-efficient-fine-tuning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5abb3015bb936ecd",
+    "af6f2d174a9a7526"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:21:07.122969+00:00",
+   "last_seen": "2026-11-14T22:34:50.430220+00:00"
+  },
+  {
+   "id": "pathology",
+   "term": "Pathology",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6d7131db35491842",
+    "220d89bfa9ca8344"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:25:24.227262+00:00",
+   "last_seen": "2026-11-26T21:25:23.315576+00:00"
+  },
+  {
+   "id": "payments",
+   "term": "Payments",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6014a04f08fa1462",
+    "951c84561943a913"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:41:20.872652+00:00",
+   "last_seen": "2026-11-25T08:48:13.732456+00:00"
+  },
+  {
+   "id": "pca",
+   "term": "PCA",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c88399138b972b0a",
+    "04916041daa63a78"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:24:24.291274+00:00",
+   "last_seen": "2026-11-25T21:55:24.761021+00:00"
+  },
+  {
+   "id": "photography",
+   "term": "Photography",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "dc69597abec1a000",
+    "addbdf4c8c865584"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:17:54.168065+00:00",
+   "last_seen": "2026-11-24T22:40:15.256141+00:00"
+  },
+  {
+   "id": "physics",
+   "term": "Physics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "122be7cf5dd94362",
+    "87d7014c15ee68a3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:45:31.080843+00:00",
+   "last_seen": "2026-11-19T20:47:23.797575+00:00"
+  },
+  {
+   "id": "pixel-space",
+   "term": "Pixel-space",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "59c578bf213c6d53",
+    "a683e7acfe154298"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:37:56.629151+00:00",
+   "last_seen": "2026-11-16T06:44:19.137884+00:00"
+  },
+  {
+   "id": "preference-optimization",
+   "term": "Preference optimization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1b3746fc216615b2",
+    "b6fa8972499d30af"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T08:36:03.817640+00:00",
+   "last_seen": "2026-11-26T21:46:34.071296+00:00"
+  },
+  {
+   "id": "pricing",
+   "term": "Pricing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b0341a0ae375085e",
+    "0322d2a0d024b300"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-15T06:44:11.111890+00:00",
+   "last_seen": "2026-11-19T20:48:59.936684+00:00"
+  },
+  {
+   "id": "probing",
+   "term": "Probing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ce6471665a22d7ee",
+    "4b98fb88628a101d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:36:11.961620+00:00",
+   "last_seen": "2026-11-21T07:25:12.096147+00:00"
+  },
+  {
+   "id": "product-launch",
+   "term": "Product launch",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "49ef9cf5084cd81b",
+    "72284a47c9d975a2"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:05:18.572153+00:00",
+   "last_seen": "2026-11-24T00:03:35.972140+00:00"
+  },
+  {
+   "id": "random-features",
+   "term": "Random features",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "34228e82130bae4a",
+    "c0779d7c53522049"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:34:47.677437+00:00",
+   "last_seen": "2026-11-21T07:27:12.337508+00:00"
+  },
+  {
+   "id": "ranking",
+   "term": "Ranking",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "70fecf1d20c928d6",
+    "0604bc2b50fc0c3b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:05:04.728393+00:00",
+   "last_seen": "2026-11-21T07:23:12.311613+00:00"
+  },
+  {
+   "id": "rebuttal",
+   "term": "Rebuttal",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "41f0740fdcf90cbf",
+    "454e7e82a5f5dead"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:33:50.120933+00:00",
+   "last_seen": "2026-11-16T06:48:55.112327+00:00"
+  },
+  {
+   "id": "recommendation-systems",
+   "term": "Recommendation systems",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "29197009af217b58",
+    "aee2db4029bdc238"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:19:54.241974+00:00",
+   "last_seen": "2026-11-23T07:57:31.784519+00:00"
+  },
+  {
+   "id": "representation",
+   "term": "Representation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "50feeb157090174b",
+    "ce6471665a22d7ee"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:25:12.096147+00:00",
+   "last_seen": "2026-11-25T08:50:37.585486+00:00"
+  },
+  {
+   "id": "research-tools",
+   "term": "Research tools",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ec442b764e041cd2",
+    "06239ace7a0c3fa4"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:15:54.050283+00:00",
+   "last_seen": "2026-11-24T22:36:02.960209+00:00"
+  },
+  {
+   "id": "researcher",
+   "term": "Researcher",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f26f2a4dfd6b9b95",
+    "94a77356671c3ace"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:56:33.343751+00:00",
+   "last_seen": "2026-11-16T22:17:45.178912+00:00"
+  },
+  {
+   "id": "retrieval-augmented-generation",
+   "term": "Retrieval-augmented generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c4eb85779ddc6f62",
+    "e12b85a84eed34ac"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:15:30.233769+00:00",
+   "last_seen": "2026-11-21T19:29:15.460355+00:00"
+  },
+  {
+   "id": "reward-modeling",
+   "term": "Reward modeling",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9ff08b6f7f73b85a",
+    "beb9a91d1ee7c71c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:02:24.334816+00:00",
+   "last_seen": "2026-11-24T10:09:23.439924+00:00"
+  },
+  {
+   "id": "riemann-hypothesis",
+   "term": "Riemann hypothesis",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "30d256445c7cbe36",
+    "859ee3ec8c206bcf"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:31:35.859228+00:00",
+   "last_seen": "2026-11-26T22:23:03.231833+00:00"
+  },
+  {
+   "id": "runtime",
+   "term": "Runtime",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "6ddc0d442f5ced93",
+    "1d0c151fefed0dea"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:01:23.951468+00:00",
+   "last_seen": "2026-11-24T10:09:35.238334+00:00"
+  },
+  {
+   "id": "sales",
+   "term": "Sales",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99b93f3e10984935",
+    "c6c361c53bc4ce2d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:41:05.937504+00:00",
+   "last_seen": "2026-11-25T08:48:25.442614+00:00"
+  },
+  {
+   "id": "sam-altman",
+   "term": "Sam Altman",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c082f0539baa9791",
+    "0b5fe7dce536bb45"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:21:57.053449+00:00",
+   "last_seen": "2026-11-18T20:45:32.079595+00:00"
+  },
+  {
+   "id": "sample-complexity",
+   "term": "Sample complexity",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8318c2012c8f94e8",
+    "def95eb3892b8320"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:25:47.121687+00:00",
+   "last_seen": "2026-11-26T22:25:39.365002+00:00"
+  },
+  {
+   "id": "scene-graphs",
+   "term": "Scene-graphs",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8ef183033608f885",
+    "903a8ecaa7df0ccc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:28:11.033216+00:00",
+   "last_seen": "2026-11-26T22:25:15.768604+00:00"
+  },
+  {
+   "id": "sec",
+   "term": "SEC",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4544035da65a5fc4",
+    "6e2564c29c662909"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:44:05.963720+00:00",
+   "last_seen": "2026-11-19T07:39:46.665384+00:00"
+  },
+  {
+   "id": "self-consistency",
+   "term": "Self-consistency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7b3febd5b7776b0c",
+    "892acbafa60c8531"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:33:23.795359+00:00",
+   "last_seen": "2026-11-26T08:32:03.616601+00:00"
+  },
+  {
+   "id": "self-evolving",
+   "term": "Self-evolving",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a3283495e55e5c42",
+    "e9317a5007f5cb9c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:38:45.053993+00:00",
+   "last_seen": "2026-11-26T21:22:59.120823+00:00"
+  },
+  {
+   "id": "sensor",
+   "term": "Sensor",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d1dd49b4f83d7a93",
+    "fa232e2aaf8a1962"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:46:19.034472+00:00",
+   "last_seen": "2026-11-26T22:22:03.484809+00:00"
+  },
+  {
+   "id": "sequence-modeling",
+   "term": "Sequence modeling",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8fbfe481f57cca60",
+    "b491bb1c24cee78b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:15:18.564417+00:00",
+   "last_seen": "2026-11-21T19:28:39.148973+00:00"
+  },
+  {
+   "id": "shopping",
+   "term": "Shopping",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e1845ee0b548d25f",
+    "f70b9be328657a7e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T21:07:16.918925+00:00",
+   "last_seen": "2026-11-25T21:52:12.548807+00:00"
+  },
+  {
+   "id": "siri",
+   "term": "Siri",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "cd9a297fa8a4dcbf",
+    "7134e7e1ad670b60"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:14:06.164818+00:00",
+   "last_seen": "2026-11-17T08:07:33.545023+00:00"
+  },
+  {
+   "id": "slam",
+   "term": "SLAM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e1360c67afed65d9",
+    "725425a0db170dfd"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:30:23.878200+00:00",
+   "last_seen": "2026-11-26T21:28:47.150151+00:00"
+  },
+  {
+   "id": "small-llm",
+   "term": "small LLM",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "493f9f9e6ff846ba",
+    "fcbadb5e4e74b6f8"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:49:02.199885+00:00",
+   "last_seen": "2026-11-26T21:23:46.752469+00:00"
+  },
+  {
+   "id": "software-development",
+   "term": "Software development",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7a6462e387eb267a",
+    "5c441d68610c0b14"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T07:40:53.874253+00:00",
+   "last_seen": "2026-11-24T22:36:15.208358+00:00"
+  },
+  {
+   "id": "software-security",
+   "term": "Software security",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bf623f2575d90ce5",
+    "89ccf4ed8f1ba61e"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:24:36.137060+00:00",
+   "last_seen": "2026-11-21T19:25:03.077366+00:00"
+  },
+  {
+   "id": "southeast-asia",
+   "term": "Southeast Asia",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94305b427e5aac0a",
+    "768d7342d58866f1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-15T18:56:22.044741+00:00",
+   "last_seen": "2026-11-26T21:24:47.212851+00:00"
+  },
+  {
+   "id": "sparse-attention",
+   "term": "Sparse attention",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c73b0da3ab05e071",
+    "ef27ea1143179f3c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:43:55.098572+00:00",
+   "last_seen": "2026-11-26T21:48:22.149639+00:00"
+  },
+  {
+   "id": "speech",
+   "term": "Speech",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "679cee5ea1466f1f",
+    "56178e1b3623db54"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-15T18:57:33.693236+00:00",
+   "last_seen": "2026-11-18T20:44:32.199934+00:00"
+  },
+  {
+   "id": "steganography",
+   "term": "Steganography",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b486ff10600da6a6",
+    "eb6c6ac62da451f0"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:55:09.218008+00:00",
+   "last_seen": "2026-11-14T22:35:27.197255+00:00"
+  },
+  {
+   "id": "stock",
+   "term": "Stock",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "754f867302b7ac7a",
+    "74e2df77898470ff"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:29:48.000457+00:00",
+   "last_seen": "2026-11-24T22:38:39.160060+00:00"
+  },
+  {
+   "id": "submission",
+   "term": "Submission",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8441de704aa54573",
+    "b6d1a63a9907798c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T18:17:06.282193+00:00",
+   "last_seen": "2026-11-15T18:57:57.589468+00:00"
+  },
+  {
+   "id": "succession",
+   "term": "Succession",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7a5947019eec714b",
+    "025949940b1ff6f3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:54:45.513117+00:00",
+   "last_seen": "2026-11-24T22:38:03.582944+00:00"
+  },
+  {
+   "id": "survey",
+   "term": "Survey",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f891bd93f3d21469",
+    "94a77356671c3ace"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:56:33.343751+00:00",
+   "last_seen": "2026-11-16T22:18:09.213101+00:00"
+  },
+  {
+   "id": "sustainability",
+   "term": "Sustainability",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c4b0222f29f2f6ae",
+    "94e979efd7382a51"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:07:21.069878+00:00",
+   "last_seen": "2026-11-26T22:24:39.224098+00:00"
+  },
+  {
+   "id": "tabular",
+   "term": "Tabular",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5816a807cbde950c",
+    "062215c0b5c67008"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:31:14.230562+00:00",
+   "last_seen": "2026-11-26T22:25:27.485417+00:00"
+  },
+  {
+   "id": "text-to-image",
+   "term": "Text-to-image",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "97dd0318b0e07fb8",
+    "9f45e6d852518099"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-21T07:26:24.221415+00:00",
+   "last_seen": "2026-11-26T21:42:21.760287+00:00"
+  },
+  {
+   "id": "token-efficiency",
+   "term": "Token efficiency",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e930ca6c02d4ca5d",
+    "8451eda18f3aa606"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T22:19:21.294999+00:00",
+   "last_seen": "2026-11-26T21:22:11.231979+00:00"
+  },
+  {
+   "id": "tokenization",
+   "term": "Tokenization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5f2128d111ed145a",
+    "b486ff10600da6a6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T22:35:27.197255+00:00",
+   "last_seen": "2026-11-25T08:47:26.150962+00:00"
+  },
+  {
+   "id": "tool",
+   "term": "Tool",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b1c71d07875ac772",
+    "1b9395ded4f464c6"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-15T06:44:35.065377+00:00",
+   "last_seen": "2026-11-16T22:17:57.203633+00:00"
+  },
+  {
+   "id": "trading",
+   "term": "Trading",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5cea63d09933ac34",
+    "7057ef2f122819e2"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-17T08:03:21.208765+00:00",
+   "last_seen": "2026-11-18T07:45:42.106687+00:00"
+  },
+  {
+   "id": "trajectory-inference",
+   "term": "Trajectory inference",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9341e04f1ac7831b",
+    "9b1fe3a51eec2caf"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-16T06:50:19.355883+00:00",
+   "last_seen": "2026-11-18T07:41:30.395207+00:00"
+  },
+  {
+   "id": "ui",
+   "term": "UI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5a38c81d0fbc2d61",
+    "6900f6014b2aa0cd"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:51:24.019729+00:00",
+   "last_seen": "2026-11-24T10:03:47.062979+00:00"
+  },
+  {
+   "id": "unified-model",
+   "term": "Unified-model",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "3b627af7791cfed8",
+    "eba1ef6c1e98b332"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:35:34.595178+00:00",
+   "last_seen": "2026-11-20T20:28:48.815729+00:00"
+  },
+  {
+   "id": "us-policy",
+   "term": "US policy",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "05f887d0221c3adc",
+    "627c324df106de1b"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:55:44.981676+00:00",
+   "last_seen": "2026-11-25T08:49:26.507470+00:00"
+  },
+  {
+   "id": "ux",
+   "term": "UX",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "15545c0e8aff21c7",
+    "bf5d9ebd92833919"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:35:35.954190+00:00",
+   "last_seen": "2026-11-23T07:53:43.385148+00:00"
+  },
+  {
+   "id": "vae",
+   "term": "VAE",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "09ae542b3f916524",
+    "4d53726a4244438f"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T22:34:51.324558+00:00",
+   "last_seen": "2026-11-26T21:23:59.102532+00:00"
+  },
+  {
+   "id": "venture-capital",
+   "term": "Venture capital",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ec577d4c46a6d8ce",
+    "f240bb31094b1ee3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-13T19:54:32.785505+00:00",
+   "last_seen": "2026-11-14T06:40:08.393029+00:00"
+  },
+  {
+   "id": "vibe-coding",
+   "term": "Vibe-coding",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "929f2b2360df7688",
+    "0f50037c76f25ff3"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-22T19:48:49.935126+00:00",
+   "last_seen": "2026-11-25T21:53:48.319804+00:00"
+  },
+  {
+   "id": "vision-language-navigation",
+   "term": "Vision-language navigation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5ed4e8911b4bb11b",
+    "279185ff611e2406"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:29:23.862680+00:00",
+   "last_seen": "2026-11-24T22:40:39.247256+00:00"
+  },
+  {
+   "id": "visual-agents",
+   "term": "Visual agents",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2ba3d7fe9580a77f",
+    "7fc09e03d574cdbc"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:42:10.590859+00:00",
+   "last_seen": "2026-11-24T10:06:23.180848+00:00"
+  },
+  {
+   "id": "visual-generation",
+   "term": "Visual generation",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5f2128d111ed145a",
+    "e87a4535763a3f27"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-18T20:41:43.978732+00:00",
+   "last_seen": "2026-11-25T08:47:26.150962+00:00"
+  },
+  {
+   "id": "visual-reasoning",
+   "term": "Visual reasoning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0ec0be1e7f2dd51c",
+    "606c9eca0385ab92"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T08:33:51.661295+00:00",
+   "last_seen": "2026-11-26T21:28:59.245769+00:00"
+  },
+  {
+   "id": "visualization",
+   "term": "Visualization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "16e0f52e6513b68f",
+    "e12ed2cf58356194"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:41:44.277399+00:00",
+   "last_seen": "2026-11-19T07:37:58.689627+00:00"
+  },
+  {
+   "id": "voice",
+   "term": "Voice",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d0a3a7f662b58965",
+    "2600860578f34aa5"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:51:47.844957+00:00",
+   "last_seen": "2026-11-25T21:50:24.161790+00:00"
+  },
+  {
+   "id": "weather-forecasting",
+   "term": "Weather forecasting",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "8aefea9a56a25c65",
+    "693eac6d8101b451"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T07:36:46.394185+00:00",
+   "last_seen": "2026-11-25T08:52:13.614555+00:00"
+  },
+  {
+   "id": "workflow",
+   "term": "Workflow",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f8a4e02f42124693",
+    "d1318183fe172893"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-14T06:39:44.568309+00:00",
+   "last_seen": "2026-11-24T00:02:36.411917+00:00"
+  },
+  {
+   "id": "world-modeling",
+   "term": "World modeling",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "aa45753f2e7f3e06",
+    "6e6050d9bee0cbba"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:09:11.311630+00:00",
+   "last_seen": "2026-11-26T08:38:40.840160+00:00"
+  }
+ ]
+}

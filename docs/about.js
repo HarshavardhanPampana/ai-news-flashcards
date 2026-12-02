@@ -10,13 +10,13 @@ const bar = (label, v, cls = "", text) =>
   `<div class="barrow"><span>${label}</span><div class="track"><div class="fill ${cls}" style="width:${Math.round((v || 0) * 100)}%"></div></div><b>${text ?? pct(v)}</b></div>`;
 
 async function main() {
-  const [stats, images, compare, cards] = await Promise.all(
-    ["stats.json", "images.json", "compare.json", "cards.json"].map(getJSON));
+  const [stats, images, compare] = await Promise.all(
+    ["stats.json", "images.json", "compare.json"].map(getJSON));
   const runs = stats?.runs || [];
   const nImg = Object.keys(images?.images || {}).length;
 
   // headline numbers
-  const total = cards?.length ?? stats?.cards ?? 0;
+  const total = stats?.cards ?? 0;
   const sem = runs.reduce((a, r) => a + (r.semantic_removed || 0), 0);
   $("heroStats").innerHTML = [
     stat(total.toLocaleString(), "flashcards live"),
@@ -27,6 +27,11 @@ async function main() {
     stat("$0", "running cost"),
   ].join("");
   if (stats?.updated) $("updated").textContent = "Pipeline last ran " + new Date(stats.updated).toLocaleString();
+  // desktop: the same dateline between heavy and thin rules as the front page
+  const daysAgo = stats?.updated ? Math.floor((Date.now() - Date.parse(stats.updated)) / 864e5) : null;
+  $("aboutDateline").innerHTML = `<span>Five AI models, one self-updating pipeline</span>
+    <span><b>${total.toLocaleString()}</b> cards · runs every 6 hours · $0 running cost</span>
+    <span>${daysAgo == null ? "" : `Pipeline last ran ${daysAgo === 0 ? "today" : daysAgo === 1 ? "yesterday" : `${daysAgo} days ago`}`}</span>`;
 
   // model details
   const apiModels = new Set(runs.flatMap((r) => r.models || []));
@@ -77,10 +82,8 @@ async function main() {
   // decoder comparison
   const items = compare?.items || [];
   const sm = compare?.summary;
-  if (!items.length) {
-    $("compareItems").innerHTML = `<p class="empty-note">The weekly comparison hasn't run yet.</p>`;
-    return;
-  }
+  if (!items.length) return;                 // the section stays hidden until the weekly job has run
+  $("compareSection").hidden = false;
   $("compareSummary").innerHTML = [
     stat(pct(sm.json_valid_rate), "valid card JSON (local model)"),
     stat(sm.avg_seconds_local + "s", `per card on CPU (${sm.avg_tokens_per_second} tokens/s)`),
@@ -104,31 +107,22 @@ async function main() {
 }
 main();
 
-// ---------- palette: exact Sanzo Wada colours used on the site ----------
+// ---------- palette: read from the stylesheet, so it always matches the site ----------
 (function swatches() {
   const P = [
-    ["Model release", "Deep Lyons Blue", "#1c4286", "Pale King's Blue 2", "#a7d4e4"],
-    ["Paper", "Violet", "#4f4086", "Grayish Lavender 1", "#b5b1d8"],
-    ["Product", "Vandar Poel's Blue", "#064f6e", "Calamine Blue", "#78cdd0"],
-    ["Funding", "Lincoln Green", "#555832", "Light Green Yellow", "#c7d14f"],
-    ["Acquisition", "Brick Red", "#a84222", "Pinkish Cinnamon", "#eeb480"],
-    ["Policy", "Carmine Red", "#a62c37", "Corinthian Pink", "#f8b6ba"],
-    ["Hardware", "Pale Raw Umber", "#71502f", "Yellow Ocher", "#e2b540"],
-    ["Open source", "Dusky Green", "#004f46", "Cobalt Green", "#96d1aa"],
-    ["Other", "Slate Color", "#34454c", "Neutral Gray", "#b6bfc1"],
-    ["Paper / night", "Ivory Buff", "#ebd3a2", "Deep Slate Green", "#112f2c"],
-    ["Ink / text", "Black", "#111314", "Naples Yellow", "#fbe6a0"],
-    ["Accent", "Deep Lyons Blue", "#1c4286", "Coral Red", "#f58e84"],
+    ["Paper", "--bg"], ["Card", "--surface"], ["Ink", "--text"], ["Muted text", "--muted"], ["Accent", "--accent"],
+    ["Got it", "--good"],
+    ["Model release", "--c-model_release"], ["Paper (research)", "--c-paper"], ["Product", "--c-product"],
+    ["Funding", "--c-funding"], ["Acquisition", "--c-acquisition"], ["Policy", "--c-policy"],
+    ["Hardware", "--c-hardware"], ["Open source", "--c-open_source"], ["Other", "--c-other"],
   ];
   const el = document.getElementById("swatches");
   if (!el) return;
-  const dark = () => document.documentElement.dataset.theme === "dark" ||
-    (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   const draw = () => {
-    const d = dark();
-    el.innerHTML = P.map(([role, ln, lh, dn, dh]) => {
-      const [n, h] = d ? [dn, dh] : [ln, lh];
-      return `<div class="sw"><span class="chip-c" style="background:${h}"></span><b>${esc(n)}</b><span>${h} · ${esc(role)}</span></div>`;
+    const cs = getComputedStyle(document.documentElement);
+    el.innerHTML = P.map(([role, v]) => {
+      const h = cs.getPropertyValue(v).trim().toLowerCase();
+      return `<div class="sw"><span class="chip-c" style="background:var(${v})"></span><b>${esc(role)}</b><span>${esc(h)}</span></div>`;
     }).join("");
   };
   draw();

@@ -18,6 +18,10 @@ Return ONLY a JSON object with keys:
 headline, tldr, key_points (3-5 short strings), why_it_matters,
 category (one of: model_release, paper, product, funding, acquisition,
 policy, hardware, open_source, other), companies (list), tags (list, max 4),
+concepts (list of 0-3 objects {{"term": ..., "aliases": [...], "definition": ...}}): technical AI terms
+  in this story a newcomer may not know. term = the full name ("Mixture of Experts"), aliases =
+  abbreviations (["MoE"]), definition = one or two plain sentences on what the term means in general,
+  not what this story did with it. Skip company and product names. Use [] if there are none.
 importance (integer 1-5), judged against the whole AI industry, not just this source:
   5 = landmark: a new flagship model generation from a top lab, a $1B+ deal, or a major law passed
   4 = significant: a notable model or product launch from a major company, a big open-weight
@@ -232,8 +236,43 @@ def _clean(card):
         "category": cat if cat in CATEGORIES else "other",
         "companies": as_list(card.get("companies")),
         "tags": as_list(card.get("tags"))[:4],
+        "concepts": _clean_concepts(card.get("concepts")),
         "importance": max(1, min(5, imp)),
     }
+
+
+def _clean_concepts(raw):
+    """[{term, aliases, definition}] with at most 3 entries; drops anything without a term."""
+    out = []
+    for x in raw if isinstance(raw, list) else []:
+        if isinstance(x, str):
+            x = {"term": x}
+        if not isinstance(x, dict) or not str(x.get("term", "")).strip():
+            continue
+        aliases = x.get("aliases", [])
+        aliases = [aliases] if isinstance(aliases, str) else aliases if isinstance(aliases, list) else []
+        out.append({"term": str(x["term"]).strip()[:80],
+                    "aliases": [str(a).strip() for a in aliases if str(a).strip()][:3],
+                    "definition": str(x.get("definition", "")).strip()[:400]})
+    return out[:3]
+
+
+def ask(prompt):
+    """One JSON answer from the first provider that can give one (used for batched concept
+    definitions). Returns None if none can; never raises."""
+    for p in _active():
+        while p.available():
+            try:
+                return p.generate(prompt)
+            except FatalLLMError as e:
+                print(f"[{p.name}] {e}; turning {p.name} off for this run")
+                p.disabled = True
+            except ModelUnavailable as e:
+                p.next_model(str(e))
+            except Exception as e:      # bad JSON etc.: try the next provider
+                print(f"[{p.name}] concept definitions -> {str(e)[:120]}")
+                break
+    return None
 
 
 def summarize(item, retries=2):

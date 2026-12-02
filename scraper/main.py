@@ -4,6 +4,7 @@
 """Pipeline:
   fetch -> fuzzy dedupe -> [encoder] semantic dedupe -> [FNN] MLP scores -> rank top N
   -> [LLM] write cards -> [encoder] embed cards + related cards -> save cards/embeddings/stats
+  -> concepts: merge the cards' technical terms into docs/concepts.json, define a few more
 """
 import argparse
 import json
@@ -20,7 +21,8 @@ from .config import RSS_SOURCES, ARXIV_CATEGORIES, KEYWORDS
 from . import fetchers as f
 from .dedupe import load_seen, save_seen, dedupe
 from .rank import top_n, score
-from .summarize import summarize, basic_card, llm_available
+from .summarize import summarize, basic_card, llm_available, ask
+from . import concepts
 
 CARDS = Path("docs/cards.json")
 STATS = Path("docs/stats.json")
@@ -232,6 +234,10 @@ def main():
     cards = cards[:MAX_CARDS_TOTAL]
     ml.finish(cards)
     CARDS.write_text(json.dumps(cards, indent=1, ensure_ascii=False), encoding="utf-8")
+    try:
+        concepts.update(cards, ask if use_llm else None)
+    except Exception as e:     # the concept index is extra; never lose a run over it
+        print(f"[concepts] skipped ({e})")
     if use_llm:
         save_seen(seen + streak)
         save_compare_inputs(llm_inputs)
