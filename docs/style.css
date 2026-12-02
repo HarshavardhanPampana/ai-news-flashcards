@@ -367,6 +367,18 @@ a.btn.primary { color: var(--accent-ink); }
   border: 1px solid var(--line); background: var(--surface-2); border-left: 3px solid var(--c);
 }
 .rel button:hover { border-color: var(--c); }
+.back .ai-ground { display: flex; gap: 7px; align-items: flex-start; margin: -4px 0 12px; font-size: 13.5px; line-height: 1.4; }
+.back .ai-ground svg { flex: none; width: 15px; height: 15px; margin-top: 2px; fill: var(--muted); }
+.back .ai-ground.all svg { fill: var(--good); }
+.ai-vs { display: grid; grid-template-columns: max-content max-content 1fr; gap: 3px 14px; font-size: 13.5px;
+  padding: 7px 10px; background: var(--surface-2); border-radius: 2px; }
+.ai-vs > div { display: contents; }
+.ai-vs [role="rowheader"] { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: var(--muted); }
+.ai-vs svg { width: 13px; height: 13px; fill: currentColor; }
+.ai-vs [role="cell"] { font-variant-numeric: tabular-nums; }
+.ai-vs .off { color: var(--warn); font-weight: 700; }
+.back .ai-vs-note { margin: 5px 0 12px; font-size: 12.5px; color: var(--muted); }
+.back .ai-vs-note.same { color: var(--good); }
 .ai-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
 .ai-labels span { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; padding: 3px 8px; border-radius: 2px; background: var(--surface-2); color: var(--muted); }
 .ai-labels svg { width: 13px; height: 13px; stroke: none; }
@@ -849,7 +861,12 @@ body.studying { overflow: hidden; }
 .concept h2 { font-size: 2rem; letter-spacing: -.02em; }
 .concept-alias { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
 .concept-def { margin: 4px 0 12px; font-size: 17px; line-height: 1.55; max-width: 60ch; }
-.concept-def.pending { color: var(--muted); font-size: 15px; font-style: italic; }
+.concept-def.pending { font-size: 15px; }
+.sel[hidden] { display: none; }
+.concept-use-label { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.concept-use { display: block; font-family: var(--serif); font-size: 17px; line-height: 1.5; quotes: "“" "”"; }
+.concept-use-src { display: block; margin-top: 4px; font-style: normal; font-size: 12.5px; color: var(--muted); }
+.concept-pending { display: block; margin-top: 10px; color: var(--muted); font-size: 13.5px; font-style: italic; }
 .concept-meta { margin: 0; padding-bottom: 14px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
 .concept h3 { color: var(--text); }
 .concept-cards { display: grid; gap: 6px; }
@@ -898,6 +915,9 @@ body.studying { overflow: hidden; }
 .fc-example:hover { border-color: var(--accent); }
 .fc-example b { font-weight: 700; color: var(--muted); margin-right: 4px; }
 .hype-status { font-size: 12.5px; margin: 8px 0 0; min-height: 1em; }
+.fc-progress { --p: 0%; height: 6px; margin: 6px 0 0; background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
+.fc-progress span { display: block; height: 100%; width: var(--p); background: var(--accent); transition: width .2s linear; }
+@media (prefers-reduced-motion: reduce) { .fc-progress span { transition: none; } }
 .fc-result { margin: 14px 0 4px; padding: 12px 14px; border-radius: 2px; --vc: var(--muted);
   border: 1px solid color-mix(in srgb, var(--vc) 45%, var(--line)); background: color-mix(in srgb, var(--vc) 7%, var(--surface)); }
 .fc-result.v-supported { --vc: var(--good); }

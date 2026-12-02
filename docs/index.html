@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=42">
   <script>
     // apply saved theme before paint (no flash)
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
@@ -247,6 +247,7 @@
       </div>
       <div id="hypeExamples" class="hype-examples" aria-label="Example claims"></div>
       <p id="hypeStatus" class="muted hype-status" aria-live="polite"></p>
+      <div id="fcProgress" class="fc-progress" hidden aria-hidden="true"><span></span></div>
       <div id="fcResult" class="fc-result" hidden aria-live="polite"></div>
       <div id="hypeResult" class="hype-result" hidden>
         <div class="hype-read"><span id="hypeLabel"></span><b id="hypePct"></b></div>
@@ -290,6 +291,6 @@
     <p class="muted study-help">Swipe or drag: right = keep, left = skip · tap to peek at the back · ← → keys</p>
   </div>
 
-  <script src="app.js?v=29"></script>
+  <script src="app.js?v=31"></script>
 </body>
 </html>

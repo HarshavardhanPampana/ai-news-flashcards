@@ -130,7 +130,7 @@ async function readThenGotIt(browser, base) {
   await page.evaluate(() => { document.activeElement.blur(); scrollTo(0, 0); });
   // the Filters & sort panel opens above everything under it (the pinned section heading included)
   await page.click("#filterPanel summary");
-  const covered = await page.$$eval("#filterPanel select", (sels) => sels.filter((el) => {
+  const covered = await page.$$eval("#filterPanel .sel:not([hidden]) select", (sels) => sels.filter((el) => {
     const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
     return !el.contains(hit) && hit !== el.closest("label");
   }).map((el) => el.id));
@@ -628,7 +628,7 @@ async function factCheckAndHype(browser, base) {
     const [a, b] = cards.slice(0, 2);
     a.hype = { score: 0.82, headline: 0.21, scored: "title" }; a.source_title = "You won't believe this";
     b.hype = { score: 0.12, headline: 0.1, scored: "headline" };
-    render(); return [a.id, b.id];
+    syncHypeUI(); render(); return [a.id, b.id];
   });
   eq(await page.$eval(cardSel(ids[0]), (el) => el.querySelector(".hype-badge")?.textContent.trim() || ""), "Hype 82%",
     "a hyped card shows a Hype badge");

@@ -55,6 +55,13 @@ urlToState();
 const HYPE_MIN = 0.5;   // the hype detector's threshold (same as scraper/hype.py)
 const hypeOf = (c) => (c.hype ? c.hype.score : null);
 const pct = (p) => Math.round(p * 100) + "%";
+// Hype scores appear once the pipeline has run with the hype model. Until then the Tone filter
+// would only ever show an empty list, so it stays hidden (and a remembered tone is dropped).
+function syncHypeUI() {
+  const has = cards.some((c) => c.hype);
+  $("tone").closest(".sel").hidden = !has;
+  if (!has) state.tone = "";
+}
 
 // "New since last visit": a visit = a session separated by 30+ minutes
 const now = Date.now();
@@ -156,6 +163,7 @@ async function load() {
   }
   editionHTML(latest, fresh);
   $("editionCount").textContent = `${cards.length.toLocaleString()} cards from ${new Set(cards.map(c => c.source).filter(Boolean)).size} sources`;
+  syncHypeUI();
   buildChips();
   syncControls();
   render();
@@ -324,6 +332,28 @@ function becauseHTML(c) {
   return `<span class="because" title="Recommended because it's like “${esc(like.headline)}”, which you chose">Like “${esc(short)}”</span>`;
 }
 
+// Card back, under the key points: how many of the LLM's points the article confirmed (pipeline grounding step)
+function groundHTML(c) {
+  const g = c.grounding;
+  if (!g || !g.checked) return "";
+  return `<p class="ai-ground ${g.supported === g.checked ? "all" : ""}" title="Each key point the LLM wrote was compared with the article's sentences by the MiniLM encoder; points the article doesn't support are removed">
+      ${ICON.check}<span><b>${g.supported} of ${g.checked}</b> key points confirmed by the article${g.dropped ? ` · ${g.dropped} unsupported ${g.dropped === 1 ? "point" : "points"} removed` : ""}</span></p>`;
+}
+// Card back, after "Why it matters": the MLP's guess, made from the raw story before the LLM read it,
+// next to the LLM's own rating
+function vsHTML(c) {
+  const m = c.mlp;
+  if (!m) return "";
+  const llmCat = catKey(c.category), mlpCat = catKey(m.category);
+  const starsSame = (m.importance || 1) === (c.importance || 1), catSame = mlpCat === llmCat;
+  const verdict = starsSame && catSame ? "The MLP agreed with the LLM"
+    : !starsSame && !catSame ? "Stars and topic differ" : !starsSame ? "Stars differ" : "Topic differs";
+  return `<h4>The MLP vs the LLM</h4><div class="ai-vs" role="table" aria-label="MLP prediction compared with the LLM">
+      <div role="row"><span role="rowheader">${ICON.llm}LLM</span><span role="cell">★${c.importance || 1}</span><span role="cell">${esc(catName(llmCat))}</span></div>
+      <div role="row"><span role="rowheader">${ICON.mlp}MLP</span><span role="cell" class="${starsSame ? "" : "off"}">★${m.importance}</span><span role="cell" class="${catSame ? "" : "off"}">${esc(catName(mlpCat))}</span></div>
+    </div>
+    <p class="ai-vs-note ${starsSame && catSame ? "same" : ""}">${verdict} · guessed before the LLM read the story</p>`;
+}
 const ICON = {
   hype: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l6 5V5L6 10zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>`,
   llm: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6v2h3a2 2 0 0 1 2 2v3h2v6h-2v3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3H2V9h2V6a2 2 0 0 1 2-2h3zm0 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-6 5v2h6v-2z"/></svg>`,
@@ -372,17 +402,17 @@ function cardHTML(c, layout = "") {
       </div>
       <div class="face back" inert>
         <div class="scroll">
-          ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
+          ${(c.key_points || []).length ? `<h4>Key points</h4><ul>${c.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ul>${groundHTML(c)}` : ""}
           ${c.why_it_matters ? `<h4>Why it matters</h4><p>${esc(c.why_it_matters)}</p>` : ""}
+          ${vsHTML(c)}
           ${c.source_title ? `<h4>Original title</h4><p class="orig-title">${esc(c.source_title)}</p>` : ""}
           ${(c.companies || []).length ? `<p class="companies">${c.companies.map(esc).join(" · ")}</p>` : ""}
           <div class="concepts-slot"></div>
           ${rel.length ? `<h4>Related stories</h4><div class="rel">${rel.map((r) =>
             `<button type="button" data-rel="${esc(r.id)}" style="--c:var(--c-${r._cat})">${esc(r.headline)}</button>`).join("")}</div>` : ""}
           <div class="ai-labels">
-            <span title="This card was written and rated by this LLM">${ICON.llm}${esc(shortModel(c.model))} · ★${c.importance || 1} · ${esc(catName(c._cat))}</span>
+            <span title="This card was written and rated by this LLM">${ICON.llm}Written by ${esc(shortModel(c.model))}</span>
             ${c.hype ? `<span title="Fine-tuned MiniLM hype detector: chance the ${c.hype.scored === "title" ? "outlet's original title" : "headline"} is clickbait / hype${c.hype.scored === "title" ? ", then the LLM's rewritten headline" : ""}">${ICON.hype}Hype ${pct(c.hype.score)}${c.hype.scored === "title" ? ` → ${pct(c.hype.headline)} after LLM` : ""}</span>` : ""}
-            ${c.mlp ? `<span title="Predicted by the MLP from the raw story, before the LLM saw it">${ICON.mlp}MLP · ★${c.mlp.importance} · ${esc(catName(c.mlp.category))}</span>` : ""}
           </div>
         </div>
         <p class="next-review">${esc(nextReviewText(c.id))}</p>
@@ -950,8 +980,25 @@ function loadConcepts() {
     }).catch(() => {});
   return conceptsLoading;
 }
-// a card's concepts, most widely used first (at most 4)
-const conceptsOf = (id) => (conceptsByCard.get(id) || []).slice().sort((a, b) => b.count - a.count).slice(0, 4);
+// a card's concepts: defined ones first (they're the useful ones to click), then most widely used (at most 4)
+const conceptsOf = (id) => (conceptsByCard.get(id) || []).slice()
+  .sort((a, b) => !!b.definition - !!a.definition || b.count - a.count).slice(0, 4);
+// Until the pipeline has defined a term, show how a story uses it: a full sentence that names it
+function usageOf(c) {
+  const names = [c.term, ...(c.aliases || [])].filter((n) => n && n.length > 1)
+    .map((n) => new RegExp(`(^|[^\\w])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w])`, "i"));
+  let best = null;
+  for (const id of c.cards) {
+    const x = byId.get(id);
+    if (!x) continue;
+    for (const s of [x.tldr, ...(x.key_points || []), x.why_it_matters]) {
+      if (!s || s.length > 260 || !names.some((re) => re.test(s))) continue;
+      const score = (s.length >= 60 ? 1000 : 0) - Math.abs(s.length - 120);   // a full sentence, about 120 chars
+      if (!best || score > best.score) best = { s, card: x, score };
+    }
+  }
+  return best;
+}
 function fillConcepts(card) {
   const slot = card.querySelector(".concepts-slot");
   const list = conceptsOf(card.dataset.id);
@@ -967,7 +1014,11 @@ function openConcept(cid) {
   $("conceptTitle").textContent = c.term;
   $("conceptAlias").hidden = !c.aliases.length;
   $("conceptAlias").textContent = c.aliases.length ? `Also called ${c.aliases.join(", ")}` : "";
-  $("conceptDef").textContent = c.definition || "Not defined yet. Each pipeline run defines a few more terms, the most-mentioned first.";
+  const use = c.definition ? null : usageOf(c);
+  $("conceptDef").innerHTML = c.definition ? esc(c.definition)
+    : (use ? `<span class="concept-use-label">How it's used</span><q class="concept-use">${esc(use.s)}</q>
+        <cite class="concept-use-src">${esc(use.card.source)} · ${esc(ago(use.card.date) || ago(use.card.added))}</cite>` : "")
+      + `<span class="concept-pending">Not defined yet. Each pipeline run defines a few more terms, the most-mentioned first.</span>`;
   $("conceptDef").classList.toggle("pending", !c.definition);
   $("conceptMeta").textContent = `In ${c.count} card${c.count > 1 ? "s" : ""} · first seen ${shortDate(c.first_seen)}, latest ${shortDate(c.last_seen)}`;
   $("conceptCards").innerHTML = c.cards.slice(0, 8).map((id) => byId.get(id)).filter(Boolean).map((x) =>
@@ -1196,6 +1247,18 @@ function forYouScores() {     // id -> { score, likeId }; recomputed only when y
 // transformers.js, shared by search and the fact checker. Models are looked up in ./models/ first
 // (the fine-tuned hype detector lives there), then on the Hugging Face hub.
 let tfLib = null;
+// Model downloads, so loading screens can say how far along they are (file -> bytes loaded / total)
+const downloads = new Map(), downloadWatchers = new Set();
+const mb = (b) => Math.max(1, Math.round(b / 1e6));
+function trackDownload(p) {
+  const key = `${p.name}/${p.file}`;
+  if (p.status === "progress" && p.total) downloads.set(key, { loaded: p.loaded, total: p.total });
+  else if (p.status === "done" && downloads.has(key)) downloads.get(key).loaded = downloads.get(key).total;
+  else return;
+  let loaded = 0, total = 0;
+  downloads.forEach((d) => { loaded += d.loaded; total += d.total; });
+  downloadWatchers.forEach((f) => f(loaded, total));
+}
 function loadTransformers() {
   if (!tfLib) {
     tfLib = import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1").then((lib) => {
@@ -1213,7 +1276,10 @@ function ensureEncoder() {
     encLoading = (async () => {
       setSemStatus(SEM_LOADING);
       const [lib, emb] = await Promise.all([loadTransformers(), loadVectors()]);
-      encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2", { dtype: "q8" });
+      const watch = (l, t) => { if (state.semantic && !encoder) setSemStatus(`Loading the AI search model (first time only): ${mb(l)} of ${mb(t)} MB…`); };
+      downloadWatchers.add(watch);
+      encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2",
+        { dtype: "q8", progress_callback: trackDownload }).finally(() => downloadWatchers.delete(watch));
       setSemStatus("");
       return encoder;
     })().catch((e) => {
@@ -1328,13 +1394,20 @@ function ensureChecker() {
   if (!fcLoading) {
     fcLoading = (async () => {
       fcStatus("Loading three AI models: search encoder, fact checker and hype detector (about 130 MB, first time only)…");
+      const bar = $("fcProgress");
+      const watch = (l, t) => {
+        bar.hidden = false; bar.style.setProperty("--p", Math.min(100, (l / t) * 100).toFixed(1) + "%");
+        fcStatus(`Downloading the fact-check models (first time only): ${mb(l)} of ${mb(t)} MB…`);
+      };
+      downloadWatchers.add(watch);
+      const opts = { dtype: "q8", progress_callback: trackDownload };
       const lib = await loadTransformers();
       const [, clf, tok, model] = await Promise.all([
         ensureEncoder(),
-        lib.pipeline("text-classification", "hype-minilm", { dtype: "q8" }),
-        lib.AutoTokenizer.from_pretrained(NLI_MODEL),
-        lib.AutoModelForSequenceClassification.from_pretrained(NLI_MODEL, { dtype: "q8" }),
-      ]);
+        lib.pipeline("text-classification", "hype-minilm", opts),
+        lib.AutoTokenizer.from_pretrained(NLI_MODEL, { progress_callback: trackDownload }),
+        lib.AutoModelForSequenceClassification.from_pretrained(NLI_MODEL, opts),
+      ]).finally(() => { downloadWatchers.delete(watch); bar.hidden = true; });
       hypeClf = clf; nli = { tok, model, labels: model.config.id2label };
       fcStatus("Models ready · everything runs on your device.");
     })().catch((e) => {
@@ -1476,6 +1549,8 @@ function openHype() {
 }
 function closeHype() { $("hypeView").hidden = true; document.body.classList.remove("studying"); $("hypeOpen").focus(); }
 $("hypeOpen").addEventListener("click", openHype);
+// pointing at the button is a strong hint the checker is next: start the download then
+for (const ev of ["pointerenter", "focus"]) $("hypeOpen").addEventListener(ev, () => ensureChecker().catch(() => {}), { once: true });
 $("hypeClose").addEventListener("click", closeHype);
 $("fcGo").addEventListener("click", runCheck);
 $("hypeInput").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); runCheck(); } });
