@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=43">
+  <link rel="stylesheet" href="style.css?v=44">
   <script>
     // apply saved theme before paint (no flash)
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
@@ -79,6 +79,9 @@
           <p class="hide-lg">Each story is a flashcard. Read the summary, then flip it for the key points and why it matters.</p>
           <h2 id="editionName" class="hide-sm"></h2>
           <p id="editionFacts" class="edition-facts hide-sm"></p>
+          <button id="briefPlay" class="btn brief-play" type="button" hidden title="Listen to the top 5 stories, read by an AI voice in your browser (B)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Play today’s briefing</span>
+          </button>
         </div>
         <aside class="edition-note hide-lg"><span>Latest edition</span><strong id="editionDate"></strong><small id="editionCount"></small></aside>
         <aside class="deck-box hide-sm" id="deckBox" aria-label="Your deck" aria-live="polite"></aside>
@@ -221,6 +224,7 @@
             <dt><kbd>S</kbd></dt><dd>Study mode</dd>
             <dt><kbd>P</kbd></dt><dd>Pick cards</dd>
             <dt><kbd>Q</kbd></dt><dd>Ask the news</dd>
+            <dt><kbd>B</kbd></dt><dd>Play or pause the audio briefing</dd>
             <dt><kbd>F</kbd></dt><dd>Fact check a claim</dd>
             <dt><kbd>?</kbd></dt><dd>Show this list</dd>
           </dl>
@@ -299,6 +303,28 @@
     </div>
   </div>
 
+  <!-- Audio briefing: Kokoro-82M text-to-speech reads the top stories, generated in the browser one sentence ahead -->
+  <section id="briefBar" class="brief-bar" hidden aria-label="Audio briefing">
+    <div class="brief-main">
+      <p class="brief-pos"><span id="briefPos"></span><span id="briefVoice" class="muted"></span></p>
+      <button id="briefTitle" class="brief-title" type="button" title="Open this card"></button>
+      <p id="briefLine" class="brief-line" aria-live="polite"></p>
+      <div id="briefDots" class="brief-dots" aria-hidden="true"></div>
+      <div id="briefProgress" class="fc-progress" hidden aria-hidden="true"><span></span></div>
+    </div>
+    <div class="brief-ctl">
+      <button id="briefPrev" class="btn icon" type="button" aria-label="Previous story">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9.5 12z"/></svg></button>
+      <button id="briefToggle" class="btn icon primary" type="button" aria-label="Pause">
+        <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+        <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <button id="briefNext" class="btn icon" type="button" aria-label="Next story">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z"/></svg></button>
+      <button id="briefClose" class="btn icon" type="button" aria-label="Stop the briefing">✕</button>
+    </div>
+    <audio id="briefAudio" preload="auto"></audio>
+  </section>
+
   <div id="studyView" class="study" hidden role="dialog" aria-modal="true" aria-label="Study mode">
     <div class="study-top">
       <span id="studyPos" class="muted"></span>
@@ -330,6 +356,6 @@
     <p class="muted study-help">Swipe or drag: right = keep, left = skip · tap to peek at the back · ← → keys</p>
   </div>
 
-  <script src="app.js?v=32"></script>
+  <script src="app.js?v=35"></script>
 </body>
 </html>

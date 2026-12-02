@@ -1,0 +1,53 @@
+name: generate-briefing
+
+# Runs right after each successful card update (and on demand): Kokoro-82M (text-to-speech) reads the latest
+# edition's top 5 stories into docs/briefing.m4a, so visitors get instant audio instead of generating it in
+# their browser (where the model runs slower than real time).
+on:
+  workflow_run:
+    workflows: [update-flashcards]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-briefing       # its own queue, so it never cancels a pending image run
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main                # the cards the scraper just committed
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Kokoro (onnxruntime) and PyAV
+        run: pip install -r requirements-brief.txt
+
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: .cache/kokoro
+          key: kokoro-v1.0-fp32-v1
+
+      - name: Generate the briefing
+        run: python -u -m gen.briefing
+
+      - name: Commit the briefing
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/briefing.json docs/briefing.m4a
+          git diff --staged --quiet || git commit -m "chore: update audio briefing"
+          git pull --rebase
+          git push

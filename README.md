@@ -16,6 +16,7 @@ a diffusion model, and publishes everything to a static site on GitHub Pages.
 | **LLM / Decoder Transformer** | gpt-oss-120b via Groq (Qwen, Gemini as automatic fallbacks) | Writes each card as strict JSON |
 | **Local decoders** | Qwen2.5-0.5B and 1.5B-Instruct (transformers, CPU) | Weekly head-to-head against the 120B API model |
 | **Diffusion model** | SD-Turbo (1-step Stable Diffusion, diffusers, CPU) | Cover images for the most important cards |
+| **Text-to-speech** | Kokoro-82M (kokoro-onnx on onnxruntime, CPU) | Reads the latest edition's top 5 stories aloud: the audio briefing |
 
 ## Pipeline
 
@@ -31,6 +32,7 @@ weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs �
 |---|---|---|
 | `update-flashcards` | every 6 h (GitHub runs it ~2×/day in practice) | fetch → ML → LLM → commit |
 | `generate-images` | after each successful update | SD-Turbo images for up to 8 new top cards |
+| `generate-briefing` | after each successful update | Kokoro-82M voices the top 5 stories into `docs/briefing.m4a` (~0.5 MB, skipped if they haven't changed) |
 | `compare-models` | Mondays + on demand | 0.5B and 1.5B local decoders vs API model (15 new stories each per run, results accumulate) |
 | `tests` | every push | 27 unit tests (`pytest`) |
 
@@ -93,6 +95,7 @@ pip install -r requirements-gen.txt
 | `python -m scraper.main` | Full pipeline: fetch, dedupe, ML, LLM, write `docs/*.json` |
 | `python -m scraper.main --no-llm` / `--no-ml` | Test without the LLM / without the encoder and MLP |
 | `python -m gen.images` | Diffusion cover images (`IMAGES_PER_RUN`, default 8) |
+| `python -m gen.briefing` | Audio briefing (`pip install -r requirements-brief.txt`; Python 3.10+; downloads ~350 MB of model once) |
 | `python -m gen.compare` | Local decoder vs API comparison (`COMPARE_N`, `LOCAL_MODEL`) |
 | `python -m train.hype` | Train the hype detector (needs torch + transformers), write `docs/hype.json`, export `docs/models/hype-minilm/` |
 | `python -m eval.factcheck_eval` | Measure the fact checker (3 NLI models) on claims built from the deck, write `docs/factcheck.json` |
