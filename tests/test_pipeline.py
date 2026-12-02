@@ -234,3 +234,112 @@ def test_hf_paper_links_are_read_from_arxiv(monkeypatch):
     text = F.fetch_article_text("https://huggingface.co/papers/2611.31516")
     assert seen["url"] == "https://arxiv.org/abs/2611.31516"
     assert "Real abstract sentence" in text
+
+
+# ---------- hype detector ----------
+def test_hype_annotate_scores_title_and_headline(monkeypatch):
+    from scraper import hype
+    fake = {"You won't believe this AI": 0.9, "OpenAI releases a model": 0.1, "Calm LLM headline": 0.2}
+    monkeypatch.setattr(hype, "score", lambda texts: np.array([fake[t] for t in texts], dtype=np.float32))
+    cards = [{"id": "a", "headline": "Calm LLM headline", "source": "X"},
+             {"id": "b", "headline": "OpenAI releases a model", "source": "Y"},
+             {"id": "c", "headline": "Old", "source": "Y", "hype": {"score": 0.5, "headline": 0.5, "scored": "headline"}}]
+    n = hype.annotate(cards, {"a": "You won't believe this AI"})
+    assert n == 2                                                   # card c already had a score
+    assert cards[0]["hype"] == {"score": 0.9, "headline": 0.2, "scored": "title"}
+    assert cards[0]["source_title"] == "You won't believe this AI"
+    assert cards[1]["hype"]["scored"] == "headline" and "source_title" not in cards[1]
+    s = hype.summary(cards)
+    assert s["cards"] == 3 and s["title_vs_headline"]["llm_calmer"] == 1.0
+    assert s["by_source"][0]["source"] == "X"                       # most hyped source first
+
+
+def test_hype_model_separates_clickbait_from_news():
+    from scraper import hype
+    if not hype.available():
+        pytest.skip("hype model not trained (python -m train.hype)")
+    p = hype.score(["You Won't Believe What This New AI Can Do",
+                    "Nvidia reports quarterly revenue of $30 billion"])
+    assert p[0] > 0.5 > p[1]
+
+
+def test_keyword_baseline_flags_listicles():
+    from train.hype import keyword_prob
+    p = keyword_prob(["17 things you need to know about GPT-5", "Senate passes AI bill"])
+    assert p[0] > 0.5 and p[1] == 0
+
+
+# ---------- fact checker ----------
+def ev(entail=0.0, contra=0.0, sim=0.8, ssim=0.8, overlap=0.8):
+    return {"entailment": entail, "contradiction": contra, "neutral": 1 - entail - contra,
+            "similarity": sim, "sentence_similarity": ssim, "overlap": overlap}
+
+
+def test_factcheck_verdict_rules():
+    from eval.factcheck_eval import verdict
+    assert verdict([]) == ("unverified", None)
+    assert verdict([ev(contra=0.9), ev(entail=0.8)]) == ("supported", 1)          # support wins
+    assert verdict([ev(contra=0.9)]) == ("contradicted", 0)
+    # unrelated text that an MNLI model calls "contradiction" must not count
+    assert verdict([ev(contra=0.95, overlap=0.1)])[0] == "unverified"
+    assert verdict([ev(contra=0.95, overlap=0.45)])[0] == "unverified"
+    # a different number in the same unit counts even when the NLI model says "neutral"
+    assert verdict([dict(ev(contra=0.1), number_conflict=True)]) == ("contradicted", 0)
+    assert verdict([dict(ev(contra=0.1, overlap=0.2), number_conflict=True)])[0] == "unverified"
+    assert verdict([ev(entail=0.3, contra=0.3)])[0] == "unverified"
+
+
+def test_factcheck_claims_are_stated_elsewhere_and_swaps_change_a_fact():
+    import random
+    from eval.factcheck_eval import build_claims, stated_elsewhere, swap_number
+    card = {"id": "x", "headline": "Anthropic raises $30 billion", "companies": ["Anthropic"],
+            "tldr": "Anthropic raised $30 billion in new funding led by big investors.",
+            "key_points": ["Anthropic raised $30 billion", "The CEO spoke at a conference in Paris"]}
+    assert stated_elsewhere(card, card["key_points"][0])
+    assert not stated_elsewhere(card, card["key_points"][1])                       # no fact / not on the card
+    new = swap_number("Anthropic raised $30 billion", random.Random(0))
+    assert new and new != "Anthropic raised $30 billion" and "Anthropic raised $" in new
+    rows = build_claims([card, dict(card, id="y")], n_each=1)
+    assert {r["gold"] for r in rows if r["card"]} == {"supported", "contradicted"}
+    assert len({r["card"] for r in rows if r["card"]}) == 2                         # one claim per card
+
+
+def test_number_conflict_needs_same_unit_and_different_value():
+    from eval.factcheck_eval import number_conflict, quantities
+    assert quantities("raised $81.3 billion, 12× faster") == [(81.3, "$billion"), (12.0, "x")]
+    assert number_conflict("Anthropic raised $8 billion", "Anthropic completed an $81.3 billion IPO")
+    assert number_conflict("Nvidia makes $83 a second", "Nvidia makes about $8,300 in profit every second")
+    assert not number_conflict("raised $81.3 billion", "an $81.3 billion IPO")
+    assert not number_conflict("Gemini 4 has 32,000 tokens", "a 1 million-token window")      # different units
+    assert not number_conflict("Xing 4 series", "the Xing 4 model")                            # bare numbers ignored
+
+
+# ---------- sources ----------
+def test_ai_only_filter_and_derivative_models():
+    from scraper.fetchers import DERIVATIVE, is_about_ai
+    assert is_about_ai("EU AI Act enforcement starts")
+    assert is_about_ai("Brussels probes chatbots", "")
+    assert is_about_ai("Brussels probes Big Tech", "The AI Act and generative models face new rules")
+    assert not is_about_ai("Merz to meet Pope Leo", "Talks will also touch on AI.")    # one passing mention
+    assert not is_about_ai("Merz to meet Pope Leo in Rome", "Talks on Ukraine and trade")
+    assert not is_about_ai("Rain expected in Paris")                     # 'ai' inside words doesn't count
+    assert DERIVATIVE.search("unsloth/Inkling-2-Mini-GGUF") and DERIVATIVE.search("x/Model-abliterated")
+    assert not DERIVATIVE.search("thinkingmachines/Inkling-2-Mini")
+
+
+def test_new_sources_have_weights_and_unique_names():
+    from scraper.config import RSS_SOURCES
+    from scraper.rank import WEIGHTS
+    names = [s["name"] for s in RSS_SOURCES]
+    assert len(names) == len(set(names))
+    assert all(n in WEIGHTS for n in names + ["HF Trending Models"])
+
+
+def test_old_items_are_dropped_but_undated_kept():
+    from datetime import datetime, timezone
+    from scraper.main import too_old
+    now = datetime(2026, 11, 29, tzinfo=timezone.utc)
+    assert too_old({"published": "Wed, 30 Sep 2026 20:01:45 +0000"}, now)
+    assert not too_old({"published": "2026-11-27T10:00:00Z"}, now)
+    assert not too_old({"published": ""}, now)
+    assert not too_old({"published": "not a date"}, now)

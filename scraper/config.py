@@ -22,6 +22,29 @@ RSS_SOURCES = [
      "url": "https://arstechnica.com/ai/feed/"},
     {"name": "BAIR Blog", "weight": 1.5, "category": "company",
      "url": "https://bair.berkeley.edu/blog/feed.xml"},
+    # added Nov 2026: more labs, more outlets, and policy coverage
+    {"name": "Google Research", "weight": 2.5, "category": "company",
+     "url": "https://research.google/blog/rss/"},
+    {"name": "Apple ML Research", "weight": 2.0, "category": "company",
+     "url": "https://machinelearning.apple.com/rss.xml"},
+    {"name": "Meta Engineering (ML)", "weight": 1.8, "category": "company",
+     "url": "https://engineering.fb.com/category/ml-applications/feed/"},
+    {"name": "AWS Machine Learning", "weight": 1.2, "category": "company",      # many how-to posts: lower weight
+     "url": "https://aws.amazon.com/blogs/machine-learning/feed/"},
+    {"name": "Wired AI", "weight": 1.8, "category": "news",
+     "url": "https://www.wired.com/feed/tag/ai/latest/rss"},
+    {"name": "IEEE Spectrum AI", "weight": 1.8, "category": "news",
+     "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"},
+    {"name": "The Decoder", "weight": 1.5, "category": "news",
+     "url": "https://the-decoder.com/feed/"},
+    {"name": "Import AI", "weight": 1.5, "category": "news",
+     "url": "https://importai.substack.com/feed"},
+    {"name": "The Guardian AI", "weight": 1.8, "category": "news",           # policy, law and society
+     "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss"},
+    {"name": "Politico Europe Tech", "weight": 1.8, "category": "news", "ai_only": True,   # EU AI policy
+     "url": "https://www.politico.eu/section/technology/feed/"},
+    # No usable feed: Anthropic and xAI disallow automated access in robots.txt (we respect it; their news
+    # still arrives via the outlets above). Mistral and Meta AI pages have no dates. Qwen's blog stopped in 2025.
     # r/MachineLearning was removed: Reddit now blocks automated feed access (404/429)
     # and its terms restrict scraping.
 ]

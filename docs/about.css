@@ -1,8 +1,8 @@
 /* "How it works" page. Reuses the tokens from style.css */
 /* model colours (exact Wada colours). Dark (default): Calamine Blue, Yellow Orange, Yellow, Lilac,
    Eosine Pink. Light: Antwarp Blue, Brick Red, Blue, Violet, Carmine */
-:root { --m-enc: #78cdd0; --m-fnn: #f99d1b; --m-llm: #fff200; --m-dec: #b984af; --m-diff: #f37f94; }
-:root[data-theme="light"] { --m-enc: #007190; --m-fnn: #a84222; --m-llm: #006eb8; --m-dec: #4f4086; --m-diff: #cc1236; }
+:root { --m-nli: #00b49b; --m-hype: #87c540; --m-enc: #78cdd0; --m-fnn: #f99d1b; --m-llm: #fff200; --m-dec: #b984af; --m-diff: #f37f94; }
+:root[data-theme="light"] { --m-nli: #004f46; --m-hype: #437742; --m-enc: #007190; --m-fnn: #a84222; --m-llm: #006eb8; --m-dec: #4f4086; --m-diff: #cc1236; }
 
 .about { padding-bottom: 48px; }
 .about section { margin-top: 34px; }
@@ -27,7 +27,7 @@
 .flow li.m { border-left-color: var(--mc); }
 .flow li.m .step { background: color-mix(in srgb, var(--mc) 16%, transparent); color: var(--mc); }
 .enc { --mc: var(--m-enc); } .fnn { --mc: var(--m-fnn); } .llm { --mc: var(--m-llm); }
-.dec { --mc: var(--m-dec); } .diff { --mc: var(--m-diff); }
+.dec { --mc: var(--m-dec); } .diff { --mc: var(--m-diff); } .hype { --mc: var(--m-hype); } .nli { --mc: var(--m-nli); }
 
 .models { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); }
 .model { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--mc); border-radius: 14px;
@@ -87,3 +87,17 @@ table.runs th { color: var(--muted); font-weight: 600; font-size: 12px; }
 .ci { color: var(--muted); font-size: 11.5px; margin-left: 3px; white-space: nowrap; }
 @media (max-width: 900px) { .cmp { grid-template-columns: 1fr; } }
 .panel .caveat { font-size: .82rem; color: var(--muted); margin: -.2rem 0 .8rem; line-height: 1.45; }
+
+/* hype detector section */
+.runs tr.ship td { background: color-mix(in srgb, var(--m-hype) 12%, transparent); }
+.runs td.num, .runs th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.ship-tag { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-left: 6px;
+  color: var(--on-strong); background: var(--m-hype); }
+.table-scroll { overflow-x: auto; }
+.conf td.num b { color: var(--mc, var(--text)); }
+.conf td.hit { background: color-mix(in srgb, var(--m-nli) 14%, transparent); font-weight: 700; }
+.fc-ex { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.fc-ex li { font-size: 13.5px; line-height: 1.4; }
+.fc-ex .v { font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 4px; margin-right: 6px; background: var(--surface-2); }
+.fc-ex .v.ok { color: var(--good); } .fc-ex .v.bad { color: var(--accent); }
+.fc-ex q { display: block; color: var(--muted); font-size: 12.5px; margin-top: 2px; }

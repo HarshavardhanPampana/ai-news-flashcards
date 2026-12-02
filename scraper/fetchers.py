@@ -2,6 +2,7 @@ import functools
 import hashlib
 import re
 import warnings
+from datetime import datetime, timedelta, timezone
 
 import feedparser
 import requests
@@ -35,11 +36,73 @@ def _parse_feed(url, timeout=20):
     return feedparser.parse(r.content)
 
 
+# for general tech feeds (src["ai_only"]): keep only stories that are about AI
+AI_TERMS = re.compile(r"\b(ai|a\.i\.|artificial intelligence|machine learning|llms?|chatbots?|generative|openai|"
+                      r"anthropic|deepmind|gemini|chatgpt|claude|copilot|nvidia|neural|algorithm|ai act)\b", re.I)
+
+
+def is_about_ai(title, text=""):
+    """AI in the title, or at least two different AI terms in the summary (one passing mention isn't enough)."""
+    if AI_TERMS.search(title):
+        return True
+    return len({m.lower() for m in AI_TERMS.findall(text)}) >= 2
+
+
 def fetch_rss(src):
     feed = _parse_feed(src["url"])
-    return [make_item(e.get("title"), e.get("link"), src["name"],
-                      e.get("published", e.get("updated")), e.get("summary"), src["category"])
-            for e in feed.entries[:30] if e.get("link")]
+    items = [make_item(e.get("title"), e.get("link"), src["name"],
+                       e.get("published", e.get("updated")), e.get("summary"), src["category"])
+             for e in feed.entries[:30] if e.get("link")]
+    if src.get("ai_only"):
+        items = [it for it in items if is_about_ai(it["title"], it["text"][:600])]
+    return items
+
+
+# re-uploads of someone else's model (quantised, merged, "uncensored"...) are not news
+DERIVATIVE = re.compile(r"gguf|gptq|awq|exl2|mlx|bnb|fp8|int4|int8|4bit|8bit|quant|abliterat|uncensor|merge|lora|"
+                        r"distill-|-q\d", re.I)
+
+
+def model_card_text(model_id, limit=3000):
+    """First part of a model's README, without the YAML header or markdown clutter."""
+    try:
+        r = requests.get(f"https://huggingface.co/{model_id}/raw/main/README.md", headers=HEADERS, timeout=15)
+        if r.status_code != 200:
+            return ""
+        t = re.sub(r"^---.*?---", "", r.text, flags=re.S)               # YAML front matter
+        t = re.sub(r"<[^>]+>|!\[[^\]]*\]\([^)]*\)|```.*?```", " ", t, flags=re.S)   # html, images, code
+        t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)                 # links -> their text
+        return " ".join(t.replace("#", " ").split())[:limit]
+    except requests.RequestException:
+        return ""
+
+
+def fetch_hf_models(n=8, max_age_days=21):
+    """Open-weight models trending on Hugging Face, released in the last few weeks (original uploads only)."""
+    r = requests.get("https://huggingface.co/api/models", params={"sort": "trendingScore", "direction": -1, "limit": 60},
+                     headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    cutoff = datetime.now(timezone.utc) - timedelta(days=max_age_days)
+    out, seen_names = [], set()
+    for m in r.json():
+        mid = m.get("id", "")
+        try:
+            created = datetime.fromisoformat(m.get("createdAt", "").replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        name = mid.split("/")[-1].lower()
+        if created < cutoff or DERIVATIVE.search(mid) or name in seen_names:
+            continue
+        seen_names.add(name)
+        org = mid.split("/")[0]
+        task = (m.get("pipeline_tag") or "").replace("-", " ")
+        title = f"{org} releases {mid.split('/')[-1]}, an open {task + ' ' if task else ''}model trending on Hugging Face"
+        text = model_card_text(mid) or title
+        out.append(make_item(title, f"https://huggingface.co/{mid}", "HF Trending Models", m.get("createdAt"),
+                             text, "open_source", {"likes": m.get("likes", 0), "trending": m.get("trendingScore", 0)}))
+        if len(out) >= n:
+            break
+    return out
 
 
 def fetch_arxiv(categories, n=60):

@@ -4,7 +4,7 @@ import re
 from .config import RSS_SOURCES, KEYWORDS
 
 WEIGHTS = {s["name"]: s["weight"] for s in RSS_SOURCES}
-WEIGHTS.update({"arXiv": 1.0, "HF Daily Papers": 2.5, "Hacker News": 1.5})
+WEIGHTS.update({"arXiv": 1.0, "HF Daily Papers": 2.5, "Hacker News": 1.5, "HF Trending Models": 2.0})
 MLP_WEIGHT = 0.8   # how much the MLP's predicted stars count in ranking
 
 # word-boundary match so "model" doesn't match inside unrelated words like "remodel"
@@ -17,6 +17,7 @@ def score(it):
     s += 0.5 * sum(bool(k.search(text)) for k in _KW)
     s += math.log1p(it["extra"].get("upvotes", 0) or 0) * 0.8   # HF papers
     s += math.log1p(it["extra"].get("points", 0) or 0) * 0.5    # Hacker News
+    s += math.log1p(it["extra"].get("likes", 0) or 0) * 0.2     # HF models: likes run into the thousands
     mlp = it["extra"].get("mlp")
     if mlp:   # the feedforward network's predicted stars (1-5), centred on 2.5
         s += MLP_WEIGHT * (mlp.get("expected_importance", mlp.get("importance", 2.5)) - 2.5)
