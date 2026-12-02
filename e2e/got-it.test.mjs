@@ -259,8 +259,18 @@ async function keyboardGotIt(browser, base) {
 
 async function studyModeGotIt(browser, base) {
   console.log("\n“Got it” in study mode");
-  // a link that narrows the list to two cards, so the deck can be finished
-  const page = await freshPage(browser, base, "?cat=hardware&q=chip&imp=3");
+  // a link that narrows the list to two cards, so the deck can be finished. The pair is
+  // found in the data that's loaded, since the pipeline replaces the cards every run.
+  const probe = await freshPage(browser, base);
+  const query = await probe.evaluate(() => {
+    for (const imp of [5, 4, 3, 2])
+      for (const cat of new Set(cards.map((c) => c._cat)))
+        if (cards.filter((c) => c._cat === cat && (c.importance || 1) >= imp).length === 2) return `?cat=${cat}&imp=${imp}`;
+    return "";
+  });
+  await probe.browserContext().close();
+  check(!!query, "the data has a category + star filter that leaves two cards", query);
+  const page = await freshPage(browser, base, query);
   const ids = await page.$$eval("#grid .card", (els) => els.map((e) => e.dataset.id));
   eq(ids.length, 2, "shared link opens a two-card view");
   await page.keyboard.press("s");
@@ -353,11 +363,18 @@ async function daySections(browser, base) {
   console.log("\n“Top first” ranks every story; “Newest first” splits the grid by day");
   // Top first (the default): one ranked list, so the illustrated top stories fill the first page
   const top = await freshPage(browser, base);
-  const ill = await top.evaluate(() => ({ all: cards.filter((c) => c._img).length,
-    shown: document.querySelectorAll("#grid .thumb img").length,
-    title: document.querySelector("#grid .sec h2")?.textContent }));
+  const ill = await top.evaluate(() => {
+    const n = document.querySelectorAll("#grid .card").length;
+    const ranked = cards.slice().sort((a, b) => (b.importance || 1) - (a.importance || 1));
+    const cut = ranked[Math.min(n, ranked.length) - 1]?.importance || 1;
+    return { n, all: cards.filter((c) => c._img).length,
+      shown: document.querySelectorAll("#grid .thumb img").length,
+      lowest: Math.min(...[...document.querySelectorAll("#grid .card")].map((el) => byId.get(el.dataset.id)?.importance || 1)),
+      cut, title: document.querySelector("#grid .sec h2")?.textContent };
+  });
   eq(ill.title, "Top stories", "“Top first” opens with one “Top stories” section");
-  eq(ill.shown, ill.all, `all ${ill.all} illustrated stories are on the first page`);
+  eq(ill.lowest, ill.cut, `the first page holds the ${ill.n} most important stories`);
+  check(ill.shown > 0 && ill.shown <= ill.all, `illustrated top stories show their pictures (${ill.shown} of ${ill.all})`);
   await top.browserContext().close();
 
   const page = await freshPage(browser, base, "?sort=new");
@@ -493,7 +510,8 @@ async function deckAndPolish(browser, base) {
   const cov = await page.$$eval("#grid .card:not(.hero)", (els) => els.slice(0, 30).map((el) => ({
     img: !!el.querySelector(".thumb img"), cover: el.querySelector(".thumb.cover")?.textContent.trim() || "",
     h3: Math.round(el.querySelector("h3").getBoundingClientRect().top - el.getBoundingClientRect().top) })));
-  const noImg = cov.filter((x) => !x.img);
+  const noImg = await page.$$eval("#grid .card:not(.hero)", (els) => els.filter((el) => !el.querySelector(".thumb img"))
+    .map((el) => ({ cover: el.querySelector(".thumb.cover")?.textContent.trim() || "" })));
   check(noImg.length > 0 && noImg.every((x) => x.cover), `text-only cards show a cover with their topic (${noImg.length})`);
   await page.evaluate(() => document.querySelector("#grid .thumb.cover").closest(".card").scrollIntoView({ block: "center" }));
   await new Promise((r) => setTimeout(r, 900)); await shot(page, "7-covers");

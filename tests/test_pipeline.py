@@ -64,6 +64,31 @@ def test_semantic_dedupe_against_cards_and_within_batch():
     assert [d[1][0] for d in dropped] == ["card", "item"]
 
 
+def test_semantic_dedupe_keeps_follow_ups_to_older_cards():
+    existing = np.stack([unit([1, 0, 0]), unit([0, 0, 1])])
+    items = [item("follow-up"), item("repeat"), item("same article")]
+    vecs = np.stack([unit([0.85, 0.5, 0]),      # ~0.86 to an old card -> follow-up, keep
+                     unit([0.1, 0, 0.99]),       # ~0.99 to a fresh card -> repeat, drop
+                     unit([0.99, 0.05, 0])])     # ~0.999 to the old card -> same article, drop
+    kept, _, dropped = semantic.semantic_dedupe(items, vecs, existing, threshold=0.8,
+                                                existing_age_h=[72, 2])
+    assert [k["title"] for k in kept] == ["follow-up"]
+    assert kept[0]["extra"]["followup_of"] == 0
+    assert len(dropped) == 2
+
+
+def test_exploration_adds_random_lower_ranked_items():
+    import random
+    from scraper.main import pick_with_exploration
+    items = [{"title": f"t{i}", "text": "", "source": f"s{i % 8}", "category": "news",
+              "extra": {"points": 1000 - i}} for i in range(40)]
+    picked = pick_with_exploration(items, 12, 3, rng=random.Random(0))
+    assert len(picked) == 12
+    explored = [p for p in picked if p["extra"].get("explore")]
+    assert len(explored) == 3
+    assert len({id(p) for p in picked}) == 12       # no duplicates
+
+
 def test_related_skips_self_and_near_duplicates():
     ids = ["a", "b", "c", "d"]
     vecs = np.stack([unit([1, 0, 0]), unit([0.8, 0.6, 0]), unit([0, 0, 1]), unit([1, 0.001, 0])])
@@ -141,3 +166,71 @@ def test_summarize_moves_to_next_model_when_overloaded(monkeypatch):
     g.call = call
     card = summarize.summarize(item("Story", text="y" * 300))
     assert card["headline"] == "Fine" and card["model"] == "ok"
+
+
+# ---------- pre-rendered top stories ----------
+def test_prerender_bakes_escaped_top_stories_between_markers():
+    from scraper import prerender
+    page = ("<head><!-- prerender-head:start --><!-- prerender-head:end --></head>"
+            "<main><!-- prerender-body:start -->old<!-- prerender-body:end --></main>")
+    cards = [{"headline": f"Story {i} <b>", "tldr": "t & t", "url": f"https://x.test/{i}", "source": "S",
+              "category": "news", "importance": i % 5 + 1, "added": "2099-01-01T00:00:00+00:00"} for i in range(8)]
+    out = prerender.render(page, cards)
+    assert out.count('class="seo-card"') == 5
+    assert "old" not in out and "<b>" not in out and "&lt;b&gt;" in out
+    assert 'property="og:title"' in out
+    assert prerender.render(out, cards) == out        # idempotent: re-running changes nothing
+
+
+
+# ---------- full text + grounding ----------
+def test_split_sentences_and_support_scores():
+    sents = semantic.split_sentences("OpenAI released a new model today. It is twice as fast as the old one! ok. The price did not change. Tiny.")
+    assert sents == ["OpenAI released a new model today.", "It is twice as fast as the old one! ok.", "The price did not change."]
+    pts = np.stack([unit([1, 0, 0]), unit([0, 1, 0])])
+    sv = np.stack([unit([0.9, 0.1, 0]), unit([0, 0, 1])])
+    sc = semantic.support_scores(pts, sv)
+    assert sc[0] > 0.9 and sc[1] < 0.2
+    assert semantic.support_scores(pts, np.zeros((0, 3))) == [0.0, 0.0]
+
+
+def test_ground_drops_unsupported_points_but_keeps_two():
+    from scraper.main import ML
+    ml = ML.__new__(ML); ml.on = True; ml.info = {}
+    vec = {"supported claim": [1, 0, 0], "another supported": [0.95, 0.3, 0], "made up": [0, 0, 1]}
+
+    class FakeEmbed:
+        @staticmethod
+        def embed(texts):
+            return np.stack([unit(vec.get(t, [1, 0.05, 0])) for t in texts]) if texts else np.zeros((0, 3))
+    ml.embed = FakeEmbed
+    article = "Sentence about the real claim number one here. " * 10
+    card = {"key_points": ["supported claim", "made up", "another supported"]}
+    info = ml.ground(card, article)
+    assert card["key_points"] == ["supported claim", "another supported"]
+    assert info == {"checked": 3, "supported": 2, "dropped": 1}
+    card2 = {"key_points": ["made up", "supported claim"]}          # never fewer than 2 points
+    ml.ground(card2, article)
+    assert len(card2["key_points"]) == 2
+    assert ml.ground({"key_points": ["x"]}, "too short") is None   # not enough article text to judge
+
+
+def test_hf_paper_links_are_read_from_arxiv(monkeypatch):
+    from scraper import fetchers as F
+    seen = {}
+
+    class FakeResp:
+        status_code, headers, encoding = 200, {"content-type": "text/html"}, "utf-8"
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def iter_content(self, n):
+            yield b"<html><body><article><p>" + b"Real abstract sentence about the paper. " * 20 + b"</p></article></body></html>"
+
+    def fake_get(url, **kw):
+        seen["url"] = url
+        return FakeResp()
+    monkeypatch.setattr(F, "allowed_by_robots", lambda u: True)
+    monkeypatch.setattr(F.requests, "get", fake_get)
+    text = F.fetch_article_text("https://huggingface.co/papers/2611.31516")
+    assert seen["url"] == "https://arxiv.org/abs/2611.31516"
+    assert "Real abstract sentence" in text

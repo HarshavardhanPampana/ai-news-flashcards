@@ -21,7 +21,7 @@ from .config import RSS_SOURCES, ARXIV_CATEGORIES, KEYWORDS
 from . import fetchers as f
 from .dedupe import load_seen, save_seen, dedupe
 from .rank import top_n, score
-from .summarize import summarize, basic_card, llm_available, ask
+from .summarize import summarize, basic_card, llm_available, TOKENS, ask
 from . import concepts
 
 CARDS = Path("docs/cards.json")
@@ -31,6 +31,8 @@ MAX_CARDS = int(os.environ.get("MAX_CARDS_PER_RUN", 40))
 KEEP_DAYS = 14
 MAX_CARDS_TOTAL = 1000   # keeps cards.json small and the site fast
 MAX_FAILS_IN_A_ROW = 3
+EXPLORE = int(os.environ.get("EXPLORE_PER_RUN", 4))   # random lower-ranked stories the LLM labels anyway,
+                                                       # so the MLP also learns from stories it underrated
 SLEEP_BETWEEN_CALLS = float(os.environ.get("SLEEP_BETWEEN_CALLS", 0))  # extra pause; providers pace themselves
 
 
@@ -125,8 +127,21 @@ class ML:
             iv = self.embed.embed([self.embed.item_text(it) for it in items])
             ids = [c["id"] for c in cards if c["id"] in self.vecs]
             base = np.stack([self.vecs[i] for i in ids]) if ids else None
-            kept, kv, dropped = semantic_dedupe(items, iv, base)
             by_id = {c["id"]: c for c in cards}
+            now = datetime.now(timezone.utc)
+
+            def age_h(c):
+                try:
+                    return (now - datetime.fromisoformat(c.get("added", ""))).total_seconds() / 3600
+                except ValueError:
+                    return 0.0
+            ages = [age_h(by_id[i]) for i in ids]
+            kept, kv, dropped = semantic_dedupe(items, iv, base, existing_age_h=ages)
+            for it in kept:                                   # follow-ups point at the earlier card
+                j = it["extra"].pop("followup_of", None)
+                if j is not None:
+                    it["extra"]["followup_to"] = ids[j]
+            self.info["followups"] = sum(1 for it in kept if it["extra"].get("followup_to"))
             examples = []
             for it, (kind, j), sim in dropped[:8]:
                 other = by_id[ids[j]]["headline"] if kind == "card" else kept[j]["title"]
@@ -142,6 +157,28 @@ class ML:
             return
         for it, p in zip(items, self.mlp.predict(item_vecs)):
             it["extra"]["mlp"] = p
+
+    def ground(self, card, text, min_text=300):
+        """Check each key point against the article's sentences; drop unsupported ones (keeping at least 2).
+        Adds card["grounding"] = {checked, supported, dropped}. Skipped when there's too little article text."""
+        if not self.on or len(text or "") < min_text or not card.get("key_points"):
+            return None
+        try:
+            from .semantic import split_sentences, support_scores, SUPPORT_MIN
+            pts = card["key_points"]
+            scores = support_scores(self.embed.embed(pts), self.embed.embed(split_sentences(text)))
+            keep = [p for p, sc in zip(pts, scores) if sc >= SUPPORT_MIN]
+            if len(keep) < 2:                                      # never leave a card with fewer than 2 points
+                keep = [p for _, p in sorted(zip(scores, pts), reverse=True)[:max(2, len(keep))]]
+                keep = [p for p in pts if p in keep]               # original order
+            info = {"checked": len(pts), "supported": sum(sc >= SUPPORT_MIN for sc in scores),
+                    "dropped": len(pts) - len(keep)}
+            card["key_points"] = keep
+            card["grounding"] = info
+            return info
+        except Exception as e:
+            print(f"[ground] skipped ({e})")
+            return None
 
     def finish(self, cards):
         """Embed new cards, compute related cards, save vectors. Mutates cards (adds 'related')."""
@@ -189,19 +226,33 @@ def main():
     fresh_sem, fresh_vecs, dup_examples = ml.semantic_filter(fresh, [c for c in old if not c.get("no_llm")])
     # 3) the MLP scores what's left, then rank (score() adds the MLP's stars)
     ml.score_items(fresh_sem, fresh_vecs)
-    picked = top_n(fresh_sem, args.max)
+    picked = pick_with_exploration(fresh_sem, args.max, EXPLORE if ml.mlp else 0)
+    n_explore = sum(1 for it in picked if it["extra"].get("explore"))
     print(f"collected={len(items)} after_fuzzy={len(fresh)} after_semantic={len(fresh_sem)} "
-          f"summarizing={len(picked)}")
+          f"summarizing={len(picked)} (exploring {n_explore})")
 
     new_cards, streak, aborted, llm_inputs = [], [], False, []
+    n_full, ground_tot = 0, {"checked": 0, "dropped": 0}
     for i, it in enumerate(picked, 1):
         if use_llm:
-            if len(it["text"]) < 200 and it["source"] == "Hacker News":
+            # give the LLM the full article instead of the short feed snippet (falls back to the snippet)
+            try:
+                full = f.fetch_article_text(it["url"])
+            except Exception:
+                full = ""
+            if not full and len(it["text"]) < 200 and it["source"] == "Hacker News":
                 try:
-                    it["text"] = f.fetch_page_text(it["url"])
+                    full = f.fetch_page_text(it["url"])
                 except Exception:
-                    pass
+                    full = ""
+            if len(full) > len(it["text"]):
+                it["text"] = full
+                n_full += 1
             card = summarize(it)
+            if card:
+                g = ml.ground(card, it["text"])                    # drop key points the article doesn't support
+                if g:
+                    ground_tot["checked"] += g["checked"]; ground_tot["dropped"] += g["dropped"]
             if card:
                 # mark seen after attempting, so one-off failures don't loop forever
                 seen.extend(streak + [it["id"]])
@@ -222,6 +273,10 @@ def main():
             card["added"] = datetime.now(timezone.utc).isoformat()
             if it["extra"].get("mlp"):
                 card["mlp"] = it["extra"]["mlp"]       # what the MLP predicted before the LLM saw it
+            if it["extra"].get("explore"):
+                card["explore"] = True                 # picked at random, not because the MLP liked it
+            if it["extra"].get("followup_to"):
+                card["followup_to"] = it["extra"]["followup_to"]
             new_cards.append(card)
             print(f"  [{i}/{len(picked)}] {card['headline'][:70]}")
 
@@ -245,7 +300,10 @@ def main():
         "time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "collected": len(items), "after_fuzzy": len(fresh), "after_semantic": len(fresh_sem),
         "fuzzy_removed": len(items) - len(fresh), "semantic_removed": len(fresh) - len(fresh_sem),
-        "summarized": len(picked), "cards_added": len(new_cards),
+        "summarized": len(picked), "cards_added": len(new_cards), "explored": n_explore,
+        "followups": ml.info.get("followups", 0),
+        "fulltext": n_full, "points_checked": ground_tot["checked"], "points_dropped": ground_tot["dropped"],
+        "llm_calls": TOKENS["calls"], "llm_tokens": TOKENS["total"],
         "models": sorted({c.get("model", "") for c in new_cards if c.get("model")}),
         "seconds": round(time.time() - t0),
         "ml": ml.on,
@@ -255,7 +313,26 @@ def main():
         raise SystemExit(1)   # make the Actions run show red
 
 
-def save_compare_inputs(new_inputs, keep=30):
+def pick_with_exploration(items, n, explore, rng=None):
+    """Top (n - explore) by score, plus `explore` random picks from the rest.
+
+    Without this the MLP only ever sees LLM labels for stories it already ranked highly, so it can
+    never learn that it underrated something (a feedback loop). The random picks fix that."""
+    import random
+    explore = max(0, min(explore, n // 4))
+    top = top_n(items, n - explore)
+    chosen = {id(it) for it in top}
+    rest = [it for it in items if id(it) not in chosen]
+    rng = rng or random.Random()
+    extra = rng.sample(rest, min(explore, len(rest)))
+    for it in extra:
+        it["extra"]["explore"] = True
+    if len(extra) < explore:                       # not enough leftovers: fill with ranked picks
+        top = top_n(items, n - len(extra))
+    return top + extra
+
+
+def save_compare_inputs(new_inputs, keep=100):
     old = json.loads(COMPARE_INPUTS.read_text(encoding="utf-8")) if COMPARE_INPUTS.exists() else []
     ids = {x["id"] for x in new_inputs}
     rows = new_inputs + [x for x in old if x["id"] not in ids]
