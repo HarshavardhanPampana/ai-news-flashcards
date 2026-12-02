@@ -55,6 +55,13 @@ urlToState();
 const HYPE_MIN = 0.5;   // the hype detector's threshold (same as scraper/hype.py)
 const hypeOf = (c) => (c.hype ? c.hype.score : null);
 const pct = (p) => Math.round(p * 100) + "%";
+// Hype scores appear once the pipeline has run with the hype model. Until then the Tone filter
+// would only ever show an empty list, so it stays hidden (and a remembered tone is dropped).
+function syncHypeUI() {
+  const has = cards.some((c) => c.hype);
+  $("tone").closest(".sel").hidden = !has;
+  if (!has) state.tone = "";
+}
 
 // "New since last visit": a visit = a session separated by 30+ minutes
 const now = Date.now();
@@ -156,6 +163,7 @@ async function load() {
   }
   editionHTML(latest, fresh);
   $("editionCount").textContent = `${cards.length.toLocaleString()} cards from ${new Set(cards.map(c => c.source).filter(Boolean)).size} sources`;
+  syncHypeUI();
   buildChips();
   syncControls();
   render();
@@ -950,8 +958,25 @@ function loadConcepts() {
     }).catch(() => {});
   return conceptsLoading;
 }
-// a card's concepts, most widely used first (at most 4)
-const conceptsOf = (id) => (conceptsByCard.get(id) || []).slice().sort((a, b) => b.count - a.count).slice(0, 4);
+// a card's concepts: defined ones first (they're the useful ones to click), then most widely used (at most 4)
+const conceptsOf = (id) => (conceptsByCard.get(id) || []).slice()
+  .sort((a, b) => !!b.definition - !!a.definition || b.count - a.count).slice(0, 4);
+// Until the pipeline has defined a term, show how a story uses it: a full sentence that names it
+function usageOf(c) {
+  const names = [c.term, ...(c.aliases || [])].filter((n) => n && n.length > 1)
+    .map((n) => new RegExp(`(^|[^\\w])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w])`, "i"));
+  let best = null;
+  for (const id of c.cards) {
+    const x = byId.get(id);
+    if (!x) continue;
+    for (const s of [x.tldr, ...(x.key_points || []), x.why_it_matters]) {
+      if (!s || s.length > 260 || !names.some((re) => re.test(s))) continue;
+      const score = (s.length >= 60 ? 1000 : 0) - Math.abs(s.length - 120);   // a full sentence, about 120 chars
+      if (!best || score > best.score) best = { s, card: x, score };
+    }
+  }
+  return best;
+}
 function fillConcepts(card) {
   const slot = card.querySelector(".concepts-slot");
   const list = conceptsOf(card.dataset.id);
@@ -967,7 +992,11 @@ function openConcept(cid) {
   $("conceptTitle").textContent = c.term;
   $("conceptAlias").hidden = !c.aliases.length;
   $("conceptAlias").textContent = c.aliases.length ? `Also called ${c.aliases.join(", ")}` : "";
-  $("conceptDef").textContent = c.definition || "Not defined yet. Each pipeline run defines a few more terms, the most-mentioned first.";
+  const use = c.definition ? null : usageOf(c);
+  $("conceptDef").innerHTML = c.definition ? esc(c.definition)
+    : (use ? `<span class="concept-use-label">How it's used</span><q class="concept-use">${esc(use.s)}</q>
+        <cite class="concept-use-src">${esc(use.card.source)} · ${esc(ago(use.card.date) || ago(use.card.added))}</cite>` : "")
+      + `<span class="concept-pending">Not defined yet. Each pipeline run defines a few more terms, the most-mentioned first.</span>`;
   $("conceptDef").classList.toggle("pending", !c.definition);
   $("conceptMeta").textContent = `In ${c.count} card${c.count > 1 ? "s" : ""} · first seen ${shortDate(c.first_seen)}, latest ${shortDate(c.last_seen)}`;
   $("conceptCards").innerHTML = c.cards.slice(0, 8).map((id) => byId.get(id)).filter(Boolean).map((x) =>
@@ -1196,6 +1225,18 @@ function forYouScores() {     // id -> { score, likeId }; recomputed only when y
 // transformers.js, shared by search and the fact checker. Models are looked up in ./models/ first
 // (the fine-tuned hype detector lives there), then on the Hugging Face hub.
 let tfLib = null;
+// Model downloads, so loading screens can say how far along they are (file -> bytes loaded / total)
+const downloads = new Map(), downloadWatchers = new Set();
+const mb = (b) => Math.max(1, Math.round(b / 1e6));
+function trackDownload(p) {
+  const key = `${p.name}/${p.file}`;
+  if (p.status === "progress" && p.total) downloads.set(key, { loaded: p.loaded, total: p.total });
+  else if (p.status === "done" && downloads.has(key)) downloads.get(key).loaded = downloads.get(key).total;
+  else return;
+  let loaded = 0, total = 0;
+  downloads.forEach((d) => { loaded += d.loaded; total += d.total; });
+  downloadWatchers.forEach((f) => f(loaded, total));
+}
 function loadTransformers() {
   if (!tfLib) {
     tfLib = import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1").then((lib) => {
@@ -1213,7 +1254,10 @@ function ensureEncoder() {
     encLoading = (async () => {
       setSemStatus(SEM_LOADING);
       const [lib, emb] = await Promise.all([loadTransformers(), loadVectors()]);
-      encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2", { dtype: "q8" });
+      const watch = (l, t) => { if (state.semantic && !encoder) setSemStatus(`Loading the AI search model (first time only): ${mb(l)} of ${mb(t)} MB…`); };
+      downloadWatchers.add(watch);
+      encoder = await lib.pipeline("feature-extraction", emb.browser_model || "Xenova/all-MiniLM-L6-v2",
+        { dtype: "q8", progress_callback: trackDownload }).finally(() => downloadWatchers.delete(watch));
       setSemStatus("");
       return encoder;
     })().catch((e) => {
@@ -1328,13 +1372,20 @@ function ensureChecker() {
   if (!fcLoading) {
     fcLoading = (async () => {
       fcStatus("Loading three AI models: search encoder, fact checker and hype detector (about 130 MB, first time only)…");
+      const bar = $("fcProgress");
+      const watch = (l, t) => {
+        bar.hidden = false; bar.style.setProperty("--p", Math.min(100, (l / t) * 100).toFixed(1) + "%");
+        fcStatus(`Downloading the fact-check models (first time only): ${mb(l)} of ${mb(t)} MB…`);
+      };
+      downloadWatchers.add(watch);
+      const opts = { dtype: "q8", progress_callback: trackDownload };
       const lib = await loadTransformers();
       const [, clf, tok, model] = await Promise.all([
         ensureEncoder(),
-        lib.pipeline("text-classification", "hype-minilm", { dtype: "q8" }),
-        lib.AutoTokenizer.from_pretrained(NLI_MODEL),
-        lib.AutoModelForSequenceClassification.from_pretrained(NLI_MODEL, { dtype: "q8" }),
-      ]);
+        lib.pipeline("text-classification", "hype-minilm", opts),
+        lib.AutoTokenizer.from_pretrained(NLI_MODEL, { progress_callback: trackDownload }),
+        lib.AutoModelForSequenceClassification.from_pretrained(NLI_MODEL, opts),
+      ]).finally(() => { downloadWatchers.delete(watch); bar.hidden = true; });
       hypeClf = clf; nli = { tok, model, labels: model.config.id2label };
       fcStatus("Models ready · everything runs on your device.");
     })().catch((e) => {
@@ -1476,6 +1527,8 @@ function openHype() {
 }
 function closeHype() { $("hypeView").hidden = true; document.body.classList.remove("studying"); $("hypeOpen").focus(); }
 $("hypeOpen").addEventListener("click", openHype);
+// pointing at the button is a strong hint the checker is next: start the download then
+for (const ev of ["pointerenter", "focus"]) $("hypeOpen").addEventListener(ev, () => ensureChecker().catch(() => {}), { once: true });
 $("hypeClose").addEventListener("click", closeHype);
 $("fcGo").addEventListener("click", runCheck);
 $("hypeInput").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); runCheck(); } });
