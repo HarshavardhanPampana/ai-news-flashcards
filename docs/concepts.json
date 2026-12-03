@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-02T17:13:10+00:00",
+ "updated": "2026-12-03T14:59:08+00:00",
  "concepts": [
   {
    "id": "large-language-model",
-   "term": "Large language model",
+   "term": "Large language models",
    "aliases": [
     "LLM"
    ],
-   "definition": "",
+   "definition": "A type of AI model trained on massive text corpora to generate or understand human language, often used for tasks like translation, summarization, and code generation.",
    "cards": [
+    "89e461bb482b4d1c",
+    "257bab04e1f6a924",
     "54d561a36b158711",
     "fa504a0a0e91c063",
     "871b4146f097cf1f",
@@ -76,92 +78,19 @@
     "107a1136714dcf84",
     "7cf064159bf95f42",
     "5b35519867ea111a",
-    "b014c2bf13f4b6d6",
-    "f00d83341f65cba8",
-    "1e691e4e9e009867",
-    "ae40aefe8ddf6023",
-    "694c53c6c7341f2b",
-    "46b23216abae332a",
-    "f689168723dc030d",
-    "36154cf86ff08e24",
-    "dadbf252c424fc66"
+    "b014c2bf13f4b6d6"
    ],
-   "count": 76,
-   "first_seen": "2026-11-18T20:39:56.431985+00:00",
-   "last_seen": "2026-12-02T15:13:42.717136+00:00"
-  },
-  {
-   "id": "multimodal",
-   "term": "Multimodal",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "dad64111f6809633",
-    "e8248593c660bd69",
-    "16988e2bdb763273",
-    "84df6759ef70308a",
-    "ba918429b7575251",
-    "4faa3f3caa0af4ff",
-    "177e49b2414b70d9",
-    "bd3b8f367eba2cb4",
-    "8e2af2bf4e33b371",
-    "48f9fdb21c4aa631",
-    "4475366555df5c67",
-    "a0422862fbe5fa70",
-    "50902caa4db23674",
-    "fff0487071652ff6",
-    "cbd6c73ad3becd54",
-    "4342d45f5c91eb55",
-    "57017ac735e46aec",
-    "16f0b60da1ddcdc3",
-    "6717576b9778057c",
-    "bac0ca0a625efd79",
-    "437ba97640cd8007",
-    "50feeb157090174b",
-    "86f67f24e8a381f6",
-    "5f2128d111ed145a",
-    "00b1dbe5a0c29055",
-    "fdd45df45b7d7ead",
-    "4d53726a4244438f",
-    "60e40361655d6751",
-    "82ab1241fac3e48a",
-    "20846ea7ff45137b",
-    "80b6d0407b0410e7",
-    "b7b630b2fe964f78",
-    "4b17f79747b00f07",
-    "b105c1327912640b",
-    "15545c0e8aff21c7",
-    "7fe8cccac47143a5",
-    "a329da690f58fbc4",
-    "c2eb21d93e7a9ba0",
-    "d48bd8c2551a0146",
-    "763260d43b5a1a14",
-    "1e2cfe3c8e8aa902",
-    "eb4d2df7b7187bdc",
-    "3b627af7791cfed8",
-    "5fb85d77dd564180",
-    "77e0a0e89a0e9524",
-    "ee39fc71f328b43e",
-    "0cdac5c6e4a67a41",
-    "63dbb81e2a2d11bd",
-    "98fe335335aa7e57",
-    "720286b4961b1931",
-    "16e0f52e6513b68f",
-    "afd27e183f629e39",
-    "4583d7c7c1c11e80",
-    "e87a4535763a3f27",
-    "cdf4593682f9d3d6"
-   ],
-   "count": 55,
-   "first_seen": "2026-11-18T20:40:56.260086+00:00",
-   "last_seen": "2026-12-02T15:07:54.815045+00:00"
+   "count": 70,
+   "first_seen": "2026-11-19T20:50:47.998618+00:00",
+   "last_seen": "2026-12-03T14:57:30.035983+00:00"
   },
   {
    "id": "robotics",
    "term": "Robotics",
    "aliases": [],
-   "definition": "",
+   "definition": "Robotics is the interdisciplinary field that designs, builds, and programs physical machines (robots) to perform tasks autonomously or semi‑autonomously. It matters because robots can operate in environments unsafe or inaccessible to humans.",
    "cards": [
+    "71b44e26c3dc5427",
     "852309de645c06d1",
     "d04bc7f09c90f48b",
     "086ac6cd27a820f7",
@@ -215,19 +144,86 @@
     "1819d8b854c8a63a",
     "68af699b42e962c7",
     "46b31e0cbd48e780",
-    "63dbb81e2a2d11bd",
-    "996c920e2c06362c"
+    "63dbb81e2a2d11bd"
    ],
    "count": 55,
-   "first_seen": "2026-11-18T20:46:56.071781+00:00",
-   "last_seen": "2026-12-02T15:14:06.356199+00:00"
+   "first_seen": "2026-11-20T07:26:00.356708+00:00",
+   "last_seen": "2026-12-03T14:51:29.208919+00:00"
+  },
+  {
+   "id": "multimodal",
+   "term": "Multimodal",
+   "aliases": [],
+   "definition": "Multimodal refers to models that process and combine multiple types of data—such as text, images, audio, or video—simultaneously. This enables richer understanding and more flexible interaction with real‑world information.",
+   "cards": [
+    "2f6c5d38d7db5fcd",
+    "158da71fcb86046d",
+    "1ca33c19196eeada",
+    "d9464fcdb6a00454",
+    "dad64111f6809633",
+    "e8248593c660bd69",
+    "16988e2bdb763273",
+    "84df6759ef70308a",
+    "ba918429b7575251",
+    "4faa3f3caa0af4ff",
+    "177e49b2414b70d9",
+    "bd3b8f367eba2cb4",
+    "8e2af2bf4e33b371",
+    "48f9fdb21c4aa631",
+    "4475366555df5c67",
+    "a0422862fbe5fa70",
+    "50902caa4db23674",
+    "fff0487071652ff6",
+    "cbd6c73ad3becd54",
+    "4342d45f5c91eb55",
+    "57017ac735e46aec",
+    "16f0b60da1ddcdc3",
+    "6717576b9778057c",
+    "bac0ca0a625efd79",
+    "437ba97640cd8007",
+    "50feeb157090174b",
+    "86f67f24e8a381f6",
+    "5f2128d111ed145a",
+    "00b1dbe5a0c29055",
+    "fdd45df45b7d7ead",
+    "4d53726a4244438f",
+    "60e40361655d6751",
+    "82ab1241fac3e48a",
+    "20846ea7ff45137b",
+    "80b6d0407b0410e7",
+    "b7b630b2fe964f78",
+    "4b17f79747b00f07",
+    "b105c1327912640b",
+    "15545c0e8aff21c7",
+    "7fe8cccac47143a5",
+    "a329da690f58fbc4",
+    "c2eb21d93e7a9ba0",
+    "d48bd8c2551a0146",
+    "763260d43b5a1a14",
+    "1e2cfe3c8e8aa902",
+    "eb4d2df7b7187bdc",
+    "3b627af7791cfed8",
+    "5fb85d77dd564180",
+    "77e0a0e89a0e9524",
+    "ee39fc71f328b43e",
+    "0cdac5c6e4a67a41",
+    "63dbb81e2a2d11bd",
+    "98fe335335aa7e57",
+    "720286b4961b1931"
+   ],
+   "count": 54,
+   "first_seen": "2026-11-19T20:45:24.179626+00:00",
+   "last_seen": "2026-12-03T14:53:06.047114+00:00"
   },
   {
    "id": "reinforcement-learning",
    "term": "Reinforcement learning",
-   "aliases": [],
-   "definition": "",
+   "aliases": [
+    "RL"
+   ],
+   "definition": "A learning paradigm where an agent learns to make decisions by receiving rewards from interactions with an environment.",
    "cards": [
+    "96027c9cfcdc92cb",
     "54d561a36b158711",
     "3e0544e037aaca65",
     "8ce253a3f85cd04a",
@@ -277,24 +273,29 @@
     "1e060931f4b40f09",
     "e92b96b00887cdea",
     "47ddbf71e00ceb23",
-    "ab298121176b2f09",
-    "63f0f7ee2cf50c46",
-    "1e691e4e9e009867"
+    "ab298121176b2f09"
    ],
-   "count": 52,
-   "first_seen": "2026-11-19T07:36:58.715239+00:00",
-   "last_seen": "2026-12-02T15:13:42.717136+00:00"
+   "count": 51,
+   "first_seen": "2026-11-19T20:46:47.863351+00:00",
+   "last_seen": "2026-12-03T14:52:17.867630+00:00"
   },
   {
    "id": "ai-agent",
    "term": "AI agents",
-   "aliases": [],
-   "definition": "",
+   "aliases": [
+    "agent"
+   ],
+   "definition": "An autonomous software system that can perceive its environment, make decisions, and take actions to achieve goals.",
    "cards": [
+    "0b008bec0fef5493",
+    "f9f78bf750281d1a",
+    "852309de645c06d1",
     "9504de5d2f514240",
     "e16714a289787132",
+    "073df83ef7825057",
     "014c31aa9562034f",
     "e289e7a8c5145587",
+    "9481c9bad7bc5229",
     "a599c67566d2e729",
     "64c64f6e043c2a3e",
     "11cdfbad29b1808a",
@@ -312,11 +313,14 @@
     "37b5c9ba93266751",
     "e1845ee0b548d25f",
     "61cb6e1f95ec64ca",
+    "d0a3a7f662b58965",
     "6e5f032fb046721a",
     "197dc8b3ac4dbd20",
     "17137b360eb5d0c0",
+    "b7b630b2fe964f78",
     "0d63fb1e6c01db65",
     "27065c561fbc5a7f",
+    "d8a3338ebd25d234",
     "01945f6a907c7618",
     "18035299a75f5962",
     "0115555b39344353",
@@ -324,26 +328,22 @@
     "f2dddf2ea7d8bc56",
     "8f4728ffc5b95bfc",
     "f6990214f0b638d6",
+    "08354571471bdbfb",
     "b0341a0ae375085e",
     "2919f418f3f51682",
-    "1054662f25c3d852",
-    "f7885a7f892bd839",
-    "620756f297e99f3c",
-    "708e52618cd98258",
-    "7222d21645ca449d",
-    "4b4d3a0ffc5c6069",
-    "0355b130fa7b225c"
+    "1054662f25c3d852"
    ],
-   "count": 42,
-   "first_seen": "2026-11-18T20:40:08.394649+00:00",
-   "last_seen": "2026-12-02T15:12:30.419027+00:00"
+   "count": 45,
+   "first_seen": "2026-11-19T20:48:11.830860+00:00",
+   "last_seen": "2026-12-03T14:57:53.141734+00:00"
   },
   {
    "id": "vision-language",
    "term": "Vision-language",
    "aliases": [],
-   "definition": "",
+   "definition": "Vision‑language models jointly handle visual inputs and natural‑language text, learning to align images with descriptions or answer questions about pictures. They matter for tasks like image captioning, visual question answering, and human‑computer interaction.",
    "cards": [
+    "d9464fcdb6a00454",
     "d04bc7f09c90f48b",
     "dad64111f6809633",
     "37463b9f97e9ceb4",
@@ -375,20 +375,20 @@
     "3b627af7791cfed8",
     "41c8064b0522ade9",
     "769d6247ab3b414f",
-    "132e8d009f1edfc9",
-    "eba1ef6c1e98b332",
-    "cdf4593682f9d3d6"
+    "132e8d009f1edfc9"
    ],
-   "count": 34,
-   "first_seen": "2026-11-18T20:40:56.260086+00:00",
-   "last_seen": "2026-12-02T15:13:54.534556+00:00"
+   "count": 33,
+   "first_seen": "2026-11-19T20:46:59.909700+00:00",
+   "last_seen": "2026-12-03T14:51:17.634204+00:00"
   },
   {
    "id": "computer-vision",
    "term": "Computer vision",
    "aliases": [],
-   "definition": "",
+   "definition": "Computer vision is the study of algorithms that enable computers to interpret and act on visual data from cameras or sensors. It underpins applications from facial recognition to autonomous driving.",
    "cards": [
+    "a58433f71d020123",
+    "1ca33c19196eeada",
     "78477b7f2dbe2570",
     "e8248593c660bd69",
     "6ead92bb3ec76973",
@@ -415,19 +415,55 @@
     "88358fddecc3dfa9",
     "db4bd6cbca203078",
     "28a468536f32c3ad",
-    "d459aa6319b1a402",
-    "9e388702d29bb82e"
+    "d459aa6319b1a402"
    ],
-   "count": 28,
-   "first_seen": "2026-11-18T20:40:32.358018+00:00",
-   "last_seen": "2026-12-02T15:07:19.065326+00:00"
+   "count": 29,
+   "first_seen": "2026-11-19T20:45:36.107254+00:00",
+   "last_seen": "2026-12-03T14:52:29.610058+00:00"
+  },
+  {
+   "id": "ai-safety",
+   "term": "AI safety",
+   "aliases": [],
+   "definition": "AI safety investigates methods to ensure artificial intelligence systems behave reliably, predictably, and align with human values, reducing risks of unintended harmful outcomes.",
+   "cards": [
+    "0b008bec0fef5493",
+    "89e461bb482b4d1c",
+    "5587135a0d71e23b",
+    "9e7521d665ea5547",
+    "040b9138c7904e7b",
+    "aee7a0c119df9bdc",
+    "2ba6e89eb1d1bac7",
+    "42e75c4eeacc3a39",
+    "bce8acca81d32af2",
+    "f0510b51d3edb8ef",
+    "f835f19ea21a5b88",
+    "d84740a095308e8f",
+    "f222dfc6f0d833e5",
+    "00b58e4385b88b96",
+    "138e1e18872d9e9b",
+    "fff0487071652ff6",
+    "99727b65c29013d0",
+    "adba844aff176e0b",
+    "a18d40e53c3a1f38",
+    "ab328cdaa522dc1f",
+    "42763143557a1296",
+    "6fd4c32fe34a4cba",
+    "a9f34b76fcc6d54c",
+    "0b3a38ae0a194f39"
+   ],
+   "count": 24,
+   "first_seen": "2026-11-19T20:51:59.937156+00:00",
+   "last_seen": "2026-12-03T14:57:53.141734+00:00"
   },
   {
    "id": "diffusion",
    "term": "Diffusion",
    "aliases": [],
-   "definition": "",
+   "definition": "Diffusion models are generative neural networks that iteratively transform random noise into structured data (e.g., images) by learning a reverse diffusion process. They have become a leading approach for high‑quality image synthesis.",
    "cards": [
+    "2517393d1f30583a",
+    "96027c9cfcdc92cb",
     "6ead92bb3ec76973",
     "7864b5f1f637d14c",
     "ca21229ea23aba4b",
@@ -449,87 +485,20 @@
     "9f45e6d852518099",
     "ad0cccf26e909961",
     "e92b96b00887cdea",
-    "a3bdd56a3a313bf2",
-    "16e0f52e6513b68f",
-    "c750175dcfd6ff94",
-    "4583d7c7c1c11e80"
+    "a3bdd56a3a313bf2"
    ],
-   "count": 25,
-   "first_seen": "2026-11-18T20:47:20.181730+00:00",
-   "last_seen": "2026-12-01T17:06:50.367668+00:00"
-  },
-  {
-   "id": "ai-safety",
-   "term": "AI safety",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "aee7a0c119df9bdc",
-    "2ba6e89eb1d1bac7",
-    "42e75c4eeacc3a39",
-    "bce8acca81d32af2",
-    "f0510b51d3edb8ef",
-    "f835f19ea21a5b88",
-    "d84740a095308e8f",
-    "f222dfc6f0d833e5",
-    "00b58e4385b88b96",
-    "138e1e18872d9e9b",
-    "fff0487071652ff6",
-    "99727b65c29013d0",
-    "adba844aff176e0b",
-    "a18d40e53c3a1f38",
-    "ab328cdaa522dc1f",
-    "42763143557a1296",
-    "6fd4c32fe34a4cba",
-    "a9f34b76fcc6d54c",
-    "0b3a38ae0a194f39",
-    "3439be5ca6040b72",
-    "d4ec4820484976f5",
-    "8b6ac2940fdc0d0e"
-   ],
-   "count": 22,
-   "first_seen": "2026-11-18T20:42:55.983164+00:00",
-   "last_seen": "2026-12-01T02:32:47.386888+00:00"
-  },
-  {
-   "id": "transformer",
-   "term": "Transformer",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "bcf32450cab1acca",
-    "4633f7ca3bea50cd",
-    "e5cf168d333e59d3",
-    "94593b7e27319716",
-    "f102f2570abba065",
-    "7fc61acd4d15604b",
-    "2e6f0f3077d24a40",
-    "e510b5e93646bc74",
-    "f76b405a79505b9d",
-    "f1bffa96e54ae191",
-    "86f67f24e8a381f6",
-    "6d4a47c2eb45424c",
-    "26ddf51f9dd415ad",
-    "3a487cb157f7f817",
-    "5094532b4e2e63d2",
-    "4584b3d202ced805",
-    "8e485c1c148701e4",
-    "0ced0c0f46752b2c",
-    "ad0cccf26e909961",
-    "e92b96b00887cdea",
-    "c750175dcfd6ff94",
-    "af1852b4c46dc30e"
-   ],
-   "count": 22,
-   "first_seen": "2026-11-18T20:44:20.137511+00:00",
-   "last_seen": "2026-11-28T07:58:32.470145+00:00"
+   "count": 24,
+   "first_seen": "2026-11-20T07:27:23.968171+00:00",
+   "last_seen": "2026-12-03T14:52:53.589665+00:00"
   },
   {
    "id": "language-model",
    "term": "Language models",
    "aliases": [],
-   "definition": "",
+   "definition": "Language models are neural networks trained on large text corpora to predict or generate language sequences. They power chatbots, translation, summarization, and many other natural‑language tasks.",
    "cards": [
+    "09cd1bd0b7425dc5",
+    "7bede08253ad89cd",
     "4f77e9140cef9f5f",
     "4dbb5820bd85079e",
     "636d1f8be489c002",
@@ -547,19 +516,19 @@
     "ce6471665a22d7ee",
     "eb5ccbae4c065d16",
     "4b98fb88628a101d",
-    "3976a6719c927750",
-    "48efd5e916d39678"
+    "3976a6719c927750"
    ],
-   "count": 19,
-   "first_seen": "2026-11-18T20:47:32.267143+00:00",
-   "last_seen": "2026-12-01T02:33:58.542404+00:00"
+   "count": 20,
+   "first_seen": "2026-11-20T20:29:47.760248+00:00",
+   "last_seen": "2026-12-03T14:58:41.531876+00:00"
   },
   {
    "id": "simulation",
    "term": "Simulation",
    "aliases": [],
-   "definition": "",
+   "definition": "Simulation creates virtual environments that mimic real‑world physics or processes, allowing AI agents to train, test, or evaluate behavior without physical risk or cost.",
    "cards": [
+    "e6c793b38b6bcd33",
     "16dab2deb50e8acc",
     "1dbc30a1f35646a2",
     "616bcca3aebb4e10",
@@ -574,99 +543,20 @@
     "bf5d9ebd92833919",
     "f7443cad77b05a15",
     "f6990214f0b638d6",
-    "dda73f1f63874c22",
-    "35abad2cd0b4a818",
-    "84d2fa603ef696ee"
-   ],
-   "count": 17,
-   "first_seen": "2026-11-19T07:41:34.563836+00:00",
-   "last_seen": "2026-12-01T17:05:38.670232+00:00"
-  },
-  {
-   "id": "coding-agents",
-   "term": "Coding agents",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "8620be798fedbe52",
-    "0ec0be1e7f2dd51c",
-    "66fe800a733bf4d4",
-    "de55fe526105de3b",
-    "6cb54b6e74313597",
-    "964abff5bf4e7cc8",
-    "4c1426fd24e98305",
-    "95b9273cc84912f4",
-    "7a6462e387eb267a",
-    "a1bab071a14f561f",
-    "808785e0ce7d2f2d",
-    "86ca62b70587c03e",
-    "1e600adf92575813",
-    "3ded89e2e5f95acf",
-    "9fa731b0ef6c1da9",
-    "295fba47d8414500"
+    "dda73f1f63874c22"
    ],
    "count": 16,
-   "first_seen": "2026-11-18T20:40:44.398561+00:00",
-   "last_seen": "2026-11-27T21:27:19.451511+00:00"
-  },
-  {
-   "id": "agent",
-   "term": "Agents",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "852309de645c06d1",
-    "a61e7c3cf3eac506",
-    "073df83ef7825057",
-    "9481c9bad7bc5229",
-    "b2d05ee9dd69073a",
-    "8ce253a3f85cd04a",
-    "8aca65860ea3c350",
-    "1ce9d49b2793cc51",
-    "a00b3f14f5f73240",
-    "d0a3a7f662b58965",
-    "5e57d423bc79ab67",
-    "b7b630b2fe964f78",
-    "bf1c5aa19e699bfb",
-    "d8a3338ebd25d234",
-    "08354571471bdbfb"
-   ],
-   "count": 15,
-   "first_seen": "2026-11-20T07:27:11.806533+00:00",
-   "last_seen": "2026-12-02T15:14:06.356199+00:00"
-  },
-  {
-   "id": "inference",
-   "term": "Inference",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "a4b23e620710e712",
-    "83fe5430a4ee5df0",
-    "d3aa48daa62df585",
-    "ce423dc885520d15",
-    "d8d6777ecf090783",
-    "30d463386b152b16",
-    "7893687ce6315731",
-    "34228e82130bae4a",
-    "eb5ccbae4c065d16",
-    "be8226d8a1bbe226",
-    "3976a6719c927750",
-    "b014c2bf13f4b6d6",
-    "af1852b4c46dc30e",
-    "36154cf86ff08e24",
-    "23a6e8d38fa0e0cc"
-   ],
-   "count": 15,
-   "first_seen": "2026-11-18T20:41:08.051627+00:00",
-   "last_seen": "2026-12-01T17:00:52.737664+00:00"
+   "first_seen": "2026-11-19T20:50:59.918363+00:00",
+   "last_seen": "2026-12-03T14:56:18.956041+00:00"
   },
   {
    "id": "video-generation",
    "term": "Video generation",
    "aliases": [],
-   "definition": "",
+   "definition": "Video generation uses AI to create moving visual content frame‑by‑frame, often extending image synthesis techniques to produce temporally coherent sequences. It enables content creation, animation, and data augmentation.",
    "cards": [
+    "8c9fa35ee0389e00",
+    "b97397cc40af2432",
     "6a1f2bca415e7939",
     "1ac5a08851bde572",
     "2d7f8b4f8454af31",
@@ -680,94 +570,19 @@
     "4d8a65ee821b51c5",
     "00cdf1ae84497058",
     "acee8bd0a8a36fc5",
-    "f6990214f0b638d6",
-    "afd27e183f629e39"
+    "f6990214f0b638d6"
    ],
-   "count": 15,
-   "first_seen": "2026-11-19T07:35:46.780767+00:00",
-   "last_seen": "2026-12-01T16:59:25.534849+00:00"
-  },
-  {
-   "id": "distillation",
-   "term": "Distillation",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "84df6759ef70308a",
-    "6ba202f958b76ba3",
-    "e61efd4532b57c99",
-    "1b3746fc216615b2",
-    "e510b5e93646bc74",
-    "ee2f14a27f5d7842",
-    "634347b2b58c8946",
-    "22dd9012d9d3f330",
-    "2ba3d7fe9580a77f",
-    "5c37c83cea812a23",
-    "3ea993db7e3c60d1",
-    "5c37229c595324bf",
-    "a3bdd56a3a313bf2",
-    "cdf4593682f9d3d6"
-   ],
-   "count": 14,
-   "first_seen": "2026-11-18T20:40:56.260086+00:00",
-   "last_seen": "2026-12-01T17:00:14.368690+00:00"
-  },
-  {
-   "id": "reasoning",
-   "term": "Reasoning",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "84d2656d99be6530",
-    "126501aed612a99e",
-    "eac633f2060a9c9c",
-    "bba2c81dd6b2ce18",
-    "493f9f9e6ff846ba",
-    "16f0b60da1ddcdc3",
-    "fcbadb5e4e74b6f8",
-    "00b1dbe5a0c29055",
-    "3c6728c1bfd19879",
-    "850f6865c91bcf15",
-    "f53eb54da6e824d2",
-    "5fb85d77dd564180",
-    "ae40aefe8ddf6023",
-    "23a6e8d38fa0e0cc"
-   ],
-   "count": 14,
-   "first_seen": "2026-11-18T20:41:08.051627+00:00",
-   "last_seen": "2026-11-30T18:43:22.860969+00:00"
-  },
-  {
-   "id": "search",
-   "term": "Search",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "9504de5d2f514240",
-    "95eb1e4fe5943493",
-    "35b69391322d1f0f",
-    "5a49fd4a2d776cb4",
-    "f37a914567128be7",
-    "60e40361655d6751",
-    "7601f68fa236425c",
-    "c5903c8754bbbfd5",
-    "baef446fd6daa04e",
-    "0077f0e57a635e52",
-    "b105c1327912640b",
-    "6900f6014b2aa0cd",
-    "b429cb510b698793",
-    "890e2f7b3ac9f81c"
-   ],
-   "count": 14,
-   "first_seen": "2026-11-18T20:45:44.378557+00:00",
-   "last_seen": "2026-12-02T15:12:30.419027+00:00"
+   "count": 16,
+   "first_seen": "2026-11-20T07:27:48.120309+00:00",
+   "last_seen": "2026-12-03T14:52:41.552794+00:00"
   },
   {
    "id": "world-model",
    "term": "World models",
    "aliases": [],
-   "definition": "",
+   "definition": "World models are internal representations that predict future states of an environment based on actions, allowing agents to plan and reason without direct interaction. They improve sample efficiency and enable imagination‑based learning.",
    "cards": [
+    "a58433f71d020123",
     "a8a39df343680b16",
     "c8e92f78ca47aa6a",
     "988e365297de4536",
@@ -783,87 +598,43 @@
     "ee39fc71f328b43e",
     "d6624a4f03c35acf"
    ],
-   "count": 14,
+   "count": 15,
    "first_seen": "2026-11-19T20:46:35.772782+00:00",
-   "last_seen": "2026-11-30T08:37:47.632872+00:00"
+   "last_seen": "2026-12-03T14:52:29.610058+00:00"
   },
   {
-   "id": "foundation-model",
-   "term": "Foundation model",
+   "id": "coding-agents",
+   "term": "Coding agents",
    "aliases": [],
-   "definition": "",
+   "definition": "Coding agents are AI systems that write, debug, or refactor software code based on natural‑language prompts or specifications. They accelerate development and lower barriers to programming.",
    "cards": [
-    "852309de645c06d1",
-    "9a9ad31513312a50",
-    "19d78888062db623",
-    "74cb5bdf3d60341b",
-    "5816a807cbde950c",
-    "d1dd49b4f83d7a93",
-    "6d7131db35491842",
-    "1433dd7803a4bb8c",
-    "3c2b00179f4c2cf9",
-    "4dd75576157e6673",
-    "d7082aae2718d8d4",
-    "0cdac5c6e4a67a41",
-    "9e388702d29bb82e"
+    "8620be798fedbe52",
+    "0ec0be1e7f2dd51c",
+    "66fe800a733bf4d4",
+    "de55fe526105de3b",
+    "6cb54b6e74313597",
+    "964abff5bf4e7cc8",
+    "4c1426fd24e98305",
+    "95b9273cc84912f4",
+    "7a6462e387eb267a",
+    "a1bab071a14f561f",
+    "808785e0ce7d2f2d",
+    "86ca62b70587c03e",
+    "1e600adf92575813",
+    "3ded89e2e5f95acf"
    ],
-   "count": 13,
-   "first_seen": "2026-11-18T20:40:32.358018+00:00",
-   "last_seen": "2026-12-02T15:14:06.356199+00:00"
-  },
-  {
-   "id": "image-generation",
-   "term": "Image generation",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "6ead92bb3ec76973",
-    "ca21229ea23aba4b",
-    "606c9eca0385ab92",
-    "2e6f0f3077d24a40",
-    "43fa0a750af887e7",
-    "6ab67ac03b407a5f",
-    "50feeb157090174b",
-    "26ddf51f9dd415ad",
-    "598853ef8c21e01e",
-    "b15996e74022fea1",
-    "ee39fc71f328b43e",
-    "eba1ef6c1e98b332",
-    "c750175dcfd6ff94"
-   ],
-   "count": 13,
-   "first_seen": "2026-11-19T07:35:22.632591+00:00",
-   "last_seen": "2026-12-01T17:06:50.367668+00:00"
-  },
-  {
-   "id": "data-center",
-   "term": "Data centers",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "009531a027bbdc42",
-    "c4b0222f29f2f6ae",
-    "75c7ee7437ec7c0d",
-    "148a75b422c2ea8b",
-    "b47f021e12d7c019",
-    "6359c2ce09004373",
-    "8a546b15d29e6902",
-    "0cd17937bdc8feaa",
-    "74f939e081ec8d04",
-    "3a0cb236fd3220da",
-    "079373956374b3c3",
-    "5d3a453ab03ddae1"
-   ],
-   "count": 12,
-   "first_seen": "2026-11-18T20:46:32.342840+00:00",
-   "last_seen": "2026-12-02T15:13:30.154719+00:00"
+   "count": 14,
+   "first_seen": "2026-11-20T07:29:59.787408+00:00",
+   "last_seen": "2026-11-27T21:27:19.451511+00:00"
   },
   {
    "id": "diffusion-model",
    "term": "Diffusion models",
    "aliases": [],
-   "definition": "",
+   "definition": "A generative model that iteratively denoises random noise to produce data, often used for image and video synthesis.",
    "cards": [
+    "96027c9cfcdc92cb",
+    "b97397cc40af2432",
     "6a1f2bca415e7939",
     "dfe252aee180ab19",
     "1ac5a08851bde572",
@@ -877,38 +648,210 @@
     "29197009af217b58",
     "d459aa6319b1a402"
    ],
-   "count": 12,
+   "count": 14,
    "first_seen": "2026-11-19T20:45:36.107254+00:00",
-   "last_seen": "2026-12-01T16:59:25.534849+00:00"
+   "last_seen": "2026-12-03T14:52:17.867630+00:00"
   },
   {
-   "id": "gemini",
-   "term": "Gemini",
+   "id": "foundation-model",
+   "term": "Foundation model",
    "aliases": [],
-   "definition": "",
+   "definition": "A large, pre‑trained AI model that can be adapted to many downstream tasks across a domain.",
    "cards": [
-    "aaf7a170ff7e5a10",
-    "319c1a1713244bb2",
-    "a513c3b2bdeaedaa",
-    "0c3c8b23c6caec3f",
-    "dd3a17fb7bd18687",
-    "a628e3d51eab8a75",
-    "1054662f25c3d852",
-    "57728669e04868ae",
-    "b429cb510b698793",
-    "63c3d56bc72bc9e8",
-    "03ca256a4adf4087"
+    "5568840391b08b4b",
+    "1ca33c19196eeada",
+    "852309de645c06d1",
+    "9a9ad31513312a50",
+    "19d78888062db623",
+    "74cb5bdf3d60341b",
+    "5816a807cbde950c",
+    "d1dd49b4f83d7a93",
+    "6d7131db35491842",
+    "1433dd7803a4bb8c",
+    "3c2b00179f4c2cf9",
+    "4dd75576157e6673",
+    "d7082aae2718d8d4",
+    "0cdac5c6e4a67a41"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-20T07:26:24.186137+00:00",
+   "last_seen": "2026-12-03T14:54:53.869199+00:00"
+  },
+  {
+   "id": "distillation",
+   "term": "Distillation",
+   "aliases": [],
+   "definition": "Distillation compresses a large, complex model (teacher) into a smaller, faster model (student) by transferring knowledge, preserving performance while reducing computational cost.",
+   "cards": [
+    "84df6759ef70308a",
+    "6ba202f958b76ba3",
+    "e61efd4532b57c99",
+    "1b3746fc216615b2",
+    "e510b5e93646bc74",
+    "ee2f14a27f5d7842",
+    "634347b2b58c8946",
+    "22dd9012d9d3f330",
+    "2ba3d7fe9580a77f",
+    "5c37c83cea812a23",
+    "3ea993db7e3c60d1",
+    "5c37229c595324bf",
+    "a3bdd56a3a313bf2"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-20T07:27:23.968171+00:00",
+   "last_seen": "2026-12-01T17:00:14.368690+00:00"
+  },
+  {
+   "id": "image-generation",
+   "term": "Image generation",
+   "aliases": [],
+   "definition": "Image generation produces new visual content from textual descriptions, sketches, or latent vectors using generative models. It supports design, art, and data synthesis.",
+   "cards": [
+    "2517393d1f30583a",
+    "d9464fcdb6a00454",
+    "6ead92bb3ec76973",
+    "ca21229ea23aba4b",
+    "606c9eca0385ab92",
+    "2e6f0f3077d24a40",
+    "43fa0a750af887e7",
+    "6ab67ac03b407a5f",
+    "50feeb157090174b",
+    "26ddf51f9dd415ad",
+    "598853ef8c21e01e",
+    "b15996e74022fea1",
+    "ee39fc71f328b43e"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-20T07:27:00.359372+00:00",
+   "last_seen": "2026-12-03T14:52:53.589665+00:00"
+  },
+  {
+   "id": "transformer-architecture",
+   "term": "Transformer architecture",
+   "aliases": [
+    "transformer",
+    "Transformer"
+   ],
+   "definition": "A neural network design that processes input as a set of tokens and uses self‑attention to capture relationships, originally popularized for language modeling.",
+   "cards": [
+    "e6c793b38b6bcd33",
+    "bcf32450cab1acca",
+    "94593b7e27319716",
+    "7fc61acd4d15604b",
+    "f76b405a79505b9d",
+    "86f67f24e8a381f6",
+    "6d4a47c2eb45424c",
+    "26ddf51f9dd415ad",
+    "3a487cb157f7f817",
+    "5094532b4e2e63d2",
+    "4584b3d202ced805",
+    "8e485c1c148701e4",
+    "0ced0c0f46752b2c"
+   ],
+   "count": 13,
+   "first_seen": "2026-11-21T07:26:00.170284+00:00",
+   "last_seen": "2026-12-03T14:56:18.956041+00:00"
+  },
+  {
+   "id": "inference",
+   "term": "Inference",
+   "aliases": [],
+   "definition": "Inference is the process of applying a trained model to new inputs to produce predictions or outputs, typically requiring low latency and efficient resource use.",
+   "cards": [
+    "a4b23e620710e712",
+    "83fe5430a4ee5df0",
+    "d3aa48daa62df585",
+    "ce423dc885520d15",
+    "d8d6777ecf090783",
+    "30d463386b152b16",
+    "7893687ce6315731",
+    "34228e82130bae4a",
+    "eb5ccbae4c065d16",
+    "be8226d8a1bbe226",
+    "3976a6719c927750",
+    "b014c2bf13f4b6d6"
+   ],
+   "count": 12,
+   "first_seen": "2026-11-19T20:50:47.998618+00:00",
+   "last_seen": "2026-12-01T17:00:52.737664+00:00"
+  },
+  {
+   "id": "reasoning",
+   "term": "Reasoning",
+   "aliases": [],
+   "definition": "Reasoning enables AI to draw logical conclusions, solve problems, or infer relationships beyond pattern matching, essential for tasks like planning, question answering, and decision making.",
+   "cards": [
+    "84d2656d99be6530",
+    "126501aed612a99e",
+    "eac633f2060a9c9c",
+    "bba2c81dd6b2ce18",
+    "493f9f9e6ff846ba",
+    "16f0b60da1ddcdc3",
+    "fcbadb5e4e74b6f8",
+    "00b1dbe5a0c29055",
+    "3c6728c1bfd19879",
+    "850f6865c91bcf15",
+    "f53eb54da6e824d2",
+    "5fb85d77dd564180"
+   ],
+   "count": 12,
+   "first_seen": "2026-11-20T07:32:00.023096+00:00",
+   "last_seen": "2026-11-30T18:43:22.860969+00:00"
+  },
+  {
+   "id": "search",
+   "term": "Search",
+   "aliases": [],
+   "definition": "Search algorithms explore large spaces of possible solutions—such as documents, code, or game states—to find optimal or relevant results, forming the backbone of retrieval‑augmented AI systems.",
+   "cards": [
+    "9504de5d2f514240",
+    "95eb1e4fe5943493",
+    "35b69391322d1f0f",
+    "5a49fd4a2d776cb4",
+    "f37a914567128be7",
+    "60e40361655d6751",
+    "7601f68fa236425c",
+    "c5903c8754bbbfd5",
+    "baef446fd6daa04e",
+    "0077f0e57a635e52",
+    "b105c1327912640b",
+    "6900f6014b2aa0cd"
+   ],
+   "count": 12,
+   "first_seen": "2026-11-19T20:51:24.019729+00:00",
+   "last_seen": "2026-12-02T15:12:30.419027+00:00"
+  },
+  {
+   "id": "data-center",
+   "term": "Data centers",
+   "aliases": [],
+   "definition": "Data centers are facilities that house large numbers of servers and networking equipment to store, process, and serve AI workloads at scale, influencing performance, cost, and energy consumption.",
+   "cards": [
+    "009531a027bbdc42",
+    "c4b0222f29f2f6ae",
+    "75c7ee7437ec7c0d",
+    "148a75b422c2ea8b",
+    "b47f021e12d7c019",
+    "6359c2ce09004373",
+    "8a546b15d29e6902",
+    "0cd17937bdc8feaa",
+    "74f939e081ec8d04",
+    "3a0cb236fd3220da",
+    "079373956374b3c3"
    ],
    "count": 11,
-   "first_seen": "2026-11-18T20:43:44.255832+00:00",
-   "last_seen": "2026-11-30T18:39:34.832432+00:00"
+   "first_seen": "2026-11-20T20:32:35.552673+00:00",
+   "last_seen": "2026-12-02T15:13:30.154719+00:00"
   },
   {
-   "id": "llm-agents",
-   "term": "LLM agents",
-   "aliases": [],
-   "definition": "",
+   "id": "large-language-model-llm-agents",
+   "term": "Large Language Model (LLM) agents",
+   "aliases": [
+    "LLM agents"
+   ],
+   "definition": "Autonomous or semi‑autonomous AI systems built on large language models that can interact with users, tools, and environments.",
    "cards": [
+    "9e7521d665ea5547",
     "96f472f90fa56e07",
     "e82724b259720014",
     "d524a36a0c03b203",
@@ -918,61 +861,17 @@
     "8b0327eb0ad9274a",
     "70fecf1d20c928d6",
     "8656577bc6f00f0e",
-    "65fcbb33a051a304",
-    "63f0f7ee2cf50c46"
+    "65fcbb33a051a304"
    ],
    "count": 11,
-   "first_seen": "2026-11-19T07:38:10.946959+00:00",
-   "last_seen": "2026-12-01T17:01:25.468087+00:00"
-  },
-  {
-   "id": "productivity",
-   "term": "Productivity",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "472e764eb88a464d",
-    "11cdfbad29b1808a",
-    "d65e012765b475f4",
-    "ab50b7af668be0ea",
-    "99b93f3e10984935",
-    "ec442b764e041cd2",
-    "7d8981ef54762173",
-    "a628e3d51eab8a75",
-    "1501adb883e7f84c",
-    "7e3d6248c012bcd4",
-    "055a12ed15be38a2"
-   ],
-   "count": 11,
-   "first_seen": "2026-11-18T20:42:07.982956+00:00",
-   "last_seen": "2026-12-02T15:09:41.987141+00:00"
-  },
-  {
-   "id": "cybersecurity",
-   "term": "Cybersecurity",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "e1c113cf7eac76ad",
-    "13348b75688a7899",
-    "21c67f84759f6dc5",
-    "774d9e56b7ae53aa",
-    "148a75b422c2ea8b",
-    "cb0d7372f9a0d9c6",
-    "f2dddf2ea7d8bc56",
-    "48feb3ab27c887a6",
-    "44255eb49d7cccbd",
-    "708e52618cd98258"
-   ],
-   "count": 10,
-   "first_seen": "2026-11-18T20:45:56.339242+00:00",
-   "last_seen": "2026-11-30T18:41:34.535962+00:00"
+   "first_seen": "2026-11-19T20:46:12.068162+00:00",
+   "last_seen": "2026-12-03T14:55:42.153364+00:00"
   },
   {
    "id": "decision-model",
    "term": "Decision-models",
    "aliases": [],
-   "definition": "",
+   "definition": "Decision‑models are computational frameworks that evaluate alternatives and select actions based on criteria, probabilities, or utility, guiding autonomous systems and business analytics.",
    "cards": [
     "1ad9351e20105688",
     "a0422862fbe5fa70",
@@ -993,7 +892,7 @@
    "id": "embodied-ai",
    "term": "embodied AI",
    "aliases": [],
-   "definition": "",
+   "definition": "Embodied AI studies agents that interact with the physical world through sensors and actuators, linking perception, cognition, and action. It matters for robotics, AR/VR, and real‑world autonomy.",
    "cards": [
     "02d85dae885dfc45",
     "5a510f7cb2b2aa8f",
@@ -1011,71 +910,77 @@
    "last_seen": "2026-12-01T02:30:35.014303+00:00"
   },
   {
-   "id": "memory",
-   "term": "Memory",
-   "aliases": [],
-   "definition": "",
+   "id": "mixture-of-experts",
+   "term": "Mixture of Experts",
+   "aliases": [
+    "MoE"
+   ],
+   "definition": "A neural network architecture that routes each input to a subset of specialized sub‑models (experts) to increase capacity while keeping computation sparse.",
    "cards": [
-    "96f472f90fa56e07",
-    "6c4a349bf8885dde",
-    "8ef183033608f885",
-    "6cfbaf9eebee60c8",
-    "cc36a14ae281daa9",
-    "b75cf0f82f2942cf",
-    "7fc61acd4d15604b",
-    "97d3633bdcb38575",
-    "84d2fa603ef696ee",
-    "95d9bfc8f4c84586"
+    "c4c89247344fd211",
+    "888da600537d7b6f",
+    "2f6c5d38d7db5fcd",
+    "ba918429b7575251",
+    "84d2656d99be6530",
+    "636d1f8be489c002",
+    "107d92ed2d8e1552",
+    "2e6f0f3077d24a40",
+    "a4115a03062782cf",
+    "d8a3338ebd25d234"
    ],
    "count": 10,
-   "first_seen": "2026-11-18T20:42:20.442429+00:00",
-   "last_seen": "2026-12-01T17:01:25.468087+00:00"
+   "first_seen": "2026-11-23T07:49:55.390207+00:00",
+   "last_seen": "2026-12-03T14:58:53.622423+00:00"
   },
   {
-   "id": "gaming",
-   "term": "Gaming",
+   "id": "productivity",
+   "term": "Productivity",
    "aliases": [],
-   "definition": "",
+   "definition": "Productivity refers to AI tools that automate routine tasks, augment human work, or streamline workflows, helping individuals and organizations accomplish more in less time.",
    "cards": [
-    "bff1c51cc215b858",
-    "e5c5d8632474a2a0",
-    "99043acd3b6a9c06",
-    "4c1426fd24e98305",
-    "5080a13c0be9c9f6",
-    "265c68ec3a4cc76b",
-    "e74727ec8af70116",
-    "b6fd646548695355",
-    "84d2fa603ef696ee"
+    "94e1925493f4c6d4",
+    "472e764eb88a464d",
+    "11cdfbad29b1808a",
+    "d65e012765b475f4",
+    "ab50b7af668be0ea",
+    "99b93f3e10984935",
+    "ec442b764e041cd2",
+    "7d8981ef54762173",
+    "a628e3d51eab8a75",
+    "1501adb883e7f84c"
    ],
-   "count": 9,
-   "first_seen": "2026-11-19T07:41:34.563836+00:00",
-   "last_seen": "2026-11-30T08:39:23.245444+00:00"
+   "count": 10,
+   "first_seen": "2026-11-19T20:48:47.677959+00:00",
+   "last_seen": "2026-12-03T14:55:04.700192+00:00"
   },
   {
-   "id": "generative-ai",
-   "term": "generative AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "35b69391322d1f0f",
-    "8373f69936169a5c",
-    "a556368df1d24692",
-    "3e9a37054bc90542",
-    "94590bef9d5c6835",
-    "a3bdd56a3a313bf2",
-    "fdfefb89d61360e3",
-    "35abad2cd0b4a818",
-    "da6c827addce47a1"
+   "id": "speculative-decoding",
+   "term": "Speculative decoding",
+   "aliases": [
+    "SD"
    ],
-   "count": 9,
-   "first_seen": "2026-11-19T07:41:58.735627+00:00",
-   "last_seen": "2026-11-30T18:41:23.490739+00:00"
+   "definition": "A technique where a smaller model quickly drafts multiple tokens and a larger target model verifies them in a single pass, aiming to increase inference speed.",
+   "cards": [
+    "7ca658589243d0a0",
+    "90578a11cebb01e6",
+    "4ad976db13fb0694",
+    "5ee28dfc7d85eaea",
+    "c73b0da3ab05e071",
+    "a60a79137558956a",
+    "3a487cb157f7f817",
+    "1da6abe8d610a7f4",
+    "594acaf6a68ab598",
+    "68af699b42e962c7"
+   ],
+   "count": 10,
+   "first_seen": "2026-11-20T07:31:24.179371+00:00",
+   "last_seen": "2026-12-03T14:55:54.179865+00:00"
   },
   {
    "id": "generative-models",
    "term": "Generative-models",
    "aliases": [],
-   "definition": "",
+   "definition": "A type of model that learns patterns from data and can produce new, similar content such as text, images, or audio. It matters because it enables creation, simulation, and augmentation without explicit programming.",
    "cards": [
     "9edc5b0438baf0a6",
     "7095c9abfe0ed4a6",
@@ -1092,32 +997,10 @@
    "last_seen": "2026-12-01T17:06:37.490411+00:00"
   },
   {
-   "id": "mixture-of-experts",
-   "term": "Mixture-of-Experts",
-   "aliases": [
-    "MoE"
-   ],
-   "definition": "",
-   "cards": [
-    "ba918429b7575251",
-    "84d2656d99be6530",
-    "636d1f8be489c002",
-    "107d92ed2d8e1552",
-    "2e6f0f3077d24a40",
-    "a4115a03062782cf",
-    "d8a3338ebd25d234",
-    "875022353549216c",
-    "af1852b4c46dc30e"
-   ],
-   "count": 9,
-   "first_seen": "2026-11-18T20:44:20.137511+00:00",
-   "last_seen": "2026-12-01T16:59:49.711753+00:00"
-  },
-  {
    "id": "multi-agent",
    "term": "Multi-agent",
    "aliases": [],
-   "definition": "",
+   "definition": "A system composed of multiple interacting agents that can cooperate or compete. It matters for modeling complex environments, distributed problem solving, and emergent behavior.",
    "cards": [
     "0a3d9dd703da0ca4",
     "a3190c09669c7c83",
@@ -1134,49 +1017,88 @@
    "last_seen": "2026-12-02T15:09:54.379788+00:00"
   },
   {
-   "id": "speculative-decoding",
-   "term": "Speculative decoding",
+   "id": "self-improvement",
+   "term": "Self-improvement",
    "aliases": [],
-   "definition": "",
+   "definition": "The capability of an AI system to modify its own architecture or parameters to enhance performance. It matters because it can reduce the need for external re‑training and accelerate adaptation.",
    "cards": [
-    "90578a11cebb01e6",
-    "4ad976db13fb0694",
-    "5ee28dfc7d85eaea",
-    "c73b0da3ab05e071",
-    "a60a79137558956a",
-    "3a487cb157f7f817",
-    "1da6abe8d610a7f4",
-    "594acaf6a68ab598",
-    "68af699b42e962c7"
+    "5587135a0d71e23b",
+    "f0510b51d3edb8ef",
+    "66fe800a733bf4d4",
+    "279a073e0c692f17",
+    "fda63a0aaa2cd3d9",
+    "5d02e171408cd9c4",
+    "13a6b8013ec3564c",
+    "b105c1327912640b",
+    "2673c17362647d47"
    ],
    "count": 9,
-   "first_seen": "2026-11-20T07:31:24.179371+00:00",
-   "last_seen": "2026-12-01T02:30:22.400284+00:00"
+   "first_seen": "2026-11-23T07:53:07.627786+00:00",
+   "last_seen": "2026-12-03T14:57:17.221031+00:00"
   },
   {
-   "id": "ai-hardware",
-   "term": "AI hardware",
+   "id": "transformers",
+   "term": "Transformers",
    "aliases": [],
-   "definition": "",
+   "definition": "Neural network architecture that processes sequences using attention mechanisms rather than recurrence. It matters for achieving state‑of‑the‑art results in language, vision, and multimodal tasks.",
    "cards": [
-    "65ca7885f62941da",
-    "5061806588bf27c0",
-    "2d7f8b4f8454af31",
-    "7a5947019eec714b",
-    "90f831b4fd3ecc8c",
-    "de36b121eed67039",
-    "8ab70d6f89cfc96b",
-    "d0d45b2248dd790b"
+    "2517393d1f30583a",
+    "4633f7ca3bea50cd",
+    "e5cf168d333e59d3",
+    "f102f2570abba065",
+    "2e6f0f3077d24a40",
+    "e510b5e93646bc74",
+    "f1bffa96e54ae191",
+    "ad0cccf26e909961",
+    "e92b96b00887cdea"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-20T07:30:23.898504+00:00",
+   "last_seen": "2026-12-03T14:52:53.589665+00:00"
+  },
+  {
+   "id": "agentic-ai",
+   "term": "agentic AI",
+   "aliases": [],
+   "definition": "AI that exhibits goal‑directed behavior and can take actions to achieve objectives. It matters for building systems that act autonomously in real‑world settings.",
+   "cards": [
+    "888da600537d7b6f",
+    "8c9fa35ee0389e00",
+    "2e82fccf90eacda3",
+    "43fa0a750af887e7",
+    "5f2128d111ed145a",
+    "a694b922c91bd1db",
+    "c13b96ceff548f90",
+    "dda73f1f63874c22"
    ],
    "count": 8,
-   "first_seen": "2026-11-19T07:40:46.586578+00:00",
-   "last_seen": "2026-12-01T17:05:50.294410+00:00"
+   "first_seen": "2026-11-19T20:50:59.918363+00:00",
+   "last_seen": "2026-12-03T14:53:42.385442+00:00"
+  },
+  {
+   "id": "agents",
+   "term": "Agents",
+   "aliases": [],
+   "definition": "Software entities that perceive their environment, make decisions, and act to achieve goals. They matter as building blocks for interactive and autonomous applications.",
+   "cards": [
+    "a61e7c3cf3eac506",
+    "b2d05ee9dd69073a",
+    "8ce253a3f85cd04a",
+    "8aca65860ea3c350",
+    "1ce9d49b2793cc51",
+    "a00b3f14f5f73240",
+    "5e57d423bc79ab67",
+    "bf1c5aa19e699bfb"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-23T07:55:43.532904+00:00",
+   "last_seen": "2026-12-02T15:13:06.326017+00:00"
   },
   {
    "id": "benchmarking",
    "term": "Benchmarking",
    "aliases": [],
-   "definition": "",
+   "definition": "Systematic evaluation of AI models against standardized tasks and metrics. It matters for measuring progress, comparing approaches, and guiding research priorities.",
    "cards": [
     "00b58e4385b88b96",
     "9636993dcbefcb0f",
@@ -1192,10 +1114,48 @@
    "last_seen": "2026-11-28T20:15:42.152300+00:00"
   },
   {
+   "id": "gaming",
+   "term": "Gaming",
+   "aliases": [],
+   "definition": "Using video games as testbeds or applications for AI algorithms. It matters because games provide rich, controllable environments for learning, evaluation, and human‑AI interaction.",
+   "cards": [
+    "bff1c51cc215b858",
+    "e5c5d8632474a2a0",
+    "99043acd3b6a9c06",
+    "4c1426fd24e98305",
+    "5080a13c0be9c9f6",
+    "265c68ec3a4cc76b",
+    "e74727ec8af70116",
+    "b6fd646548695355"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-19T20:49:35.839174+00:00",
+   "last_seen": "2026-11-30T08:39:23.245444+00:00"
+  },
+  {
+   "id": "gemini",
+   "term": "Gemini",
+   "aliases": [],
+   "definition": "Google’s family of large language models released under the Gemini brand. It matters as a contemporary example of high‑capacity, multimodal AI used in research and products.",
+   "cards": [
+    "aaf7a170ff7e5a10",
+    "319c1a1713244bb2",
+    "a513c3b2bdeaedaa",
+    "0c3c8b23c6caec3f",
+    "dd3a17fb7bd18687",
+    "a628e3d51eab8a75",
+    "1054662f25c3d852",
+    "57728669e04868ae"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-19T20:47:59.772567+00:00",
+   "last_seen": "2026-11-30T18:39:34.832432+00:00"
+  },
+  {
    "id": "long-horizon",
    "term": "Long-horizon",
    "aliases": [],
-   "definition": "",
+   "definition": "Refers to tasks that require planning or reasoning over extended time spans or many steps. It matters because many real‑world problems involve delayed consequences and complex dependencies.",
    "cards": [
     "a8a39df343680b16",
     "cf71a125cc26a7a2",
@@ -1211,29 +1171,67 @@
    "last_seen": "2026-11-30T08:37:47.632872+00:00"
   },
   {
-   "id": "self-improvement",
-   "term": "Self-improvement",
+   "id": "memory",
+   "term": "Memory",
    "aliases": [],
-   "definition": "",
+   "definition": "Mechanisms that allow AI systems to retain and retrieve information across inputs, such as attention caches or external storage. It matters for maintaining context, learning incrementally, and solving sequential tasks.",
    "cards": [
-    "f0510b51d3edb8ef",
-    "66fe800a733bf4d4",
-    "279a073e0c692f17",
-    "fda63a0aaa2cd3d9",
-    "5d02e171408cd9c4",
-    "13a6b8013ec3564c",
-    "b105c1327912640b",
-    "2673c17362647d47"
+    "96f472f90fa56e07",
+    "6c4a349bf8885dde",
+    "8ef183033608f885",
+    "6cfbaf9eebee60c8",
+    "cc36a14ae281daa9",
+    "b75cf0f82f2942cf",
+    "7fc61acd4d15604b",
+    "97d3633bdcb38575"
    ],
    "count": 8,
-   "first_seen": "2026-11-23T07:53:07.627786+00:00",
-   "last_seen": "2026-11-30T18:42:34.631843+00:00"
+   "first_seen": "2026-11-23T07:50:19.650540+00:00",
+   "last_seen": "2026-12-01T17:01:25.468087+00:00"
+  },
+  {
+   "id": "open-weight",
+   "term": "Open-weight",
+   "aliases": [],
+   "definition": "AI models whose trained parameters are publicly released for reuse and modification. It matters because openness promotes reproducibility, community improvement, and broader access.",
+   "cards": [
+    "a9c23dd0a01060fb",
+    "888da600537d7b6f",
+    "34c5bbb61c7db5c5",
+    "982c31265ae3000c",
+    "871b4146f097cf1f",
+    "93049162414af7c1",
+    "cab96f47a3a04ea5",
+    "82dccdff1c4b48dc"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-19T20:47:35.801985+00:00",
+   "last_seen": "2026-12-03T14:58:17.007297+00:00"
+  },
+  {
+   "id": "real-time",
+   "term": "Real-time",
+   "aliases": [],
+   "definition": "Processing and responding to inputs within strict latency constraints, often milliseconds. It matters for interactive applications like robotics, gaming, and live translation where delays degrade performance.",
+   "cards": [
+    "1386aadd75d8fa8a",
+    "b75cf0f82f2942cf",
+    "4d8a65ee821b51c5",
+    "576bdfffc7bca566",
+    "b7b630b2fe964f78",
+    "a329da690f58fbc4",
+    "2d52a4076de31726",
+    "0c3a2b64bbe38292"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-20T20:34:35.802086+00:00",
+   "last_seen": "2026-12-03T14:56:41.251590+00:00"
   },
   {
    "id": "vision-language-action",
    "term": "Vision-language-action",
    "aliases": [],
-   "definition": "",
+   "definition": "A multimodal paradigm where models jointly process visual data, language, and produce actions. It matters for embodied AI that can see, understand instructions, and act in the physical world.",
    "cards": [
     "c34d1a0c884a6e29",
     "07aff8529387b3ae",
@@ -1252,25 +1250,43 @@
    "id": "ai-assistant",
    "term": "AI assistant",
    "aliases": [],
-   "definition": "",
+   "definition": "Software that uses AI to understand user queries and provide helpful responses or perform tasks. It matters for increasing productivity and accessibility across devices.",
    "cards": [
+    "94e1925493f4c6d4",
     "58ae115bcd693513",
     "82110fbe1c34aaa1",
     "6014a04f08fa1462",
     "eaadf2423721fd74",
     "ec442b764e041cd2",
-    "a628e3d51eab8a75",
-    "93ec3dad35d6b3e6"
+    "a628e3d51eab8a75"
    ],
    "count": 7,
-   "first_seen": "2026-11-18T20:44:44.218507+00:00",
-   "last_seen": "2026-12-02T15:10:54.765582+00:00"
+   "first_seen": "2026-11-19T20:49:11.891088+00:00",
+   "last_seen": "2026-12-03T14:55:04.700192+00:00"
+  },
+  {
+   "id": "ai-hardware",
+   "term": "AI hardware",
+   "aliases": [],
+   "definition": "Specialized processors and accelerators designed to run AI workloads efficiently, such as GPUs, TPUs, and neuromorphic chips. It matters because hardware speed and energy use directly affect AI scalability.",
+   "cards": [
+    "65ca7885f62941da",
+    "5061806588bf27c0",
+    "2d7f8b4f8454af31",
+    "7a5947019eec714b",
+    "90f831b4fd3ecc8c",
+    "de36b121eed67039",
+    "8ab70d6f89cfc96b"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-24T00:06:11.962249+00:00",
+   "last_seen": "2026-12-01T17:05:50.294410+00:00"
   },
   {
    "id": "ai-research",
    "term": "AI research",
    "aliases": [],
-   "definition": "",
+   "definition": "Systematic investigation of algorithms, theory, and applications to advance artificial intelligence. It matters as the foundation for new capabilities, safety practices, and societal impact.",
    "cards": [
     "01cdd83d3c55e905",
     "3f6c58621a366d1b",
@@ -1288,7 +1304,7 @@
    "id": "chip",
    "term": "Chip",
    "aliases": [],
-   "definition": "",
+   "definition": "A semiconductor integrated circuit that implements specific computational functions; in AI, chips are optimized for matrix operations and parallelism. It matters for delivering the compute power needed for modern models.",
    "cards": [
     "4bf7fccf283ba4cb",
     "bed6adc593b156df",
@@ -1303,46 +1319,64 @@
    "last_seen": "2026-12-02T15:09:18.234831+00:00"
   },
   {
-   "id": "fine-tuning",
-   "term": "Fine-tuning",
+   "id": "cybersecurity",
+   "term": "Cybersecurity",
    "aliases": [],
-   "definition": "",
+   "definition": "Protecting computer systems and data from unauthorized access, attacks, and damage. AI matters here both as a tool for detecting threats and as a target requiring robust defenses.",
    "cards": [
-    "1dcc8d8f1fb2b307",
-    "d3aa48daa62df585",
-    "dfeadb7150d8b14e",
-    "598853ef8c21e01e",
-    "b263b6761d4ae6b3",
-    "5b35519867ea111a",
-    "75623b38e68bd27d"
+    "e1c113cf7eac76ad",
+    "13348b75688a7899",
+    "21c67f84759f6dc5",
+    "774d9e56b7ae53aa",
+    "148a75b422c2ea8b",
+    "cb0d7372f9a0d9c6",
+    "f2dddf2ea7d8bc56"
    ],
    "count": 7,
-   "first_seen": "2026-11-18T20:45:08.365176+00:00",
-   "last_seen": "2026-11-26T21:43:46.059104+00:00"
+   "first_seen": "2026-11-20T07:29:11.640082+00:00",
+   "last_seen": "2026-11-30T18:41:34.535962+00:00"
   },
   {
-   "id": "interpretability",
-   "term": "Interpretability",
+   "id": "drug-discovery",
+   "term": "Drug discovery",
    "aliases": [],
-   "definition": "",
+   "definition": "The process of identifying new candidate molecules for therapeutic use. AI matters by accelerating screening, predicting properties, and reducing the time and cost of bringing drugs to market.",
    "cards": [
-    "764b97b04e88b895",
-    "b5a755e51d76fef3",
-    "45edb7a9088fd6d9",
-    "8aefea9a56a25c65",
-    "fa8c587dca267802",
-    "eb4d2df7b7187bdc",
-    "16e0f52e6513b68f"
+    "2b610145c9bee637",
+    "5568840391b08b4b",
+    "c50262e815911d33",
+    "ff35a7aa8d8a4535",
+    "f9dae32f42f34ef2",
+    "dd94f7af62fb3fa3",
+    "f4784c30400364a2"
    ],
    "count": 7,
-   "first_seen": "2026-11-19T07:37:58.689627+00:00",
-   "last_seen": "2026-11-30T18:45:35.038587+00:00"
+   "first_seen": "2026-11-20T20:31:11.589927+00:00",
+   "last_seen": "2026-12-03T14:56:53.265434+00:00"
+  },
+  {
+   "id": "generative-ai",
+   "term": "generative AI",
+   "aliases": [],
+   "definition": "A class of models that create new content such as text, images, or audio rather than just classifying existing data; it matters because it enables automated creation and creative assistance.",
+   "cards": [
+    "35b69391322d1f0f",
+    "8373f69936169a5c",
+    "a556368df1d24692",
+    "3e9a37054bc90542",
+    "94590bef9d5c6835",
+    "a3bdd56a3a313bf2",
+    "fdfefb89d61360e3"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-19T20:52:23.860043+00:00",
+   "last_seen": "2026-11-30T18:41:23.490739+00:00"
   },
   {
    "id": "personalization",
    "term": "Personalization",
    "aliases": [],
-   "definition": "",
+   "definition": "Tailoring a system’s output or experience to an individual’s preferences or behavior; it matters for relevance, engagement, and efficiency.",
    "cards": [
     "9504de5d2f514240",
     "cb39ce49d008d74a",
@@ -1357,28 +1391,28 @@
    "last_seen": "2026-12-02T15:12:30.419027+00:00"
   },
   {
-   "id": "real-time",
-   "term": "Real-time",
+   "id": "pretraining",
+   "term": "Pretraining",
    "aliases": [],
-   "definition": "",
+   "definition": "Training a model on a large, generic dataset before fine‑tuning on a specific task; it matters because it provides broad knowledge and reduces data needs.",
    "cards": [
-    "b75cf0f82f2942cf",
-    "4d8a65ee821b51c5",
-    "576bdfffc7bca566",
-    "b7b630b2fe964f78",
-    "a329da690f58fbc4",
-    "2d52a4076de31726",
-    "0c3a2b64bbe38292"
+    "7bede08253ad89cd",
+    "d04bc7f09c90f48b",
+    "7fc61acd4d15604b",
+    "00b1dbe5a0c29055",
+    "a9deb156f023a43f",
+    "baef446fd6daa04e",
+    "4584b3d202ced805"
    ],
    "count": 7,
-   "first_seen": "2026-11-20T20:34:35.802086+00:00",
-   "last_seen": "2026-11-26T08:34:52.547633+00:00"
+   "first_seen": "2026-11-23T07:56:19.179567+00:00",
+   "last_seen": "2026-12-03T14:56:06.191148+00:00"
   },
   {
    "id": "robot-manipulation",
    "term": "Robot manipulation",
    "aliases": [],
-   "definition": "",
+   "definition": "The ability of a robot to physically interact with objects, grasp, move, or assemble them; it matters for automation in manufacturing, logistics, and service tasks.",
    "cards": [
     "cab96f47a3a04ea5",
     "36b6664ba0c71843",
@@ -1393,10 +1427,30 @@
    "last_seen": "2026-11-30T08:42:00.940640+00:00"
   },
   {
+   "id": "vision-language-model",
+   "term": "Vision-language models",
+   "aliases": [
+    "VLM"
+   ],
+   "definition": "A neural model that jointly processes visual inputs and textual prompts to perform tasks such as image captioning, visual question answering, or multimodal reasoning.",
+   "cards": [
+    "45667bf43c5fbafa",
+    "d9464fcdb6a00454",
+    "4fc058008813b8f4",
+    "1d6ba861bb5fe0d9",
+    "5f705d3f5490e944",
+    "ccb9331ad40681b7",
+    "60e40361655d6751"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-24T22:34:15.167354+00:00",
+   "last_seen": "2026-12-03T14:55:30.276003+00:00"
+  },
+  {
    "id": "3d-generation",
    "term": "3D generation",
    "aliases": [],
-   "definition": "",
+   "definition": "Producing three‑dimensional models or scenes using algorithms, often from text or 2D inputs; it matters for design, gaming, simulation, and rapid prototyping.",
    "cards": [
     "e08a7e02d32ce5fe",
     "7373332b6e13284e",
@@ -1410,61 +1464,27 @@
    "last_seen": "2026-12-01T17:00:25.539902+00:00"
   },
   {
-   "id": "agentic-ai",
-   "term": "agentic AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "2e82fccf90eacda3",
-    "43fa0a750af887e7",
-    "5f2128d111ed145a",
-    "a694b922c91bd1db",
-    "c13b96ceff548f90",
-    "dda73f1f63874c22"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-19T20:50:59.918363+00:00",
-   "last_seen": "2026-12-02T15:09:07.161615+00:00"
-  },
-  {
-   "id": "calibration",
-   "term": "Calibration",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "5816a807cbde950c",
-    "cb53a5e3e59bc994",
-    "c42ca8f219e62b8c",
-    "a60a79137558956a",
-    "5c37c83cea812a23",
-    "ae40aefe8ddf6023"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-19T07:36:35.014226+00:00",
-   "last_seen": "2026-11-26T22:25:27.485417+00:00"
-  },
-  {
    "id": "chatgpt",
    "term": "ChatGPT",
    "aliases": [],
-   "definition": "",
+   "definition": "A conversational AI model developed by OpenAI that generates human‑like text responses; it matters as a widely used tool for information access, drafting, and tutoring.",
    "cards": [
+    "a7ba952ed867e5a7",
     "073df83ef7825057",
     "472e764eb88a464d",
     "dc85126b0ac71765",
     "2600860578f34aa5",
-    "6687f7be62c34e4a",
-    "6cab9c8cd38347e3"
+    "6687f7be62c34e4a"
    ],
    "count": 6,
-   "first_seen": "2026-11-18T20:43:19.949901+00:00",
-   "last_seen": "2026-12-02T15:11:53.855653+00:00"
+   "first_seen": "2026-11-19T20:47:47.696823+00:00",
+   "last_seen": "2026-12-03T14:57:04.906335+00:00"
   },
   {
    "id": "claude",
    "term": "Claude",
    "aliases": [],
-   "definition": "",
+   "definition": "An AI language model created by Anthropic, designed for safe and helpful conversational interactions; it matters as an alternative to other large language models with a focus on alignment.",
    "cards": [
     "b8d920698c57f338",
     "dc902ab0ee5aa6a8",
@@ -1478,44 +1498,61 @@
    "last_seen": "2026-12-02T15:11:42.083156+00:00"
   },
   {
-   "id": "governance",
-   "term": "Governance",
+   "id": "cryptography",
+   "term": "Cryptography",
    "aliases": [],
-   "definition": "",
+   "definition": "The science of securing information through encryption, hashing, and protocols; it matters for protecting privacy, authentication, and data integrity online.",
    "cards": [
-    "42e75c4eeacc3a39",
-    "e6b37f5da94e2fd1",
-    "707319c903aa5aba",
-    "47b1648bdb930a3d",
-    "b7579835e4e7c6dd",
-    "3439be5ca6040b72"
+    "89e461bb482b4d1c",
+    "97eeb16efc6f3bb5",
+    "bd0ad0ab08848bc1",
+    "5e53e110c5966edd",
+    "aee7a0c119df9bdc",
+    "abef7dcffe0c6e9b"
    ],
    "count": 6,
-   "first_seen": "2026-11-18T20:46:08.161902+00:00",
-   "last_seen": "2026-12-01T02:30:46.107743+00:00"
+   "first_seen": "2026-11-25T21:49:36.276121+00:00",
+   "last_seen": "2026-12-03T14:57:30.035983+00:00"
   },
   {
-   "id": "gpu",
-   "term": "GPU",
+   "id": "fine-tuning",
+   "term": "Fine-tuning",
    "aliases": [],
-   "definition": "",
+   "definition": "Adjusting a pre‑trained model’s weights on a smaller, task‑specific dataset; it matters because it adapts general knowledge to specialized applications efficiently.",
    "cards": [
-    "2e82fccf90eacda3",
-    "bb62c582697b91f8",
-    "bff1c51cc215b858",
-    "cae0bbabd1576fc0",
-    "5a38c81d0fbc2d61",
-    "875022353549216c"
+    "1dcc8d8f1fb2b307",
+    "d3aa48daa62df585",
+    "dfeadb7150d8b14e",
+    "598853ef8c21e01e",
+    "b263b6761d4ae6b3",
+    "5b35519867ea111a"
    ],
    "count": 6,
-   "first_seen": "2026-11-19T07:35:10.533012+00:00",
-   "last_seen": "2026-12-02T15:09:07.161615+00:00"
+   "first_seen": "2026-11-20T07:32:23.886571+00:00",
+   "last_seen": "2026-11-26T21:43:46.059104+00:00"
+  },
+  {
+   "id": "interpretability",
+   "term": "Interpretability",
+   "aliases": [],
+   "definition": "Methods for understanding how and why an AI model makes particular decisions; it matters for trust, debugging, and regulatory compliance.",
+   "cards": [
+    "764b97b04e88b895",
+    "b5a755e51d76fef3",
+    "45edb7a9088fd6d9",
+    "8aefea9a56a25c65",
+    "fa8c587dca267802",
+    "eb4d2df7b7187bdc"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-20T20:28:59.692408+00:00",
+   "last_seen": "2026-11-30T18:45:35.038587+00:00"
   },
   {
    "id": "manipulation",
    "term": "Manipulation",
    "aliases": [],
-   "definition": "",
+   "definition": "In AI contexts, influencing user behavior or perceptions through tailored content; it matters because it raises ethical concerns about consent and misinformation.",
    "cards": [
     "37463b9f97e9ceb4",
     "6c4a349bf8885dde",
@@ -1529,27 +1566,10 @@
    "last_seen": "2026-12-01T17:06:26.189081+00:00"
   },
   {
-   "id": "multilingual",
-   "term": "Multilingual",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "1456693a87f2636b",
-    "cb53a5e3e59bc994",
-    "a716e3fb18fec28b",
-    "cb09c730a0eb9b25",
-    "2ac73d3052ef4ab5",
-    "679cee5ea1466f1f"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-18T20:44:32.199934+00:00",
-   "last_seen": "2026-11-26T21:47:46.114487+00:00"
-  },
-  {
    "id": "multimodal-llm",
    "term": "multimodal LLM",
    "aliases": [],
-   "definition": "",
+   "definition": "A large language model that processes and generates across multiple data types (text, images, audio); it matters for richer interactions and cross‑modal reasoning.",
    "cards": [
     "48dc834320749afe",
     "077753344d38f542",
@@ -1563,44 +1583,10 @@
    "last_seen": "2026-11-26T08:38:51.894216+00:00"
   },
   {
-   "id": "open-weight",
-   "term": "Open-weight",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "34c5bbb61c7db5c5",
-    "982c31265ae3000c",
-    "871b4146f097cf1f",
-    "93049162414af7c1",
-    "cab96f47a3a04ea5",
-    "82dccdff1c4b48dc"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-19T20:47:35.801985+00:00",
-   "last_seen": "2026-12-02T15:11:17.964549+00:00"
-  },
-  {
-   "id": "pretraining",
-   "term": "Pretraining",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "d04bc7f09c90f48b",
-    "7fc61acd4d15604b",
-    "00b1dbe5a0c29055",
-    "a9deb156f023a43f",
-    "baef446fd6daa04e",
-    "4584b3d202ced805"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-23T07:56:19.179567+00:00",
-   "last_seen": "2026-12-02T15:13:54.534556+00:00"
-  },
-  {
    "id": "supply-chain",
    "term": "Supply chain",
    "aliases": [],
-   "definition": "",
+   "definition": "The network of processes involved in producing and delivering goods; AI helps optimize forecasting, routing, and inventory, improving efficiency and resilience.",
    "cards": [
     "5ef5a78ad390792b",
     "bff1c51cc215b858",
@@ -1617,7 +1603,7 @@
    "id": "video",
    "term": "Video",
    "aliases": [],
-   "definition": "",
+   "definition": "A sequence of visual frames that convey motion and sound; AI techniques enable automatic tagging, summarization, and generation of video content.",
    "cards": [
     "c3ae71d840d9471b",
     "177e49b2414b70d9",
@@ -1634,7 +1620,7 @@
    "id": "video-diffusion",
    "term": "Video diffusion",
    "aliases": [],
-   "definition": "",
+   "definition": "A generative approach that iteratively refines random noise into coherent video frames; it matters for creating realistic synthetic video without explicit programming.",
    "cards": [
     "aa45753f2e7f3e06",
     "db5a7352d8a8f936",
@@ -1648,29 +1634,10 @@
    "last_seen": "2026-11-26T08:38:40.840160+00:00"
   },
   {
-   "id": "vision-language-model",
-   "term": "Vision-language models",
-   "aliases": [
-    "VLM"
-   ],
-   "definition": "",
-   "cards": [
-    "4fc058008813b8f4",
-    "1d6ba861bb5fe0d9",
-    "5f705d3f5490e944",
-    "ccb9331ad40681b7",
-    "60e40361655d6751",
-    "7fc09e03d574cdbc"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-19T07:42:10.590859+00:00",
-   "last_seen": "2026-12-01T16:59:13.518648+00:00"
-  },
-  {
    "id": "wearable",
    "term": "Wearables",
    "aliases": [],
-   "definition": "",
+   "definition": "Electronic devices worn on the body that collect biometric or environmental data; AI analyzes this data for health monitoring, activity tracking, and personalized feedback.",
    "cards": [
     "58ae115bcd693513",
     "e1c1b76b659e4fbf",
@@ -1687,7 +1654,7 @@
    "id": "attention",
    "term": "Attention",
    "aliases": [],
-   "definition": "",
+   "definition": "A neural network mechanism that weights the relevance of different input parts when generating output; it matters because it improves context handling and performance in language models.",
    "cards": [
     "ed4cbd2121ab8f74",
     "bcf32450cab1acca",
@@ -1700,10 +1667,26 @@
    "last_seen": "2026-12-01T02:28:58.370205+00:00"
   },
   {
+   "id": "calibration",
+   "term": "Calibration",
+   "aliases": [],
+   "definition": "Adjusting a model’s confidence scores to reflect true probabilities; it matters for reliable decision‑making and risk assessment.",
+   "cards": [
+    "5816a807cbde950c",
+    "cb53a5e3e59bc994",
+    "c42ca8f219e62b8c",
+    "a60a79137558956a",
+    "5c37c83cea812a23"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-21T07:23:24.427050+00:00",
+   "last_seen": "2026-11-26T22:25:27.485417+00:00"
+  },
+  {
    "id": "code-generation",
    "term": "Code generation",
    "aliases": [],
-   "definition": "",
+   "definition": "Automatically producing source code from natural language or specifications using AI; it matters for accelerating software development and reducing repetitive coding tasks.",
    "cards": [
     "e289e7a8c5145587",
     "8b6b82f76dc9d661",
@@ -1719,7 +1702,7 @@
    "id": "control",
    "term": "Control",
    "aliases": [],
-   "definition": "",
+   "definition": "In robotics and AI, the process of directing system behavior to achieve desired outcomes; it matters for safe, precise, and adaptive operation of autonomous agents.",
    "cards": [
     "852309de645c06d1",
     "42e75c4eeacc3a39",
@@ -1730,38 +1713,6 @@
    "count": 5,
    "first_seen": "2026-11-23T07:54:19.360441+00:00",
    "last_seen": "2026-12-02T15:14:06.356199+00:00"
-  },
-  {
-   "id": "deepfake",
-   "term": "Deepfake",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "bac0ca0a625efd79",
-    "c82ab5c574080217",
-    "786a4f32021c11f8",
-    "d7082aae2718d8d4",
-    "a19f9e7086b4fb8d"
-   ],
-   "count": 5,
-   "first_seen": "2026-11-19T07:40:58.609783+00:00",
-   "last_seen": "2026-11-25T21:49:00.632879+00:00"
-  },
-  {
-   "id": "drug-discovery",
-   "term": "Drug discovery",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "c50262e815911d33",
-    "ff35a7aa8d8a4535",
-    "f9dae32f42f34ef2",
-    "dd94f7af62fb3fa3",
-    "f4784c30400364a2"
-   ],
-   "count": 5,
-   "first_seen": "2026-11-20T20:31:11.589927+00:00",
-   "last_seen": "2026-12-02T15:08:30.462634+00:00"
   },
   {
    "id": "export-control",
@@ -1780,20 +1731,36 @@
    "last_seen": "2026-12-01T17:03:49.796337+00:00"
   },
   {
-   "id": "gpt-6",
-   "term": "GPT-6",
+   "id": "governance",
+   "term": "Governance",
    "aliases": [],
    "definition": "",
    "cards": [
-    "99b93f3e10984935",
-    "3c6728c1bfd19879",
-    "680b35173b971311",
-    "d15c45643214b444",
-    "c7d3ecb006439a13"
+    "42e75c4eeacc3a39",
+    "e6b37f5da94e2fd1",
+    "707319c903aa5aba",
+    "47b1648bdb930a3d",
+    "b7579835e4e7c6dd"
    ],
    "count": 5,
-   "first_seen": "2026-11-18T20:42:44.149226+00:00",
-   "last_seen": "2026-11-25T08:48:25.442614+00:00"
+   "first_seen": "2026-11-24T00:05:35.926604+00:00",
+   "last_seen": "2026-12-01T02:30:46.107743+00:00"
+  },
+  {
+   "id": "gpu",
+   "term": "GPU",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2e82fccf90eacda3",
+    "bb62c582697b91f8",
+    "bff1c51cc215b858",
+    "cae0bbabd1576fc0",
+    "5a38c81d0fbc2d61"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-24T10:03:47.062979+00:00",
+   "last_seen": "2026-12-02T15:09:07.161615+00:00"
   },
   {
    "id": "imitation-learning",
@@ -1826,6 +1793,22 @@
    "count": 5,
    "first_seen": "2026-11-23T07:54:07.466570+00:00",
    "last_seen": "2026-12-02T15:08:06.523539+00:00"
+  },
+  {
+   "id": "multilingual",
+   "term": "Multilingual",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1456693a87f2636b",
+    "cb53a5e3e59bc994",
+    "a716e3fb18fec28b",
+    "cb09c730a0eb9b25",
+    "2ac73d3052ef4ab5"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-19T20:52:36.277691+00:00",
+   "last_seen": "2026-11-26T21:47:46.114487+00:00"
   },
   {
    "id": "navigation",
@@ -1878,34 +1861,20 @@
   {
    "id": "recursive-self-improvement",
    "term": "Recursive self-improvement",
-   "aliases": [],
-   "definition": "",
+   "aliases": [
+    "RSI"
+   ],
+   "definition": "A theoretical process where an AI system iteratively improves its own architecture and capabilities, potentially leading to rapid intelligence gains.",
    "cards": [
+    "5587135a0d71e23b",
     "886f21d44eae8a96",
     "f16134b84a40e94a",
     "7b3febd5b7776b0c",
-    "720286b4961b1931",
-    "9fa731b0ef6c1da9"
+    "720286b4961b1931"
    ],
    "count": 5,
-   "first_seen": "2026-11-19T07:37:22.456077+00:00",
-   "last_seen": "2026-12-01T16:59:38.185315+00:00"
-  },
-  {
-   "id": "risk",
-   "term": "Risk",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "5bb4e6ec6303a14f",
-    "3eadcaf1eff861a8",
-    "707319c903aa5aba",
-    "e7090200216ed533",
-    "3439be5ca6040b72"
-   ],
-   "count": 5,
-   "first_seen": "2026-11-18T20:46:08.161902+00:00",
-   "last_seen": "2026-12-01T17:02:49.982593+00:00"
+   "first_seen": "2026-11-19T20:45:24.179626+00:00",
+   "last_seen": "2026-12-03T14:57:17.221031+00:00"
   },
   {
    "id": "satellite",
@@ -1929,15 +1898,15 @@
    "aliases": [],
    "definition": "",
    "cards": [
+    "9480138cb8b8d250",
     "4bf7fccf283ba4cb",
     "a628224de142afe1",
     "6359c2ce09004373",
-    "079373956374b3c3",
-    "95d9bfc8f4c84586"
+    "079373956374b3c3"
    ],
    "count": 5,
-   "first_seen": "2026-11-18T20:42:20.442429+00:00",
-   "last_seen": "2026-12-02T15:09:18.234831+00:00"
+   "first_seen": "2026-11-20T20:32:35.552673+00:00",
+   "last_seen": "2026-12-03T14:53:16.756288+00:00"
   },
   {
    "id": "world-action-models",
@@ -1971,21 +1940,6 @@
    "last_seen": "2026-12-01T02:28:34.313773+00:00"
   },
   {
-   "id": "ai-governance",
-   "term": "AI governance",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "00d3c793baf99b8f",
-    "716c53fa8fcebb04",
-    "b80c1a82c17c2552",
-    "e683d40fba103b5f"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-18T20:43:32.053299+00:00",
-   "last_seen": "2026-11-25T21:50:48.198912+00:00"
-  },
-  {
    "id": "ai-infrastructure",
    "term": "AI infrastructure",
    "aliases": [],
@@ -1999,6 +1953,21 @@
    "count": 4,
    "first_seen": "2026-11-20T20:33:47.544583+00:00",
    "last_seen": "2026-12-02T15:12:54.455603+00:00"
+  },
+  {
+   "id": "ai-security",
+   "term": "AI security",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "0b008bec0fef5493",
+    "a599c67566d2e729",
+    "abd4926eaff0987e",
+    "1dcc8d8f1fb2b307"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-26T21:43:46.059104+00:00",
+   "last_seen": "2026-12-03T14:57:53.141734+00:00"
   },
   {
    "id": "architecture",
@@ -2031,21 +2000,6 @@
    "last_seen": "2026-12-01T02:29:34.648859+00:00"
   },
   {
-   "id": "audit",
-   "term": "Audit",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "16dccd0a72ef1ece",
-    "84c6372a6bbd68af",
-    "a694b922c91bd1db",
-    "7222d21645ca449d"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-18T20:42:32.230179+00:00",
-   "last_seen": "2026-11-27T08:47:20.857824+00:00"
-  },
-  {
    "id": "autonomous-driving",
    "term": "Autonomous driving",
    "aliases": [],
@@ -2061,49 +2015,79 @@
    "last_seen": "2026-11-30T08:38:35.522017+00:00"
   },
   {
-   "id": "cryptography",
-   "term": "Cryptography",
+   "id": "code-review",
+   "term": "Code review",
    "aliases": [],
    "definition": "",
    "cards": [
-    "bd0ad0ab08848bc1",
-    "5e53e110c5966edd",
-    "aee7a0c119df9bdc",
-    "abef7dcffe0c6e9b"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-25T21:49:36.276121+00:00",
-   "last_seen": "2026-12-02T15:13:18.710948+00:00"
-  },
-  {
-   "id": "developer-tool",
-   "term": "Developer-tool",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "11cdfbad29b1808a",
+    "257bab04e1f6a924",
+    "49ef9cf5084cd81b",
     "27065c561fbc5a7f",
-    "5d7ae07855bb5adc",
-    "93ec3dad35d6b3e6"
+    "cb99e2baa62e7866"
    ],
    "count": 4,
-   "first_seen": "2026-11-18T20:44:44.218507+00:00",
-   "last_seen": "2026-12-01T17:01:01.416196+00:00"
+   "first_seen": "2026-11-20T07:28:23.644046+00:00",
+   "last_seen": "2026-12-03T14:56:28.986547+00:00"
   },
   {
-   "id": "financing",
-   "term": "Financing",
+   "id": "competition",
+   "term": "Competition",
    "aliases": [],
    "definition": "",
    "cards": [
-    "b47f021e12d7c019",
-    "079373956374b3c3",
-    "c990fb12100073c5",
-    "5d3a453ab03ddae1"
+    "a9c23dd0a01060fb",
+    "eaa5641d53afb2e6",
+    "374dcb223cd1bb10",
+    "8f4728ffc5b95bfc"
    ],
    "count": 4,
-   "first_seen": "2026-11-18T20:46:32.342840+00:00",
-   "last_seen": "2026-11-25T21:53:24.619333+00:00"
+   "first_seen": "2026-11-20T07:28:59.717737+00:00",
+   "last_seen": "2026-12-03T14:58:17.007297+00:00"
+  },
+  {
+   "id": "deepfake",
+   "term": "Deepfake",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "bac0ca0a625efd79",
+    "c82ab5c574080217",
+    "786a4f32021c11f8",
+    "d7082aae2718d8d4"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-23T07:55:07.387104+00:00",
+   "last_seen": "2026-11-25T21:49:00.632879+00:00"
+  },
+  {
+   "id": "encryption",
+   "term": "Encryption",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "89e461bb482b4d1c",
+    "aee7a0c119df9bdc",
+    "707585796694a31e",
+    "724878a26e68ea5b"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-24T22:38:27.066587+00:00",
+   "last_seen": "2026-12-03T14:57:30.035983+00:00"
+  },
+  {
+   "id": "formal-verification",
+   "term": "Formal verification",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99aa60d1133a991a",
+    "871b4146f097cf1f",
+    "0c6ae471a22e4bb7",
+    "9dddeb89e408dae0"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-24T00:01:48.356235+00:00",
+   "last_seen": "2026-12-03T14:59:05.916495+00:00"
   },
   {
    "id": "frontier-models",
@@ -2111,14 +2095,29 @@
    "aliases": [],
    "definition": "",
    "cards": [
+    "f2921a4160401be4",
     "bce8acca81d32af2",
     "3a7d802db1ff6d32",
-    "4b17f79747b00f07",
-    "d4ec4820484976f5"
+    "4b17f79747b00f07"
    ],
    "count": 4,
-   "first_seen": "2026-11-18T20:43:56.579939+00:00",
-   "last_seen": "2026-11-30T18:42:46.968146+00:00"
+   "first_seen": "2026-11-24T10:01:59.198781+00:00",
+   "last_seen": "2026-12-03T14:54:40.921490+00:00"
+  },
+  {
+   "id": "gpt-6",
+   "term": "GPT-6",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "99b93f3e10984935",
+    "3c6728c1bfd19879",
+    "680b35173b971311",
+    "d15c45643214b444"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-21T07:22:00.093963+00:00",
+   "last_seen": "2026-11-25T08:48:25.442614+00:00"
   },
   {
    "id": "image-editing",
@@ -2151,19 +2150,19 @@
    "last_seen": "2026-11-30T18:38:59.206737+00:00"
   },
   {
-   "id": "llm-inference",
-   "term": "LLM inference",
+   "id": "llm-serving",
+   "term": "LLM serving",
    "aliases": [],
    "definition": "",
    "cards": [
-    "b63023bfb9fc2173",
-    "5e93d3e105c8487c",
-    "c741354a44283ad9",
-    "0525a26a50a71e46"
+    "7ca658589243d0a0",
+    "90578a11cebb01e6",
+    "cae0bbabd1576fc0",
+    "46f55462cad8880c"
    ],
    "count": 4,
-   "first_seen": "2026-11-18T20:40:20.371670+00:00",
-   "last_seen": "2026-11-26T22:19:27.432982+00:00"
+   "first_seen": "2026-11-20T07:30:36.878489+00:00",
+   "last_seen": "2026-12-03T14:55:54.179865+00:00"
   },
   {
    "id": "long-context",
@@ -2201,14 +2200,31 @@
    "aliases": [],
    "definition": "",
    "cards": [
+    "5587135a0d71e23b",
     "39c5aa0c0843bc0f",
     "981450b48cdfa502",
-    "e5cf168d333e59d3",
-    "118f3d692dd642c2"
+    "e5cf168d333e59d3"
    ],
    "count": 4,
-   "first_seen": "2026-11-19T07:40:22.574847+00:00",
-   "last_seen": "2026-11-30T18:43:58.837225+00:00"
+   "first_seen": "2026-11-26T21:44:22.211701+00:00",
+   "last_seen": "2026-12-03T14:57:17.221031+00:00"
+  },
+  {
+   "id": "multimodal-large-language-model-mllm",
+   "term": "Multimodal Large Language Model (MLLM)",
+   "aliases": [
+    "MLLM"
+   ],
+   "definition": "A large language model that can process and generate text together with other modalities such as images or video.",
+   "cards": [
+    "158da71fcb86046d",
+    "16988e2bdb763273",
+    "fdd45df45b7d7ead",
+    "2ac73d3052ef4ab5"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-19T20:52:36.277691+00:00",
+   "last_seen": "2026-12-03T14:52:05.324547+00:00"
   },
   {
    "id": "muse",
@@ -2226,34 +2242,34 @@
    "last_seen": "2026-11-26T22:26:39.981856+00:00"
   },
   {
-   "id": "post-training",
-   "term": "Post-training",
+   "id": "physical-ai",
+   "term": "physical AI",
    "aliases": [],
    "definition": "",
    "cards": [
-    "0a3d9dd703da0ca4",
-    "ce6471665a22d7ee",
-    "5b35519867ea111a",
-    "f689168723dc030d"
+    "71b44e26c3dc5427",
+    "bf6d309d265ab689",
+    "616bcca3aebb4e10",
+    "08654c12bf15e2a9"
    ],
    "count": 4,
-   "first_seen": "2026-11-18T20:44:56.078005+00:00",
-   "last_seen": "2026-12-02T15:09:54.379788+00:00"
+   "first_seen": "2026-11-30T18:45:59.682519+00:00",
+   "last_seen": "2026-12-03T14:51:29.208919+00:00"
   },
   {
-   "id": "quantization",
-   "term": "Quantization",
+   "id": "post-quantum",
+   "term": "Post-quantum",
    "aliases": [],
    "definition": "",
    "cards": [
-    "84d2656d99be6530",
-    "ce423dc885520d15",
-    "3d06ea2936690de5",
-    "46b23216abae332a"
+    "97eeb16efc6f3bb5",
+    "bd0ad0ab08848bc1",
+    "5e53e110c5966edd",
+    "aee7a0c119df9bdc"
    ],
    "count": 4,
-   "first_seen": "2026-11-19T07:34:59.036998+00:00",
-   "last_seen": "2026-11-30T18:43:22.860969+00:00"
+   "first_seen": "2026-12-01T02:32:47.386888+00:00",
+   "last_seen": "2026-12-03T14:55:17.102744+00:00"
   },
   {
    "id": "reliability",
@@ -2286,6 +2302,36 @@
    "last_seen": "2026-11-30T18:42:59.020153+00:00"
   },
   {
+   "id": "risk",
+   "term": "Risk",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "5bb4e6ec6303a14f",
+    "3eadcaf1eff861a8",
+    "707319c903aa5aba",
+    "e7090200216ed533"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-23T07:52:43.288853+00:00",
+   "last_seen": "2026-12-01T17:02:49.982593+00:00"
+  },
+  {
+   "id": "spatial-reasoning",
+   "term": "Spatial reasoning",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "45667bf43c5fbafa",
+    "49f0104ed04b09d4",
+    "ff5e010f2bb4373b",
+    "b76cb2dfc7fd708f"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-20T07:26:48.015272+00:00",
+   "last_seen": "2026-12-03T14:55:30.276003+00:00"
+  },
+  {
    "id": "streaming",
    "term": "Streaming",
    "aliases": [],
@@ -2301,21 +2347,6 @@
    "last_seen": "2026-12-01T02:28:58.370205+00:00"
   },
   {
-   "id": "streaming-video",
-   "term": "Streaming video",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "4fc058008813b8f4",
-    "787fa971724176c1",
-    "1e691e4e9e009867",
-    "dadbf252c424fc66"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-18T20:39:56.431985+00:00",
-   "last_seen": "2026-12-01T16:59:13.518648+00:00"
-  },
-  {
    "id": "theory",
    "term": "Theory",
    "aliases": [],
@@ -2329,36 +2360,6 @@
    "count": 4,
    "first_seen": "2026-11-21T07:27:12.337508+00:00",
    "last_seen": "2026-11-30T08:44:35.527129+00:00"
-  },
-  {
-   "id": "time-series",
-   "term": "Time-series",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "9636993dcbefcb0f",
-    "a7a0eb1741bb7fca",
-    "25d10c482852f3e4",
-    "bf1424b145e4fc73"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-18T20:45:20.150600+00:00",
-   "last_seen": "2026-11-27T08:45:08.332640+00:00"
-  },
-  {
-   "id": "trump",
-   "term": "Trump",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "2f75382e1552daaa",
-    "1cb78417896f91c9",
-    "81a464b2bd018e0d",
-    "66574755f6b392c2"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-19T07:40:34.445798+00:00",
-   "last_seen": "2026-11-27T00:19:12.118846+00:00"
   },
   {
    "id": "uav",
@@ -2389,21 +2390,6 @@
    "count": 4,
    "first_seen": "2026-11-24T22:34:51.324558+00:00",
    "last_seen": "2026-12-01T17:00:01.786296+00:00"
-  },
-  {
-   "id": "video-editing",
-   "term": "Video editing",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "79b8f27116994616",
-    "ef890fa13d4be292",
-    "beb9a91d1ee7c71c",
-    "8867e3714bbc591c"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-19T07:42:34.889483+00:00",
-   "last_seen": "2026-11-26T08:35:03.759002+00:00"
   },
   {
    "id": "visual-reasoning",
@@ -2479,20 +2465,6 @@
    "last_seen": "2026-12-01T02:34:10.333037+00:00"
   },
   {
-   "id": "ai-chips",
-   "term": "AI chips",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "91808a9b191a5835",
-    "94305b427e5aac0a",
-    "ce416493dbd77e39"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T07:41:46.595438+00:00",
-   "last_seen": "2026-12-01T17:03:49.796337+00:00"
-  },
-  {
    "id": "ai-coding",
    "term": "AI coding",
    "aliases": [],
@@ -2521,32 +2493,32 @@
    "last_seen": "2026-11-26T08:31:15.962651+00:00"
   },
   {
-   "id": "ai-industry",
-   "term": "AI industry",
+   "id": "ai-governance",
+   "term": "AI governance",
    "aliases": [],
    "definition": "",
    "cards": [
-    "b7579835e4e7c6dd",
-    "9d1f6a725104cec1",
-    "f816757e046db752"
+    "00d3c793baf99b8f",
+    "716c53fa8fcebb04",
+    "b80c1a82c17c2552"
    ],
    "count": 3,
-   "first_seen": "2026-11-18T20:46:20.417242+00:00",
-   "last_seen": "2026-11-24T00:05:35.926604+00:00"
+   "first_seen": "2026-11-19T20:50:23.738563+00:00",
+   "last_seen": "2026-11-25T21:50:48.198912+00:00"
   },
   {
-   "id": "ai-security",
-   "term": "AI security",
+   "id": "ai-integration",
+   "term": "AI integration",
    "aliases": [],
    "definition": "",
    "cards": [
-    "a599c67566d2e729",
-    "abd4926eaff0987e",
-    "1dcc8d8f1fb2b307"
+    "257bab04e1f6a924",
+    "ab50b7af668be0ea",
+    "99b93f3e10984935"
    ],
    "count": 3,
-   "first_seen": "2026-11-26T21:43:46.059104+00:00",
-   "last_seen": "2026-12-01T17:03:13.879722+00:00"
+   "first_seen": "2026-11-25T08:48:25.442614+00:00",
+   "last_seen": "2026-12-03T14:56:28.986547+00:00"
   },
   {
    "id": "ai-tools",
@@ -2577,20 +2549,6 @@
    "last_seen": "2026-11-24T22:39:03.023362+00:00"
   },
   {
-   "id": "api",
-   "term": "API",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "a4b23e620710e712",
-    "57728669e04868ae",
-    "36154cf86ff08e24"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:41:32.261605+00:00",
-   "last_seen": "2026-12-01T17:00:52.737664+00:00"
-  },
-  {
    "id": "assistant",
    "term": "Assistant",
    "aliases": [],
@@ -2603,6 +2561,20 @@
    "count": 3,
    "first_seen": "2026-11-19T20:48:47.677959+00:00",
    "last_seen": "2026-12-02T15:09:41.987141+00:00"
+  },
+  {
+   "id": "audit",
+   "term": "Audit",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "16dccd0a72ef1ece",
+    "84c6372a6bbd68af",
+    "a694b922c91bd1db"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-21T07:25:36.899068+00:00",
+   "last_seen": "2026-11-27T08:47:20.857824+00:00"
   },
   {
    "id": "autoencoder",
@@ -2675,34 +2647,6 @@
    "last_seen": "2026-12-02T15:09:07.161615+00:00"
   },
   {
-   "id": "code-review",
-   "term": "Code review",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "49ef9cf5084cd81b",
-    "27065c561fbc5a7f",
-    "cb99e2baa62e7866"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-20T07:28:23.644046+00:00",
-   "last_seen": "2026-11-24T00:03:35.972140+00:00"
-  },
-  {
-   "id": "codex",
-   "term": "Codex",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "f3aa9260f1094b37",
-    "e29ac258c013c12c",
-    "53f2a14376dda94d"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:43:08.385533+00:00",
-   "last_seen": "2026-11-24T22:35:51.215541+00:00"
-  },
-  {
    "id": "coding",
    "term": "Coding",
    "aliases": [],
@@ -2715,20 +2659,6 @@
    "count": 3,
    "first_seen": "2026-11-23T23:59:59.823458+00:00",
    "last_seen": "2026-12-02T15:07:42.298911+00:00"
-  },
-  {
-   "id": "competition",
-   "term": "Competition",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "eaa5641d53afb2e6",
-    "374dcb223cd1bb10",
-    "8f4728ffc5b95bfc"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-20T07:28:59.717737+00:00",
-   "last_seen": "2026-12-01T02:33:34.203534+00:00"
   },
   {
    "id": "continual-learning",
@@ -2759,6 +2689,20 @@
    "last_seen": "2026-11-24T10:05:59.149705+00:00"
   },
   {
+   "id": "developer-tool",
+   "term": "Developer-tool",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "11cdfbad29b1808a",
+    "27065c561fbc5a7f",
+    "5d7ae07855bb5adc"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:27:59.856174+00:00",
+   "last_seen": "2026-12-01T17:01:01.416196+00:00"
+  },
+  {
    "id": "embedding",
    "term": "Embeddings",
    "aliases": [],
@@ -2773,32 +2717,18 @@
    "last_seen": "2026-11-26T21:40:46.029871+00:00"
   },
   {
-   "id": "encryption",
-   "term": "Encryption",
+   "id": "financing",
+   "term": "Financing",
    "aliases": [],
    "definition": "",
    "cards": [
-    "aee7a0c119df9bdc",
-    "707585796694a31e",
-    "724878a26e68ea5b"
+    "b47f021e12d7c019",
+    "079373956374b3c3",
+    "c990fb12100073c5"
    ],
    "count": 3,
-   "first_seen": "2026-11-24T22:38:27.066587+00:00",
-   "last_seen": "2026-12-01T02:32:47.386888+00:00"
-  },
-  {
-   "id": "enterprise-ai",
-   "term": "enterprise AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "34c5bbb61c7db5c5",
-    "e6b37f5da94e2fd1",
-    "b527b6f0ddceafec"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T07:37:34.485867+00:00",
-   "last_seen": "2026-12-02T15:11:17.964549+00:00"
+   "first_seen": "2026-11-19T20:50:36.301571+00:00",
+   "last_seen": "2026-11-25T21:53:24.619333+00:00"
   },
   {
    "id": "forecasting",
@@ -2813,48 +2743,6 @@
    "count": 3,
    "first_seen": "2026-11-20T20:35:35.954190+00:00",
    "last_seen": "2026-11-23T07:53:24.901027+00:00"
-  },
-  {
-   "id": "formal-verification",
-   "term": "Formal verification",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "871b4146f097cf1f",
-    "0c6ae471a22e4bb7",
-    "9dddeb89e408dae0"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-24T00:01:48.356235+00:00",
-   "last_seen": "2026-12-01T17:01:37.811633+00:00"
-  },
-  {
-   "id": "game-ai",
-   "term": "game AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "1ac5a08851bde572",
-    "576bdfffc7bca566",
-    "7fc09e03d574cdbc"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T07:42:10.590859+00:00",
-   "last_seen": "2026-11-30T08:40:59.527987+00:00"
-  },
-  {
-   "id": "geometry",
-   "term": "Geometry",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "a7d0f7222e04dbb3",
-    "fdd45df45b7d7ead",
-    "4b4d3a0ffc5c6069"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:41:20.636746+00:00",
-   "last_seen": "2026-11-25T08:50:13.920493+00:00"
   },
   {
    "id": "graph-neural-networks",
@@ -2899,20 +2787,6 @@
    "last_seen": "2026-11-30T18:44:10.574351+00:00"
   },
   {
-   "id": "jensen-huang",
-   "term": "Jensen Huang",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "d2f90fb918d969fe",
-    "32af257829de9696",
-    "ae30c6152bf9ca30"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T07:38:58.545793+00:00",
-   "last_seen": "2026-11-27T00:19:35.979806+00:00"
-  },
-  {
    "id": "kv-cache",
    "term": "KV-cache",
    "aliases": [],
@@ -2941,20 +2815,6 @@
    "last_seen": "2026-11-30T08:39:36.764600+00:00"
   },
   {
-   "id": "llm-serving",
-   "term": "LLM serving",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "90578a11cebb01e6",
-    "cae0bbabd1576fc0",
-    "46f55462cad8880c"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-20T07:30:36.878489+00:00",
-   "last_seen": "2026-12-01T02:30:22.400284+00:00"
-  },
-  {
    "id": "local-ai",
    "term": "local AI",
    "aliases": [],
@@ -2967,20 +2827,6 @@
    "count": 3,
    "first_seen": "2026-11-19T20:47:35.801985+00:00",
    "last_seen": "2026-12-01T17:05:50.294410+00:00"
-  },
-  {
-   "id": "mllm",
-   "term": "MLLM",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "16988e2bdb763273",
-    "fdd45df45b7d7ead",
-    "2ac73d3052ef4ab5"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T20:52:36.277691+00:00",
-   "last_seen": "2026-12-01T17:02:01.582787+00:00"
   },
   {
    "id": "mobile",
@@ -3095,20 +2941,6 @@
    "last_seen": "2026-11-30T08:44:47.924773+00:00"
   },
   {
-   "id": "physical-ai",
-   "term": "physical AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "bf6d309d265ab689",
-    "616bcca3aebb4e10",
-    "08654c12bf15e2a9"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-30T18:45:59.682519+00:00",
-   "last_seen": "2026-12-02T15:10:43.155483+00:00"
-  },
-  {
    "id": "planning",
    "term": "Planning",
    "aliases": [],
@@ -3123,18 +2955,18 @@
    "last_seen": "2026-11-30T08:38:35.522017+00:00"
   },
   {
-   "id": "post-quantum",
-   "term": "Post-quantum",
+   "id": "post-training",
+   "term": "Post-training",
    "aliases": [],
    "definition": "",
    "cards": [
-    "bd0ad0ab08848bc1",
-    "5e53e110c5966edd",
-    "aee7a0c119df9bdc"
+    "0a3d9dd703da0ca4",
+    "ce6471665a22d7ee",
+    "5b35519867ea111a"
    ],
    "count": 3,
-   "first_seen": "2026-12-01T02:32:47.386888+00:00",
-   "last_seen": "2026-12-02T15:13:18.710948+00:00"
+   "first_seen": "2026-11-20T07:32:23.886571+00:00",
+   "last_seen": "2026-12-02T15:09:54.379788+00:00"
   },
   {
    "id": "pricing",
@@ -3149,6 +2981,20 @@
    "count": 3,
    "first_seen": "2026-11-19T20:48:59.936684+00:00",
    "last_seen": "2026-12-02T15:08:18.703495+00:00"
+  },
+  {
+   "id": "quantization",
+   "term": "Quantization",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "84d2656d99be6530",
+    "ce423dc885520d15",
+    "3d06ea2936690de5"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-20T07:32:35.947868+00:00",
+   "last_seen": "2026-11-30T18:43:22.860969+00:00"
   },
   {
    "id": "representation",
@@ -3193,20 +3039,6 @@
    "last_seen": "2026-11-30T18:46:24.570291+00:00"
   },
   {
-   "id": "reverse-engineering",
-   "term": "Reverse engineering",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "8ee50572f79b5048",
-    "f00d83341f65cba8",
-    "b48b5963fad98cc0"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:39:44.411883+00:00",
-   "last_seen": "2026-11-25T21:50:00.564454+00:00"
-  },
-  {
    "id": "riemann-hypothesis",
    "term": "Riemann hypothesis",
    "aliases": [],
@@ -3219,20 +3051,6 @@
    "count": 3,
    "first_seen": "2026-11-20T20:31:35.859228+00:00",
    "last_seen": "2026-11-30T18:45:23.833934+00:00"
-  },
-  {
-   "id": "scandal",
-   "term": "Scandal",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "ada2460a24f685eb",
-    "92c1cc867c014247",
-    "f816757e046db752"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:46:20.417242+00:00",
-   "last_seen": "2026-11-24T00:04:36.071221+00:00"
   },
   {
    "id": "segmentation",
@@ -3263,20 +3081,6 @@
    "last_seen": "2026-11-25T21:49:48.504297+00:00"
   },
   {
-   "id": "self-supervised",
-   "term": "Self-supervised",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "00b1dbe5a0c29055",
-    "1819d8b854c8a63a",
-    "4583d7c7c1c11e80"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-18T20:47:20.181730+00:00",
-   "last_seen": "2026-11-25T08:46:25.675483+00:00"
-  },
-  {
    "id": "self-training",
    "term": "Self-training",
    "aliases": [],
@@ -3296,27 +3100,41 @@
    "aliases": [],
    "definition": "",
    "cards": [
+    "888da600537d7b6f",
     "8aca65860ea3c350",
-    "00cd9507513c7283",
-    "e2b6407cfa6894d3"
+    "00cd9507513c7283"
    ],
    "count": 3,
-   "first_seen": "2026-11-19T07:35:58.647485+00:00",
-   "last_seen": "2026-12-01T02:30:58.678078+00:00"
+   "first_seen": "2026-11-21T19:27:27.416247+00:00",
+   "last_seen": "2026-12-03T14:53:42.385442+00:00"
   },
   {
-   "id": "spatial-reasoning",
-   "term": "Spatial reasoning",
+   "id": "text-to-image",
+   "term": "Text-to-image",
    "aliases": [],
    "definition": "",
    "cards": [
-    "49f0104ed04b09d4",
-    "ff5e010f2bb4373b",
-    "b76cb2dfc7fd708f"
+    "96027c9cfcdc92cb",
+    "97dd0318b0e07fb8",
+    "9f45e6d852518099"
    ],
    "count": 3,
-   "first_seen": "2026-11-20T07:26:48.015272+00:00",
-   "last_seen": "2026-11-26T08:37:16.079721+00:00"
+   "first_seen": "2026-11-21T07:26:24.221415+00:00",
+   "last_seen": "2026-12-03T14:52:17.867630+00:00"
+  },
+  {
+   "id": "time-series",
+   "term": "Time-series",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9636993dcbefcb0f",
+    "a7a0eb1741bb7fca",
+    "25d10c482852f3e4"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-21T07:21:36.263219+00:00",
+   "last_seen": "2026-11-27T08:45:08.332640+00:00"
   },
   {
    "id": "tool-use",
@@ -3345,6 +3163,20 @@
    "count": 3,
    "first_seen": "2026-11-19T20:51:47.844957+00:00",
    "last_seen": "2026-11-25T21:52:00.377120+00:00"
+  },
+  {
+   "id": "trump",
+   "term": "Trump",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "2f75382e1552daaa",
+    "1cb78417896f91c9",
+    "81a464b2bd018e0d"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-24T00:05:47.891618+00:00",
+   "last_seen": "2026-11-27T00:19:12.118846+00:00"
   },
   {
    "id": "ui",
@@ -3389,6 +3221,20 @@
    "last_seen": "2026-11-30T08:43:35.681362+00:00"
   },
   {
+   "id": "video-editing",
+   "term": "Video editing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "79b8f27116994616",
+    "ef890fa13d4be292",
+    "beb9a91d1ee7c71c"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-24T00:02:24.334816+00:00",
+   "last_seen": "2026-11-26T08:35:03.759002+00:00"
+  },
+  {
    "id": "video-understanding",
    "term": "Video-understanding",
    "aliases": [],
@@ -3415,20 +3261,6 @@
    "count": 3,
    "first_seen": "2026-11-23T07:57:20.028231+00:00",
    "last_seen": "2026-11-26T21:45:58.443593+00:00"
-  },
-  {
-   "id": "visual-agents",
-   "term": "Visual agents",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "886f21d44eae8a96",
-    "2ba3d7fe9580a77f",
-    "7fc09e03d574cdbc"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-19T07:42:10.590859+00:00",
-   "last_seen": "2026-12-01T16:59:38.185315+00:00"
   },
   {
    "id": "weight-editing",
@@ -3528,25 +3360,38 @@
    "aliases": [],
    "definition": "",
    "cards": [
-    "669d1d46ca79c9ea",
-    "118f3d692dd642c2"
+    "fb4e6a1262e0ca20",
+    "669d1d46ca79c9ea"
    ],
    "count": 2,
-   "first_seen": "2026-11-19T07:40:22.574847+00:00",
-   "last_seen": "2026-12-02T15:06:18.486906+00:00"
+   "first_seen": "2026-12-02T15:06:18.486906+00:00",
+   "last_seen": "2026-12-03T14:53:29.966104+00:00"
   },
   {
-   "id": "ai-adoption",
-   "term": "AI adoption",
+   "id": "ai-biology",
+   "term": "AI biology",
    "aliases": [],
    "definition": "",
    "cards": [
-    "bb3ee1cf50e29f40",
-    "b527b6f0ddceafec"
+    "5568840391b08b4b",
+    "3c6728c1bfd19879"
    ],
    "count": 2,
-   "first_seen": "2026-11-19T07:37:34.485867+00:00",
-   "last_seen": "2026-11-26T22:23:51.189288+00:00"
+   "first_seen": "2026-11-24T22:35:38.961205+00:00",
+   "last_seen": "2026-12-03T14:54:53.869199+00:00"
+  },
+  {
+   "id": "ai-chips",
+   "term": "AI chips",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "91808a9b191a5835",
+    "94305b427e5aac0a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:24:47.212851+00:00",
+   "last_seen": "2026-12-01T17:03:49.796337+00:00"
   },
   {
    "id": "ai-ethics",
@@ -3562,30 +3407,17 @@
    "last_seen": "2026-11-30T18:45:35.038587+00:00"
   },
   {
-   "id": "ai-integration",
-   "term": "AI integration",
+   "id": "ai-industry",
+   "term": "AI industry",
    "aliases": [],
    "definition": "",
    "cards": [
-    "ab50b7af668be0ea",
-    "99b93f3e10984935"
+    "b7579835e4e7c6dd",
+    "9d1f6a725104cec1"
    ],
    "count": 2,
-   "first_seen": "2026-11-25T08:48:25.442614+00:00",
-   "last_seen": "2026-11-26T22:22:51.512633+00:00"
-  },
-  {
-   "id": "ai-leadership",
-   "term": "AI leadership",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "d7174b90d189e047",
-    "ae30c6152bf9ca30"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:38:58.545793+00:00",
-   "last_seen": "2026-11-19T07:41:10.970339+00:00"
+   "first_seen": "2026-11-24T00:04:47.772337+00:00",
+   "last_seen": "2026-11-24T00:05:35.926604+00:00"
   },
   {
    "id": "ai-servers",
@@ -3599,19 +3431,6 @@
    "count": 2,
    "first_seen": "2026-11-30T18:44:46.873837+00:00",
    "last_seen": "2026-12-01T17:04:37.627055+00:00"
-  },
-  {
-   "id": "ai-threats",
-   "term": "AI threats",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "cb0d7372f9a0d9c6",
-    "48feb3ab27c887a6"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:39:58.342896+00:00",
-   "last_seen": "2026-11-24T22:38:51.082468+00:00"
   },
   {
    "id": "algorithm",
@@ -3640,17 +3459,17 @@
    "last_seen": "2026-11-26T22:23:27.234671+00:00"
   },
   {
-   "id": "android",
-   "term": "Android",
+   "id": "api",
+   "term": "API",
    "aliases": [],
    "definition": "",
    "cards": [
-    "24644713102c0e39",
-    "03ca256a4adf4087"
+    "a4b23e620710e712",
+    "57728669e04868ae"
    ],
    "count": 2,
-   "first_seen": "2026-11-18T20:43:44.255832+00:00",
-   "last_seen": "2026-11-27T21:27:57.118290+00:00"
+   "first_seen": "2026-11-19T20:47:59.772567+00:00",
+   "last_seen": "2026-12-01T17:00:52.737664+00:00"
   },
   {
    "id": "astra",
@@ -3770,19 +3589,6 @@
    "last_seen": "2026-11-30T08:42:47.541416+00:00"
   },
   {
-   "id": "cad",
-   "term": "CAD",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "4b4d3a0ffc5c6069",
-    "b48b5963fad98cc0"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:39:44.411883+00:00",
-   "last_seen": "2026-11-18T20:41:20.636746+00:00"
-  },
-  {
    "id": "causal-discovery",
    "term": "Causal discovery",
    "aliases": [],
@@ -3833,6 +3639,19 @@
    "count": 2,
    "first_seen": "2026-11-23T07:54:55.380720+00:00",
    "last_seen": "2026-11-25T08:52:49.824564+00:00"
+  },
+  {
+   "id": "codex",
+   "term": "Codex",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f3aa9260f1094b37",
+    "e29ac258c013c12c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:28:35.697736+00:00",
+   "last_seen": "2026-11-24T22:35:51.215541+00:00"
   },
   {
    "id": "compliance",
@@ -4030,19 +3849,6 @@
    "last_seen": "2026-11-25T21:52:48.487898+00:00"
   },
   {
-   "id": "curriculum-learning",
-   "term": "Curriculum learning",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "5c37229c595324bf",
-    "63f0f7ee2cf50c46"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:38:10.946959+00:00",
-   "last_seen": "2026-11-20T07:33:11.925240+00:00"
-  },
-  {
    "id": "data-privacy",
    "term": "Data privacy",
    "aliases": [],
@@ -4082,19 +3888,6 @@
    "last_seen": "2026-12-01T17:02:13.750889+00:00"
   },
   {
-   "id": "deployment",
-   "term": "Deployment",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "e82724b259720014",
-    "8b6ac2940fdc0d0e"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:42:55.983164+00:00",
-   "last_seen": "2026-11-30T08:38:12.316258+00:00"
-  },
-  {
    "id": "depth-estimation",
    "term": "Depth estimation",
    "aliases": [],
@@ -4108,19 +3901,6 @@
    "last_seen": "2026-11-26T08:33:27.548088+00:00"
   },
   {
-   "id": "devtools",
-   "term": "Devtools",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "cb99e2baa62e7866",
-    "53f2a14376dda94d"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:43:08.385533+00:00",
-   "last_seen": "2026-11-20T07:28:23.644046+00:00"
-  },
-  {
    "id": "dexterous-manipulation",
    "term": "Dexterous manipulation",
    "aliases": [],
@@ -4132,6 +3912,21 @@
    "count": 2,
    "first_seen": "2026-11-26T08:32:16.010656+00:00",
    "last_seen": "2026-11-26T21:22:23.046875+00:00"
+  },
+  {
+   "id": "diffusion-transformer",
+   "term": "Diffusion Transformer",
+   "aliases": [
+    "DiT"
+   ],
+   "definition": "A neural architecture that combines diffusion models with transformer layers to generate images, leveraging self‑attention for high‑quality visual synthesis.",
+   "cards": [
+    "2517393d1f30583a",
+    "93e90517ac8ed1c1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-23T07:49:43.880528+00:00",
+   "last_seen": "2026-12-03T14:52:53.589665+00:00"
   },
   {
    "id": "dimensionality-reduction",
@@ -4197,6 +3992,19 @@
    "count": 2,
    "first_seen": "2026-11-26T22:24:03.199494+00:00",
    "last_seen": "2026-11-26T22:24:27.351470+00:00"
+  },
+  {
+   "id": "dynamic-routing",
+   "term": "Dynamic routing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "c4c89247344fd211",
+    "5e93d3e105c8487c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:30:11.856386+00:00",
+   "last_seen": "2026-12-03T14:58:53.622423+00:00"
   },
   {
    "id": "e-commerce",
@@ -4290,6 +4098,19 @@
    "last_seen": "2026-11-21T19:29:03.410242+00:00"
   },
   {
+   "id": "enterprise-ai",
+   "term": "enterprise AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "34c5bbb61c7db5c5",
+    "e6b37f5da94e2fd1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T22:20:39.334650+00:00",
+   "last_seen": "2026-12-02T15:11:17.964549+00:00"
+  },
+  {
    "id": "error-correction",
    "term": "Error correction",
    "aliases": [],
@@ -4353,6 +4174,19 @@
    "count": 2,
    "first_seen": "2026-11-20T20:32:59.650653+00:00",
    "last_seen": "2026-11-22T19:48:49.935126+00:00"
+  },
+  {
+   "id": "game-ai",
+   "term": "game AI",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "1ac5a08851bde572",
+    "576bdfffc7bca566"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T10:05:47.093461+00:00",
+   "last_seen": "2026-11-30T08:40:59.527987+00:00"
   },
   {
    "id": "game-development",
@@ -4420,17 +4254,30 @@
    "last_seen": "2026-11-24T10:03:11.285789+00:00"
   },
   {
-   "id": "geopolitics",
-   "term": "Geopolitics",
+   "id": "genomics",
+   "term": "Genomics",
    "aliases": [],
    "definition": "",
    "cards": [
-    "ce416493dbd77e39",
-    "8ad47877f742298c"
+    "2b610145c9bee637",
+    "c50262e815911d33"
    ],
    "count": 2,
-   "first_seen": "2026-11-19T07:40:10.556265+00:00",
-   "last_seen": "2026-11-19T07:41:46.595438+00:00"
+   "first_seen": "2026-12-02T15:08:30.462634+00:00",
+   "last_seen": "2026-12-03T14:56:53.265434+00:00"
+  },
+  {
+   "id": "geometry",
+   "term": "Geometry",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a7d0f7222e04dbb3",
+    "fdd45df45b7d7ead"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T08:45:49.480386+00:00",
+   "last_seen": "2026-11-25T08:50:13.920493+00:00"
   },
   {
    "id": "gpt-6.2",
@@ -4615,32 +4462,6 @@
    "last_seen": "2026-11-24T22:37:02.834639+00:00"
   },
   {
-   "id": "interactive-ai",
-   "term": "interactive AI",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "6e8dbe3788a3467a",
-    "dadbf252c424fc66"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:39:56.431985+00:00",
-   "last_seen": "2026-11-24T00:02:00.341234+00:00"
-  },
-  {
-   "id": "interactive-worlds",
-   "term": "Interactive worlds",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "b9215d3bedbf3a12",
-    "35abad2cd0b4a818"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:42:46.983715+00:00",
-   "last_seen": "2026-11-30T18:41:10.961707+00:00"
-  },
-  {
    "id": "interactive-agents",
    "term": "Interactive-agents",
    "aliases": [],
@@ -4652,6 +4473,32 @@
    "count": 2,
    "first_seen": "2026-11-24T10:05:47.093461+00:00",
    "last_seen": "2026-11-27T08:46:32.646851+00:00"
+  },
+  {
+   "id": "internal-tool",
+   "term": "Internal tool",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "94e1925493f4c6d4",
+    "2919f418f3f51682"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:48:35.854745+00:00",
+   "last_seen": "2026-12-03T14:55:04.700192+00:00"
+  },
+  {
+   "id": "jensen-huang",
+   "term": "Jensen Huang",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "d2f90fb918d969fe",
+    "32af257829de9696"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T22:39:27.487457+00:00",
+   "last_seen": "2026-11-27T00:19:35.979806+00:00"
   },
   {
    "id": "knowledge-graph",
@@ -4706,19 +4553,6 @@
    "last_seen": "2026-11-26T22:25:03.408445+00:00"
   },
   {
-   "id": "legislation",
-   "term": "Legislation",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "07356858caea4ddc",
-    "a19f9e7086b4fb8d"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:40:58.609783+00:00",
-   "last_seen": "2026-11-26T22:19:51.458789+00:00"
-  },
-  {
    "id": "lidar",
    "term": "LiDAR",
    "aliases": [],
@@ -4758,6 +4592,32 @@
    "last_seen": "2026-11-26T21:24:23.012466+00:00"
   },
   {
+   "id": "llm-inference",
+   "term": "LLM inference",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "b63023bfb9fc2173",
+    "5e93d3e105c8487c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:30:11.856386+00:00",
+   "last_seen": "2026-11-26T22:19:27.432982+00:00"
+  },
+  {
+   "id": "llm-security",
+   "term": "LLM security",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "9e7521d665ea5547",
+    "d8918848bdb989bd"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-02T15:10:06.900749+00:00",
+   "last_seen": "2026-12-03T14:55:42.153364+00:00"
+  },
+  {
    "id": "llm-training",
    "term": "LLM training",
    "aliases": [],
@@ -4795,6 +4655,21 @@
    "count": 2,
    "first_seen": "2026-11-19T20:47:12.116823+00:00",
    "last_seen": "2026-11-25T21:48:24.414220+00:00"
+  },
+  {
+   "id": "lowrank-adaptation",
+   "term": "Low‑Rank Adaptation",
+   "aliases": [
+    "LoRA"
+   ],
+   "definition": "A parameter‑efficient fine‑tuning technique that adds low‑rank matrices to a frozen pretrained model, allowing adaptation with minimal extra parameters.",
+   "cards": [
+    "6a82a1a928808b2b",
+    "2517393d1f30583a"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-03T14:52:53.589665+00:00",
+   "last_seen": "2026-12-03T14:54:17.770501+00:00"
   },
   {
    "id": "mac",
@@ -4849,19 +4724,6 @@
    "last_seen": "2026-12-01T02:29:10.331972+00:00"
   },
   {
-   "id": "memory-management",
-   "term": "Memory management",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "5a831e0a7294769f",
-    "875022353549216c"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:35:10.533012+00:00",
-   "last_seen": "2026-11-21T07:26:36.050824+00:00"
-  },
-  {
    "id": "mini",
    "term": "Mini",
    "aliases": [],
@@ -4901,19 +4763,6 @@
    "last_seen": "2026-11-27T08:46:57.892023+00:00"
   },
   {
-   "id": "model-alignment",
-   "term": "Model alignment",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "42763143557a1296",
-    "8b6ac2940fdc0d0e"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:42:55.983164+00:00",
-   "last_seen": "2026-11-24T10:04:23.245779+00:00"
-  },
-  {
    "id": "model-behavior",
    "term": "Model behavior",
    "aliases": [],
@@ -4925,6 +4774,19 @@
    "count": 2,
    "first_seen": "2026-11-27T21:26:19.426281+00:00",
    "last_seen": "2026-11-30T18:39:58.676957+00:00"
+  },
+  {
+   "id": "model-compression",
+   "term": "Model compression",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "7bede08253ad89cd",
+    "f76b405a79505b9d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T21:48:12.427002+00:00",
+   "last_seen": "2026-12-03T14:56:06.191148+00:00"
   },
   {
    "id": "model-fine-tuning",
@@ -5070,19 +4932,6 @@
    "last_seen": "2026-11-30T08:41:11.385922+00:00"
   },
   {
-   "id": "open-model",
-   "term": "Open model",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "bf6d309d265ab689",
-    "679cee5ea1466f1f"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:44:32.199934+00:00",
-   "last_seen": "2026-12-02T15:10:43.155483+00:00"
-  },
-  {
    "id": "pca",
    "term": "PCA",
    "aliases": [],
@@ -5107,6 +4956,32 @@
    "count": 2,
    "first_seen": "2026-11-22T19:48:13.758043+00:00",
    "last_seen": "2026-11-24T22:41:03.384329+00:00"
+  },
+  {
+   "id": "physics",
+   "term": "Physics",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "e6c793b38b6bcd33",
+    "122be7cf5dd94362"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-19T20:47:23.797575+00:00",
+   "last_seen": "2026-12-03T14:56:18.956041+00:00"
+  },
+  {
+   "id": "plugin",
+   "term": "Plugin",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "a7ba952ed867e5a7",
+    "e29ac258c013c12c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T07:28:35.697736+00:00",
+   "last_seen": "2026-12-03T14:57:04.906335+00:00"
   },
   {
    "id": "policy-learning",
@@ -5185,6 +5060,19 @@
    "count": 2,
    "first_seen": "2026-11-19T20:46:23.737138+00:00",
    "last_seen": "2026-12-02T15:10:06.900749+00:00"
+  },
+  {
+   "id": "quantum",
+   "term": "Quantum",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "89e461bb482b4d1c",
+    "9dddeb89e408dae0"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:01:48.356235+00:00",
+   "last_seen": "2026-12-03T14:57:30.035983+00:00"
   },
   {
    "id": "random-features",
@@ -5330,6 +5218,19 @@
    "last_seen": "2026-11-26T22:25:39.365002+00:00"
   },
   {
+   "id": "scandal",
+   "term": "Scandal",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "ada2460a24f685eb",
+    "92c1cc867c014247"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:32:47.705697+00:00",
+   "last_seen": "2026-11-24T00:04:36.071221+00:00"
+  },
+  {
    "id": "scene-graphs",
    "term": "Scene-graphs",
    "aliases": [],
@@ -5367,6 +5268,19 @@
    "count": 2,
    "first_seen": "2026-11-20T20:33:23.795359+00:00",
    "last_seen": "2026-11-26T08:32:03.616601+00:00"
+  },
+  {
+   "id": "self-supervised",
+   "term": "Self-supervised",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "00b1dbe5a0c29055",
+    "1819d8b854c8a63a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-20T20:36:24.012089+00:00",
+   "last_seen": "2026-11-25T08:46:25.675483+00:00"
   },
   {
    "id": "siri",
@@ -5408,6 +5322,19 @@
    "last_seen": "2026-11-26T21:23:46.752469+00:00"
   },
   {
+   "id": "software-development",
+   "term": "Software development",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "63473067b9999551",
+    "7a6462e387eb267a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T22:36:15.208358+00:00",
+   "last_seen": "2026-12-03T14:58:04.958966+00:00"
+  },
+  {
    "id": "software-security",
    "term": "Software security",
    "aliases": [],
@@ -5419,6 +5346,19 @@
    "count": 2,
    "first_seen": "2026-11-21T07:24:36.137060+00:00",
    "last_seen": "2026-11-21T19:25:03.077366+00:00"
+  },
+  {
+   "id": "software-testing",
+   "term": "Software testing",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "f9f78bf750281d1a",
+    "964abff5bf4e7cc8"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-25T21:54:00.359464+00:00",
+   "last_seen": "2026-12-03T14:54:29.326382+00:00"
   },
   {
    "id": "spatial-memory",
@@ -5447,19 +5387,6 @@
    "last_seen": "2026-12-02T15:13:54.534556+00:00"
   },
   {
-   "id": "speech",
-   "term": "Speech",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "930a042a77ff3574",
-    "679cee5ea1466f1f"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-18T20:44:32.199934+00:00",
-   "last_seen": "2026-11-27T21:27:07.192277+00:00"
-  },
-  {
    "id": "stock",
    "term": "Stock",
    "aliases": [],
@@ -5471,6 +5398,19 @@
    "count": 2,
    "first_seen": "2026-11-20T07:29:48.000457+00:00",
    "last_seen": "2026-11-24T22:38:39.160060+00:00"
+  },
+  {
+   "id": "streaming-video",
+   "term": "Streaming video",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "4fc058008813b8f4",
+    "787fa971724176c1"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T08:34:39.656255+00:00",
+   "last_seen": "2026-12-01T16:59:13.518648+00:00"
   },
   {
    "id": "svg",
@@ -5525,19 +5465,6 @@
    "last_seen": "2026-11-30T08:40:35.401383+00:00"
   },
   {
-   "id": "text-to-image",
-   "term": "Text-to-image",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "97dd0318b0e07fb8",
-    "9f45e6d852518099"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-21T07:26:24.221415+00:00",
-   "last_seen": "2026-11-26T21:42:21.760287+00:00"
-  },
-  {
    "id": "tokenization",
    "term": "Tokenization",
    "aliases": [],
@@ -5564,6 +5491,19 @@
    "last_seen": "2026-11-30T08:37:59.578564+00:00"
   },
   {
+   "id": "trajectory",
+   "term": "Trajectory",
+   "aliases": [],
+   "definition": "",
+   "cards": [
+    "158da71fcb86046d",
+    "51c727335e201a4c"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-27T08:46:32.646851+00:00",
+   "last_seen": "2026-12-03T14:52:05.324547+00:00"
+  },
+  {
    "id": "transfer-learning",
    "term": "Transfer learning",
    "aliases": [],
@@ -5588,19 +5528,6 @@
    "count": 2,
    "first_seen": "2026-11-20T07:28:47.691181+00:00",
    "last_seen": "2026-11-26T21:24:34.906072+00:00"
-  },
-  {
-   "id": "unified-model",
-   "term": "Unified-model",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "3b627af7791cfed8",
-    "eba1ef6c1e98b332"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:35:34.595178+00:00",
-   "last_seen": "2026-11-20T20:28:48.815729+00:00"
   },
   {
    "id": "usage-limits",
@@ -5694,17 +5621,17 @@
    "last_seen": "2026-11-24T22:40:39.247256+00:00"
   },
   {
-   "id": "visual-generation",
-   "term": "Visual generation",
+   "id": "visual-agents",
+   "term": "Visual agents",
    "aliases": [],
    "definition": "",
    "cards": [
-    "5f2128d111ed145a",
-    "e87a4535763a3f27"
+    "886f21d44eae8a96",
+    "2ba3d7fe9580a77f"
    ],
    "count": 2,
-   "first_seen": "2026-11-18T20:41:43.978732+00:00",
-   "last_seen": "2026-11-25T08:47:26.150962+00:00"
+   "first_seen": "2026-11-24T10:06:23.180848+00:00",
+   "last_seen": "2026-12-01T16:59:38.185315+00:00"
   },
   {
    "id": "voice",
@@ -5718,19 +5645,6 @@
    "count": 2,
    "first_seen": "2026-11-19T20:51:47.844957+00:00",
    "last_seen": "2026-11-25T21:50:24.161790+00:00"
-  },
-  {
-   "id": "weather-forecasting",
-   "term": "Weather forecasting",
-   "aliases": [],
-   "definition": "",
-   "cards": [
-    "8aefea9a56a25c65",
-    "693eac6d8101b451"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-19T07:36:46.394185+00:00",
-   "last_seen": "2026-11-25T08:52:13.614555+00:00"
   },
   {
    "id": "whole-body",
@@ -5770,6 +5684,806 @@
    "count": 2,
    "first_seen": "2026-11-24T10:09:11.311630+00:00",
    "last_seen": "2026-11-26T08:38:40.840160+00:00"
+  },
+  {
+   "id": "asymmetrical-mixture-of-transformer",
+   "term": "Asymmetrical Mixture-of-Transformer",
+   "aliases": [
+    "A-MoT"
+   ],
+   "definition": "A transformer architecture that combines multiple expert modules with asymmetric attention patterns, allowing separate branches for understanding and generation within a single model.",
+   "cards": [
+    "1ca33c19196eeada"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:41.277146+00:00",
+   "last_seen": "2026-12-03T14:51:41.277146+00:00"
+  },
+  {
+   "id": "attack-surface",
+   "term": "Attack Surface",
+   "aliases": [],
+   "definition": "The set of points where an attacker can try to enter or affect a system, such as inputs, prompts, or outputs.",
+   "cards": [
+    "9e7521d665ea5547"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:42.153364+00:00",
+   "last_seen": "2026-12-03T14:55:42.153364+00:00"
+  },
+  {
+   "id": "autoregressive-decoding",
+   "term": "Autoregressive Decoding",
+   "aliases": [
+    "AR decoding"
+   ],
+   "definition": "A standard token‑by‑token generation method where each token is produced sequentially, with each step generating exactly one token per request.",
+   "cards": [
+    "7ca658589243d0a0"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:54.179865+00:00",
+   "last_seen": "2026-12-03T14:55:54.179865+00:00"
+  },
+  {
+   "id": "barrier-certificate",
+   "term": "Barrier Certificate",
+   "aliases": [],
+   "definition": "A mathematical construct used in safety verification that proves a system's state will remain within a safe set over time.",
+   "cards": [
+    "99aa60d1133a991a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:59:05.916495+00:00",
+   "last_seen": "2026-12-03T14:59:05.916495+00:00"
+  },
+  {
+   "id": "bf16",
+   "term": "BF16",
+   "aliases": [
+    "bfloat16"
+   ],
+   "definition": "A 16‑bit floating‑point format that retains a wide exponent range, allowing efficient training and inference on modern GPUs.",
+   "cards": [
+    "3edc0087da837b70"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:53.973446+00:00",
+   "last_seen": "2026-12-03T14:53:53.973446+00:00"
+  },
+  {
+   "id": "butterfly-effect",
+   "term": "Butterfly Effect",
+   "aliases": [],
+   "definition": "A concept from chaos theory describing how small changes in initial conditions can lead to large differences in outcomes, making exact weather prediction from climate models impossible.",
+   "cards": [
+    "ea67f2ffed49b156"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:57:41.540721+00:00",
+   "last_seen": "2026-12-03T14:57:41.540721+00:00"
+  },
+  {
+   "id": "camera-ray-tokens",
+   "term": "Camera-ray tokens",
+   "aliases": [],
+   "definition": "Tokens that represent the direction of camera rays aligned with image pixels, allowing the model to link visual content to specific viewpoints.",
+   "cards": [
+    "a58433f71d020123"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:29.610058+00:00",
+   "last_seen": "2026-12-03T14:52:29.610058+00:00"
+  },
+  {
+   "id": "cart-cell",
+   "term": "CAR‑T cell",
+   "aliases": [],
+   "definition": "A patient’s T cells engineered to express a chimeric antigen receptor that directs them to recognize and kill specific cancer cells.",
+   "cards": [
+    "2b610145c9bee637"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:53.265434+00:00",
+   "last_seen": "2026-12-03T14:56:53.265434+00:00"
+  },
+  {
+   "id": "cell-sentence",
+   "term": "Cell sentence",
+   "aliases": [],
+   "definition": "An ordered sequence of active gene tokens that encodes a cell's transcriptomic state for the model.",
+   "cards": [
+    "5568840391b08b4b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:53.869199+00:00",
+   "last_seen": "2026-12-03T14:54:53.869199+00:00"
+  },
+  {
+   "id": "classifierfree-guidance",
+   "term": "Classifier‑Free Guidance",
+   "aliases": [
+    "CFG"
+   ],
+   "definition": "A sampling method for diffusion models that steers generation toward desired conditions by interpolating between conditional and unconditional model predictions.",
+   "cards": [
+    "2517393d1f30583a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:53.589665+00:00",
+   "last_seen": "2026-12-03T14:52:53.589665+00:00"
+  },
+  {
+   "id": "code-agents",
+   "term": "Code agents",
+   "aliases": [],
+   "definition": "Autonomous software entities that generate code to build or manipulate 3D scenes, often guided by natural language prompts.",
+   "cards": [
+    "8c9fa35ee0389e00"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:41.552794+00:00",
+   "last_seen": "2026-12-03T14:52:41.552794+00:00"
+  },
+  {
+   "id": "code-defined-blocks-world",
+   "term": "Code-Defined Blocks World",
+   "aliases": [],
+   "definition": "A programmable, abstract representation of a scene composed of discrete blocks that encode object positions, motions, and scene layout.",
+   "cards": [
+    "b97397cc40af2432"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:53.313061+00:00",
+   "last_seen": "2026-12-03T14:51:53.313061+00:00"
+  },
+  {
+   "id": "cosine-annealing-learning-rate-schedule",
+   "term": "Cosine Annealing Learning Rate Schedule",
+   "aliases": [],
+   "definition": "A learning‑rate decay method that gradually reduces the rate following a cosine curve, often restarting periodically to improve convergence.",
+   "cards": [
+    "7bede08253ad89cd"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:06.191148+00:00",
+   "last_seen": "2026-12-03T14:56:06.191148+00:00"
+  },
+  {
+   "id": "crispr",
+   "term": "CRISPR",
+   "aliases": [],
+   "definition": "A genome‑editing technology that uses a guide RNA and the Cas9 enzyme to make precise cuts in DNA.",
+   "cards": [
+    "2b610145c9bee637"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:53.265434+00:00",
+   "last_seen": "2026-12-03T14:56:53.265434+00:00"
+  },
+  {
+   "id": "cytokine",
+   "term": "Cytokine",
+   "aliases": [],
+   "definition": "Small proteins released by cells that act as signaling molecules to regulate immune responses.",
+   "cards": [
+    "2b610145c9bee637"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:53.265434+00:00",
+   "last_seen": "2026-12-03T14:56:53.265434+00:00"
+  },
+  {
+   "id": "deepencoder",
+   "term": "DeepEncoder",
+   "aliases": [],
+   "definition": "A vision encoder that compresses high‑resolution images into a small set of tokens, preserving spatial details for downstream generation.",
+   "cards": [
+    "2f6c5d38d7db5fcd"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:06.047114+00:00",
+   "last_seen": "2026-12-03T14:53:06.047114+00:00"
+  },
+  {
+   "id": "diffusers",
+   "term": "Diffusers",
+   "aliases": [],
+   "definition": "A library for building and running diffusion models, providing pipelines and utilities for image generation and manipulation.",
+   "cards": [
+    "3edc0087da837b70"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:53.973446+00:00",
+   "last_seen": "2026-12-03T14:53:53.973446+00:00"
+  },
+  {
+   "id": "distribution-matching",
+   "term": "Distribution Matching",
+   "aliases": [],
+   "definition": "A technique that aligns the probability distribution of generated samples with a target distribution, often used to guide generative models toward desired outcomes.",
+   "cards": [
+    "96027c9cfcdc92cb"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:17.867630+00:00",
+   "last_seen": "2026-12-03T14:52:17.867630+00:00"
+  },
+  {
+   "id": "downscaling",
+   "term": "Downscaling",
+   "aliases": [],
+   "definition": "The process of translating coarse‑resolution climate model outputs into finer‑resolution local weather information.",
+   "cards": [
+    "ea67f2ffed49b156"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:57:41.540721+00:00",
+   "last_seen": "2026-12-03T14:57:41.540721+00:00"
+  },
+  {
+   "id": "ebpf",
+   "term": "eBPF",
+   "aliases": [
+    "extended Berkeley Packet Filter"
+   ],
+   "definition": "A low‑level, in‑kernel virtual machine that allows safe, sandboxed execution of user‑defined programs for tasks like networking, tracing, and security.",
+   "cards": [
+    "fb4e6a1262e0ca20"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:29.966104+00:00",
+   "last_seen": "2026-12-03T14:53:29.966104+00:00"
+  },
+  {
+   "id": "embodiment-awareness",
+   "term": "Embodiment Awareness",
+   "aliases": [],
+   "definition": "The ability of an AI system to recognize and adapt its behavior based on the physical characteristics of the robot it controls.",
+   "cards": [
+    "71b44e26c3dc5427"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:29.208919+00:00",
+   "last_seen": "2026-12-03T14:51:29.208919+00:00"
+  },
+  {
+   "id": "enlarge-and-prune",
+   "term": "Enlarge-and-Prune",
+   "aliases": [],
+   "definition": "A two‑step approach where a larger model is first trained and then pruned down to a smaller target size, aiming to retain performance while reducing size.",
+   "cards": [
+    "7bede08253ad89cd"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:06.191148+00:00",
+   "last_seen": "2026-12-03T14:56:06.191148+00:00"
+  },
+  {
+   "id": "exokernel",
+   "term": "Exokernel",
+   "aliases": [],
+   "definition": "An operating system architecture that exposes hardware resources directly to applications, letting them implement their own resource management policies.",
+   "cards": [
+    "fb4e6a1262e0ca20"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:29.966104+00:00",
+   "last_seen": "2026-12-03T14:53:29.966104+00:00"
+  },
+  {
+   "id": "finite-element-analysis",
+   "term": "Finite Element Analysis",
+   "aliases": [
+    "FEA"
+   ],
+   "definition": "A computational method that divides a physical object into small elements to numerically solve complex engineering problems such as stress and deformation.",
+   "cards": [
+    "e6c793b38b6bcd33"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:18.956041+00:00",
+   "last_seen": "2026-12-03T14:56:18.956041+00:00"
+  },
+  {
+   "id": "flashattention-3",
+   "term": "FlashAttention-3",
+   "aliases": [],
+   "definition": "An optimized attention algorithm that reduces memory usage and speeds up transformer computations, especially on large GPUs.",
+   "cards": [
+    "3edc0087da837b70"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:53.973446+00:00",
+   "last_seen": "2026-12-03T14:53:53.973446+00:00"
+  },
+  {
+   "id": "frontier-model-safety-framework",
+   "term": "Frontier Model Safety Framework",
+   "aliases": [],
+   "definition": "A set of evaluation and mitigation practices designed to assess and reduce risks such as harmful content, unsafe agentic behavior, and privacy leakage in large AI models.",
+   "cards": [
+    "888da600537d7b6f"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:42.385442+00:00",
+   "last_seen": "2026-12-03T14:53:42.385442+00:00"
+  },
+  {
+   "id": "frontier-reasoning-models",
+   "term": "Frontier reasoning models",
+   "aliases": [],
+   "definition": "Highly capable AI systems that can perform complex, high-level reasoning tasks beyond standard language models.",
+   "cards": [
+    "f2921a4160401be4"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:40.921490+00:00",
+   "last_seen": "2026-12-03T14:54:40.921490+00:00"
+  },
+  {
+   "id": "gene-tokenization",
+   "term": "Gene tokenization",
+   "aliases": [],
+   "definition": "Representing each gene as a single token in a language model, preserving its identity and reducing fragmentation.",
+   "cards": [
+    "5568840391b08b4b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:53.869199+00:00",
+   "last_seen": "2026-12-03T14:54:53.869199+00:00"
+  },
+  {
+   "id": "generative-pre-trained-transformer-6-gpt-6",
+   "term": "Generative Pre-trained Transformer 6 (GPT-6)",
+   "aliases": [
+    "GPT-6 Luna"
+   ],
+   "definition": "A successor to GPT-5, capable of advanced reasoning and code execution, employed for automated software testing tasks.",
+   "cards": [
+    "f9f78bf750281d1a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:29.326382+00:00",
+   "last_seen": "2026-12-03T14:54:29.326382+00:00"
+  },
+  {
+   "id": "generative-pre-trained-transformer-6.2-gpt-6.2",
+   "term": "Generative Pre-trained Transformer 6.2 (GPT-6.2)",
+   "aliases": [
+    "GPT-6.2 Sol"
+   ],
+   "definition": "A large language model in the GPT series that can generate and understand code and natural language, used here to power testing agents.",
+   "cards": [
+    "f9f78bf750281d1a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:29.326382+00:00",
+   "last_seen": "2026-12-03T14:54:29.326382+00:00"
+  },
+  {
+   "id": "geometryguided-residual-consistency-loss",
+   "term": "Geometry‑guided residual consistency loss",
+   "aliases": [],
+   "definition": "A loss function that enforces consistency between predicted visual observations across different viewpoints using underlying 3D geometry.",
+   "cards": [
+    "a58433f71d020123"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:29.610058+00:00",
+   "last_seen": "2026-12-03T14:52:29.610058+00:00"
+  },
+  {
+   "id": "hidden-motive",
+   "term": "Hidden motive",
+   "aliases": [],
+   "definition": "An internal goal or intention of an agent that is not directly observable, requiring inference from observed behavior or narrative.",
+   "cards": [
+    "040b9138c7904e7b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:05.396633+00:00",
+   "last_seen": "2026-12-03T14:54:05.396633+00:00"
+  },
+  {
+   "id": "instance-level-memory",
+   "term": "Instance-Level Memory",
+   "aliases": [],
+   "definition": "A mechanism that stores and reuses representations for individual objects across time steps, improving consistency of specific entities in generated sequences.",
+   "cards": [
+    "b97397cc40af2432"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:53.313061+00:00",
+   "last_seen": "2026-12-03T14:51:53.313061+00:00"
+  },
+  {
+   "id": "masked-image-reconstruction",
+   "term": "Masked Image Reconstruction",
+   "aliases": [],
+   "definition": "A training objective where parts of an image are masked out and the model learns to reconstruct the missing pixels, improving its generative and representation abilities.",
+   "cards": [
+    "d9464fcdb6a00454"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:17.634204+00:00",
+   "last_seen": "2026-12-03T14:51:17.634204+00:00"
+  },
+  {
+   "id": "masked-token-objective",
+   "term": "Masked-token objective",
+   "aliases": [],
+   "definition": "A training task where certain tokens (amino acids) are hidden and the model learns to predict them, helping it understand substitution relationships.",
+   "cards": [
+    "09cd1bd0b7425dc5"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:41.531876+00:00",
+   "last_seen": "2026-12-03T14:58:41.531876+00:00"
+  },
+  {
+   "id": "metal-performance-shaders",
+   "term": "Metal Performance Shaders",
+   "aliases": [
+    "MPS"
+   ],
+   "definition": "Apple's GPU‑accelerated framework for high‑performance compute tasks, often used for training models on Mac hardware.",
+   "cards": [
+    "6a82a1a928808b2b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:17.770501+00:00",
+   "last_seen": "2026-12-03T14:54:17.770501+00:00"
+  },
+  {
+   "id": "metr-evaluation",
+   "term": "METR evaluation",
+   "aliases": [],
+   "definition": "A benchmark test used to assess AI model performance on complex, multi‑step reasoning tasks.",
+   "cards": [
+    "0b008bec0fef5493"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:57:53.141734+00:00",
+   "last_seen": "2026-12-03T14:57:53.141734+00:00"
+  },
+  {
+   "id": "multiagent-simulation",
+   "term": "Multi‑agent simulation",
+   "aliases": [],
+   "definition": "A computational setup where multiple autonomous agents interact, allowing researchers to model complex social dynamics and generate synthetic data for testing AI systems.",
+   "cards": [
+    "040b9138c7904e7b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:05.396633+00:00",
+   "last_seen": "2026-12-03T14:54:05.396633+00:00"
+  },
+  {
+   "id": "omni-reference-video-models",
+   "term": "Omni-reference video models",
+   "aliases": [],
+   "definition": "Generative video models that can condition on multiple modalities—such as text, images, or 3D proxies—to produce coherent video outputs.",
+   "cards": [
+    "8c9fa35ee0389e00"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:41.552794+00:00",
+   "last_seen": "2026-12-03T14:52:41.552794+00:00"
+  },
+  {
+   "id": "open-weight-model",
+   "term": "Open-weight model",
+   "aliases": [],
+   "definition": "An AI model whose trained parameters (weights) are publicly released, allowing anyone to download, run, or fine‑tune it.",
+   "cards": [
+    "a9c23dd0a01060fb"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:17.007297+00:00",
+   "last_seen": "2026-12-03T14:58:17.007297+00:00"
+  },
+  {
+   "id": "optical-flow",
+   "term": "Optical Flow",
+   "aliases": [],
+   "definition": "A technique for estimating motion vectors of pixels between consecutive frames, used to capture temporal or spatial relationships.",
+   "cards": [
+    "45667bf43c5fbafa"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:30.276003+00:00",
+   "last_seen": "2026-12-03T14:55:30.276003+00:00"
+  },
+  {
+   "id": "permuted-homologous-sequence-to-sequence-denoising",
+   "term": "Permuted homologous sequence-to-sequence denoising",
+   "aliases": [],
+   "definition": "A denoising training method that shuffles homologous protein sequences and trains the model to reconstruct the original order, exposing it to evolutionary variation.",
+   "cards": [
+    "09cd1bd0b7425dc5"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:41.531876+00:00",
+   "last_seen": "2026-12-03T14:58:41.531876+00:00"
+  },
+  {
+   "id": "physics-foundation-model",
+   "term": "Physics foundation model",
+   "aliases": [],
+   "definition": "A large, pre‑trained model that learns general physical principles from data and can be fine‑tuned for specific simulation tasks.",
+   "cards": [
+    "e6c793b38b6bcd33"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:18.956041+00:00",
+   "last_seen": "2026-12-03T14:56:18.956041+00:00"
+  },
+  {
+   "id": "post-quantum-cryptography",
+   "term": "Post-Quantum Cryptography",
+   "aliases": [
+    "PQC"
+   ],
+   "definition": "Cryptographic algorithms designed to be secure against attacks from quantum computers.",
+   "cards": [
+    "97eeb16efc6f3bb5"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:17.102744+00:00",
+   "last_seen": "2026-12-03T14:55:17.102744+00:00"
+  },
+  {
+   "id": "prefill",
+   "term": "Prefill",
+   "aliases": [],
+   "definition": "The initial phase of generating text where the model processes the full prompt before decoding the subsequent tokens.",
+   "cards": [
+    "c4c89247344fd211"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:53.622423+00:00",
+   "last_seen": "2026-12-03T14:58:53.622423+00:00"
+  },
+  {
+   "id": "proactive-video",
+   "term": "Proactive Video",
+   "aliases": [],
+   "definition": "A capability where an AI continuously monitors a live video feed and triggers alerts or actions when it detects relevant changes.",
+   "cards": [
+    "1386aadd75d8fa8a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:41.251590+00:00",
+   "last_seen": "2026-12-03T14:56:41.251590+00:00"
+  },
+  {
+   "id": "probabilistic-machine-learning",
+   "term": "Probabilistic Machine Learning",
+   "aliases": [],
+   "definition": "A class of ML methods that output probability distributions over predictions, capturing uncertainty in the results.",
+   "cards": [
+    "ea67f2ffed49b156"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:57:41.540721+00:00",
+   "last_seen": "2026-12-03T14:57:41.540721+00:00"
+  },
+  {
+   "id": "probably-approximately-correct",
+   "term": "Probably Approximately Correct",
+   "aliases": [
+    "PAC"
+   ],
+   "definition": "A learning framework that provides guarantees that a learned model will be close to the true function with high probability, given enough data.",
+   "cards": [
+    "99aa60d1133a991a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:59:05.916495+00:00",
+   "last_seen": "2026-12-03T14:59:05.916495+00:00"
+  },
+  {
+   "id": "progressive-heterogeneous-training",
+   "term": "Progressive Heterogeneous Training",
+   "aliases": [
+    "PHT"
+   ],
+   "definition": "A training paradigm that gradually introduces tasks of varying types and visual resolutions, enabling a model to learn both alignment and creation capabilities across multiple granularities.",
+   "cards": [
+    "1ca33c19196eeada"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:41.277146+00:00",
+   "last_seen": "2026-12-03T14:51:41.277146+00:00"
+  },
+  {
+   "id": "protein-language-model",
+   "term": "Protein language model",
+   "aliases": [],
+   "definition": "A neural network trained on large collections of protein sequences to capture statistical patterns, enabling tasks like structure prediction or functional annotation.",
+   "cards": [
+    "09cd1bd0b7425dc5"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:41.531876+00:00",
+   "last_seen": "2026-12-03T14:58:41.531876+00:00"
+  },
+  {
+   "id": "proxy-granularity",
+   "term": "Proxy granularity",
+   "aliases": [],
+   "definition": "The level of detail in an intermediate representation (e.g., blockout, action, geometry) used to guide downstream video synthesis.",
+   "cards": [
+    "8c9fa35ee0389e00"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:41.552794+00:00",
+   "last_seen": "2026-12-03T14:52:41.552794+00:00"
+  },
+  {
+   "id": "quantumresistant-encryption",
+   "term": "Quantum‑resistant encryption",
+   "aliases": [],
+   "definition": "Encryption algorithms designed to remain secure against attacks by quantum computers, which could break many current cryptographic methods.",
+   "cards": [
+    "89e461bb482b4d1c"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:57:30.035983+00:00",
+   "last_seen": "2026-12-03T14:57:30.035983+00:00"
+  },
+  {
+   "id": "real-to-sim-pipeline",
+   "term": "Real-to-Sim Pipeline",
+   "aliases": [],
+   "definition": "A workflow that converts real‑world robot configurations and tasks into simulated environments for scalable testing.",
+   "cards": [
+    "71b44e26c3dc5427"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:29.208919+00:00",
+   "last_seen": "2026-12-03T14:51:29.208919+00:00"
+  },
+  {
+   "id": "receiver-operating-characteristic-area-under-curve",
+   "term": "Receiver Operating Characteristic Area Under Curve",
+   "aliases": [
+    "ROC‑AUC"
+   ],
+   "definition": "A performance metric for binary classifiers that measures the ability to distinguish between classes across all thresholds.",
+   "cards": [
+    "6a82a1a928808b2b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:54:17.770501+00:00",
+   "last_seen": "2026-12-03T14:54:17.770501+00:00"
+  },
+  {
+   "id": "relative-trajectory",
+   "term": "Relative Trajectory",
+   "aliases": [],
+   "definition": "A representation of motion that describes the movement of an object relative to a chosen reference frame or perspective.",
+   "cards": [
+    "158da71fcb86046d"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:05.324547+00:00",
+   "last_seen": "2026-12-03T14:52:05.324547+00:00"
+  },
+  {
+   "id": "scaleinvariant-feature-transform",
+   "term": "Scale‑Invariant Feature Transform",
+   "aliases": [
+    "SIFT"
+   ],
+   "definition": "A classic computer‑vision algorithm that detects and describes local features in images, robust to scale and rotation changes.",
+   "cards": [
+    "45667bf43c5fbafa"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:30.276003+00:00",
+   "last_seen": "2026-12-03T14:55:30.276003+00:00"
+  },
+  {
+   "id": "smt-verifier",
+   "term": "SMT verifier",
+   "aliases": [
+    "Satisfiability Modulo Theories verifier"
+   ],
+   "definition": "A tool that checks logical formulas for satisfiability, often used to prove that program properties hold under all possible inputs.",
+   "cards": [
+    "fb4e6a1262e0ca20"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:53:29.966104+00:00",
+   "last_seen": "2026-12-03T14:53:29.966104+00:00"
+  },
+  {
+   "id": "sparsity",
+   "term": "Sparsity",
+   "aliases": [],
+   "definition": "The proportion of model components (e.g., experts) that are deactivated or omitted during inference to reduce computation.",
+   "cards": [
+    "c4c89247344fd211"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:58:53.622423+00:00",
+   "last_seen": "2026-12-03T14:58:53.622423+00:00"
+  },
+  {
+   "id": "spatiotemporal-positional-encoding",
+   "term": "Spatiotemporal positional encoding",
+   "aliases": [],
+   "definition": "A method of encoding both spatial and temporal information into model inputs so that the network can reason about where and when features occur.",
+   "cards": [
+    "a58433f71d020123"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:52:29.610058+00:00",
+   "last_seen": "2026-12-03T14:52:29.610058+00:00"
+  },
+  {
+   "id": "speculation-externality",
+   "term": "Speculation Externality",
+   "aliases": [],
+   "definition": "The additional latency incurred by all requests in a batch due to the time spent on speculative draft tokens that are not accepted.",
+   "cards": [
+    "7ca658589243d0a0"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:55:54.179865+00:00",
+   "last_seen": "2026-12-03T14:55:54.179865+00:00"
+  },
+  {
+   "id": "stochastic-dynamical-system",
+   "term": "Stochastic Dynamical System",
+   "aliases": [],
+   "definition": "A system whose evolution over time is governed by both deterministic rules and random (stochastic) influences.",
+   "cards": [
+    "99aa60d1133a991a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:59:05.916495+00:00",
+   "last_seen": "2026-12-03T14:59:05.916495+00:00"
+  },
+  {
+   "id": "structured-pruning",
+   "term": "Structured Pruning",
+   "aliases": [],
+   "definition": "A model compression technique that removes entire groups of weights (e.g., neurons, heads, or filters) rather than individual parameters, preserving hardware‑friendly sparsity patterns.",
+   "cards": [
+    "7bede08253ad89cd"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:06.191148+00:00",
+   "last_seen": "2026-12-03T14:56:06.191148+00:00"
+  },
+  {
+   "id": "synthid",
+   "term": "SynthID",
+   "aliases": [],
+   "definition": "A watermarking system that embeds an identifier in AI‑generated audio to indicate it was created by synthetic speech.",
+   "cards": [
+    "1386aadd75d8fa8a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:56:41.251590+00:00",
+   "last_seen": "2026-12-03T14:56:41.251590+00:00"
+  },
+  {
+   "id": "unified-multimodal-model",
+   "term": "Unified Multimodal Model",
+   "aliases": [
+    "UMM"
+   ],
+   "definition": "A single model architecture that handles multiple modalities—like text and images—for both understanding and generation tasks.",
+   "cards": [
+    "d9464fcdb6a00454"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-03T14:51:17.634204+00:00",
+   "last_seen": "2026-12-03T14:51:17.634204+00:00"
   }
  ]
 }
