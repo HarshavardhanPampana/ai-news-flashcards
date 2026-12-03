@@ -1,0 +1,67 @@
+{
+ "papers": 9100,
+ "scored": 8570,
+ "categories": 26,
+ "chance_knn": 0.1796,
+ "models": {
+  "minilm": {
+   "dims": 384,
+   "knn_same_category": 0.4621,
+   "knn_ci95": [
+    0.4557,
+    0.4684
+   ],
+   "topics": 49,
+   "unassigned": 0.1501,
+   "nmi": 0.3094,
+   "ari": 0.0598,
+   "embed_seconds": 49.4,
+   "cost_usd": 0
+  },
+  "specter2": {
+   "dims": 768,
+   "knn_same_category": 0.4697,
+   "knn_ci95": [
+    0.4636,
+    0.476
+   ],
+   "topics": 54,
+   "unassigned": 0.1285,
+   "nmi": 0.3089,
+   "ari": 0.0485,
+   "embed_seconds": 851.6,
+   "cost_usd": 0
+  },
+  "openai": {
+   "dims": 3072,
+   "knn_same_category": 0.4337,
+   "knn_ci95": [
+    0.4279,
+    0.4395
+   ],
+   "topics": 51,
+   "unassigned": 0.1154,
+   "nmi": 0.2797,
+   "ari": 0.0502,
+   "embed_seconds": 152.8,
+   "cost_usd": 0.342
+  }
+ },
+ "best_knn": "specter2",
+ "paired": {
+  "minilm": {
+   "diff": 0.0076,
+   "ci95": [
+    0.0038,
+    0.0115
+   ]
+  },
+  "openai": {
+   "diff": 0.0361,
+   "ci95": [
+    0.0319,
+    0.0405
+   ]
+  }
+ }
+}

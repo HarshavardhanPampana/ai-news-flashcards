@@ -28,7 +28,7 @@
           <p class="muted" id="updated">Eight AI models, one self-updating pipeline</p>
         </div>
       </div>
-      <div class="top-actions"><a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a></div>
+      <div class="top-actions"><a class="btn" href="radar.html">Research radar</a> <a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a></div>
     </div>
   </header>
   <div class="wrap hide-sm"><div class="about-mast"><p id="aboutDateline" class="about-dateline"></p></div></div>
@@ -78,6 +78,9 @@
         <li class="m nli"><span class="step">✓</span><div><b>Fact check, in your browser <em>Encoder + NLI Transformer</em></b><p>Paste
           a claim. MiniLM finds the 5 closest stories, a DeBERTa NLI cross-encoder reads each of their sentences against
           your claim (supports / contradicts / doesn't say), and the hype detector rates the wording. Nothing leaves your device.</p></div></li>
+        <li class="m enc"><span class="step">◎</span><div><b>Research radar, weekly <em>Encoder + clustering + LLM</em></b><p>Six months
+          of arXiv papers are grouped into topics by meaning (UMAP + HDBSCAN), an LLM names each topic, and a significance test flags
+          which topics are rising or cooling. <a href="radar.html">Open the radar →</a></p></div></li>
       </ol>
     </section>
 

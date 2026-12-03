@@ -1,0 +1,13 @@
+# Research radar (python -m trends.arxiv / trends.radar). Separate from requirements.txt: adapters pins transformers 4.x.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==4.57.6
+adapters==1.3.0
+sentence-transformers==5.7.0
+huggingface_hub==0.36.2
+umap-learn==0.6.0
+scikit-learn==1.9.1
+numpy==2.5.5
+openai==3.62.2
+requests==2.34.2
+feedparser==6.0.14
