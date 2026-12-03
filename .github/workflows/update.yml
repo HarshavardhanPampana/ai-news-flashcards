@@ -63,6 +63,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for wf in update.yml images.yml compare.yml; do
+          for wf in update.yml images.yml compare.yml trends.yml; do
             gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable" || true
           done

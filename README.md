@@ -34,6 +34,7 @@ weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs �
 | `generate-images` | after each successful update | SD-Turbo images for up to 8 new top cards |
 | `generate-briefing` | after each successful update | Kokoro-82M voices the top 5 stories into `docs/briefing.m4a` (~0.5 MB, skipped if they haven't changed) |
 | `compare-models` | Mondays + on demand | 0.5B and 1.5B local decoders vs API model (15 new stories each per run, results accumulate) |
+| `research-radar` | Mondays + on demand | New arXiv papers join their nearest research topic; trends and the LLM note on [`radar.html`](docs/radar.html) are refreshed |
 | `tests` | every push | 27 unit tests (`pytest`) |
 
 **Design choices worth knowing**
@@ -218,3 +219,38 @@ retrieval: the right story isn't among the 5 found.
 It's tuned to be cautious: most mistakes are claims it couldn't confirm, not wrong verdicts. A changed number inside a long
 technical sentence is the hardest case. The claims come from the deck itself, so this is a sanity benchmark, not FEVER.
 The hand-written claims were written by us after reading the deck; claims from people who haven't seen it would be a fairer test.
+
+## Research radar (encoder + clustering + LLM)
+
+[`radar.html`](docs/radar.html) answers "which AI research topics are rising or cooling?" from **9,100 arXiv papers**
+(the newest 50 per day in cs.AI / cs.CL / cs.LG, June to November 2026), BERTopic-style:
+
+1. **Embed** each title + abstract with **SPECTER2** (a SciBERT encoder with an adapter trained on citations).
+2. **Find topics:** UMAP to 5 dimensions, then HDBSCAN (`leaf`, min 45 papers). No fixed number of topics; outliers join
+   the nearest topic only if they are as close as its typical member. Result: **54 topics, 87% of papers assigned**.
+3. **Name them:** c-TF-IDF keywords + the 8 most typical papers go to an LLM (`gpt-5.5`, once; Groq gpt-oss-120b as fallback).
+4. **Test the trend:** a Cochran-Armitage trend test over all 25 weeks, Benjamini-Hochberg FDR at 5% across topics, and
+   at least a 1.25x change between the first and last 8 weeks. Topics that pass only uncorrected are shown as *possible*.
+
+**Which encoder groups papers best?** Scored against arXiv's own primary categories (26 categories, 8,570 papers):
+
+| Encoder | 10 nearest neighbours in same category (95% CI) | NMI | Cost |
+|---|---|---|---|
+| MiniLM (all-MiniLM-L6-v2) | 46.2% (45.6–46.8) | 0.309 | free |
+| **SPECTER2** (used) | **47.0%** (46.4–47.6) | 0.309 | free |
+| OpenAI text-embedding-3-large (3072-d) | 43.4% (42.8–44.0) | 0.280 | $0.34 |
+
+Paired bootstrap: SPECTER2 beats MiniLM by 0.8 points (95% CI 0.4–1.1) and OpenAI by 3.6 points (3.2–4.0). The paid,
+much larger model was the worst at grouping papers by field. Random neighbours would agree 18% of the time.
+
+```bash
+pip install -r requirements-trends.txt                 # separate env: adapters needs transformers 4.x
+python -m trends.arxiv --days 182                      # backfill (data/trends/weeks/*.jsonl, ~15 min)
+python -m trends.radar --compare minilm specter2 openai
+TRENDS_LLM=gpt-5.5 python -m trends.radar --build specter2
+python -m trends.radar --update                        # what the weekly workflow runs
+```
+
+**Limits:** a small daily sample (50 papers per day, not all of arXiv), so only strong shifts pass the corrected test; shares show what
+people write about, not why. Topic names are LLM-written. Weekly runs add papers to fixed topics; re-run `--build`
+when the field has moved.

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Research Radar · AI News Flashcards</title>
+  <meta name="description" content="Which AI research topics are rising or cooling, measured on six months of arXiv papers with an encoder, clustering and an LLM.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Research radar: where AI research is heading">
+  <meta property="og:description" content="Thousands of recent arXiv papers grouped into topics by meaning, with each topic's share tracked week by week.">
+  <meta property="og:image" content="https://harshavardhanpampana.github.io/ai-news-flashcards/og.png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="about.css?v=12">
+  <link rel="stylesheet" href="radar.css?v=5">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div class="brand">
+        <img src="icon.svg" alt="" width="34" height="34">
+        <div>
+          <h1>Research radar</h1>
+          <p class="muted" id="updated">Where AI research is heading, measured on arXiv</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="btn" href="about.html">How it works</a>
+        <a class="btn primary backlink" href="./" aria-label="Back to cards">←<span>&nbsp;Back to cards</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap about radar">
+    <section class="radar-intro">
+      <p class="radar-note" id="note">Loading…</p>
+      <div class="hero-stats" id="stats"></div>
+    </section>
+
+    <section>
+      <h2>Rising fastest</h2>
+      <p class="muted lead" id="chartLead">Each line is a topic's share of all new AI papers that week (3-week rolling average).</p>
+      <div class="panel wide chart-panel">
+        <ul class="legend" id="legend" aria-label="Chart legend"></ul>
+        <div class="chart" id="chart"></div>
+        <div class="tip" id="tip" role="status" hidden></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>All topics</h2>
+      <div class="radar-filters" role="group" aria-label="Show topics">
+        <button type="button" class="chip on" data-f="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-f="rising" aria-pressed="false">↑ Rising</button>
+        <button type="button" class="chip" data-f="cooling" aria-pressed="false">↓ Cooling</button>
+        <button type="button" class="chip" data-f="big" aria-pressed="false">Biggest</button>
+        <input type="search" id="tq" placeholder="Find a topic…" aria-label="Find a topic">
+      </div>
+      <div class="topics" id="topics" role="list"></div>
+    </section>
+
+    <section id="method">
+      <h2>How the radar works</h2>
+      <ol class="flow">
+        <li class="m enc"><span class="step">1</span><div><b>Collect <em>arXiv API</em></b><p id="mCollect">Every day, the newest papers in
+          cs.AI, cs.CL and cs.LG. Taking the same number each day keeps every week the same size, so a topic's share is comparable week to week.</p></div></li>
+        <li class="m enc"><span class="step">2</span><div><b>Embed <em>Encoder Transformer</em></b><p id="mEmbed">Each title and abstract becomes a vector.
+          Three encoders were compared (below) and the best one is used.</p></div></li>
+        <li class="m fnn"><span class="step">3</span><div><b>Find topics <em>UMAP + HDBSCAN</em></b><p>The vectors are reduced to 5 dimensions and dense
+          groups become topics. Nobody picks the number of topics. A paper that fits no group well stays unassigned instead of being forced in.</p></div></li>
+        <li class="m llm"><span class="step">4</span><div><b>Name them <em>LLM</em></b><p id="mName">c-TF-IDF picks each topic's distinctive words, and an LLM names
+          and summarises it from those words and its most typical papers.</p></div></li>
+        <li class="m hype"><span class="step">5</span><div><b>Measure the trend <em>Statistics</em></b><p id="mTrend">A Cochran–Armitage trend test checks whether a topic's
+          share moves steadily across all weeks. With dozens of topics some would look significant by luck, so results are corrected with
+          Benjamini–Hochberg (5% false discoveries). <b>Rising / Cooling</b> passed that correction and changed at least 1.25× between the
+          first and last weeks. <b>Possible rise / decline</b> is significant on its own and at least 1.25×, but not after the correction: an
+          early sign, not a finding.</p></div></li>
+        <li class="m dec"><span class="step">★</span><div><b>Every week <em>GitHub Actions</em></b><p>New papers are added to the topics they are closest to,
+          and the trends and the note at the top are refreshed. Topics are re-found from scratch when the data has grown a lot.</p></div></li>
+      </ol>
+      <div class="panel wide" id="compare"><h3>Which encoder groups papers best?</h3><p class="muted">Loading…</p></div>
+      <p class="muted small-note" id="caveat"></p>
+    </section>
+  </main>
+  <script src="radar.js?v=7"></script>
+</body>
+</html>
