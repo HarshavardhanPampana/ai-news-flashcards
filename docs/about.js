@@ -33,7 +33,7 @@ async function main() {
   // desktop: the same dateline between heavy and thin rules as the front page
   const daysAgo = stats?.updated ? Math.floor((Date.now() - Date.parse(stats.updated)) / 864e5) : null;
   $("aboutDateline").innerHTML = `<span>Eight AI models, one self-updating pipeline</span>
-    <span><b>${total.toLocaleString()}</b> cards · runs every 6 hours · $0 running cost</span>
+    <span><b>${total.toLocaleString()}</b> cards · updates about every 6 hours · $0 running cost</span>
     <span>${daysAgo == null ? "" : `Pipeline last ran ${daysAgo === 0 ? "today" : daysAgo === 1 ? "yesterday" : `${daysAgo} days ago`}`}</span>`;
 
   // model details

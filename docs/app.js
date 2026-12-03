@@ -153,7 +153,7 @@ async function load() {
   const latest = latestAdded = Math.max(0, ...cards.map((c) => ts(c.added)));
   const fresh = cards.filter(isNew).length;
   $("updated").innerHTML = latest
-    ? `Updated ${esc(ago(new Date(latest).toISOString()))}<span class="hide-sm"> · refreshes every 6 hours</span>` + (fresh ? ` · ${fresh} new since your last visit` : "")
+    ? `Updated ${esc(ago(new Date(latest).toISOString()))}<span class="hide-sm"> · updates about every 6 hours</span>` + (fresh ? ` · ${fresh} new since your last visit` : "")
     : "No cards yet";
   // The masthead dates the edition by the last pipeline run, not by today's date
   if (latest) {
@@ -208,7 +208,7 @@ function editionHTML(latest, fresh) {
   $("dateline").innerHTML =
     `<span>${d.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" })}</span>
      <span><b>${added.length}</b> new cards${top ? ` · <b>${top}</b> rated five stars` : ""} · ${sources} sources</span>
-     <span>Updated ${esc(ago(new Date(latest).toISOString()))} · refreshes every 6 hours</span>`;
+     <span>Updated ${esc(ago(new Date(latest).toISOString()))} · updates about every 6 hours</span>`;
   editionWhose = daysOld === 0 ? "today’s" : daysOld === 1 ? "yesterday’s"
     : daysOld < 7 ? `${$("editionName").textContent}’s` : `the ${$("editionName").textContent}`;
   editionTop = added.slice().sort((x, y) => (y.importance || 1) - (x.importance || 1)).slice(0, 10);
@@ -555,7 +555,7 @@ function watchMore() {
 }
 
 function emptyHTML() {
-  if (!cards.length) return `<div class="empty"><b>No cards yet</b>The scraper runs every 6 hours. Check back soon.</div>`;
+  if (!cards.length) return `<div class="empty"><b>No cards yet</b>The deck updates about every 6 hours. Check back soon.</div>`;
   if (state.review === "picked" && !Object.values(picks).includes("keep"))
     return `<div class="empty"><b>No picks yet</b>Press <b>Pick</b> (or <kbd>P</kbd>) and swipe right on the cards you want.</div>`;
   if (state.review === "due")

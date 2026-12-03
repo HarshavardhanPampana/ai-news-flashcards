@@ -30,7 +30,7 @@ News as flashcards, not a feed: every story is written to be learned and reviewe
 
 ## Operating Context
 
-- Content refreshes from a scheduled GitHub Actions pipeline (every 6 hours nominally, about twice a day in practice). The site shows when it was last updated; data can be a few days old.
+- Content refreshes from a scheduled GitHub Actions pipeline (checked every hour; it runs when the deck is 5+ hours old, about 4 times a day). The site shows when it was last updated; data can be a few days old.
 - About 300 stories scanned per run from 14–15 sources; about 40 cards added per run; the deck holds the latest 1,000 cards.
 - Visitors browse a grid of cards, flip them, mark them, and use study mode (one card at a time) and pick mode (swipe to keep or skip).
 - Current design work targets the desktop browser. The mobile layout exists and is deliberately left as it is for now.

@@ -38,10 +38,10 @@
 
     <section>
       <h2>The pipeline</h2>
-      <p class="muted lead">Every 6 hours a GitHub Actions job runs this pipeline on a free CPU machine. The site
+      <p class="muted lead">About every 6 hours a GitHub Actions job runs this pipeline on a free CPU machine. The site
         you're reading is a static page that loads the results.</p>
       <ol class="flow">
-        <li><span class="step">1</span><div><b>Fetch</b><p>About 300 new items each run (scheduled every 6 hours; GitHub usually manages 2–4 runs a day) from 25 sources. <b>Labs:</b> OpenAI, DeepMind, Google AI, Google Research,
+        <li><span class="step">1</span><div><b>Fetch</b><p>About 300 new items each run (the job checks every hour and runs when the deck is 5+ hours old, about 4 runs a day) from 25 sources. <b>Labs:</b> OpenAI, DeepMind, Google AI, Google Research,
           Microsoft Research, NVIDIA, Hugging Face, Apple ML, Meta, AWS, BAIR. <b>News:</b> TechCrunch, The Verge, Wired, MIT Tech Review,
           Ars Technica, IEEE Spectrum, The Decoder, Import AI. <b>Policy:</b> The Guardian, Politico Europe (AI stories only).
           <b>Research and open models:</b> arXiv, HF Daily Papers, HF Trending Models, Hacker News. Sites that disallow
@@ -157,6 +157,6 @@
         <b>Total cost: $0</b>. Everything runs on free tiers.</p>
     </section>
   </main>
-  <script src="about.js?v=9"></script>
+  <script src="about.js?v=10"></script>
 </body>
 </html>
