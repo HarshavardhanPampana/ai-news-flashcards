@@ -1,12 +1,9 @@
 name: generate-briefing
 
-# Runs right after each successful card update (and on demand): Kokoro-82M (text-to-speech) reads the latest
+# Started by update-flashcards whenever it commits new cards (and on demand): Kokoro-82M (text-to-speech) reads the latest
 # edition's top 5 stories into docs/briefing.m4a, so visitors get instant audio instead of generating it in
 # their browser (where the model runs slower than real time).
 on:
-  workflow_run:
-    workflows: [update-flashcards]
-    types: [completed]
   workflow_dispatch:
 
 permissions:

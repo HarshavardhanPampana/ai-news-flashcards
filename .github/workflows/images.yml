@@ -1,11 +1,8 @@
 name: generate-images
 
-# Runs right after each successful card update (and on demand): SD-Turbo makes cover images
+# Started by update-flashcards whenever it commits new cards (and on demand): SD-Turbo makes cover images
 # for the most important new cards.
 on:
-  workflow_run:
-    workflows: [update-flashcards]
-    types: [completed]
   workflow_dispatch:
     inputs:
       count:

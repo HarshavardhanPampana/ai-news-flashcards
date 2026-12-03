@@ -1030,3 +1030,24 @@ body.studying { overflow: hidden; }
   .brief-line { display: none; }
   .brief-ctl #briefPrev { display: none; }
 }
+
+/* ---------- Phone header: full title, labelled actions, all pages reachable ---------- */
+@media (max-width: 640px) {
+  .main-top .wrap.top-row { flex-wrap: wrap; row-gap: 8px; }
+  .main-top .brand { flex: 1 1 100%; }
+  .main-top .brand h1 { font-size: 1.15rem; white-space: normal; overflow: visible; }
+  .main-top .links-sm { display: flex; gap: 4px 16px; flex-wrap: wrap; }
+  .main-top .links-sm .how-sm { display: inline-flex; align-items: center; min-height: 32px; font-size: 13px; }
+  .main-top .top-actions { flex: 1 1 100%; gap: 6px; }
+  .main-top .top-actions .btn { width: auto; flex: 1 1 auto; padding: 0 8px; justify-content: center; }
+  .main-top .top-actions .btn.icon { flex: 0 0 40px; width: 40px; padding: 0; }
+  .main-top .top-actions .btn:not(.primary):not(.icon) { border-color: var(--line); }
+  .main-top .top-actions #askOpen svg, .main-top .top-actions #hypeOpen svg { display: none; }
+  .main-top .top-actions #askOpen span, .main-top .top-actions #hypeOpen span { display: inline; font-size: 13px; }
+  .main-top .top-actions #hypeOpen .hide-sm { display: inline; }
+}
+@media (max-width: 350px) {
+  .main-top .top-actions { gap: 4px; }
+  .main-top .top-actions .btn { padding: 0 6px; white-space: nowrap; }
+  .main-top .top-actions .btn span { font-size: 12.5px; }
+}

@@ -30,7 +30,7 @@ weekly: [Local decoders] Qwen 0.5B and 1.5B vs gpt-oss-120b on the same inputs �
 
 | Workflow | When | What |
 |---|---|---|
-| `update-flashcards` | every 6 h (GitHub runs it ~2×/day in practice) | fetch → ML → LLM → commit |
+| `update-flashcards` | checks hourly, runs when the deck is 5+ h old (GitHub skips some scheduled runs) | fetch → ML → LLM → commit |
 | `generate-images` | after each successful update | SD-Turbo images for up to 8 new top cards |
 | `generate-briefing` | after each successful update | Kokoro-82M voices the top 5 stories into `docs/briefing.m4a` (~0.5 MB, skipped if they haven't changed) |
 | `compare-models` | Mondays + on demand | 0.5B and 1.5B local decoders vs API model (15 new stories each per run, results accumulate) |

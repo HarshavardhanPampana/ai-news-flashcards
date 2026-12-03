@@ -1,20 +1,58 @@
 name: update-flashcards
 
+# GitHub often skips or delays scheduled runs, so this checks every hour and only does the work
+# when the deck is at least MIN_HOURS old. Manual runs ("Run workflow") always run.
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours (UTC); odd minute avoids peak queueing
+    - cron: "17 * * * *"     # hourly check (UTC); odd minute avoids peak queueing
   workflow_dispatch:          # adds a "Run workflow" button
 
 permissions:
   contents: write             # allow the job to push commits
-  actions: write              # allow the keep-alive step below to re-enable the scheduled workflows
+  actions: write              # start the image/briefing workflows and keep the schedules enabled
 
 concurrency:
   group: update-flashcards
   cancel-in-progress: false
 
+env:
+  MIN_HOURS: "5"              # scheduled runs skip if the last update is newer than this
+
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.age.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: docs/stats.json
+          sparse-checkout-cone-mode: false
+
+      - name: Is the deck old enough to update?
+        id: age
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "Manual run: updating."; echo "due=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, sys
+          from datetime import datetime, timezone
+          try:
+              updated = json.load(open("docs/stats.json"))["updated"]
+              age = (datetime.now(timezone.utc) - datetime.fromisoformat(updated.replace("Z", "+00:00"))).total_seconds() / 3600
+          except Exception as e:          # no stats yet, or unreadable: update
+              print(f"could not read the last update ({e}); updating", file=sys.stderr)
+              age = 1e9
+          due = age >= float(os.environ["MIN_HOURS"])
+          print(f"last update {age:.1f} h ago; {'updating' if due else 'skipping'}", file=sys.stderr)
+          print(f"due={'true' if due else 'false'}")
+          EOF
+
   run:
+    needs: check
+    if: needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -46,15 +84,31 @@ jobs:
         run: python -m scraper.prerender
 
       - name: Commit changes
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           for f in docs/cards.json docs/concepts.json docs/embeddings.json docs/stats.json docs/index.html data/seen.json data/compare_inputs.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
-          git diff --staged --quiet || git commit -m "chore: update flashcards"
+          if git diff --staged --quiet; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: update flashcards"
+            echo "committed=true" >> "$GITHUB_OUTPUT"
+          fi
           git pull --rebase
           git push
+
+      # Cover images and the audio briefing only need to run when there are new cards.
+      # (Started from here, not with workflow_run, so the hourly checks that skip don't start them.)
+      - name: Start the image and briefing workflows
+        if: steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run images.yml --ref main --repo "${{ github.repository }}"
+          gh workflow run briefing.yml --ref main --repo "${{ github.repository }}"
 
       # GitHub switches off scheduled workflows in public repos after 60 days without repo activity.
       # Re-enabling them through the API resets that timer, so the site keeps updating on its own.
@@ -63,6 +117,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for wf in update.yml images.yml compare.yml trends.yml; do
+          for wf in update.yml compare.yml trends.yml; do
             gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable" || true
           done

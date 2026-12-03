@@ -26,21 +26,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=44">
+  <link rel="stylesheet" href="style.css?v=46">
   <script>
     // apply saved theme before paint (no flash)
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
   </script>
 </head>
 <body>
-  <header class="top">
+  <header class="top main-top">
     <div class="wrap top-row">
       <div class="brand">
         <img src="icon.svg" alt="" width="34" height="34">
         <div>
           <h1>AI News Flashcards</h1>
           <p id="updated" class="muted">Loading…</p>
-          <a class="how-sm" href="about.html">How it works</a>
+          <nav class="links-sm" aria-label="More pages"><a class="how-sm" href="about.html">How it works</a><a class="how-sm" href="radar.html">Research radar</a></nav>
         </div>
       </div>
       <div class="top-actions">
@@ -196,7 +196,7 @@
       <p id="conceptMeta" class="concept-meta"></p>
       <h3>Stories that mention it</h3>
       <div id="conceptCards" class="concept-cards"></div>
-      <div class="concept-actions"><button type="button" class="btn primary" data-do="study-concept"></button></div>
+      <div class="concept-actions"><button type="button" class="btn primary" data-do="study-concept">Study these cards</button></div>
     </div>
   </div>
 
