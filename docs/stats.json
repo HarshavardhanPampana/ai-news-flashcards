@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-04T08:53:50+00:00",
+   "collected": 301,
+   "after_fuzzy": 219,
+   "after_semantic": 213,
+   "fuzzy_removed": 82,
+   "semantic_removed": 6,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 4,
+   "fulltext": 28,
+   "points_checked": 112,
+   "points_dropped": 4,
+   "llm_calls": 43,
+   "llm_tokens": 55636,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 521,
+   "ml": true
+  },
+  {
    "time": "2026-12-03T14:59:41+00:00",
    "collected": 289,
    "after_fuzzy": 208,
@@ -262,26 +284,62 @@
    "ml": true
   }
  ],
- "updated": "2026-12-03T14:59:41+00:00",
- "cards": 879,
+ "updated": "2026-12-04T08:53:50+00:00",
+ "cards": 839,
  "mlp": {
   "category": {
-   "accuracy": 0.777,
-   "baseline_majority": 0.614,
-   "n_train": 735,
-   "n_test": 184,
+   "accuracy": 0.761,
+   "baseline_majority": 0.625,
+   "n_train": 703,
+   "n_test": 176,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.793,
-   "baseline_majority": 0.69,
-   "n_train": 735,
-   "n_test": 184,
-   "params": 49796,
-   "within_1_star": 0.984
+   "accuracy": 0.727,
+   "baseline_majority": 0.631,
+   "n_train": 703,
+   "n_test": 176,
+   "params": 49925,
+   "within_1_star": 1.0
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
+   "similarity": 0.852,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
+   "similarity": 0.804,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
+   "matches": "Tidal will start banning AI-generated music next month",
+   "similarity": 0.939,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "similarity": 0.87,
+   "source": "Wired AI"
+  },
+  {
+   "new": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+   "matches": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "similarity": 0.829,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Let me be clear: AI is a national emergency | Bernie Sanders",
+   "matches": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "similarity": 0.81,
+   "source": "The Guardian AI"
+  },
   {
    "new": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
    "matches": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
@@ -317,60 +375,30 @@
    "matches": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
    "similarity": 0.823,
    "source": "The Guardian AI"
-  },
-  {
-   "new": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
-   "matches": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "similarity": 0.815,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
-   "matches": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "similarity": 0.805,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "matches": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-   "similarity": 0.842,
-   "source": "Google DeepMind"
-  },
-  {
-   "new": "Meta’s Muse Charm is officially on sale",
-   "matches": "Muse Charm launches this week, and it’s going on sale today",
-   "similarity": 0.837,
-   "source": "TechCrunch AI"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.939,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "Granite Docling V2: Technical Report",
-   "matches": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "similarity": 0.837,
-   "source": "HF Daily Papers"
   }
  ],
  "agreement": {
-  "cards": 325,
-  "category": 0.692,
-  "importance_exact": 0.751,
-  "importance_within_1": 0.972
+  "cards": 365,
+  "category": 0.693,
+  "importance_exact": 0.745,
+  "importance_within_1": 0.975
  },
  "hype": {
-  "cards": 879,
-  "hype_share": 0.106,
-  "mean_score": 0.11,
+  "cards": 839,
+  "hype_share": 0.101,
+  "mean_score": 0.106,
   "by_source": [
    {
     "source": "The Guardian AI",
     "cards": 1,
     "mean": 0.999,
     "hype_share": 1.0
+   },
+   {
+    "source": "Google AI",
+    "cards": 6,
+    "mean": 0.369,
+    "hype_share": 0.5
    },
    {
     "source": "Wired AI",
@@ -380,8 +408,8 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 54,
-    "mean": 0.352,
+    "cards": 45,
+    "mean": 0.349,
     "hype_share": 0.333
    },
    {
@@ -392,15 +420,9 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 93,
-    "mean": 0.222,
-    "hype_share": 0.215
-   },
-   {
-    "source": "Google AI",
-    "cards": 6,
-    "mean": 0.204,
-    "hype_share": 0.333
+    "cards": 88,
+    "mean": 0.229,
+    "hype_share": 0.216
    },
    {
     "source": "Ars Technica AI",
@@ -409,28 +431,28 @@
     "hype_share": 0.174
    },
    {
-    "source": "OpenAI",
-    "cards": 28,
-    "mean": 0.165,
-    "hype_share": 0.179
-   },
-   {
     "source": "Hacker News",
-    "cards": 54,
-    "mean": 0.154,
-    "hype_share": 0.148
+    "cards": 58,
+    "mean": 0.144,
+    "hype_share": 0.138
    },
    {
     "source": "NVIDIA",
-    "cards": 17,
-    "mean": 0.12,
-    "hype_share": 0.118
+    "cards": 15,
+    "mean": 0.136,
+    "hype_share": 0.133
+   },
+   {
+    "source": "OpenAI",
+    "cards": 26,
+    "mean": 0.131,
+    "hype_share": 0.154
    },
    {
     "source": "HF Daily Papers",
-    "cards": 352,
-    "mean": 0.071,
-    "hype_share": 0.068
+    "cards": 321,
+    "mean": 0.064,
+    "hype_share": 0.062
    },
    {
     "source": "HF Trending Models",
@@ -446,14 +468,14 @@
    },
    {
     "source": "arXiv",
-    "cards": 183,
+    "cards": 182,
     "mean": 0.023,
     "hype_share": 0.016
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 19,
-    "mean": 0.022,
+    "cards": 20,
+    "mean": 0.021,
     "hype_share": 0.0
    },
    {
@@ -464,40 +486,40 @@
    },
    {
     "source": "Politico Europe Tech",
-    "cards": 1,
+    "cards": 2,
+    "mean": 0.001,
+    "hype_share": 0.0
+   },
+   {
+    "source": "Apple ML Research",
+    "cards": 4,
     "mean": 0.001,
     "hype_share": 0.0
    },
    {
     "source": "Google Research",
-    "cards": 2,
+    "cards": 3,
     "mean": 0.001,
     "hype_share": 0.0
    },
    {
     "source": "Microsoft Research",
-    "cards": 2,
+    "cards": 1,
     "mean": 0.001,
     "hype_share": 0.0
    },
    {
     "source": "The Decoder",
-    "cards": 3,
-    "mean": 0.0,
-    "hype_share": 0.0
-   },
-   {
-    "source": "Apple ML Research",
-    "cards": 1,
+    "cards": 4,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 140,
-   "mean_title": 0.091,
-   "mean_headline": 0.088,
-   "llm_calmer": 0.214
+   "cards": 180,
+   "mean_title": 0.092,
+   "mean_headline": 0.089,
+   "llm_calmer": 0.167
   }
  }
 }
