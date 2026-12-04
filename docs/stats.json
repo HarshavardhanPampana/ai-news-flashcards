@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-04T18:07:35+00:00",
+   "collected": 294,
+   "after_fuzzy": 193,
+   "after_semantic": 191,
+   "fuzzy_removed": 101,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 3,
+   "fulltext": 33,
+   "points_checked": 139,
+   "points_dropped": 10,
+   "llm_calls": 43,
+   "llm_tokens": 60754,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 520,
+   "ml": true
+  },
+  {
    "time": "2026-12-04T08:53:50+00:00",
    "collected": 301,
    "after_fuzzy": 219,
@@ -284,26 +306,38 @@
    "ml": true
   }
  ],
- "updated": "2026-12-04T08:53:50+00:00",
- "cards": 839,
+ "updated": "2026-12-04T18:07:35+00:00",
+ "cards": 879,
  "mlp": {
   "category": {
-   "accuracy": 0.761,
+   "accuracy": 0.768,
    "baseline_majority": 0.625,
-   "n_train": 703,
-   "n_test": 176,
+   "n_train": 671,
+   "n_test": 168,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.727,
-   "baseline_majority": 0.631,
-   "n_train": 703,
-   "n_test": 176,
-   "params": 49925,
-   "within_1_star": 1.0
+   "accuracy": 0.72,
+   "baseline_majority": 0.673,
+   "n_train": 671,
+   "n_test": 168,
+   "params": 49796,
+   "within_1_star": 0.994
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
+   "similarity": 0.804,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "similarity": 0.87,
+   "source": "Wired AI"
+  },
   {
    "new": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
    "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
@@ -363,66 +397,54 @@
    "matches": "Muse Charm launches this week, and it’s going on sale today",
    "similarity": 0.853,
    "source": "The Decoder"
-  },
-  {
-   "new": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "matches": "Tidal will start banning AI-generated music next month",
-   "similarity": 0.939,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-   "matches": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "similarity": 0.823,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
-  "cards": 365,
-  "category": 0.693,
-  "importance_exact": 0.745,
-  "importance_within_1": 0.975
+  "cards": 405,
+  "category": 0.696,
+  "importance_exact": 0.736,
+  "importance_within_1": 0.968
  },
  "hype": {
-  "cards": 839,
-  "hype_share": 0.101,
-  "mean_score": 0.106,
+  "cards": 879,
+  "hype_share": 0.106,
+  "mean_score": 0.11,
   "by_source": [
    {
     "source": "The Guardian AI",
-    "cards": 1,
-    "mean": 0.999,
-    "hype_share": 1.0
-   },
-   {
-    "source": "Google AI",
-    "cards": 6,
-    "mean": 0.369,
-    "hype_share": 0.5
+    "cards": 3,
+    "mean": 0.653,
+    "hype_share": 0.667
    },
    {
     "source": "Wired AI",
-    "cards": 2,
-    "mean": 0.366,
+    "cards": 4,
+    "mean": 0.502,
     "hype_share": 0.5
    },
    {
+    "source": "Google AI",
+    "cards": 7,
+    "mean": 0.441,
+    "hype_share": 0.571
+   },
+   {
     "source": "The Verge AI",
-    "cards": 45,
-    "mean": 0.349,
-    "hype_share": 0.333
+    "cards": 46,
+    "mean": 0.363,
+    "hype_share": 0.348
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 17,
-    "mean": 0.303,
-    "hype_share": 0.294
+    "cards": 18,
+    "mean": 0.286,
+    "hype_share": 0.278
    },
    {
     "source": "TechCrunch AI",
-    "cards": 88,
-    "mean": 0.229,
-    "hype_share": 0.216
+    "cards": 91,
+    "mean": 0.242,
+    "hype_share": 0.231
    },
    {
     "source": "Ars Technica AI",
@@ -431,28 +453,40 @@
     "hype_share": 0.174
    },
    {
+    "source": "IEEE Spectrum AI",
+    "cards": 2,
+    "mean": 0.156,
+    "hype_share": 0.0
+   },
+   {
     "source": "Hacker News",
-    "cards": 58,
-    "mean": 0.144,
-    "hype_share": 0.138
+    "cards": 59,
+    "mean": 0.142,
+    "hype_share": 0.136
    },
    {
     "source": "NVIDIA",
-    "cards": 15,
-    "mean": 0.136,
-    "hype_share": 0.133
+    "cards": 16,
+    "mean": 0.127,
+    "hype_share": 0.125
    },
    {
     "source": "OpenAI",
-    "cards": 26,
-    "mean": 0.131,
-    "hype_share": 0.154
+    "cards": 27,
+    "mean": 0.126,
+    "hype_share": 0.148
    },
    {
     "source": "HF Daily Papers",
-    "cards": 321,
-    "mean": 0.064,
-    "hype_share": 0.062
+    "cards": 331,
+    "mean": 0.065,
+    "hype_share": 0.063
+   },
+   {
+    "source": "Hugging Face Blog",
+    "cards": 25,
+    "mean": 0.057,
+    "hype_share": 0.04
    },
    {
     "source": "HF Trending Models",
@@ -468,15 +502,9 @@
    },
    {
     "source": "arXiv",
-    "cards": 182,
+    "cards": 185,
     "mean": 0.023,
     "hype_share": 0.016
-   },
-   {
-    "source": "Hugging Face Blog",
-    "cards": 20,
-    "mean": 0.021,
-    "hype_share": 0.0
    },
    {
     "source": "Google DeepMind",
@@ -485,20 +513,14 @@
     "hype_share": 0.0
    },
    {
-    "source": "Politico Europe Tech",
-    "cards": 2,
-    "mean": 0.001,
-    "hype_share": 0.0
-   },
-   {
     "source": "Apple ML Research",
-    "cards": 4,
+    "cards": 5,
     "mean": 0.001,
     "hype_share": 0.0
    },
    {
     "source": "Google Research",
-    "cards": 3,
+    "cards": 4,
     "mean": 0.001,
     "hype_share": 0.0
    },
@@ -510,16 +532,22 @@
    },
    {
     "source": "The Decoder",
-    "cards": 4,
+    "cards": 8,
+    "mean": 0.0,
+    "hype_share": 0.0
+   },
+   {
+    "source": "Politico Europe Tech",
+    "cards": 3,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 180,
-   "mean_title": 0.092,
-   "mean_headline": 0.089,
-   "llm_calmer": 0.167
+   "cards": 220,
+   "mean_title": 0.113,
+   "mean_headline": 0.105,
+   "llm_calmer": 0.168
   }
  }
 }
