@@ -1,92 +1,92 @@
 {
- "key": "f99b91fb42b4",
- "made": "2026-12-03T15:04:27+00:00",
- "latest_added": "2026-12-03T14:59:05.916495+00:00",
+ "key": "ccd3af54e707",
+ "made": "2026-12-04T08:54:44+00:00",
+ "latest_added": "2026-12-04T08:53:14.160705+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=c46a02fe6c",
- "bytes": 555619,
- "duration": 134.0,
- "generate_seconds": 65.1,
+ "file": "briefing.m4a?v=99e72a2cf2",
+ "bytes": 521307,
+ "duration": 125.73,
+ "generate_seconds": 26.3,
  "cards": [
-  "2b610145c9bee637",
-  "1386aadd75d8fa8a",
-  "e6c793b38b6bcd33",
-  "5568840391b08b4b",
-  "888da600537d7b6f"
+  "c794660dc50f3523",
+  "eb8cf1f971d13e98",
+  "ce5a5399d02a7f83",
+  "386f9e1a00807ab0",
+  "4122f6e3165d7ab7"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Thursday, December 3. Here are the top five stories.",
+   "text": "AI News Flashcards, Friday, December 4. Here are the top five stories.",
    "start": 0.2,
-   "end": 4.96
+   "end": 4.91
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. Google DeepMind unveils CellGemma, an AI model that maps active human genes to predict drug and immune signal effects on cells.",
-   "start": 5.71,
-   "end": 16.8
+   "text": "Story one, from Hugging Face Blog. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model.",
+   "start": 5.66,
+   "end": 13.47
   },
   {
    "story": 0,
-   "text": "DeepMind released CellGemma, an open-source model that simulates how drugs, cytokines and CRISPR edits change gene activity in human cells, enabling virtual pre-testing of compounds and aiding cancer immunotherapy research.",
-   "start": 17.1,
-   "end": 32.42
+   "text": "Hugging Face released Molmo 3, an open-weight vision-language model that adds depth, surface-orientation and 3-D grounding abilities, outperforming closed and open competitors on spatial tasks.",
+   "start": 13.77,
+   "end": 26.68
   },
   {
    "story": 1,
-   "text": "Story two, from The Verge AI. Google launches Gemini 4 Live, a faster voice model with proactive video capabilities.",
-   "start": 33.17,
-   "end": 41.34
+   "text": "Story two, from Google Research. Introducing MedGemma 2: Our most capable open model for health AI developers.",
+   "start": 27.43,
+   "end": 35.19
   },
   {
    "story": 1,
-   "text": "Google's Gemini 4 Live voice AI is three times faster than its predecessor and can analyze live video feeds to alert users of changes, targeting assistive and smart-glass applications.",
-   "start": 41.64,
-   "end": 54.37
+   "text": "Google released MedGemma 2, an open, compute-efficient foundation model for healthcare that adds native medical tool calling, supports edge and server deployments, and is available for fine-tuning via major AI ecosystems.",
+   "start": 35.49,
+   "end": 50.47
   },
   {
    "story": 2,
-   "text": "Story three, from The Decoder. Mistral AI applies language model architecture to vehicle crash physics.",
-   "start": 55.12,
-   "end": 61.99
+   "text": "Story three, from Apple ML Research. FastFrames: Video Generation at Interactive Latency.",
+   "start": 51.22,
+   "end": 57.71
   },
   {
    "story": 2,
-   "text": "Mistral AI unveiled Crashtral, a transformer-based physics foundation model that predicts frontal vehicle crash deformations in seconds, aiming to speed up early-stage automotive design and will release its weights publicly in 2027.",
-   "start": 62.29,
-   "end": 78.38
+   "text": "FastFrames introduces fast autoregressive video diffusion models that achieve interactive-latency video generation (≈30 ms per frame) on a single GPU while preserving quality, by replacing costly components like VAE decoding and KV-cache updates with lightweight alternatives.",
+   "start": 58.01,
+   "end": 78.1
   },
   {
    "story": 3,
-   "text": "Story four, from Google DeepMind. Google DeepMind launches CellGemma, an open foundation model for predicting cellular responses to treatments.",
-   "start": 79.13,
-   "end": 88.77
+   "text": "Story four, from Hacker News. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model.",
+   "start": 78.85,
+   "end": 86.15
   },
   {
    "story": 3,
-   "text": "CellGemma is a lightweight, open foundation model that predicts how human cells react to drugs, cytokines, CRISPR edits, and real-world treatments, enabling fast, affordable virtual screening for cancer research.",
-   "start": 89.07,
-   "end": 102.83
+   "text": "MiniMax-M4 is a 2.74-trillion-parameter open-weight MoE model with 66 B active parameters per token, a 1 M-token context window, and hardware-aware optimizations for efficient training and inference.",
+   "start": 86.45,
+   "end": 101.96
   },
   {
    "story": 4,
-   "text": "Story five, from HF Trending Models. Amazon-FMR releases Ergo, an open text generation model trending on Hugging Face.",
-   "start": 103.58,
-   "end": 112.29
+   "text": "Story five, from arXiv. RAPID: How to distill models in-domain (fast).",
+   "start": 102.71,
+   "end": 107.44
   },
   {
    "story": 4,
-   "text": "Amazon introduced Ergo, a 1.1-trillion-parameter mixture-of-experts open-weights model for software engineering and agentic workflows, offering fast token generation, a 1 M-token context window, and built-in safety features on Amazon Bedrock.",
-   "start": 112.59,
-   "end": 129.59
+   "text": "A new recipe called RAPID enables fast, low-compute distillation of vision foundation models into compact specialists for specific domains, achieving state-of-the-art performance with up to 5 times less compute.",
+   "start": 107.74,
+   "end": 121.31
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 130.34,
-   "end": 133.6
+   "start": 122.06,
+   "end": 125.33
   }
  ]
 }
