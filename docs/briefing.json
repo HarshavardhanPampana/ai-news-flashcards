@@ -1,19 +1,19 @@
 {
- "key": "ccd3af54e707",
- "made": "2026-12-04T08:54:44+00:00",
- "latest_added": "2026-12-04T08:53:14.160705+00:00",
+ "key": "b8cc87924b36",
+ "made": "2026-12-04T18:08:57+00:00",
+ "latest_added": "2026-12-04T18:06:59.517984+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=99e72a2cf2",
- "bytes": 521307,
- "duration": 125.73,
- "generate_seconds": 26.3,
+ "file": "briefing.m4a?v=47476eb3b6",
+ "bytes": 580595,
+ "duration": 140.32,
+ "generate_seconds": 53.9,
  "cards": [
-  "c794660dc50f3523",
-  "eb8cf1f971d13e98",
-  "ce5a5399d02a7f83",
-  "386f9e1a00807ab0",
-  "4122f6e3165d7ab7"
+  "2ad3ebcebe877cff",
+  "5383725d35cfcbd8",
+  "a85eb922c39cec23",
+  "89c5d2b005a4a44c",
+  "37e2b0d2c2bfc499"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Hugging Face Blog. Molmo 3: Bringing 3D understanding and grounding to an open vision-language model.",
+   "text": "Story one, from IEEE Spectrum AI. Anthropic AI Claude Claims Proof of the Riemann Hypothesis.",
    "start": 5.66,
-   "end": 13.47
+   "end": 12.75
   },
   {
    "story": 0,
-   "text": "Hugging Face released Molmo 3, an open-weight vision-language model that adds depth, surface-orientation and 3-D grounding abilities, outperforming closed and open competitors on spatial tasks.",
-   "start": 13.77,
-   "end": 26.68
+   "text": "Anthropic mathematician Levent Alpöge and Claude AI released a formal Lean proof of the Riemann hypothesis, which was quickly verified by the community using massive parallel computing.",
+   "start": 13.05,
+   "end": 25.31
   },
   {
    "story": 1,
-   "text": "Story two, from Google Research. Introducing MedGemma 2: Our most capable open model for health AI developers.",
-   "start": 27.43,
-   "end": 35.19
+   "text": "Story two, from The Decoder. Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them.",
+   "start": 26.06,
+   "end": 36.2
   },
   {
    "story": 1,
-   "text": "Google released MedGemma 2, an open, compute-efficient foundation model for healthcare that adds native medical tool calling, supports edge and server deployments, and is available for fine-tuning via major AI ecosystems.",
-   "start": 35.49,
-   "end": 50.47
+   "text": "Bill Gates cautions that AI-generated code will soon both enable and help defend against a surge of cyberattacks on critical infrastructure, urging global oversight, regulatory action, and early-warning systems.",
+   "start": 36.5,
+   "end": 50.43
   },
   {
    "story": 2,
-   "text": "Story three, from Apple ML Research. FastFrames: Video Generation at Interactive Latency.",
-   "start": 51.22,
-   "end": 57.71
+   "text": "Story three, from The Decoder. Alibaba releases open Qwen4-35B-A3B model costing $0.55 per task.",
+   "start": 51.18,
+   "end": 61.2
   },
   {
    "story": 2,
-   "text": "FastFrames introduces fast autoregressive video diffusion models that achieve interactive-latency video generation (≈30 ms per frame) on a single GPU while preserving quality, by replacing costly components like VAE decoding and KV-cache updates with lightweight alternatives.",
-   "start": 58.01,
-   "end": 78.1
+   "text": "Alibaba's new open-source Qwen4-35B-A3B runs long-agent tasks for $0.55, about six times cheaper than its predecessor, while supporting up to 1 million tokens and image input.",
+   "start": 61.5,
+   "end": 76.42
   },
   {
    "story": 3,
-   "text": "Story four, from Hacker News. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model.",
-   "start": 78.85,
-   "end": 86.15
+   "text": "Story four, from Hugging Face Blog. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs.",
+   "start": 77.17,
+   "end": 84.21
   },
   {
    "story": 3,
-   "text": "MiniMax-M4 is a 2.74-trillion-parameter open-weight MoE model with 66 B active parameters per token, a 1 M-token context window, and hardware-aware optimizations for efficient training and inference.",
-   "start": 86.45,
-   "end": 101.96
+   "text": "Tether AI Research launches VisionPsy2-850M and VisionPsy2-490M, sub-1B-parameter vision-language models that set new accuracy-per-parameter records while running on-device in under 4 seconds with low memory usage.",
+   "start": 84.51,
+   "end": 102.02
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. RAPID: How to distill models in-domain (fast).",
-   "start": 102.71,
-   "end": 107.44
+   "text": "Story five, from Google AI. Google AI November 2026 announcements: Gemini 4 series, Genie 4, Omni 1.2 Flash, TPU expansion, AlphaGenome.",
+   "start": 102.77,
+   "end": 115.74
   },
   {
    "story": 4,
-   "text": "A new recipe called RAPID enables fast, low-compute distillation of vision foundation models into compact specialists for specific domains, achieving state-of-the-art performance with up to 5 times less compute.",
-   "start": 107.74,
-   "end": 121.31
+   "text": "Google unveiled three new Gemini 4 models (Neon, Carbon, Hydrogen) for fast, deep reasoning tasks, opened Genie 4 for real-time world generation, released Omni 1.2 Flash for longer AI videos, expanded its TPU lineup, and highlighted AlphaGenome for disease research.",
+   "start": 116.04,
+   "end": 135.9
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 122.06,
-   "end": 125.33
+   "start": 136.65,
+   "end": 139.92
   }
  ]
 }
