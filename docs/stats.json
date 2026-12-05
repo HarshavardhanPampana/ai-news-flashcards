@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-05T09:13:40+00:00",
+   "collected": 299,
+   "after_fuzzy": 128,
+   "after_semantic": 127,
+   "fuzzy_removed": 171,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 3,
+   "fulltext": 26,
+   "points_checked": 100,
+   "points_dropped": 5,
+   "llm_calls": 43,
+   "llm_tokens": 51903,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 522,
+   "ml": true
+  },
+  {
    "time": "2026-12-05T01:07:53+00:00",
    "collected": 296,
    "after_fuzzy": 161,
@@ -328,26 +350,32 @@
    "ml": true
   }
  ],
- "updated": "2026-12-05T01:07:53+00:00",
+ "updated": "2026-12-05T09:13:40+00:00",
  "cards": 879,
  "mlp": {
   "category": {
-   "accuracy": 0.79,
-   "baseline_majority": 0.614,
+   "accuracy": 0.767,
+   "baseline_majority": 0.602,
    "n_train": 703,
    "n_test": 176,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.795,
-   "baseline_majority": 0.653,
+   "accuracy": 0.739,
+   "baseline_majority": 0.631,
    "n_train": 703,
    "n_test": 176,
    "params": 49925,
-   "within_1_star": 0.989
+   "within_1_star": 0.994
   }
  },
  "semantic_examples": [
+  {
+   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "similarity": 0.87,
+   "source": "Wired AI"
+  },
   {
    "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
@@ -413,35 +441,23 @@
    "matches": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "similarity": 0.853,
    "source": "The Decoder"
-  },
-  {
-   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "matches": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "similarity": 0.813,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
-  "cards": 445,
-  "category": 0.692,
-  "importance_exact": 0.724,
+  "cards": 485,
+  "category": 0.687,
+  "importance_exact": 0.728,
   "importance_within_1": 0.969
  },
  "hype": {
   "cards": 879,
-  "hype_share": 0.108,
-  "mean_score": 0.112,
+  "hype_share": 0.111,
+  "mean_score": 0.116,
   "by_source": [
    {
     "source": "The Guardian AI",
-    "cards": 5,
-    "mean": 0.75,
-    "hype_share": 0.8
-   },
-   {
-    "source": "Wired AI",
-    "cards": 4,
-    "mean": 0.502,
+    "cards": 10,
+    "mean": 0.476,
     "hype_share": 0.5
    },
    {
@@ -451,52 +467,64 @@
     "hype_share": 0.571
    },
    {
-    "source": "IEEE Spectrum AI",
-    "cards": 3,
-    "mean": 0.437,
-    "hype_share": 0.333
+    "source": "Wired AI",
+    "cards": 5,
+    "mean": 0.413,
+    "hype_share": 0.4
    },
    {
     "source": "The Verge AI",
-    "cards": 43,
-    "mean": 0.388,
-    "hype_share": 0.372
+    "cards": 44,
+    "mean": 0.379,
+    "hype_share": 0.364
+   },
+   {
+    "source": "IEEE Spectrum AI",
+    "cards": 5,
+    "mean": 0.264,
+    "hype_share": 0.2
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 19,
-    "mean": 0.271,
-    "hype_share": 0.263
+    "cards": 20,
+    "mean": 0.258,
+    "hype_share": 0.25
    },
    {
     "source": "TechCrunch AI",
-    "cards": 94,
-    "mean": 0.224,
-    "hype_share": 0.213
+    "cards": 98,
+    "mean": 0.215,
+    "hype_share": 0.204
    },
    {
     "source": "Ars Technica AI",
-    "cards": 23,
-    "mean": 0.183,
-    "hype_share": 0.174
+    "cards": 26,
+    "mean": 0.2,
+    "hype_share": 0.192
    },
    {
     "source": "OpenAI",
-    "cards": 26,
-    "mean": 0.131,
-    "hype_share": 0.154
+    "cards": 25,
+    "mean": 0.136,
+    "hype_share": 0.16
+   },
+   {
+    "source": "Politico Europe Tech",
+    "cards": 7,
+    "mean": 0.133,
+    "hype_share": 0.143
    },
    {
     "source": "Hacker News",
-    "cards": 61,
-    "mean": 0.121,
-    "hype_share": 0.115
+    "cards": 62,
+    "mean": 0.119,
+    "hype_share": 0.113
    },
    {
     "source": "The Decoder",
-    "cards": 9,
-    "mean": 0.111,
-    "hype_share": 0.111
+    "cards": 10,
+    "mean": 0.1,
+    "hype_share": 0.1
    },
    {
     "source": "NVIDIA",
@@ -506,8 +534,8 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 317,
-    "mean": 0.065,
+    "cards": 316,
+    "mean": 0.066,
     "hype_share": 0.063
    },
    {
@@ -523,16 +551,16 @@
     "hype_share": 0.0
    },
    {
+    "source": "arXiv",
+    "cards": 165,
+    "mean": 0.031,
+    "hype_share": 0.024
+   },
+   {
     "source": "BAIR Blog",
     "cards": 11,
     "mean": 0.026,
     "hype_share": 0.0
-   },
-   {
-    "source": "arXiv",
-    "cards": 187,
-    "mean": 0.025,
-    "hype_share": 0.021
    },
    {
     "source": "Meta Engineering (ML)",
@@ -565,17 +593,17 @@
     "hype_share": 0.0
    },
    {
-    "source": "Politico Europe Tech",
-    "cards": 3,
+    "source": "AWS Machine Learning",
+    "cards": 1,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 260,
-   "mean_title": 0.12,
-   "mean_headline": 0.115,
-   "llm_calmer": 0.173
+   "cards": 300,
+   "mean_title": 0.124,
+   "mean_headline": 0.12,
+   "llm_calmer": 0.16
   }
  }
 }
