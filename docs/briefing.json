@@ -1,92 +1,92 @@
 {
- "key": "b8cc87924b36",
- "made": "2026-12-04T18:08:57+00:00",
- "latest_added": "2026-12-04T18:06:59.517984+00:00",
+ "key": "f26a833061ee",
+ "made": "2026-12-05T01:09:07+00:00",
+ "latest_added": "2026-12-05T01:07:17.684158+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=47476eb3b6",
- "bytes": 580595,
- "duration": 140.32,
- "generate_seconds": 53.9,
+ "file": "briefing.m4a?v=dcdf632bda",
+ "bytes": 537737,
+ "duration": 130.1,
+ "generate_seconds": 49.1,
  "cards": [
-  "2ad3ebcebe877cff",
-  "5383725d35cfcbd8",
-  "a85eb922c39cec23",
-  "89c5d2b005a4a44c",
-  "37e2b0d2c2bfc499"
+  "4f4cd8230eaabfd1",
+  "5633b5e86b83d7d9",
+  "dbb2285f26a4166a",
+  "cbf572e2b47e658f",
+  "360a34154f388d1c"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Friday, December 4. Here are the top five stories.",
+   "text": "AI News Flashcards, Saturday, December 5. Here are the top five stories.",
    "start": 0.2,
-   "end": 4.91
+   "end": 4.98
   },
   {
    "story": 0,
-   "text": "Story one, from IEEE Spectrum AI. Anthropic AI Claude Claims Proof of the Riemann Hypothesis.",
-   "start": 5.66,
-   "end": 12.75
+   "text": "Story one, from NVIDIA. 'What Matters Is Doing It': DOE's Genesis Mission's First Year with NVIDIA.",
+   "start": 5.73,
+   "end": 12.13
   },
   {
    "story": 0,
-   "text": "Anthropic mathematician Levent Alpöge and Claude AI released a formal Lean proof of the Riemann hypothesis, which was quickly verified by the community using massive parallel computing.",
-   "start": 13.05,
-   "end": 25.31
+   "text": "The DOE's Genesis Mission, backed by a $2.5 B consortium including NVIDIA, is using open AI models and agents to accelerate scientific research such as fusion reactor simulation and quantum computing, aiming to turn weeks of work into days.",
+   "start": 12.43,
+   "end": 29.82
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them.",
-   "start": 26.06,
-   "end": 36.2
+   "text": "Story two, from NVIDIA. NVIDIA's Kari Briski: Open Models Are Driving a 'Fundamental Shift in Developing and Building Software'.",
+   "start": 30.57,
+   "end": 39.14
   },
   {
    "story": 1,
-   "text": "Bill Gates cautions that AI-generated code will soon both enable and help defend against a surge of cyberattacks on critical infrastructure, urging global oversight, regulatory action, and early-warning systems.",
-   "start": 36.5,
-   "end": 50.43
+   "text": "NVIDIA highlights how open models enable adaptable AI agents, introduces new model families (BioNeMo, Nemotron 4, Nemotron 3.5 Decision) and tools (Model Risk Bench, Agent Toolkit) to accelerate domain-specific intelligence and safe deployment.",
+   "start": 39.44,
+   "end": 58.04
   },
   {
    "story": 2,
-   "text": "Story three, from The Decoder. Alibaba releases open Qwen4-35B-A3B model costing $0.55 per task.",
-   "start": 51.18,
-   "end": 61.2
+   "text": "Story three, from Hugging Face Blog. Welcome Qwen 4: Cutting-edge intelligence on-device.",
+   "start": 58.79,
+   "end": 64.79
   },
   {
    "story": 2,
-   "text": "Alibaba's new open-source Qwen4-35B-A3B runs long-agent tasks for $0.55, about six times cheaper than its predecessor, while supporting up to 1 million tokens and image input.",
-   "start": 61.5,
-   "end": 76.42
+   "text": "Alibaba's Qwen4-35B-A3B, a multimodal Mixture-of-Experts model with a 1M-token context window, is now available on Hugging Face with day-0 support across major inference libraries.",
+   "start": 65.09,
+   "end": 80.06
   },
   {
    "story": 3,
-   "text": "Story four, from Hugging Face Blog. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs.",
-   "start": 77.17,
-   "end": 84.21
+   "text": "Story four, from Meta Engineering (ML). Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L.",
+   "start": 80.81,
+   "end": 89.22
   },
   {
    "story": 3,
-   "text": "Tether AI Research launches VisionPsy2-850M and VisionPsy2-490M, sub-1B-parameter vision-language models that set new accuracy-per-parameter records while running on-device in under 4 seconds with low memory usage.",
-   "start": 84.51,
-   "end": 102.02
+   "text": "Meta researchers used advanced AI models to improve cryptanalysis of the AEGIS-128L cipher, achieving deeper attacks with far less data while confirming the full-strength cipher remains secure.",
+   "start": 89.52,
+   "end": 103.26
   },
   {
    "story": 4,
-   "text": "Story five, from Google AI. Google AI November 2026 announcements: Gemini 4 series, Genie 4, Omni 1.2 Flash, TPU expansion, AlphaGenome.",
-   "start": 102.77,
-   "end": 115.74
+   "text": "Story five, from arXiv. SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning.",
+   "start": 104.01,
+   "end": 110.58
   },
   {
    "story": 4,
-   "text": "Google unveiled three new Gemini 4 models (Neon, Carbon, Hydrogen) for fast, deep reasoning tasks, opened Genie 4 for real-time world generation, released Omni 1.2 Flash for longer AI videos, expanded its TPU lineup, and highlighted AlphaGenome for disease research.",
-   "start": 116.04,
-   "end": 135.9
+   "text": "SuGA is an online post-training framework that aligns gradients across tasks, dramatically closing the performance gap between multi-task policies and task-specific specialists in contact-rich robot manipulation.",
+   "start": 110.88,
+   "end": 125.68
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 136.65,
-   "end": 139.92
+   "start": 126.43,
+   "end": 129.7
   }
  ]
 }
