@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-05T18:08:18+00:00",
+   "collected": 296,
+   "after_fuzzy": 99,
+   "after_semantic": 96,
+   "fuzzy_removed": 197,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 29,
+   "points_checked": 126,
+   "points_dropped": 6,
+   "llm_calls": 43,
+   "llm_tokens": 56995,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 516,
+   "ml": true
+  },
+  {
    "time": "2026-12-05T09:13:40+00:00",
    "collected": 299,
    "after_fuzzy": 128,
@@ -350,26 +372,44 @@
    "ml": true
   }
  ],
- "updated": "2026-12-05T09:13:40+00:00",
- "cards": 879,
+ "updated": "2026-12-05T18:08:18+00:00",
+ "cards": 919,
  "mlp": {
   "category": {
-   "accuracy": 0.767,
-   "baseline_majority": 0.602,
+   "accuracy": 0.784,
+   "baseline_majority": 0.58,
    "n_train": 703,
    "n_test": 176,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.739,
-   "baseline_majority": 0.631,
+   "accuracy": 0.812,
+   "baseline_majority": 0.682,
    "n_train": 703,
    "n_test": 176,
    "params": 49925,
-   "within_1_star": 0.994
+   "within_1_star": 0.989
   }
  },
  "semantic_examples": [
+  {
+   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "similarity": 0.87,
+   "source": "Wired AI"
+  },
+  {
+   "new": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+   "matches": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+   "similarity": 0.829,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
+   "similarity": 0.875,
+   "source": "The Decoder"
+  },
   {
    "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
    "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -423,42 +463,24 @@
    "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
    "similarity": 0.87,
    "source": "Wired AI"
-  },
-  {
-   "new": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-   "matches": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "similarity": 0.829,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "matches": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "similarity": 0.81,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "matches": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "similarity": 0.853,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
-  "cards": 485,
-  "category": 0.687,
-  "importance_exact": 0.728,
-  "importance_within_1": 0.969
+  "cards": 525,
+  "category": 0.691,
+  "importance_exact": 0.72,
+  "importance_within_1": 0.968
  },
  "hype": {
-  "cards": 879,
-  "hype_share": 0.111,
-  "mean_score": 0.116,
+  "cards": 919,
+  "hype_share": 0.113,
+  "mean_score": 0.117,
   "by_source": [
    {
-    "source": "The Guardian AI",
-    "cards": 10,
-    "mean": 0.476,
-    "hype_share": 0.5
+    "source": "Wired AI",
+    "cards": 9,
+    "mean": 0.454,
+    "hype_share": 0.444
    },
    {
     "source": "Google AI",
@@ -467,16 +489,16 @@
     "hype_share": 0.571
    },
    {
-    "source": "Wired AI",
-    "cards": 5,
-    "mean": 0.413,
-    "hype_share": 0.4
+    "source": "The Verge AI",
+    "cards": 48,
+    "mean": 0.368,
+    "hype_share": 0.354
    },
    {
-    "source": "The Verge AI",
-    "cards": 44,
-    "mean": 0.379,
-    "hype_share": 0.364
+    "source": "The Guardian AI",
+    "cards": 19,
+    "mean": 0.359,
+    "hype_share": 0.368
    },
    {
     "source": "IEEE Spectrum AI",
@@ -492,39 +514,33 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 98,
-    "mean": 0.215,
-    "hype_share": 0.204
+    "cards": 99,
+    "mean": 0.213,
+    "hype_share": 0.202
    },
    {
     "source": "Ars Technica AI",
-    "cards": 26,
-    "mean": 0.2,
-    "hype_share": 0.192
+    "cards": 29,
+    "mean": 0.18,
+    "hype_share": 0.172
    },
    {
     "source": "OpenAI",
-    "cards": 25,
-    "mean": 0.136,
-    "hype_share": 0.16
-   },
-   {
-    "source": "Politico Europe Tech",
-    "cards": 7,
-    "mean": 0.133,
-    "hype_share": 0.143
+    "cards": 26,
+    "mean": 0.131,
+    "hype_share": 0.154
    },
    {
     "source": "Hacker News",
-    "cards": 62,
+    "cards": 63,
     "mean": 0.119,
-    "hype_share": 0.113
+    "hype_share": 0.111
    },
    {
-    "source": "The Decoder",
-    "cards": 10,
-    "mean": 0.1,
-    "hype_share": 0.1
+    "source": "Politico Europe Tech",
+    "cards": 8,
+    "mean": 0.117,
+    "hype_share": 0.125
    },
    {
     "source": "NVIDIA",
@@ -533,10 +549,16 @@
     "hype_share": 0.095
    },
    {
+    "source": "The Decoder",
+    "cards": 13,
+    "mean": 0.081,
+    "hype_share": 0.077
+   },
+   {
     "source": "HF Daily Papers",
-    "cards": 316,
-    "mean": 0.066,
-    "hype_share": 0.063
+    "cards": 325,
+    "mean": 0.067,
+    "hype_share": 0.065
    },
    {
     "source": "Hugging Face Blog",
@@ -552,7 +574,7 @@
    },
    {
     "source": "arXiv",
-    "cards": 165,
+    "cards": 168,
     "mean": 0.031,
     "hype_share": 0.024
    },
@@ -576,8 +598,8 @@
    },
    {
     "source": "Apple ML Research",
-    "cards": 5,
-    "mean": 0.001,
+    "cards": 6,
+    "mean": 0.002,
     "hype_share": 0.0
    },
    {
@@ -600,10 +622,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 300,
-   "mean_title": 0.124,
-   "mean_headline": 0.12,
-   "llm_calmer": 0.16
+   "cards": 340,
+   "mean_title": 0.128,
+   "mean_headline": 0.124,
+   "llm_calmer": 0.171
   }
  }
 }
