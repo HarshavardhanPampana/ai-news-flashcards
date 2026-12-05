@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-05T01:07:53+00:00",
+   "collected": 296,
+   "after_fuzzy": 161,
+   "after_semantic": 159,
+   "fuzzy_removed": 135,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 3,
+   "fulltext": 30,
+   "points_checked": 121,
+   "points_dropped": 6,
+   "llm_calls": 43,
+   "llm_tokens": 58579,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 522,
+   "ml": true
+  },
+  {
    "time": "2026-12-04T18:07:35+00:00",
    "collected": 294,
    "after_fuzzy": 193,
@@ -306,26 +328,38 @@
    "ml": true
   }
  ],
- "updated": "2026-12-04T18:07:35+00:00",
+ "updated": "2026-12-05T01:07:53+00:00",
  "cards": 879,
  "mlp": {
   "category": {
-   "accuracy": 0.768,
-   "baseline_majority": 0.625,
-   "n_train": 671,
-   "n_test": 168,
+   "accuracy": 0.79,
+   "baseline_majority": 0.614,
+   "n_train": 703,
+   "n_test": 176,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.72,
-   "baseline_majority": 0.673,
-   "n_train": 671,
-   "n_test": 168,
-   "params": 49796,
-   "within_1_star": 0.994
+   "accuracy": 0.795,
+   "baseline_majority": 0.653,
+   "n_train": 703,
+   "n_test": 176,
+   "params": 49925,
+   "within_1_star": 0.989
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
+   "similarity": 0.804,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "similarity": 0.87,
+   "source": "Wired AI"
+  },
   {
    "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
@@ -385,36 +419,24 @@
    "matches": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "similarity": 0.813,
    "source": "Ars Technica AI"
-  },
-  {
-   "new": "Meta’s Muse Charm is officially on sale",
-   "matches": "Muse Charm launches this week, and it’s going on sale today",
-   "similarity": 0.872,
-   "source": "TechCrunch AI"
-  },
-  {
-   "new": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-   "matches": "Muse Charm launches this week, and it’s going on sale today",
-   "similarity": 0.853,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
-  "cards": 405,
-  "category": 0.696,
-  "importance_exact": 0.736,
-  "importance_within_1": 0.968
+  "cards": 445,
+  "category": 0.692,
+  "importance_exact": 0.724,
+  "importance_within_1": 0.969
  },
  "hype": {
   "cards": 879,
-  "hype_share": 0.106,
-  "mean_score": 0.11,
+  "hype_share": 0.108,
+  "mean_score": 0.112,
   "by_source": [
    {
     "source": "The Guardian AI",
-    "cards": 3,
-    "mean": 0.653,
-    "hype_share": 0.667
+    "cards": 5,
+    "mean": 0.75,
+    "hype_share": 0.8
    },
    {
     "source": "Wired AI",
@@ -429,22 +451,28 @@
     "hype_share": 0.571
    },
    {
+    "source": "IEEE Spectrum AI",
+    "cards": 3,
+    "mean": 0.437,
+    "hype_share": 0.333
+   },
+   {
     "source": "The Verge AI",
-    "cards": 46,
-    "mean": 0.363,
-    "hype_share": 0.348
+    "cards": 43,
+    "mean": 0.388,
+    "hype_share": 0.372
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 18,
-    "mean": 0.286,
-    "hype_share": 0.278
+    "cards": 19,
+    "mean": 0.271,
+    "hype_share": 0.263
    },
    {
     "source": "TechCrunch AI",
-    "cards": 91,
-    "mean": 0.242,
-    "hype_share": 0.231
+    "cards": 94,
+    "mean": 0.224,
+    "hype_share": 0.213
    },
    {
     "source": "Ars Technica AI",
@@ -453,40 +481,40 @@
     "hype_share": 0.174
    },
    {
-    "source": "IEEE Spectrum AI",
-    "cards": 2,
-    "mean": 0.156,
-    "hype_share": 0.0
+    "source": "OpenAI",
+    "cards": 26,
+    "mean": 0.131,
+    "hype_share": 0.154
    },
    {
     "source": "Hacker News",
-    "cards": 59,
-    "mean": 0.142,
-    "hype_share": 0.136
+    "cards": 61,
+    "mean": 0.121,
+    "hype_share": 0.115
+   },
+   {
+    "source": "The Decoder",
+    "cards": 9,
+    "mean": 0.111,
+    "hype_share": 0.111
    },
    {
     "source": "NVIDIA",
-    "cards": 16,
-    "mean": 0.127,
-    "hype_share": 0.125
-   },
-   {
-    "source": "OpenAI",
-    "cards": 27,
-    "mean": 0.126,
-    "hype_share": 0.148
+    "cards": 21,
+    "mean": 0.1,
+    "hype_share": 0.095
    },
    {
     "source": "HF Daily Papers",
-    "cards": 331,
+    "cards": 317,
     "mean": 0.065,
     "hype_share": 0.063
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 25,
-    "mean": 0.057,
-    "hype_share": 0.04
+    "cards": 24,
+    "mean": 0.046,
+    "hype_share": 0.042
    },
    {
     "source": "HF Trending Models",
@@ -502,9 +530,15 @@
    },
    {
     "source": "arXiv",
-    "cards": 185,
-    "mean": 0.023,
-    "hype_share": 0.016
+    "cards": 187,
+    "mean": 0.025,
+    "hype_share": 0.021
+   },
+   {
+    "source": "Meta Engineering (ML)",
+    "cards": 2,
+    "mean": 0.014,
+    "hype_share": 0.0
    },
    {
     "source": "Google DeepMind",
@@ -531,12 +565,6 @@
     "hype_share": 0.0
    },
    {
-    "source": "The Decoder",
-    "cards": 8,
-    "mean": 0.0,
-    "hype_share": 0.0
-   },
-   {
     "source": "Politico Europe Tech",
     "cards": 3,
     "mean": 0.0,
@@ -544,10 +572,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 220,
-   "mean_title": 0.113,
-   "mean_headline": 0.105,
-   "llm_calmer": 0.168
+   "cards": 260,
+   "mean_title": 0.12,
+   "mean_headline": 0.115,
+   "llm_calmer": 0.173
   }
  }
 }
