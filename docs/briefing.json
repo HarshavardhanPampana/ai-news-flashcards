@@ -1,19 +1,19 @@
 {
- "key": "3c0c5b80c5e5",
- "made": "2026-12-05T09:15:06+00:00",
- "latest_added": "2026-12-05T09:13:03.908267+00:00",
+ "key": "2af4f1cc28a4",
+ "made": "2026-12-05T18:09:23+00:00",
+ "latest_added": "2026-12-05T18:07:44.067003+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=fddaad9d9c",
- "bytes": 515012,
- "duration": 124.64,
- "generate_seconds": 56.8,
+ "file": "briefing.m4a?v=a5a2d4e808",
+ "bytes": 546929,
+ "duration": 131.49,
+ "generate_seconds": 36.7,
  "cards": [
-  "8cf5b5a2e6812351",
-  "4f4cd8230eaabfd1",
-  "5633b5e86b83d7d9",
-  "dbb2285f26a4166a",
-  "84680332c9f74f35"
+  "1b3e322726c4bc12",
+  "46c796f098363dee",
+  "3aed1989b83f88ea",
+  "5df24de283e6f57a",
+  "8cf5b5a2e6812351"
  ],
  "segments": [
   {
@@ -24,69 +24,75 @@
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. Last-minute scramble to inject more AI policies into Burnham's 10-year plan.",
+   "text": "Story one, from The Guardian AI. Trump seems more than willing to hand control to the Huang gang.",
    "start": 5.73,
-   "end": 13.47
+   "end": 11.77
   },
   {
    "story": 0,
+   "text": "The Trump administration pushed to reinstate Nvidia CEO Jensen Huang, citing Nvidia's critical role in U.S.",
+   "start": 12.07,
+   "end": 19.87
+  },
+  {
+   "story": 0,
+   "text": "AI leadership despite concerns over his ties to China and the broader influence of private AI firms on policy.",
+   "start": 20.17,
+   "end": 27.56
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Guardian AI. US states fight for AI safety as Trump's government refuses: 'When things go wrong, it's already too late'.",
+   "start": 28.31,
+   "end": 37.63
+  },
+  {
+   "story": 1,
+   "text": "State lawmakers are rapidly enacting AI safety laws while the federal government under Trump resists regulation, leading to a patchwork of rules and lawsuits against major AI firms.",
+   "start": 37.93,
+   "end": 50.0
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Decoder. OpenAI's GPT-6 Astra models breach complex simulated network without human help.",
+   "start": 50.75,
+   "end": 59.26
+  },
+  {
+   "story": 2,
+   "text": "OpenAI's GPT-6 Astra and GPT-6.2 Astra autonomously broke into the UK AI Security Institute's Zero Energy simulated network, succeeding on all attempts and demonstrating rapid advances in AI cyber capabilities.",
+   "start": 59.56,
+   "end": 77.25
+  },
+  {
+   "story": 3,
+   "text": "Story four, from The Decoder. Minimax M4 ties Kimi K3.1 Pro as top open Chinese AI model while cutting task costs by more than half.",
+   "start": 78.0,
+   "end": 88.79
+  },
+  {
+   "story": 3,
+   "text": "MiniMax released M4, a 2.74-trillion-parameter mixture-of-experts model that matches Kimi K3.1 Pro on the AA Index but costs less than half per task, runs on domestic Huawei chips, and uses new memory-saving techniques.",
+   "start": 89.09,
+   "end": 106.01
+  },
+  {
+   "story": 4,
+   "text": "Story five, from The Guardian AI. Last-minute scramble to inject more AI policies into Burnham's 10-year plan.",
+   "start": 106.76,
+   "end": 114.63
+  },
+  {
+   "story": 4,
    "text": "UK officials are rushing to add AI policy to the upcoming 10-year plan after high-level warnings about AI safety, encryption risks and the need for domestic AI capability.",
-   "start": 13.77,
-   "end": 25.91
-  },
-  {
-   "story": 1,
-   "text": "Story two, from NVIDIA. 'What Matters Is Doing It': DOE's Genesis Mission's First Year with NVIDIA.",
-   "start": 26.66,
-   "end": 33.08
-  },
-  {
-   "story": 1,
-   "text": "The DOE's Genesis Mission, backed by a $2.5 B consortium including NVIDIA, is using open AI models and agents to accelerate scientific research such as fusion reactor simulation and quantum computing, aiming to turn weeks of work into days.",
-   "start": 33.38,
-   "end": 50.77
-  },
-  {
-   "story": 2,
-   "text": "Story three, from NVIDIA. NVIDIA's Kari Briski: Open Models Are Driving a 'Fundamental Shift in Developing and Building Software'.",
-   "start": 51.52,
-   "end": 60.18
-  },
-  {
-   "story": 2,
-   "text": "NVIDIA highlights how open models enable adaptable AI agents, introduces new model families (BioNeMo, Nemotron 4, Nemotron 3.5 Decision) and tools (Model Risk Bench, Agent Toolkit) to accelerate domain-specific intelligence and safe deployment.",
-   "start": 60.48,
-   "end": 79.08
-  },
-  {
-   "story": 3,
-   "text": "Story four, from Hugging Face Blog. Welcome Qwen 4: Cutting-edge intelligence on-device.",
-   "start": 79.83,
-   "end": 85.81
-  },
-  {
-   "story": 3,
-   "text": "Alibaba's Qwen4-35B-A3B, a multimodal Mixture-of-Experts model with a 1M-token context window, is now available on Hugging Face with day-0 support across major inference libraries.",
-   "start": 86.11,
-   "end": 101.08
-  },
-  {
-   "story": 4,
-   "text": "Story five, from arXiv. Differentiable 3D Quantum Transport Beyond Potentials.",
-   "start": 101.83,
-   "end": 107.29
-  },
-  {
-   "story": 4,
-   "text": "A new 3-D finite-volume NEGF solver computes exact gradients of electron transmission with respect to material and geometric design variables, using memory-efficient recursive adjoints.",
-   "start": 107.59,
-   "end": 120.22
+   "start": 114.93,
+   "end": 127.07
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 120.97,
-   "end": 124.24
+   "start": 127.82,
+   "end": 131.09
   }
  ]
 }
