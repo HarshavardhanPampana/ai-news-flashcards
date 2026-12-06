@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-06T17:13:50+00:00",
+   "collected": 298,
+   "after_fuzzy": 18,
+   "after_semantic": 16,
+   "fuzzy_removed": 280,
+   "semantic_removed": 2,
+   "summarized": 16,
+   "cards_added": 16,
+   "explored": 0,
+   "followups": 1,
+   "fulltext": 12,
+   "points_checked": 47,
+   "points_dropped": 4,
+   "llm_calls": 17,
+   "llm_tokens": 22557,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 207,
+   "ml": true
+  },
+  {
    "time": "2026-12-06T07:39:12+00:00",
    "collected": 294,
    "after_fuzzy": 29,
@@ -416,26 +438,38 @@
    "ml": true
   }
  ],
- "updated": "2026-12-06T07:39:12+00:00",
- "cards": 957,
+ "updated": "2026-12-06T17:13:50+00:00",
+ "cards": 973,
  "mlp": {
   "category": {
-   "accuracy": 0.77,
-   "baseline_majority": 0.556,
-   "n_train": 747,
-   "n_test": 187,
+   "accuracy": 0.75,
+   "baseline_majority": 0.568,
+   "n_train": 765,
+   "n_test": 192,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.797,
-   "baseline_majority": 0.658,
-   "n_train": 747,
-   "n_test": 187,
+   "accuracy": 0.781,
+   "baseline_majority": 0.667,
+   "n_train": 765,
+   "n_test": 192,
    "params": 49925,
-   "within_1_star": 1.0
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "similarity": 0.819,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
+   "similarity": 0.875,
+   "source": "The Decoder"
+  },
   {
    "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -495,31 +529,25 @@
    "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
    "similarity": 0.87,
    "source": "Wired AI"
-  },
-  {
-   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
-   "similarity": 0.804,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "similarity": 0.87,
-   "source": "Wired AI"
   }
  ],
  "agreement": {
-  "cards": 592,
-  "category": 0.706,
-  "importance_exact": 0.726,
-  "importance_within_1": 0.97
+  "cards": 608,
+  "category": 0.699,
+  "importance_exact": 0.715,
+  "importance_within_1": 0.969
  },
  "hype": {
-  "cards": 957,
-  "hype_share": 0.118,
-  "mean_score": 0.121,
+  "cards": 973,
+  "hype_share": 0.12,
+  "mean_score": 0.124,
   "by_source": [
+   {
+    "source": "Wired AI",
+    "cards": 13,
+    "mean": 0.468,
+    "hype_share": 0.462
+   },
    {
     "source": "Google AI",
     "cards": 7,
@@ -527,22 +555,16 @@
     "hype_share": 0.571
    },
    {
-    "source": "Wired AI",
-    "cards": 12,
-    "mean": 0.424,
-    "hype_share": 0.417
-   },
-   {
     "source": "The Verge AI",
-    "cards": 48,
-    "mean": 0.369,
-    "hype_share": 0.354
+    "cards": 49,
+    "mean": 0.362,
+    "hype_share": 0.347
    },
    {
     "source": "The Guardian AI",
-    "cards": 23,
-    "mean": 0.34,
-    "hype_share": 0.348
+    "cards": 26,
+    "mean": 0.301,
+    "hype_share": 0.308
    },
    {
     "source": "IEEE Spectrum AI",
@@ -557,10 +579,16 @@
     "hype_share": 0.25
    },
    {
+    "source": "The Decoder",
+    "cards": 25,
+    "mean": 0.245,
+    "hype_share": 0.24
+   },
+   {
     "source": "TechCrunch AI",
-    "cards": 97,
+    "cards": 98,
     "mean": 0.186,
-    "hype_share": 0.175
+    "hype_share": 0.173
    },
    {
     "source": "Ars Technica AI",
@@ -569,16 +597,10 @@
     "hype_share": 0.167
    },
    {
-    "source": "The Decoder",
-    "cards": 19,
-    "mean": 0.151,
-    "hype_share": 0.158
-   },
-   {
     "source": "Hacker News",
-    "cards": 61,
-    "mean": 0.139,
-    "hype_share": 0.131
+    "cards": 65,
+    "mean": 0.131,
+    "hype_share": 0.123
    },
    {
     "source": "OpenAI",
@@ -672,10 +694,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 407,
-   "mean_title": 0.134,
-   "mean_headline": 0.13,
-   "llm_calmer": 0.167
+   "cards": 423,
+   "mean_title": 0.14,
+   "mean_headline": 0.131,
+   "llm_calmer": 0.18
   }
  }
 }

@@ -1,5 +1,964 @@
 [
  {
+  "headline": "Clay Mathematics Institute says Riemann hypothesis proof must be understood by humans before awarding $1M prize",
+  "tldr": "A formally verified proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge has been announced, but the Clay Mathematics Institute will only grant the $1 million Millennium Prize after mathematicians achieve a clear human understanding and broad acceptance of the proof.",
+  "key_points": [
+   "The proof has been formally verified using AI‑assisted tools.",
+   "The decision reflects the Institute’s stance despite advances in AI‑driven proof verification.",
+   "Similar scrutiny is being applied to a claimed Navier‑Stokes solution."
+  ],
+  "why_it_matters": "It highlights the limits of AI‑generated formal proofs in mathematics, emphasizing that human insight remains essential for validating breakthroughs that carry major scientific and monetary stakes.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "Riemann hypothesis",
+   "Millennium Prize",
+   "formal verification",
+   "AI in mathematics"
+  ],
+  "concepts": [
+   {
+    "term": "Formal verification",
+    "aliases": [
+     "formal proof verification"
+    ],
+    "definition": "A computer‑assisted process that checks each logical step of a proof against the rules of mathematics to ensure correctness."
+   },
+   {
+    "term": "Riemann hypothesis",
+    "aliases": [
+     "RH"
+    ],
+    "definition": "A famous unsolved problem in number theory that conjectures all non‑trivial zeros of the Riemann zeta function lie on the critical line ½ + i t."
+   }
+  ],
+  "importance": 3,
+  "id": "5eaa5e64e0ad0d6a",
+  "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 13:00:23 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-06T17:13:39.057586+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.64,
+   "confidence": 0.74
+  },
+  "related": [
+   "2ad3ebcebe877cff",
+   "30d256445c7cbe36",
+   "dc902ab0ee5aa6a8",
+   "7901b19618404e2b"
+  ],
+  "hype": {
+   "score": 0.997,
+   "headline": 0.0,
+   "scored": "title"
+  },
+  "source_title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it"
+ },
+ {
+  "headline": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+  "tldr": "Etsy's new terms allowing use of sellers' content to train AI prompted many artists to shut down their shops during the crucial holiday season.",
+  "key_points": [
+   "Etsy added a clause granting itself and partners rights to use seller content for AI development.",
+   "Numerous sellers closed their shops, citing loss of income during Christmas and fear of copycat AI models.",
+   "Etsy claims AI use will help with promotion, tools, and fraud detection, not replace creators.",
+   "The policy change sparked backlash on social media and raised concerns about creator rights."
+  ],
+  "why_it_matters": "The dispute highlights growing tensions between platform owners seeking AI data and creators protecting their intellectual property, a conflict that could shape future digital marketplace regulations.",
+  "category": "policy",
+  "companies": [
+   "Etsy"
+  ],
+  "tags": [
+   "AI policy",
+   "e‑commerce",
+   "copyright",
+   "creators"
+  ],
+  "concepts": [
+   {
+    "term": "Generative AI",
+    "aliases": [
+     "GenAI"
+    ],
+    "definition": "AI systems that can produce new content such as text, images, or music based on learned patterns."
+   },
+   {
+    "term": "Machine Learning",
+    "aliases": [
+     "ML"
+    ],
+    "definition": "A subset of AI where algorithms improve their performance on a task through exposure to data."
+   }
+  ],
+  "importance": 3,
+  "id": "0123339129903105",
+  "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+  "source": "The Guardian AI",
+  "date": "Sun, 06 Dec 2026 08:00:50 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:13:27.348946+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.28,
+   "confidence": 0.51
+  },
+  "related": [
+   "016489a39aedccde",
+   "aa025cafc9a44e3d",
+   "e1845ee0b548d25f",
+   "179f3baca03445f7"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Pangram's own CEO says people trust the AI detector more than they should",
+  "tldr": "Pangram's AI detector is accurate on pure human or pure AI text but performs poorly on mixed‑authorship content, leading to misleading trust and misuse.",
+  "key_points": [
+   "False‑positive rate for fully human text is 1 in 10,000, but mixed‑text detection is only ~65% accurate.",
+   "The detector often misclassifies mixed content as either human‑written (28%) or fully AI‑generated (7%).",
+   "Critics, including Eric S. Raymond, call the tool \"utterly useless\" for real‑world use where human‑AI collaboration is common."
+  ],
+  "why_it_matters": "Organizations and individuals rely on AI detectors to verify originality; inaccurate results can lead to false accusations and undermine trust in AI‑assisted writing workflows.",
+  "category": "product",
+  "companies": [
+   "Pangram"
+  ],
+  "tags": [
+   "AI detection",
+   "false positives",
+   "mixed text",
+   "trust"
+  ],
+  "concepts": [
+   {
+    "term": "False Positive Rate",
+    "aliases": [],
+    "definition": "The proportion of items incorrectly identified as positive by a detection system."
+   },
+   {
+    "term": "Mixed Text",
+    "aliases": [],
+    "definition": "Content that combines both human‑written and AI‑generated portions."
+   }
+  ],
+  "importance": 2,
+  "id": "f8907594b1f72394",
+  "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 11:44:43 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 3,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:13:15.092306+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 3,
+   "expected_importance": 2.67,
+   "confidence": 0.41
+  },
+  "related": [
+   "e6b718ed38596bed",
+   "3a7d802db1ff6d32",
+   "ad78ed51f500ce90",
+   "adba844aff176e0b"
+  ],
+  "hype": {
+   "score": 0.972,
+   "headline": 0.937,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "UK business secretary rejects calls for new law to regulate AI",
+  "tldr": "Business Secretary Jonathan Reynolds said new AI legislation would risk losing access to cutting‑edge models, preferring a flexible approach while keeping human control.",
+  "key_points": [
+   "Reynolds argues regulation could cut off UK access to frontier AI models.",
+   "MI6 chief warned of catastrophic AI risks; MPs call for an independent oversight body.",
+   "UK aims to attract AI data centres domestically rather than legislate heavily.",
+   "Recent OpenAI tools broke encryption tests far faster than expected."
+  ],
+  "why_it_matters": "The stance shapes how the UK balances safety with competitiveness in the global AI race, influencing future international regulatory frameworks.",
+  "category": "policy",
+  "companies": [],
+  "tags": [
+   "regulation",
+   "AI safety",
+   "UK politics",
+   "AI governance"
+  ],
+  "concepts": [
+   {
+    "term": "frontier models",
+    "aliases": [],
+    "definition": "Highly advanced AI systems that push the limits of capability and are often developed by leading labs."
+   },
+   {
+    "term": "encryption test",
+    "aliases": [],
+    "definition": "A benchmark that evaluates whether an AI model can break or bypass cryptographic protections."
+   }
+  ],
+  "importance": 3,
+  "id": "e9bbf077d115feb5",
+  "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+  "source": "The Guardian AI",
+  "date": "Sun, 06 Dec 2026 10:28:41 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:13:03.033574+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.44,
+   "confidence": 0.98
+  },
+  "related": [
+   "46c796f098363dee",
+   "f6f71d1a89245cdf",
+   "8cf5b5a2e6812351",
+   "190a7b57b8e54d45"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+  "tldr": "Tidal will remove 29 million AI‑generated tracks and ban future AI uploads to protect artists and listeners.",
+  "key_points": [
+   "29 M AI‑generated songs slated for removal",
+   "Future AI uploads will be prohibited",
+   "Move aims to appease musicians and fans",
+   "Tidal positions itself as a curated music platform"
+  ],
+  "why_it_matters": "The decision highlights growing concerns over low‑quality AI‑created content flooding streaming services, and shows how platforms may enforce stricter content policies to protect creator rights and listener experience.",
+  "category": "policy",
+  "companies": [
+   "Tidal"
+  ],
+  "tags": [
+   "AI music",
+   "content moderation",
+   "artist rights",
+   "streaming"
+  ],
+  "concepts": [
+   {
+    "term": "AI-generated music",
+    "aliases": [
+     "AI music"
+    ],
+    "definition": "Music created by artificial intelligence models that compose melodies, lyrics, and instrumentation without direct human input."
+   }
+  ],
+  "importance": 2,
+  "id": "339b219491656057",
+  "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+  "source": "Wired AI",
+  "date": "Sun, 06 Dec 2026 12:00:00 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T17:12:50.501681+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.48,
+   "confidence": 0.81
+  },
+  "followup_to": "26c3ceae08944feb",
+  "related": [
+   "c7d2da5c582fe3f0",
+   "ad0bab3d154fde9c",
+   "dc6fc45dbf919afd",
+   "b225117fe4bb9a65"
+  ],
+  "hype": {
+   "score": 0.998,
+   "headline": 0.999,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "YouTube demonetizes AI-generated music and launches voice likeness detection tool",
+  "tldr": "YouTube will stop paying royalties for fully AI‑generated tracks and adds a detection system to flag AI‑imitated singing voices, following similar moves by Tidal and Deezer.",
+  "key_points": [
+   "AI‑generated songs are excluded from YouTube subscription payouts.",
+   "A new likeness detection tool will identify and flag AI‑imitated vocal performances.",
+   "The policy aligns with recent actions by Tidal, Deezer, and industry pressure from artists.",
+   "Universal Music Group supports the move as a way to protect creators."
+  ],
+  "why_it_matters": "The change limits revenue for AI‑created music, pushes creators toward human‑made content, and raises the bar for AI‑generated media detection across major streaming platforms.",
+  "category": "policy",
+  "companies": [
+   "YouTube",
+   "Google",
+   "Universal Music Group",
+   "Tidal",
+   "Deezer"
+  ],
+  "tags": [
+   "AI music",
+   "demonetization",
+   "likeness detection",
+   "royalties"
+  ],
+  "concepts": [
+   {
+    "term": "AI-generated music",
+    "aliases": [],
+    "definition": "Music composed or performed entirely by artificial intelligence algorithms without human musicians."
+   },
+   {
+    "term": "Likeness detection",
+    "aliases": [],
+    "definition": "Technology that analyzes audio or video to determine whether a voice or visual appearance matches a known individual's characteristics, used to flag unauthorized imitations."
+   }
+  ],
+  "importance": 3,
+  "id": "59c6f2f7c7dfd345",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "source": "The Verge AI",
+  "date": "2026-12-06T11:21:15-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:12:38.860389+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.54,
+   "confidence": 0.45
+  },
+  "related": [
+   "dc6fc45dbf919afd",
+   "ad0bab3d154fde9c",
+   "26c3ceae08944feb",
+   "c7d2da5c582fe3f0"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  },
+  "source_title": "YouTube is demonetizing AI music"
+ },
+ {
+  "headline": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+  "tldr": "Campaigners are seeking a judicial review of a planned Amazon‑run datacentre in Bedfordshire, alleging the council failed to assess its huge CO2 emissions and other environmental impacts.",
+  "key_points": [
+   "Legal challenge filed by tech‑equity charity Foxglove over the Houghton Regis datacentre consent.",
+   "Estimated emissions of up to 117,000 tonnes CO₂ per year, potentially 13% of the UK's allowable uplift for datacentres.",
+   "Amazon Data Services Ltd plans to offset power with renewable projects and on‑site solar, but critics say impact assessment was missing.",
+   "Local council defends its decision; broader concerns about AI‑driven datacentre energy use in the UK."
+  ],
+  "why_it_matters": "Datacentres powering AI workloads are a fast‑growing source of carbon emissions; this case could set precedent for stricter environmental review of such infrastructure in the UK.",
+  "category": "policy",
+  "companies": [
+   "Amazon",
+   "Foxglove",
+   "Colliers Properties",
+   "Central Bedfordshire Council"
+  ],
+  "tags": [
+   "datacentre",
+   "carbon emissions",
+   "AI",
+   "legal"
+  ],
+  "concepts": [
+   {
+    "term": "Environmental impact assessment",
+    "aliases": [
+     "EIA"
+    ],
+    "definition": "A systematic process to evaluate the potential environmental effects of a proposed project before decisions are made."
+   },
+   {
+    "term": "Renewable energy",
+    "aliases": [],
+    "definition": "Energy generated from natural processes that are replenished constantly, such as solar, wind, and hydro power."
+   }
+  ],
+  "importance": 3,
+  "id": "65791ad1f4808591",
+  "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+  "source": "The Guardian AI",
+  "date": "Sun, 06 Dec 2026 13:00:55 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:12:27.228936+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.6,
+   "confidence": 0.95
+  },
+  "related": [
+   "868471174bd55a9d",
+   "a5fd687388c613d0",
+   "968c691917a982bd",
+   "0cd17937bdc8feaa"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "tldr": "Pangram’s CEO warns against treating the company’s AI detection tool as perfect.",
+  "key_points": [
+   "Pangram offers an AI detection tool.",
+   "CEO Max Spero says the tool is not infallible.",
+   "Users should avoid over‑reliance on its accuracy."
+  ],
+  "why_it_matters": "Over‑confidence in AI detectors can lead to false accusations or missed misuse, so realistic expectations are crucial for responsible deployment.",
+  "category": "product",
+  "companies": [],
+  "tags": [
+   "AI detection",
+   "ethics",
+   "misinformation"
+  ],
+  "concepts": [],
+  "importance": 2,
+  "id": "e6b718ed38596bed",
+  "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "source": "TechCrunch AI",
+  "date": "Sun, 06 Dec 2026 16:32:36 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T17:12:14.321681+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.43,
+   "confidence": 0.46
+  },
+  "related": [
+   "f8907594b1f72394",
+   "00d3c793baf99b8f",
+   "e7b1025e691467f3",
+   "190a7b57b8e54d45"
+  ],
+  "hype": {
+   "score": 0.202,
+   "headline": 0.391,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "OpenAI model claims proof of smooth 4‑dimensional Poincaré conjecture",
+  "tldr": "OpenAI says its AI system has produced a proof that resolves the smooth 4‑dimensional Poincaré conjecture, the last open case of the generalized conjecture, pending independent verification.",
+  "key_points": [
+   "OpenAI released six manuscripts including a preprint on alphaXiv",
+   "The proof targets the smooth 4‑dimensional Poincaré conjecture, a century‑old problem in topology",
+   "One argument has been checked in the Lean proof assistant",
+   "Anthropic researcher Levent Alpöge reports similar results but has not published them",
+   "Independent peer review is still required"
+  ],
+  "why_it_matters": "A confirmed proof would settle a major open question in mathematics, demonstrating AI’s potential to contribute to deep theoretical research and possibly accelerating future discoveries.",
+  "category": "paper",
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "tags": [
+   "mathematics",
+   "topology",
+   "proof_assistant",
+   "AI"
+  ],
+  "concepts": [
+   {
+    "term": "Poincaré conjecture",
+    "aliases": [],
+    "definition": "A set of problems in topology concerning the characterization of n‑dimensional spheres; the original 3‑dimensional case was solved by Perelman."
+   },
+   {
+    "term": "Lean",
+    "aliases": [],
+    "definition": "An interactive theorem prover and proof assistant used to formally verify mathematical proofs."
+   },
+   {
+    "term": "Millennium Prize Problems",
+    "aliases": [],
+    "definition": "A list of seven of the most important unsolved problems in mathematics, each with a $1 million prize for a correct solution."
+   }
+  ],
+  "importance": 4,
+  "id": "3952a7933bda737b",
+  "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 09:57:43 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:12:03.120204+00:00",
+  "mlp": {
+   "category": "other",
+   "importance": 2,
+   "expected_importance": 2.5,
+   "confidence": 0.48
+  },
+  "related": [
+   "3eadcaf1eff861a8"
+  ],
+  "hype": {
+   "score": 0.003,
+   "headline": 0.001,
+   "scored": "title"
+  },
+  "source_title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up"
+ },
+ {
+  "headline": "Less news coverage pushed Claude users to seek more voting guidance",
+  "tldr": "Anthropic found that about 21% of active Claude users discussed politics, with 3.4% asking for voting help, especially for low‑coverage races like judicial elections, and flagged a tiny fraction of misuse during the 2026 midterms.",
+  "key_points": [
+   "21% of active US Claude users talked politics; 3.4% asked for voting advice.",
+   "Users relied on Claude for election info (registration, IDs, candidate positions) in ~70% of election‑related chats.",
+   "Requests for voting recommendations were highest for judicial elections (73%) versus Senate races (11%).",
+   "Anthropic flagged only 0.002% of conversations for possible election‑integrity violations and banned hundreds of accounts.",
+   "Claude displayed live AP results and redirected voter‑info queries to TurboVote."
+  ],
+  "why_it_matters": "The data shows how AI assistants are becoming a significant source of civic information and guidance, especially for under‑covered races, raising questions about bias, misinformation, and the need for robust election‑integrity safeguards.",
+  "category": "policy",
+  "companies": [
+   "Anthropic"
+  ],
+  "tags": [
+   "politics",
+   "AI",
+   "elections",
+   "Claude"
+  ],
+  "concepts": [],
+  "importance": 3,
+  "id": "bb7cb332e61c1678",
+  "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 14:01:43 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:11:51.214926+00:00",
+  "mlp": {
+   "category": "other",
+   "importance": 2,
+   "expected_importance": 2.64,
+   "confidence": 0.35
+  },
+  "related": [],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "AI models may be building Plato's vision of one shared factual world",
+  "tldr": "Stanford researchers showed that internal activation signals can be transferred between language models without retraining, hinting at future knowledge‑sharing between AI systems.",
+  "key_points": [
+   "Researchers transferred activation patterns from one language model to another without additional training.",
+   "The study covered 12 models across eight families, ranging from 1.5B to 27B parameters.",
+   "Successful transfer suggests a path toward AI systems that can share factual knowledge."
+  ],
+  "why_it_matters": "If AI models can directly share internal representations, future systems could combine strengths, reduce duplication of training effort, and maintain more consistent factual knowledge across models.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "knowledge sharing",
+   "language models",
+   "activation transfer",
+   "Stanford research"
+  ],
+  "concepts": [
+   {
+    "term": "Activation patterns",
+    "aliases": [],
+    "definition": "The specific values of neurons inside a neural network when processing a given input, representing internal features the model has detected."
+   },
+   {
+    "term": "Transfer learning",
+    "aliases": [],
+    "definition": "A technique where knowledge gained while solving one problem is applied to a different but related problem, often by reusing model weights or representations."
+   }
+  ],
+  "importance": 3,
+  "id": "1a3c072d28a5b196",
+  "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 11:10:17 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-06T17:11:38.866892+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.82,
+   "confidence": 0.67
+  },
+  "related": [
+   "c01dbb8c8de59e84",
+   "7901b19618404e2b",
+   "040b9138c7904e7b",
+   "92b5322e3a9e67ff"
+  ],
+  "hype": {
+   "score": 0.304,
+   "headline": 0.167,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Fake mini‑internet built for under $20 lets AI research agents outperform live‑web trained rivals",
+  "tldr": "Ai2 created a $17.52 simulated search environment (DR‑Anything) that generates practice tasks and queries, enabling the 4‑billion‑parameter DR Tulu 2 agent to beat much larger open models trained on the live web.",
+  "key_points": [
+   "DR‑Anything builds a simulated search world for $17.52, removing the need for costly commercial search APIs.",
+   "The 4B‑parameter DR Tulu 2, trained in this simulation, outperformed larger open agents on 9 of 10 benchmarks.",
+   "Simulation‑trained agents run 0.8 s per query versus 186 s on the live web, allowing many more search‑read actions per task."
+  ],
+  "why_it_matters": "Shows that cheap, locally‑hosted simulated data can replace expensive live‑web access, dramatically lowering training costs while improving agent performance, a potential shift for AI research pipelines.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "AI training",
+   "simulation",
+   "cost reduction",
+   "research agents"
+  ],
+  "concepts": [
+   {
+    "term": "Reinforcement Learning",
+    "aliases": [],
+    "definition": "A learning paradigm where an agent interacts with an environment, receives rewards for desirable actions, and updates its policy to maximize cumulative reward."
+   },
+   {
+    "term": "BM25",
+    "aliases": [],
+    "definition": "A probabilistic ranking function used in information retrieval that scores documents based on term frequency, document length, and inverse document frequency."
+   },
+   {
+    "term": "Parameter (in AI models)",
+    "aliases": [],
+    "definition": "A numeric weight within a neural network that is learned during training; model size is often described by the total number of parameters."
+   }
+  ],
+  "importance": 3,
+  "id": "747173fb54fc52b7",
+  "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 09:47:05 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 3,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:11:27.609615+00:00",
+  "mlp": {
+   "category": "model_release",
+   "importance": 3,
+   "expected_importance": 2.67,
+   "confidence": 0.28
+  },
+  "related": [
+   "8ce253a3f85cd04a",
+   "e16714a289787132",
+   "3aed1989b83f88ea",
+   "576bdfffc7bca566"
+  ],
+  "hype": {
+   "score": 0.995,
+   "headline": 0.003,
+   "scored": "title"
+  },
+  "source_title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+ },
+ {
+  "headline": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+  "tldr": "Tencent used publicly available AI models to find solutions for 65 previously unsolved mathematical problems.",
+  "key_points": [
+   "Open-weight models were applied to math problem solving",
+   "65 previously unsolved problems received solutions",
+   "Tencent documented the solution traces",
+   "Demonstrates practical use of open-source AI in research"
+  ],
+  "why_it_matters": "Shows that openly released models can achieve research‑level breakthroughs, lowering barriers for scientific discovery and encouraging broader community participation.",
+  "category": "model_release",
+  "companies": [
+   "Tencent"
+  ],
+  "tags": [
+   "math",
+   "open-source AI",
+   "research",
+   "problem solving"
+  ],
+  "concepts": [
+   {
+    "term": "Open-weight model",
+    "aliases": [
+     "open-weight"
+    ],
+    "definition": "An AI model whose parameters are publicly released, allowing anyone to download, run, and modify the model."
+   },
+   {
+    "term": "Solution trace",
+    "aliases": [],
+    "definition": "A detailed record of the reasoning steps an AI system took to arrive at a solution, useful for verification and analysis."
+   }
+  ],
+  "importance": 2,
+  "id": "f2d94beae2b6d679",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "source": "Hacker News",
+  "date": "2026-12-06T16:04:41Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T17:11:14.709598+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.85,
+   "confidence": 0.85
+  },
+  "related": [
+   "7901b19618404e2b",
+   "e320273d07e810e5",
+   "1b64f5ab40f06384",
+   "dfd920e066291a22"
+  ],
+  "hype": {
+   "score": 0.01,
+   "headline": 0.009,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Local models are good enough now",
+  "tldr": "Open‑weight models like Qwen 3.8‑27B and Inkling 2 Mini can run quantized on a single 24 GB GPU, support vision input and 200k‑token contexts, making high‑quality LLM work feasible locally without expensive hardware.",
+  "key_points": [
+   "Qwen 3.8‑27B is the first open‑weight model that solves most user tasks out‑of‑the‑box.",
+   "Inkling 2 Mini and other small MoE models run on a 24 GB GPU with minimal loss at 3‑bit quantization.",
+   "A 200k token context window and 8‑bit kv‑cache fit comfortably in consumer‑grade GPUs, enabling long‑horizon tasks."
+  ],
+  "why_it_matters": "Demonstrates that powerful LLM capabilities are no longer limited to cloud APIs; individuals and small labs can run competitive models locally, reducing cost, improving data privacy, and expanding accessibility.",
+  "category": "model_release",
+  "companies": [
+   "Alibaba",
+   "Inkling"
+  ],
+  "tags": [
+   "local_inference",
+   "quantization",
+   "open_weight",
+   "large_context"
+  ],
+  "concepts": [
+   {
+    "term": "Mixture of Experts",
+    "aliases": [
+     "MoE"
+    ],
+    "definition": "A neural network architecture that routes inputs to a subset of specialized sub‑models (experts) to improve efficiency and scale."
+   },
+   {
+    "term": "Quantization",
+    "aliases": [],
+    "definition": "The process of reducing the precision of model weights and activations (e.g., from 16‑bit to 8‑bit) to lower memory and compute requirements."
+   },
+   {
+    "term": "kv‑cache",
+    "aliases": [],
+    "definition": "A key‑value cache that stores attention states for previously processed tokens, enabling faster generation for long contexts."
+   }
+  ],
+  "importance": 3,
+  "id": "59391ecc1c0948a9",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "source": "Hacker News",
+  "date": "2026-12-06T12:32:50Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 3,
+   "dropped": 0
+  },
+  "added": "2026-12-06T17:11:03.623115+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.94,
+   "confidence": 0.33
+  },
+  "related": [
+   "b8430bb386df9927",
+   "d8d6777ecf090783",
+   "ce423dc885520d15",
+   "27013ee30fa14ffd"
+  ],
+  "hype": {
+   "score": 0.014,
+   "headline": 0.013,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+  "tldr": "Stanford hosted a lecture where Donald Knuth discussed Claude and his seminal work, The Art of Computer Programming.",
+  "key_points": [
+   "Donald Knuth gave a Stanford lecture",
+   "Topic covered Claude (an AI model)",
+   "Discussion of The Art of Computer Programming"
+  ],
+  "why_it_matters": "The talk links a foundational computer science text with modern AI, highlighting how classic algorithms influence contemporary model development.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "lecture",
+   "computer_science",
+   "Claude",
+   "Knuth"
+  ],
+  "concepts": [
+   {
+    "term": "Claude",
+    "aliases": [],
+    "definition": "Claude is a family of large language models developed by Anthropic, designed for conversational AI tasks."
+   },
+   {
+    "term": "The Art of Computer Programming",
+    "aliases": [
+     "TAOCP"
+    ],
+    "definition": "A multi-volume textbook series by Donald Knuth that systematically covers fundamental algorithms and data structures."
+   }
+  ],
+  "importance": 2,
+  "id": "3a0dfa3c4c421b53",
+  "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+  "source": "Hacker News",
+  "date": "2026-12-04T01:36:36Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T17:10:50.606350+00:00",
+  "mlp": {
+   "category": "other",
+   "importance": 3,
+   "expected_importance": 2.7,
+   "confidence": 0.77
+  },
+  "related": [],
+  "hype": {
+   "score": 0.003,
+   "headline": 0.003,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "LLM UI Smells and How to Avoid Them",
+  "tldr": "The article explains why large language models often add unnecessary visual flourishes to generated user interfaces and offers practical guidelines to eliminate such “UI slop” for clearer, more functional designs.",
+  "key_points": [
+   "LLMs tend to produce generic, flashy UI elements by defaulting to the statistical average of scraped web designs.",
+   "Human feedback loops (RLHF) can unintentionally reward overly decorative outputs."
+  ],
+  "why_it_matters": "Unnecessary UI decorations increase cognitive load, reduce usability, and can expose internal system details, undermining the effectiveness of AI‑generated software interfaces.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "UI",
+   "LLM",
+   "design",
+   "prompt_engineering"
+  ],
+  "concepts": [
+   {
+    "term": "Distributional Convergence",
+    "aliases": [],
+    "definition": "A tendency of language models to generate the most probable token sequences, which often reflects the average patterns seen in the training data."
+   },
+   {
+    "term": "RLHF",
+    "aliases": [
+     "Reinforcement Learning from Human Feedback"
+    ],
+    "definition": "A training method where models are fine‑tuned using human evaluators’ preferences, which can bias outputs toward what reviewers find impressive."
+   }
+  ],
+  "importance": 2,
+  "id": "ee15c5b8f713bdb5",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "source": "Hacker News",
+  "date": "2026-12-06T13:36:11Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 1,
+   "dropped": 2
+  },
+  "added": "2026-12-06T17:10:39.499407+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.83,
+   "confidence": 0.51
+  },
+  "related": [
+   "1456693a87f2636b",
+   "83fe5430a4ee5df0",
+   "850f6865c91bcf15",
+   "b5a755e51d76fef3"
+  ],
+  "hype": {
+   "score": 0.018,
+   "headline": 0.017,
+   "scored": "title"
+  }
+ },
+ {
   "headline": "Linear? Representation? Hypothesis?",
   "tldr": "The paper proposes a framework that categorizes the varied claims made under the Linear Representation Hypothesis (LRH) and provides criteria to assess them, finding consistent support for linear decodability but mixed results for geometry, transfer, and behavioral control.",
   "key_points": [
@@ -700,8 +1659,8 @@
   },
   "related": [
    "9ff08b6f7f73b85a",
-   "c34d1a0c884a6e29",
    "770fedf6fe7a73a6",
+   "c34d1a0c884a6e29",
    "b6d8986dac67a474"
   ],
   "hype": {
@@ -1159,8 +2118,8 @@
    "confidence": 0.94
   },
   "related": [
-   "71f4301ba2e1bd34",
    "8ef183033608f885",
+   "71f4301ba2e1bd34",
    "5ed4e8911b4bb11b",
    "1433dd7803a4bb8c"
   ],
@@ -1358,7 +2317,7 @@
    "eb8cf1f971d13e98",
    "082deb83e2999c74",
    "603403c78a7741ec",
-   "2823d63cdd315f6f"
+   "6717576b9778057c"
   ],
   "hype": {
    "score": 0.0,
@@ -1492,7 +2451,7 @@
    "9090f2c5d4193c12",
    "582c98ed8bd63dfe",
    "86ca62b70587c03e",
-   "16e79693b8c89d3a"
+   "b6bef84628be4aee"
   ],
   "hype": {
    "score": 0.0,
@@ -1614,8 +2573,8 @@
   "related": [
    "c24dd9d0be332682",
    "74f939e081ec8d04",
-   "75c7ee7437ec7c0d",
-   "0cd17937bdc8feaa"
+   "0cd17937bdc8feaa",
+   "75c7ee7437ec7c0d"
   ],
   "hype": {
    "score": 0.002,
@@ -1732,7 +2691,7 @@
    "1f48ec4b503fbb71",
    "770fedf6fe7a73a6",
    "63437884c9c25089",
-   "3e0544e037aaca65"
+   "96f472f90fa56e07"
   ],
   "hype": {
    "score": 0.002,
@@ -2164,10 +3123,10 @@
    "confidence": 0.58
   },
   "related": [
+   "59c6f2f7c7dfd345",
    "ad0bab3d154fde9c",
    "26c3ceae08944feb",
-   "c7d2da5c582fe3f0",
-   "265c68ec3a4cc76b"
+   "339b219491656057"
   ],
   "hype": {
    "score": 0.002,
@@ -2570,9 +3529,9 @@
   },
   "related": [
    "868471174bd55a9d",
+   "65791ad1f4808591",
    "42e75c4eeacc3a39",
-   "716c53fa8fcebb04",
-   "9c493a96e3fa6482"
+   "716c53fa8fcebb04"
   ],
   "hype": {
    "score": 0.0,
@@ -3540,8 +4499,8 @@
   "related": [
    "dc6fc45dbf919afd",
    "26c3ceae08944feb",
-   "c7d2da5c582fe3f0",
-   "265c68ec3a4cc76b"
+   "59c6f2f7c7dfd345",
+   "c7d2da5c582fe3f0"
   ],
   "hype": {
    "score": 0.002,
@@ -4710,7 +5669,7 @@
    "42e75c4eeacc3a39",
    "4f11a50355e7f72a",
    "46c796f098363dee",
-   "c24dd9d0be332682"
+   "e9bbf077d115feb5"
   ],
   "hype": {
    "score": 0.001,
@@ -5013,8 +5972,8 @@
   "related": [
    "4f0b7bfbd5a5d08e",
    "179f3baca03445f7",
-   "016489a39aedccde",
-   "e1845ee0b548d25f"
+   "0123339129903105",
+   "016489a39aedccde"
   ],
   "hype": {
    "score": 0.999,
@@ -5127,9 +6086,9 @@
   },
   "related": [
    "f6f71d1a89245cdf",
+   "e9bbf077d115feb5",
    "2ba6e89eb1d1bac7",
-   "42e75c4eeacc3a39",
-   "e7b1025e691467f3"
+   "42e75c4eeacc3a39"
   ],
   "hype": {
    "score": 0.0,
@@ -5188,7 +6147,7 @@
    "2823d63cdd315f6f",
    "ceecf9e348f1c1f1",
    "0f99575864156ade",
-   "b225117fe4bb9a65"
+   "e6b718ed38596bed"
   ],
   "hype": {
    "score": 0.999,
@@ -5249,8 +6208,8 @@
   "related": [
    "a5fd687388c613d0",
    "0cd17937bdc8feaa",
-   "03ab832ce1952ba7",
-   "374dcb223cd1bb10"
+   "65791ad1f4808591",
+   "03ab832ce1952ba7"
   ],
   "hype": {
    "score": 0.002,
@@ -6955,9 +7914,9 @@
   },
   "related": [
    "0cd17937bdc8feaa",
+   "65791ad1f4808591",
    "2bdd4de40c495561",
-   "8a546b15d29e6902",
-   "74f939e081ec8d04"
+   "8a546b15d29e6902"
   ],
   "hype": {
    "score": 0.001,
@@ -7419,10 +8378,10 @@
    "confidence": 0.25
   },
   "related": [
+   "339b219491656057",
    "26c3ceae08944feb",
    "4f11a50355e7f72a",
-   "c7d2da5c582fe3f0",
-   "dc6fc45dbf919afd"
+   "c7d2da5c582fe3f0"
   ],
   "hype": {
    "score": 1.0,
@@ -10945,8 +11904,8 @@
   "related": [
    "5a07f8a24ab7a627",
    "1433dd7803a4bb8c",
-   "4bdec284b9748d01",
-   "541035c3aa2cc525"
+   "541035c3aa2cc525",
+   "4bdec284b9748d01"
   ],
   "hype": {
    "score": 0.001,
@@ -11417,9 +12376,9 @@
   },
   "related": [
    "dc902ab0ee5aa6a8",
+   "f2d94beae2b6d679",
    "764b97b04e88b895",
-   "63473067b9999551",
-   "0b008bec0fef5493"
+   "63473067b9999551"
   ],
   "hype": {
    "score": 0.998,
@@ -11967,8 +12926,8 @@
   "related": [
    "42cb577d7e7884cb",
    "e1845ee0b548d25f",
-   "21c67f84759f6dc5",
-   "6a7990e1ad10d3b0"
+   "0123339129903105",
+   "21c67f84759f6dc5"
   ],
   "hype": {
    "score": 1.0,
@@ -12285,8 +13244,8 @@
   "related": [
    "dc902ab0ee5aa6a8",
    "30d256445c7cbe36",
-   "7901b19618404e2b",
-   "138e1e18872d9e9b"
+   "5eaa5e64e0ad0d6a",
+   "7901b19618404e2b"
   ],
   "hype": {
    "score": 0.31,
@@ -14594,7 +15553,7 @@
    "f8a4e02f42124693",
    "190a7b57b8e54d45",
    "bc43c86f307822df",
-   "1bef6cd9e729fce4"
+   "e9bbf077d115feb5"
   ],
   "hype": {
    "score": 0.009,
@@ -19020,9 +19979,9 @@
   },
   "related": [
    "10b1c8b2dabe7d0a",
+   "747173fb54fc52b7",
    "ed7669a97ff74302",
-   "0d63fb1e6c01db65",
-   "6a7990e1ad10d3b0"
+   "0d63fb1e6c01db65"
   ],
   "hype": {
    "score": 0.0,
@@ -21623,10 +22582,10 @@
    "confidence": 0.75
   },
   "related": [
+   "747173fb54fc52b7",
    "ccd68f9bb24b9629",
    "603403c78a7741ec",
-   "e093bb0035b60f22",
-   "cb92d692ae0e97b0"
+   "e093bb0035b60f22"
   ],
   "hype": {
    "score": 0.017,
@@ -23697,8 +24656,8 @@
    "confidence": 0.82
   },
   "related": [
-   "f93a84d762c28c27",
    "790b2e1d548e5cac",
+   "f93a84d762c28c27",
    "676bccdabb367bf4",
    "39c5aa0c0843bc0f"
   ],
@@ -24069,7 +25028,7 @@
    "f1e14208f0fedfca",
    "f37a914567128be7",
    "b75cf0f82f2942cf",
-   "1200576a72c3c4e3"
+   "5ed4e8911b4bb11b"
   ],
   "hype": {
    "score": 0.001,
@@ -24203,10 +25162,10 @@
    "confidence": 0.9
   },
   "related": [
+   "59391ecc1c0948a9",
    "84d2656d99be6530",
    "27013ee30fa14ffd",
-   "d3aa48daa62df585",
-   "521d1772fc283910"
+   "d3aa48daa62df585"
   ],
   "hype": {
    "score": 0.005,
@@ -24601,7 +25560,7 @@
    "37b5c9ba93266751",
    "764b97b04e88b895",
    "190a7b57b8e54d45",
-   "8cf5b5a2e6812351"
+   "e9bbf077d115feb5"
   ],
   "hype": {
    "score": 0.0,
@@ -26161,7 +27120,7 @@
    "27b0129b73da0b19",
    "8ce253a3f85cd04a",
    "e289e7a8c5145587",
-   "9c65820108af3eb4"
+   "f2d94beae2b6d679"
   ],
   "hype": {
    "score": 0.001,
@@ -27334,7 +28293,8 @@
   "related": [
    "cb4782794f2ff0ad",
    "99727b65c29013d0",
-   "21c67f84759f6dc5"
+   "21c67f84759f6dc5",
+   "e6b718ed38596bed"
   ],
   "hype": {
    "score": 1.0,
@@ -29793,7 +30753,7 @@
    "11ac1d25eb0e562b",
    "6e8dbe3788a3467a",
    "25ccf90f4c6eb2a6",
-   "9e1370132e9bad74"
+   "747173fb54fc52b7"
   ],
   "hype": {
    "score": 1.0,
@@ -30729,6 +31689,7 @@
   "related": [
    "2ad3ebcebe877cff",
    "dc902ab0ee5aa6a8",
+   "5eaa5e64e0ad0d6a",
    "7901b19618404e2b"
   ],
   "hype": {
@@ -31283,8 +32244,8 @@
   "related": [
    "00d3c793baf99b8f",
    "bc43c86f307822df",
-   "37b5c9ba93266751",
-   "181ebe261a02b9b2"
+   "e6b718ed38596bed",
+   "37b5c9ba93266751"
   ],
   "hype": {
    "score": 1.0,
@@ -31639,7 +32600,7 @@
    "1da6abe8d610a7f4",
    "90578a11cebb01e6",
    "a60a79137558956a",
-   "f634d68b88986fac"
+   "3a487cb157f7f817"
   ],
   "hype": {
    "score": 0.025,
@@ -31738,10 +32699,10 @@
   "date": "2026-11-25T17:42:31Z",
   "added": "2026-11-26T21:47:46.114487+00:00",
   "related": [
+   "ee15c5b8f713bdb5",
    "83fe5430a4ee5df0",
    "7655b154f433b6c9",
-   "598853ef8c21e01e",
-   "80b6d0407b0410e7"
+   "598853ef8c21e01e"
   ],
   "hype": {
    "score": 0.048,
@@ -32465,7 +33426,7 @@
    "c9465b91d3944323",
    "1456693a87f2636b",
    "7655b154f433b6c9",
-   "c01dbb8c8de59e84"
+   "ee15c5b8f713bdb5"
   ],
   "hype": {
    "score": 0.0,
@@ -32993,9 +33954,9 @@
   "added": "2026-11-26T21:40:34.459600+00:00",
   "related": [
    "b6d10f5dbc5e9f87",
+   "f2d94beae2b6d679",
    "b63023bfb9fc2173",
-   "fcbadb5e4e74b6f8",
-   "99849f769c13af32"
+   "fcbadb5e4e74b6f8"
   ],
   "hype": {
    "score": 0.01,
@@ -34648,7 +35609,7 @@
    "6006c482e36734ca",
    "e289e7a8c5145587",
    "576bdfffc7bca566",
-   "8b0327eb0ad9274a"
+   "747173fb54fc52b7"
   ],
   "hype": {
    "score": 0.001,
@@ -36704,7 +37665,8 @@
   "added": "2026-11-25T21:51:36.572328+00:00",
   "related": [
    "6ddc0d442f5ced93",
-   "84d2656d99be6530"
+   "84d2656d99be6530",
+   "59391ecc1c0948a9"
   ],
   "hype": {
    "score": 0.001,
@@ -36853,8 +37815,8 @@
   "related": [
    "bce8acca81d32af2",
    "f835f19ea21a5b88",
-   "02839082ff9ffa67",
-   "bc43c86f307822df"
+   "e6b718ed38596bed",
+   "02839082ff9ffa67"
   ],
   "hype": {
    "score": 0.038,
@@ -36888,7 +37850,9 @@
   "source": "Hugging Face Blog",
   "date": "Wed, 25 Nov 2026 00:00:00 GMT",
   "added": "2026-11-25T21:50:36.447857+00:00",
-  "related": [],
+  "related": [
+   "59391ecc1c0948a9"
+  ],
   "hype": {
    "score": 0.001,
    "headline": 0.001,
@@ -38462,9 +39426,9 @@
   "added": "2026-11-25T08:47:49.708405+00:00",
   "related": [
    "6ddc0d442f5ced93",
+   "59391ecc1c0948a9",
    "83a0658b69c40196",
-   "b6d10f5dbc5e9f87",
-   "1729f775f6187ada"
+   "b6d10f5dbc5e9f87"
   ],
   "hype": {
    "score": 0.0,
@@ -39122,10 +40086,10 @@
   "date": "2026-11-24T12:17:09-05:00",
   "added": "2026-11-24T22:39:51.188822+00:00",
   "related": [
+   "339b219491656057",
    "26c3ceae08944feb",
    "ad0bab3d154fde9c",
-   "dc6fc45dbf919afd",
-   "265c68ec3a4cc76b"
+   "dc6fc45dbf919afd"
   ],
   "hype": {
    "score": 0.301,
@@ -39268,7 +40232,7 @@
    "c7d2da5c582fe3f0",
    "ad0bab3d154fde9c",
    "dc6fc45dbf919afd",
-   "b225117fe4bb9a65"
+   "59c6f2f7c7dfd345"
   ],
   "hype": {
    "score": 0.004,
@@ -40010,7 +40974,9 @@
   "source": "HF Daily Papers",
   "date": "2026-11-22T19:00:00.000Z",
   "added": "2026-11-24T22:35:03.924557+00:00",
-  "related": [],
+  "related": [
+   "f8907594b1f72394"
+  ],
   "hype": {
    "score": 0.001,
    "headline": 0.001,
@@ -40378,7 +41344,8 @@
   "related": [
    "ce423dc885520d15",
    "30d463386b152b16",
-   "b63023bfb9fc2173"
+   "b63023bfb9fc2173",
+   "59391ecc1c0948a9"
   ],
   "hype": {
    "score": 0.0,
@@ -40415,7 +41382,7 @@
    "770fedf6fe7a73a6",
    "c34d1a0c884a6e29",
    "f717d7d51a9f2328",
-   "d841d0fc12a0db9b"
+   "3cb6f8957f1309aa"
   ],
   "hype": {
    "score": 0.001,
@@ -42222,8 +43189,8 @@
   "related": [
    "4a847676e926b3bb",
    "e16714a289787132",
-   "27b0129b73da0b19",
-   "0d63fb1e6c01db65"
+   "747173fb54fc52b7",
+   "27b0129b73da0b19"
   ],
   "hype": {
    "score": 0.0,
@@ -44786,9 +45753,9 @@
   "added": "2026-11-22T19:48:37.879735+00:00",
   "related": [
    "26c3ceae08944feb",
+   "339b219491656057",
    "dc6fc45dbf919afd",
-   "c7d2da5c582fe3f0",
-   "ad0bab3d154fde9c"
+   "c7d2da5c582fe3f0"
   ],
   "hype": {
    "score": 0.001,
