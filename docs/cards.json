@@ -1,5 +1,327 @@
 [
  {
+  "headline": "Apple could build an App Store for AI agents",
+  "tldr": "Apple may create a dedicated App Store for third‑party AI agents that can integrate with Siri, allowing developers to bundle apps with their own conversational assistants.",
+  "key_points": [
+   "Apple is exploring a way for Siri to hook into third‑party AI agents via a new App Store section.",
+   "The approach would let Apple update its AI capabilities without abandoning the existing App Store model.",
+   "Analyst Mark Gurman calls the plan a “legacy approach” and doubts it will close the gap with more forward‑thinking competitors.",
+   "The HomeView concept could become an autonomous household manager if built around AI agents."
+  ],
+  "why_it_matters": "A dedicated marketplace for AI agents could accelerate the ecosystem of third‑party assistants, give Apple a modular path to improve Siri, and shape how consumers interact with AI on iOS devices.",
+  "category": "product",
+  "companies": [
+   "Apple"
+  ],
+  "tags": [
+   "AI agents",
+   "App Store",
+   "Siri",
+   "HomeView"
+  ],
+  "concepts": [
+   {
+    "term": "AI agent",
+    "aliases": [],
+    "definition": "A software entity that can perceive its environment, make decisions, and act autonomously to achieve specific goals, often using language models for interaction."
+   }
+  ],
+  "importance": 3,
+  "id": "de9e873ad9967df9",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "source": "The Verge AI",
+  "date": "2026-12-06T14:11:59-05:00",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T23:24:42.475313+00:00",
+  "mlp": {
+   "category": "product",
+   "importance": 2,
+   "expected_importance": 2.28,
+   "confidence": 0.35
+  },
+  "related": [
+   "82110fbe1c34aaa1",
+   "5f7e63feb7925c04",
+   "be6ac93cc540a505",
+   "1b819ce6dafb5de9"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.002,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "tldr": "Anything is closing its AI app‑builder platform and urging users to move to Replit after a year of operating with a $100M valuation.",
+  "key_points": [
+   "Anything shuts down its AI app‑builder",
+   "Valuation hit $100M a year earlier",
+   "Customers directed to migrate to Replit"
+  ],
+  "why_it_matters": "The closure highlights the volatility of AI‑focused startup valuations and the challenges of sustaining app‑building platforms in a competitive market.",
+  "category": "product",
+  "companies": [
+   "Anything",
+   "Replit"
+  ],
+  "tags": [
+   "startup",
+   "shutdown",
+   "AI app builder",
+   "valuation"
+  ],
+  "concepts": [],
+  "importance": 2,
+  "id": "f336363ab7e2cf44",
+  "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "source": "TechCrunch AI",
+  "date": "Sun, 06 Dec 2026 21:42:49 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T23:24:30.353885+00:00",
+  "mlp": {
+   "category": "product",
+   "importance": 2,
+   "expected_importance": 2.08,
+   "confidence": 0.37
+  },
+  "related": [
+   "7b3f4e64074c14d4",
+   "9de5b8e68768018f",
+   "929f2b2360df7688",
+   "e44c65cf42c4c921"
+  ],
+  "hype": {
+   "score": 0.009,
+   "headline": 0.009,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+  "tldr": "Geoffrey Hinton admits his 2016 claim that AI would replace radiologists was based on a single anecdote, highlighting the danger of uncritical AI hype from Silicon Valley.",
+  "key_points": [
+   "Hinton’s 2016 prediction that AI would replace radiologists was based on one former PhD student’s experience.",
+   "He later acknowledged the mistake, noting the prediction was made half‑jokingly and never meant for public consumption.",
+   "The episode illustrates why AI forecasts from Silicon Valley should be viewed skeptically, especially when speakers have financial incentives.",
+   "Uncritical acceptance of such predictions could worsen real issues, like the existing radiologist shortage."
+  ],
+  "why_it_matters": "It warns policymakers, investors, and the public to critically evaluate AI hype, preventing misguided decisions that could impact healthcare staffing and resource allocation.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "AI predictions",
+   "Geoffrey Hinton",
+   "radiology",
+   "skepticism"
+  ],
+  "concepts": [
+   {
+    "term": "Deep Learning",
+    "aliases": [
+     "DL"
+    ],
+    "definition": "A subset of machine learning that uses multi‑layer neural networks to automatically learn representations from data."
+   },
+   {
+    "term": "Radiology AI",
+    "aliases": [],
+    "definition": "The application of artificial intelligence techniques, often deep learning, to interpret medical imaging such as X‑rays or MRIs."
+   }
+  ],
+  "importance": 2,
+  "id": "6fadb8b00331fea1",
+  "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+  "source": "The Decoder",
+  "date": "Sun, 06 Dec 2026 17:34:57 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T23:24:18.608804+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.79,
+   "confidence": 0.35
+  },
+  "related": [
+   "e6b718ed38596bed",
+   "764b97b04e88b895",
+   "e7b1025e691467f3",
+   "707585796694a31e"
+  ],
+  "hype": {
+   "score": 0.999,
+   "headline": 0.999,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+  "tldr": "The U.S. Attorney General defended Nvidia on multiple news shows, saying the company did not break any laws.",
+  "key_points": [
+   "Attorney General Todd Blanche appeared on several Sunday news programs",
+   "He stated that Nvidia has not committed any crimes",
+   "The comments were made in response to ongoing scrutiny of Nvidia"
+  ],
+  "why_it_matters": "The statement reflects the U.S. government's stance on Nvidia amid investigations, influencing public perception and potential regulatory actions.",
+  "category": "policy",
+  "companies": [
+   "Nvidia"
+  ],
+  "tags": [
+   "legal",
+   "government",
+   "regulation",
+   "tech"
+  ],
+  "concepts": [],
+  "importance": 2,
+  "id": "ab3860f6a0d5d819",
+  "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "source": "TechCrunch AI",
+  "date": "Sun, 06 Dec 2026 20:29:22 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T23:24:06.269175+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.37,
+   "confidence": 0.48
+  },
+  "related": [
+   "65c68bfa98c8500e",
+   "05f887d0221c3adc",
+   "b8ef15878878f62a",
+   "fb5a7d58c9a946b0"
+  ],
+  "hype": {
+   "score": 0.885,
+   "headline": 0.885,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "tldr": "Saturday Night Live mocked the bipartisan praise given to Nvidia CEO Jensen Huang during his recent Senate hearing on AI.",
+  "key_points": [
+   "SNL aired a sketch targeting the hearing",
+   "The term “bipartisan whoopass” was highlighted",
+   "Jensen Huang appeared before the Senate to discuss AI"
+  ],
+  "why_it_matters": "The satire reflects growing public and political scrutiny of AI leadership and policy discussions, indicating how AI topics are entering mainstream cultural discourse.",
+  "category": "policy",
+  "companies": [],
+  "tags": [
+   "politics",
+   "media",
+   "AI governance"
+  ],
+  "concepts": [],
+  "importance": 2,
+  "id": "1280a6591c246337",
+  "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "source": "TechCrunch AI",
+  "date": "Sun, 06 Dec 2026 21:03:40 +0000",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T23:23:54.152706+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.5,
+   "confidence": 0.36
+  },
+  "related": [
+   "8b6fa013cae634e7",
+   "d574763301c716dd",
+   "16be707787b9f9a2",
+   "d2f90fb918d969fe"
+  ],
+  "hype": {
+   "score": 0.991,
+   "headline": 0.991,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "sliderforthewin releases Looped-Qwen4-35B-A3B, an open model trending on Hugging Face",
+  "tldr": "An open‑source Looped‑Qwen4‑35B‑A3B model boosts coding and math benchmark scores by up to 18 pp using zero‑LoRA weights and a looped inference technique, with fast token throughput on H100 GPUs.",
+  "key_points": [
+   "Uses zero LoRA weights; only a tiny 22.8 MB of active parameters are added at runtime.",
+   "Runs at 1,120–1,740 tokens/s on a single 80 GB H100 with vLLM support."
+  ],
+  "why_it_matters": "Demonstrates that lightweight architectural tweaks (layer looping) can markedly raise performance of large language models without extra trainable parameters, offering a cost‑effective path for open‑source LLM deployment.",
+  "category": "model_release",
+  "companies": [
+   "sliderforthewin",
+   "Qwen"
+  ],
+  "tags": [
+   "looped inference",
+   "benchmark gains",
+   "open model",
+   "vLLM"
+  ],
+  "concepts": [
+   {
+    "term": "Mixture of Experts",
+    "aliases": [
+     "MoE"
+    ],
+    "definition": "A neural network architecture that routes inputs to a subset of specialized expert sub‑networks, allowing scaling of capacity with limited compute."
+   },
+   {
+    "term": "Low‑Rank Adaptation",
+    "aliases": [
+     "LoRA"
+    ],
+    "definition": "A technique that adds trainable low‑rank matrices to frozen model weights, enabling efficient fine‑tuning with few additional parameters."
+   },
+   {
+    "term": "vLLM",
+    "aliases": [],
+    "definition": "An optimized inference engine for large language models that accelerates token generation using techniques like KV‑cache offloading and CUDA graphs."
+   }
+  ],
+  "importance": 3,
+  "id": "7e7720b47e12c2af",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "source": "HF Trending Models",
+  "date": "2026-12-05T00:03:40.000Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 2,
+   "dropped": 1
+  },
+  "added": "2026-12-06T23:23:43.487677+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.6,
+   "confidence": 0.44
+  },
+  "related": [
+   "8339a48e48e5f981",
+   "e093bb0035b60f22",
+   "dbb2285f26a4166a",
+   "6a82a1a928808b2b"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
   "headline": "Clay Mathematics Institute says Riemann hypothesis proof must be understood by humans before awarding $1M prize",
   "tldr": "A formally verified proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge has been announced, but the Clay Mathematics Institute will only grant the $1 million Millennium Prize after mathematicians achieve a clear human understanding and broad acceptance of the proof.",
   "key_points": [
@@ -182,7 +504,7 @@
    "e6b718ed38596bed",
    "3a7d802db1ff6d32",
    "ad78ed51f500ce90",
-   "adba844aff176e0b"
+   "6fadb8b00331fea1"
   ],
   "hype": {
    "score": 0.972,
@@ -472,8 +794,8 @@
   "related": [
    "f8907594b1f72394",
    "00d3c793baf99b8f",
-   "e7b1025e691467f3",
-   "190a7b57b8e54d45"
+   "190a7b57b8e54d45",
+   "e7b1025e691467f3"
   ],
   "hype": {
    "score": 0.202,
@@ -770,7 +1092,7 @@
    "7901b19618404e2b",
    "e320273d07e810e5",
    "1b64f5ab40f06384",
-   "dfd920e066291a22"
+   "91eb62b53933f3e1"
   ],
   "hype": {
    "score": 0.01,
@@ -2572,9 +2894,9 @@
   },
   "related": [
    "c24dd9d0be332682",
-   "74f939e081ec8d04",
    "0cd17937bdc8feaa",
-   "75c7ee7437ec7c0d"
+   "75c7ee7437ec7c0d",
+   "968c691917a982bd"
   ],
   "hype": {
    "score": 0.002,
@@ -2635,8 +2957,8 @@
   "related": [
    "2673c17362647d47",
    "984c44d7e445f650",
-   "b8d920698c57f338",
-   "ce9f110ff065ce6a"
+   "747173fb54fc52b7",
+   "b8d920698c57f338"
   ],
   "hype": {
    "score": 0.997,
@@ -2758,8 +3080,8 @@
   "related": [
    "ea247b47b521fbc6",
    "87a1cf2bb4958a33",
-   "f2064448056d990a",
-   "3032eb2f1af83c2c"
+   "de9e873ad9967df9",
+   "f2064448056d990a"
   ],
   "hype": {
    "score": 0.0,
@@ -6147,7 +6469,7 @@
    "2823d63cdd315f6f",
    "ceecf9e348f1c1f1",
    "0f99575864156ade",
-   "e6b718ed38596bed"
+   "6fadb8b00331fea1"
   ],
   "hype": {
    "score": 0.999,
@@ -7450,8 +7772,8 @@
    "confidence": 0.46
   },
   "related": [
-   "0f50037c76f25ff3",
    "7b3f4e64074c14d4",
+   "f336363ab7e2cf44",
    "8aca65860ea3c350",
    "e44c65cf42c4c921"
   ],
@@ -8651,7 +8973,7 @@
    "confidence": 0.47
   },
   "related": [
-   "0f50037c76f25ff3",
+   "f336363ab7e2cf44",
    "9de5b8e68768018f",
    "929f2b2360df7688",
    "e44c65cf42c4c921"
@@ -11015,9 +11337,9 @@
   },
   "related": [
    "e093bb0035b60f22",
+   "7e7720b47e12c2af",
    "086ac6cd27a820f7",
-   "8e49ed977203b2c3",
-   "a85eb922c39cec23"
+   "8e49ed977203b2c3"
   ],
   "hype": {
    "score": 0.997,
@@ -11452,9 +11774,9 @@
   },
   "related": [
    "01449c61c8b86a22",
-   "de5cd1a6d51dc917",
    "b16d7c2880ac9051",
-   "5587135a0d71e23b"
+   "5587135a0d71e23b",
+   "f2921a4160401be4"
   ],
   "hype": {
    "score": 0.0,
@@ -18483,7 +18805,7 @@
    "e093bb0035b60f22",
    "8339a48e48e5f981",
    "2f6c5d38d7db5fcd",
-   "6756fa08646cc466"
+   "7e7720b47e12c2af"
   ],
   "hype": {
    "score": 0.175,
@@ -20246,7 +20568,8 @@
    "confidence": 0.67
   },
   "related": [
-   "82207b12919d663e"
+   "82207b12919d663e",
+   "de9e873ad9967df9"
   ],
   "hype": {
    "score": 1.0,
@@ -23931,9 +24254,9 @@
   },
   "related": [
    "5f7e63feb7925c04",
+   "de9e873ad9967df9",
    "dc6fc45dbf919afd",
-   "1b32be3b009791b9",
-   "3032eb2f1af83c2c"
+   "1b32be3b009791b9"
   ],
   "hype": {
    "score": 0.018,
@@ -24259,7 +24582,8 @@
    "confidence": 0.32
   },
   "related": [
-   "82110fbe1c34aaa1"
+   "82110fbe1c34aaa1",
+   "de9e873ad9967df9"
   ],
   "hype": {
    "score": 0.0,
@@ -29462,9 +29786,7 @@
    "expected_importance": 2.4,
    "confidence": 0.85
   },
-  "related": [
-   "0f50037c76f25ff3"
-  ],
+  "related": [],
   "hype": {
    "score": 1.0,
    "headline": 1.0,
@@ -31435,7 +31757,7 @@
    "75c7ee7437ec7c0d",
    "0cd17937bdc8feaa",
    "b47f021e12d7c019",
-   "74f939e081ec8d04"
+   "e7090200216ed533"
   ],
   "hype": {
    "score": 0.002,
@@ -32332,7 +32654,7 @@
    "dfd920e066291a22",
    "190a7b57b8e54d45",
    "9a96ec1d45358487",
-   "37b5c9ba93266751"
+   "747173fb54fc52b7"
   ],
   "hype": {
    "score": 0.0,
@@ -37252,9 +37574,9 @@
   "date": "2026-11-25T08:00:00-05:00",
   "added": "2026-11-25T21:53:48.319804+00:00",
   "related": [
-   "0f50037c76f25ff3",
    "7b3f4e64074c14d4",
-   "9de5b8e68768018f"
+   "9de5b8e68768018f",
+   "f336363ab7e2cf44"
   ],
   "hype": {
    "score": 0.006,
@@ -39139,7 +39461,7 @@
    "aa93777566bc104e",
    "1b3e322726c4bc12",
    "32af257829de9696",
-   "d2f90fb918d969fe"
+   "ab3860f6a0d5d819"
   ],
   "hype": {
    "score": 0.001,
@@ -39251,7 +39573,8 @@
   "related": [
    "b97c1be35e8ae6c3",
    "f781187a69f5783c",
-   "97d3633bdcb38575"
+   "97d3633bdcb38575",
+   "59391ecc1c0948a9"
   ],
   "hype": {
    "score": 0.002,
@@ -41159,9 +41482,9 @@
   "added": "2026-11-24T22:34:03.216727+00:00",
   "related": [
    "f2064448056d990a",
-   "3c4f4993adcaa465",
    "02d85dae885dfc45",
-   "676bccdabb367bf4"
+   "676bccdabb367bf4",
+   "040b9138c7904e7b"
   ],
   "hype": {
    "score": 0.001,
@@ -44172,7 +44495,9 @@
   "source": "Hacker News",
   "date": "2026-11-23T10:06:43Z",
   "added": "2026-11-23T23:59:59.823458+00:00",
-  "related": [],
+  "related": [
+   "7e7720b47e12c2af"
+  ],
   "hype": {
    "score": 0.002,
    "headline": 0.002,
@@ -45686,194 +46011,6 @@
   "hype": {
    "score": 0.002,
    "headline": 0.002,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "The vibe-coding revolution is coming to all the gadgets",
-  "tldr": "The Verge AI reports on the emerging trend of vibe-hacking in consumer devices, highlighted in The Stepback newsletter.",
-  "key_points": [
-   "Vibe-coding is an emerging AI-driven trend for gadgets",
-   "The Stepback newsletter covers the story weekly",
-   "Follow David Pierce for more on vibe-hacking"
-  ],
-  "why_it_matters": "Understanding vibe-coding helps track how AI is being integrated into everyday hardware, potentially shaping future user experiences.",
-  "category": "other",
-  "companies": [],
-  "tags": [
-   "AI",
-   "gadgets",
-   "vibe-coding",
-   "newsletter"
-  ],
-  "importance": 2,
-  "id": "0f50037c76f25ff3",
-  "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-  "source": "The Verge AI",
-  "date": "2026-11-22T08:00:00-05:00",
-  "added": "2026-11-22T19:48:49.935126+00:00",
-  "related": [
-   "7b3f4e64074c14d4",
-   "929f2b2360df7688",
-   "9de5b8e68768018f",
-   "e44c65cf42c4c921"
-  ],
-  "hype": {
-   "score": 0.972,
-   "headline": 0.972,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Binding of Isaac developer removes AI music from Repentance Plus",
-  "tldr": "After a review‑bomb on Steam over AI‑generated music in a GTA‑themed segment, the developer pulled the AI tracks from the game.",
-  "key_points": [
-   "Players discovered Suno‑metadata audio files in the game's Grand Theft Auto‑themed section.",
-   "The AI‑generated music sparked backlash and negative reviews on Steam.",
-   "The developer promptly removed the AI music from Repentance Plus.",
-   "The incident highlights community sensitivity to AI‑created content in games."
-  ],
-  "why_it_matters": "It underscores growing scrutiny of AI‑generated assets in consumer products and the importance of transparency for developers.",
-  "category": "product",
-  "companies": [
-   "Edmund McMillen",
-   "Nicalis"
-  ],
-  "tags": [
-   "AI music",
-   "gaming",
-   "community backlash",
-   "content removal"
-  ],
-  "importance": 2,
-  "id": "265c68ec3a4cc76b",
-  "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-  "source": "The Verge AI",
-  "date": "2026-11-22T12:25:20-05:00",
-  "added": "2026-11-22T19:48:37.879735+00:00",
-  "related": [
-   "26c3ceae08944feb",
-   "339b219491656057",
-   "dc6fc45dbf919afd",
-   "c7d2da5c582fe3f0"
-  ],
-  "hype": {
-   "score": 0.001,
-   "headline": 0.001,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Why data centers are at the center of the Big Tech backlash",
-  "tldr": "Paris Marx explains in his new book \"Hyperscale\" how data centers have become a focal point of criticism against major tech companies.",
-  "key_points": [
-   "Data centers are highlighted as a major source of environmental and social concerns.",
-   "The backlash targets the scale and impact of Big Tech infrastructure.",
-   "Paris Marx's book \"Hyperscale\" delves into these issues."
-  ],
-  "why_it_matters": "Understanding the criticism of data center operations helps gauge regulatory and public pressure on major tech firms, influencing future investments and policy decisions.",
-  "category": "policy",
-  "companies": [
-   "Amazon",
-   "Google",
-   "Microsoft",
-   "Meta"
-  ],
-  "tags": [
-   "data centers",
-   "big tech",
-   "backlash",
-   "policy"
-  ],
-  "importance": 2,
-  "id": "74f939e081ec8d04",
-  "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-  "source": "TechCrunch AI",
-  "date": "Sun, 22 Nov 2026 18:08:43 +0000",
-  "added": "2026-11-22T19:48:26.013661+00:00",
-  "related": [
-   "2bdd4de40c495561",
-   "75c7ee7437ec7c0d",
-   "148a75b422c2ea8b",
-   "b47f021e12d7c019"
-  ],
-  "hype": {
-   "score": 0.002,
-   "headline": 0.002,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Perplexity and Intelligence",
-  "tldr": "Explains how perplexity can track AI model progress and serve as a common evaluation metric.",
-  "key_points": [
-   "Perplexity measures AI model performance",
-   "Helps gauge progress across models",
-   "Promotes a shared evaluation approach",
-   "Aids developers in comparing capabilities"
-  ],
-  "why_it_matters": "A standardized metric like perplexity can unify how the industry assesses emerging AI capabilities, making progress tracking more transparent and comparable.",
-  "category": "paper",
-  "companies": [
-   "OpenAI"
-  ],
-  "tags": [
-   "perplexity",
-   "evaluation",
-   "AI metrics",
-   "model progress"
-  ],
-  "importance": 2,
-  "id": "de5cd1a6d51dc917",
-  "url": "https://openai.com/index/perplexity-and-intelligence",
-  "source": "OpenAI",
-  "date": "Sun, 22 Nov 2026 00:00:00 GMT",
-  "added": "2026-11-22T19:48:13.758043+00:00",
-  "related": [
-   "ed911eca189b0955",
-   "6fd4c32fe34a4cba",
-   "764b97b04e88b895",
-   "27b0129b73da0b19"
-  ],
-  "hype": {
-   "score": 0.012,
-   "headline": 0.012,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Show HN: I built a game where you are an LLM's subagent",
-  "tldr": "A browser game lets players act as a human subagent for an AI manager (Claude, GPT, Gemini, etc.), completing tasks under time pressure and receiving performance reviews.",
-  "key_points": [
-   "The AI manager runs a real LLM and assigns tasks via a 90‑second terminal prompt.",
-   "Players submit reports and command transcripts, which the manager evaluates and reviews.",
-   "The game is open‑source, runs on Node 24+, and can be deployed locally or via Vercel/Cloudflare.",
-   "All interactions are logged; reviews can be shared via a link."
-  ],
-  "why_it_matters": "It demonstrates practical orchestration of LLMs as managers and human subagents, highlighting challenges of AI‑human collaboration, prompt engineering, and accountability in AI‑driven workflows.",
-  "category": "product",
-  "companies": [],
-  "tags": [
-   "LLM",
-   "browser game",
-   "human‑in‑the‑loop",
-   "open_source"
-  ],
-  "importance": 2,
-  "id": "3c4f4993adcaa465",
-  "url": "https://github.com/gulivan/worker755",
-  "source": "Hacker News",
-  "date": "2026-11-22T13:56:58Z",
-  "added": "2026-11-22T19:48:02.625138+00:00",
-  "related": [
-   "9e1370132e9bad74",
-   "11ac1d25eb0e562b",
-   "5e57d423bc79ab67",
-   "6e8dbe3788a3467a"
-  ],
-  "hype": {
-   "score": 1.0,
-   "headline": 1.0,
    "scored": "headline"
   }
  }
