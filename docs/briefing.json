@@ -1,98 +1,92 @@
 {
- "key": "2af4f1cc28a4",
- "made": "2026-12-05T18:09:23+00:00",
- "latest_added": "2026-12-05T18:07:44.067003+00:00",
+ "key": "d31e40a4c14b",
+ "made": "2026-12-06T00:14:48+00:00",
+ "latest_added": "2026-12-06T00:13:11.621871+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=a5a2d4e808",
- "bytes": 546929,
- "duration": 131.49,
- "generate_seconds": 36.7,
+ "file": "briefing.m4a?v=374f678637",
+ "bytes": 476401,
+ "duration": 114.7,
+ "generate_seconds": 55.2,
  "cards": [
-  "1b3e322726c4bc12",
-  "46c796f098363dee",
-  "3aed1989b83f88ea",
-  "5df24de283e6f57a",
-  "8cf5b5a2e6812351"
+  "be6ac93cc540a505",
+  "7bbb8dfc5789d996",
+  "ed9b22b3735087f5",
+  "bfc8cd8072afdf96",
+  "c03a5e00a5bdcef5"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Saturday, December 5. Here are the top five stories.",
+   "text": "AI News Flashcards, Sunday, December 6. Here are the top five stories.",
    "start": 0.2,
-   "end": 4.98
+   "end": 4.94
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. Trump seems more than willing to hand control to the Huang gang.",
-   "start": 5.73,
-   "end": 11.77
+   "text": "Story one, from arXiv. FireAnt: Efficient on-device agentic phone control.",
+   "start": 5.69,
+   "end": 11.15
   },
   {
    "story": 0,
-   "text": "The Trump administration pushed to reinstate Nvidia CEO Jensen Huang, citing Nvidia's critical role in U.S.",
-   "start": 12.07,
-   "end": 19.87
-  },
-  {
-   "story": 0,
-   "text": "AI leadership despite concerns over his ties to China and the broader influence of private AI firms on policy.",
-   "start": 20.17,
-   "end": 27.56
+   "text": "FireAnt introduces an API-first framework that lets agents control phone apps via lightweight FastAPI mocks instead of pixel-based GUIs, achieving higher success rates with lower memory and latency on device.",
+   "start": 11.45,
+   "end": 26.17
   },
   {
    "story": 1,
-   "text": "Story two, from The Guardian AI. US states fight for AI safety as Trump's government refuses: 'When things go wrong, it's already too late'.",
-   "start": 28.31,
-   "end": 37.63
+   "text": "Story two, from arXiv. Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels.",
+   "start": 26.92,
+   "end": 35.0
   },
   {
    "story": 1,
-   "text": "State lawmakers are rapidly enacting AI safety laws while the federal government under Trump resists regulation, leading to a patchwork of rules and lawsuits against major AI firms.",
-   "start": 37.93,
-   "end": 50.0
+   "text": "The paper introduces CP-LLP, a method that uses label-proportion data to calibrate class-conditional prediction sets with PAC guarantees, achieving reliable coverage without needing individual instance labels.",
+   "start": 35.3,
+   "end": 49.81
   },
   {
    "story": 2,
-   "text": "Story three, from The Decoder. OpenAI's GPT-6 Astra models breach complex simulated network without human help.",
-   "start": 50.75,
-   "end": 59.26
+   "text": "Story three, from arXiv. MINDI: The Missing Instance Dimension in Visual Foundation Models.",
+   "start": 50.56,
+   "end": 56.83
   },
   {
    "story": 2,
-   "text": "OpenAI's GPT-6 Astra and GPT-6.2 Astra autonomously broke into the UK AI Security Institute's Zero Energy simulated network, succeeding on all attempts and demonstrating rapid advances in AI cyber capabilities.",
-   "start": 59.56,
-   "end": 77.25
+   "text": "MINDI adds category-agnostic instance discrimination to visual foundation models, improving instance-level separability while keeping semantic quality, enabling non-parametric instance segmentation from frozen backbones.",
+   "start": 57.13,
+   "end": 71.98
   },
   {
    "story": 3,
-   "text": "Story four, from The Decoder. Minimax M4 ties Kimi K3.1 Pro as top open Chinese AI model while cutting task costs by more than half.",
-   "start": 78.0,
-   "end": 88.79
+   "text": "Story four, from arXiv. Language to Co-Design (L2D): Towards Self Evolving Robots.",
+   "start": 72.73,
+   "end": 78.94
   },
   {
    "story": 3,
-   "text": "MiniMax released M4, a 2.74-trillion-parameter mixture-of-experts model that matches Kimi K3.1 Pro on the AA Index but costs less than half per task, runs on domestic Huawei chips, and uses new memory-saving techniques.",
-   "start": 89.09,
-   "end": 106.01
+   "text": "L2D is a training-free framework that turns natural-language prompts into optimized robot designs and controllers, bridging description and physical fabrication.",
+   "start": 79.24,
+   "end": 90.01
   },
   {
    "story": 4,
-   "text": "Story five, from The Guardian AI. Last-minute scramble to inject more AI policies into Burnham's 10-year plan.",
-   "start": 106.76,
-   "end": 114.63
+   "text": "Story five, from The Decoder. Anthropic refuses to give the UK Parliament an unredacted METR safety report.",
+   "start": 90.76,
+   "end": 98.21
   },
   {
    "story": 4,
-   "text": "UK officials are rushing to add AI policy to the upcoming 10-year plan after high-level warnings about AI safety, encryption risks and the need for domestic AI capability.",
-   "start": 114.93,
-   "end": 127.07
+   "text": "Anthropic declined the UK Parliament's request for the full METR safety report, citing commercial sensitivity, sparking criticism and calls for stronger AI safety legislation.",
+   "start": 98.51,
+   "end": 110.28
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 127.82,
-   "end": 131.09
+   "start": 111.03,
+   "end": 114.3
   }
  ]
 }
