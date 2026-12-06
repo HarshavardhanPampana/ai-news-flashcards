@@ -1,5 +1,1746 @@
 [
  {
+  "headline": "Linear? Representation? Hypothesis?",
+  "tldr": "The paper proposes a framework that categorizes the varied claims made under the Linear Representation Hypothesis (LRH) and provides criteria to assess them, finding consistent support for linear decodability but mixed results for geometry, transfer, and behavioral control.",
+  "key_points": [
+   "Defines seven categories of claims associated with the LRH and assessment criteria for each.",
+   "Empirical analysis shows strong evidence for linear decodability of representations.",
+   "Findings are more variable for geometric structure, transfer across prompts, and behavioral control interventions.",
+   "Demonstrates the framework with experiments on number representations, revealing accurate decoding but limited transfer.",
+   "The framework is intended to clarify existing results and guide future representational studies beyond linearity."
+  ],
+  "why_it_matters": "A clear taxonomy helps researchers compare and interpret studies that invoke the LRH, reducing confusion and enabling more rigorous testing of representational claims in language models and other neural systems.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "representation",
+   "linear decodability",
+   "neural probing",
+   "language models"
+  ],
+  "concepts": [
+   {
+    "term": "Linear Representation Hypothesis",
+    "aliases": [
+     "LRH"
+    ],
+    "definition": "The hypothesis that neural network activations can be linearly decoded to reveal underlying semantic or task-relevant information."
+   },
+   {
+    "term": "Probe",
+    "aliases": [],
+    "definition": "A simple classifier trained on frozen model representations to test whether specific information is linearly accessible."
+   },
+   {
+    "term": "Transfer across prompts",
+    "aliases": [],
+    "definition": "The ability of a representation learned in one prompting context to generalize to different prompts or tasks."
+   }
+  ],
+  "importance": 2,
+  "id": "18dbbdeba4e6f5cb",
+  "url": "https://arxiv.org/abs/2612.06321v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:59:56Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:39:01.094833+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.83,
+   "confidence": 0.87
+  },
+  "related": [],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+  "tldr": "The authors propose a tensor‑network reservoir computer (TNRC) that uses low‑bond‑dimension matrix product density operators to achieve memory through the width of a quantum Ising chain, restoring the echo‑state property with a tapered truncation scheme.",
+  "key_points": [
+   "TNRC treats a low‑bond‑dimension simulation as an actual reservoir, not just an approximation.",
+   "Standard singular‑value truncation prevents the echo‑state property; a tapered truncation restores it for chains up to 64 qubits.",
+   "Memory capacity scales with the chain width (number of qubits) and exceeds that of comparable echo‑state networks.",
+   "Entanglement remains low, staying far below the theoretical maximum set by the bond dimension."
+  ],
+  "why_it_matters": "Demonstrates that quantum reservoir computers can achieve high memory with minimal entanglement, making them more feasible for near‑term quantum hardware and offering a new avenue for quantum‑enhanced temporal processing.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "quantum",
+   "reservoir computing",
+   "tensor network",
+   "memory"
+  ],
+  "concepts": [
+   {
+    "term": "Matrix Product Density Operator",
+    "aliases": [
+     "MPDO"
+    ],
+    "definition": "A tensor‑network representation of a mixed quantum state that compresses the state’s density matrix using a chain of low‑rank tensors."
+   },
+   {
+    "term": "Bond Dimension",
+    "aliases": [
+     "χ"
+    ],
+    "definition": "The size of the internal indices connecting tensors in a matrix product state or operator, controlling the amount of entanglement the representation can capture."
+   },
+   {
+    "term": "Echo‑State Property",
+    "aliases": [],
+    "definition": "A requirement for reservoir computers that the system’s state eventually depends only on the input history, not on initial conditions."
+   }
+  ],
+  "importance": 2,
+  "id": "ee2adf767537185b",
+  "url": "https://arxiv.org/abs/2612.06309v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:59:09Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:38:49.146628+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.9,
+   "confidence": 0.77
+  },
+  "related": [],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Path Grammars: Separating Surface Order from Structure in Incremental Syntax",
+  "tldr": "The paper introduces Path Grammars, a stack‑controlled rewriting system that models incremental human sentence processing while preserving context‑free properties, and shows how extending it yields mildly context‑sensitive languages like linear indexed languages.",
+  "key_points": [
+   "Path Grammars derive exactly the unlabelled derivation trees of context‑free grammars.",
+   "A control stack enforces left‑to‑right surface order while maintaining a partial tree.",
+   "Extending with slashed categories and LINK structures adds syntactic richness without losing polynomial‑time recognisability.",
+   "When slashed categories carry a filler stack, the formalism captures linear indexed languages and cross‑serial dependencies (e.g., Swiss German)."
+  ],
+  "why_it_matters": "It provides a formal model that aligns computational parsing with the incremental nature of human language processing, bridging a gap between linguistic theory and efficient parsing algorithms, and offers a foundation for building more human‑like NLP systems.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "syntax",
+   "incremental parsing",
+   "formal language",
+   "proof assistant"
+  ],
+  "concepts": [
+   {
+    "term": "Path Grammars",
+    "aliases": [],
+    "definition": "A family of rewriting systems where derivations follow a stack‑controlled path through a phrase‑structure tree, ensuring left‑to‑right surface order while building the tree incrementally."
+   },
+   {
+    "term": "Linear Indexed Languages",
+    "aliases": [
+     "LIL"
+    ],
+    "definition": "A class of mildly context‑sensitive languages that can be recognised in polynomial time, extending context‑free languages with a stack of indices to handle certain cross‑serial dependencies."
+   },
+   {
+    "term": "Dynamic Syntax",
+    "aliases": [],
+    "definition": "A linguistic framework that models real‑time sentence processing using incremental construction of syntactic structure, often employing filler‑gap mechanisms."
+   }
+  ],
+  "importance": 3,
+  "id": "a9d8b0dc3c6a735a",
+  "url": "https://arxiv.org/abs/2612.06231v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:33:42Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 4,
+   "dropped": 1
+  },
+  "added": "2026-12-06T07:38:37.071535+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.91,
+   "confidence": 0.92
+  },
+  "related": [
+   "f16134b84a40e94a"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.002,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+  "tldr": "StyleWarp introduces a two‑stage framework that aligns sparse gait cycles with a learned phase warp and uses a reinforcement‑learning policy to achieve stylized, velocity‑controllable locomotion across diverse robot morphologies.",
+  "key_points": [
+   "Encoder‑decoder gait model jointly learns a phase‑warp to align sparse gait cycles and contact timings.",
+   "RL policy conditioned on the model's latent code tracks the generated kinematic references.",
+   "Outperforms motion blending and adversarial imitation learning in both simulation and real‑world tests on three robot morphologies.",
+   "Demonstrates stylized, velocity‑controllable locomotion on a simulated humanoid using only a few gait cycles from the 100STYLE dataset."
+  ],
+  "why_it_matters": "Enables animators to create believable, stylized robot motion with precise speed control using minimal data, advancing the practicality of robot animation and control in both research and industry applications.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "robotics",
+   "locomotion",
+   "style",
+   "reinforcement_learning"
+  ],
+  "concepts": [
+   {
+    "term": "Phase Warp",
+    "aliases": [],
+    "definition": "A learned transformation that aligns the phase and timing of multiple gait cycles, allowing them to be combined despite differences in period and contact timing."
+   },
+   {
+    "term": "Latent Code",
+    "aliases": [],
+    "definition": "A compact vector representation produced by an encoder that captures the essential characteristics of a gait style for downstream control."
+   },
+   {
+    "term": "Reinforcement Learning",
+    "aliases": [
+     "RL"
+    ],
+    "definition": "A machine‑learning paradigm where an agent learns to make sequential decisions by receiving rewards for desired behaviors."
+   }
+  ],
+  "importance": 3,
+  "id": "e9b8ce78e6e1abce",
+  "url": "https://arxiv.org/abs/2612.06111v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:25:39Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:38:25.121277+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.92,
+   "confidence": 0.82
+  },
+  "related": [
+   "63edcc35cf241a29",
+   "b3bc1206fc202557",
+   "437ba97640cd8007",
+   "cab96f47a3a04ea5"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
+  "tldr": "Using the revision histories of ClinicalTrials.gov entries improves machine‑learning forecasts of whether a trial will complete or stop early within the next 6–36 months.",
+  "key_points": [
+   "Rebuilt 2.8 M point‑in‑time trial‑quarters from registry snapshots.",
+   "Adding structured revision history reduced three‑class Brier loss by ~1 % for 12‑month forecasts.",
+   "Benefit was largest (≈2.5 % loss reduction) for trials with recent enrollment updates.",
+   "Early‑stopping precision rose from 0.093 to 0.162 for recently revised trials."
+  ],
+  "why_it_matters": "More accurate forecasts can help funders, regulators, and researchers allocate resources and anticipate trial outcomes, potentially reducing wasted effort on trials likely to fail.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "clinical trials",
+   "forecasting",
+   "registry",
+   "machine learning"
+  ],
+  "concepts": [
+   {
+    "term": "Brier loss",
+    "aliases": [
+     "Brier score"
+    ],
+    "definition": "A proper scoring rule that measures the accuracy of probabilistic predictions; lower values indicate better calibrated forecasts."
+   },
+   {
+    "term": "Point-in-time forecasting",
+    "aliases": [],
+    "definition": "Predicting future events based on the data available at a specific moment, without using future information."
+   },
+   {
+    "term": "Revision history",
+    "aliases": [],
+    "definition": "A record of all changes made to a document or database entry over time, showing how the content evolved."
+   }
+  ],
+  "importance": 2,
+  "id": "f12329410692afaf",
+  "url": "https://arxiv.org/abs/2612.06081v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:05:22Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:38:13.121404+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.93,
+   "confidence": 0.87
+  },
+  "related": [],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds",
+  "tldr": "The paper proves that adaptive weighted nuclear norm minimization with folded‑concave penalties converges linearly to a unique global optimum and matches the oracle SVD estimator under mild conditions.",
+  "key_points": [
+   "AWNNM with folded‑concave penalties has a Frobenius‑norm contraction when the penalty’s maximum concavity Lp < 1.",
+   "The method converges linearly to a unique fixed point that is the global minimizer of a strongly convex objective.",
+   "Under a signal‑strength condition, the fixed point equals the oracle truncated SVD estimator with error O(σ√{r(m+n)}).",
+   "Theoretical error bounds can be tighter than those of standard nuclear‑norm and weighted nuclear‑norm minimization.",
+   "Synthetic and real‑image experiments validate the predicted convergence rates and error regimes."
+  ],
+  "why_it_matters": "Provides the first provable linear convergence rate for a popular class of nonconvex low‑rank denoising algorithms, giving practitioners confidence in both speed and statistical optimality of these methods.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "low-rank",
+   "image denoising",
+   "nonconvex",
+   "convergence"
+  ],
+  "concepts": [
+   {
+    "term": "Singular Value Shrinkage",
+    "aliases": [],
+    "definition": "A technique that reduces each singular value of a matrix by a certain amount, often to promote low‑rank structure in the reconstructed matrix."
+   },
+   {
+    "term": "Weighted Nuclear Norm Minimization",
+    "aliases": [
+     "WNNM"
+    ],
+    "definition": "An optimization method that penalizes the sum of singular values with individual weights, encouraging selective shrinkage of components."
+   },
+   {
+    "term": "Folded‑concave Penalty",
+    "aliases": [],
+    "definition": "A nonconvex regularizer whose derivative is Lipschitz continuous and concave, allowing stronger sparsity or low‑rank promotion than convex penalties."
+   }
+  ],
+  "importance": 3,
+  "id": "66971462bd8f8b3b",
+  "url": "https://arxiv.org/abs/2612.06100v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:20:55Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:38:01.258399+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.95,
+   "confidence": 0.87
+  },
+  "related": [],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "On the use and limitations of large language models in historical scholarship",
+  "tldr": "The paper examines methodological challenges of applying LLMs to historical research—hallucinations, chrono‑insensitivity, presentism/Anglocentrism, alignment, and opacity—while showing a case study where LLMs aid Named Entity Recognition on GDR memory discourse.",
+  "key_points": [
+   "Biases such as informational presentism and Anglocentrism affect interpretations.",
+   "A case study demonstrates LLMs’ usefulness for Named Entity Recognition in GDR memory texts."
+  ],
+  "why_it_matters": "Understanding these limitations is crucial for scholars who want to leverage powerful language models without compromising historical accuracy or perpetuating bias, and it guides responsible integration of AI tools in the humanities.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "LLM",
+   "history",
+   "methodology",
+   "bias"
+  ],
+  "concepts": [
+   {
+    "term": "Hallucination",
+    "aliases": [],
+    "definition": "When a language model generates statements that are not grounded in its training data or reality, producing false or fabricated information."
+   },
+   {
+    "term": "Chrono‑insensitivity",
+    "aliases": [],
+    "definition": "A model's inability to properly account for temporal context, causing it to treat events from different periods as interchangeable."
+   },
+   {
+    "term": "Named Entity Recognition",
+    "aliases": [
+     "NER"
+    ],
+    "definition": "A natural‑language processing task that identifies and classifies proper names—such as people, places, and organizations—in text."
+   }
+  ],
+  "importance": 3,
+  "id": "68f55826a593a0b8",
+  "url": "https://arxiv.org/abs/2612.06215v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:24:04Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 2,
+   "dropped": 3
+  },
+  "added": "2026-12-06T07:37:49.061602+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.95,
+   "confidence": 0.79
+  },
+  "related": [
+   "97d3633bdcb38575",
+   "3cb6f8957f1309aa",
+   "96f472f90fa56e07"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+  "tldr": "HeadStart overlaps token drafting and verification using a lightweight probe, achieving up to 54% speedup over sequential speculative decoding.",
+  "key_points": [
+   "Introduces a verifier‑guided framework that overlaps drafting and verification.",
+   "Uses a lightweight probe to predict rejection positions and correction tokens.",
+   "Reuses outcome‑conditioned continuations, preserving sequential decoding output.",
+   "Achieves up to 54% AR‑normalized speedup with DFlash and 44% with DSpark on a single H200 GPU."
+  ],
+  "why_it_matters": "Speeds up speculative decoding, a key technique for making large language models generate text faster, without sacrificing output quality, enabling more efficient deployment on limited hardware.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "speculative decoding",
+   "parallel drafting",
+   "speedup",
+   "GPU efficiency"
+  ],
+  "concepts": [
+   {
+    "term": "Speculative Decoding",
+    "aliases": [
+     "Spec Dec"
+    ],
+    "definition": "A technique where a fast draft model generates multiple tokens that are later verified by a larger, more accurate model, allowing faster generation."
+   },
+   {
+    "term": "Verifier-Guided Parallel Drafting",
+    "aliases": [],
+    "definition": "An approach that uses the verifier's intermediate representations to guide and overlap the drafting of token blocks, reducing idle time between drafting and verification."
+   }
+  ],
+  "importance": 3,
+  "id": "f634d68b88986fac",
+  "url": "https://arxiv.org/abs/2612.06227v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:31:56Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:37:36.962288+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.95,
+   "confidence": 0.97
+  },
+  "related": [
+   "4ad976db13fb0694",
+   "1da6abe8d610a7f4",
+   "a60a79137558956a",
+   "c73b0da3ab05e071"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+  "tldr": "RoboLINE introduces a multimodal framework that teaches robots to navigate safely while orienting toward active speakers, using egocentric human video data and spatial audio for gaze forecasting.",
+  "key_points": [
+   "Combines social navigation and conversational interaction into interaction-aware navigation.",
+   "Learns from egocentric multi‑human videos to capture realistic audiovisual dynamics.",
+   "Decouples speaker orientation from navigation using 3D entity‑aware perception and spatial audio.",
+   "Adapts human motion to robot constraints via real‑to‑sim reinforcement learning and retargeting.",
+   "Achieves state‑of‑the‑art collision‑free arrival and timely speaker orientation in zero‑shot scenes."
+  ],
+  "why_it_matters": "Enabling robots to safely navigate and interact with people in dynamic, multi‑person environments is essential for deploying humanoid assistants in homes, clinics, and offices, bridging a key gap between navigation and real‑time human interaction.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "robotics",
+   "navigation",
+   "multimodal",
+   "egocentric"
+  ],
+  "concepts": [
+   {
+    "term": "Egocentric Video",
+    "aliases": [
+     "First‑person video"
+    ],
+    "definition": "Video captured from the viewpoint of the agent, showing the scene as it experiences it."
+   },
+   {
+    "term": "Spatial Audio",
+    "aliases": [],
+    "definition": "Audio processing that preserves directional cues, allowing a system to infer the location of sound sources."
+   },
+   {
+    "term": "Real‑to‑Sim Reinforcement Learning",
+    "aliases": [
+     "R2S RL"
+    ],
+    "definition": "A training approach that transfers policies learned from real‑world data into simulated environments for safe and efficient refinement."
+   }
+  ],
+  "importance": 3,
+  "id": "1200576a72c3c4e3",
+  "url": "https://arxiv.org/abs/2612.06297v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:57:03Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:37:25.203392+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.96,
+   "confidence": 0.94
+  },
+  "related": [
+   "177e49b2414b70d9",
+   "437ba97640cd8007",
+   "1433dd7803a4bb8c",
+   "db5a7352d8a8f936"
+  ],
+  "hype": {
+   "score": 0.971,
+   "headline": 0.965,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
+  "tldr": "The paper shows that rescaling symmetry in ReLU networks creates invariant parameter sets that dictate training dynamics, and identifies the balanced invariant set as the most informative representation.",
+  "key_points": [
+   "Gradient flow trajectories stay within fixed invariant affine sets \\(\\mathcal{H}(c)\\) determined by the initialization balance vector.",
+   "The balanced set \\(\\mathcal{H}(0)\\) is the most identifiable and serves as the categorical quotient of the parameter space.",
+   "Analysis covers functional, topological, and dynamical perspectives for general DAG-structured networks."
+  ],
+  "why_it_matters": "Understanding how rescaling symmetry constrains learning dynamics helps researchers design better initialization schemes and interpret training behavior, potentially improving stability and efficiency of deep ReLU models.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "rescaling symmetry",
+   "ReLU",
+   "gradient flow",
+   "invariant set"
+  ],
+  "concepts": [
+   {
+    "term": "Rescaling symmetry",
+    "aliases": [],
+    "definition": "A property of neural networks with homogeneous activations where scaling weights in one layer can be compensated by inverse scaling in the next, leaving the network function unchanged."
+   },
+   {
+    "term": "Invariant set",
+    "aliases": [],
+    "definition": "A subset of the parameter space that remains unchanged under the dynamics of gradient flow; trajectories starting in the set stay within it."
+   },
+   {
+    "term": "Gradient flow",
+    "aliases": [],
+    "definition": "The continuous-time limit of gradient descent, describing how parameters evolve under infinitesimal learning steps."
+   }
+  ],
+  "importance": 3,
+  "id": "204b71d3b481a796",
+  "url": "https://arxiv.org/abs/2612.06200v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:17:20Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-06T07:37:12.931834+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.97,
+   "confidence": 0.96
+  },
+  "related": [
+   "308b614dd96b62f0"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.003,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+  "tldr": "The paper develops a theory showing how recurrence influences sparse‑reward learning in linear recurrent networks trained with a linearised REINFORCE rule, linking reward availability to temporal response alignment and eigenvalues of a transfer operator.",
+  "key_points": [
+   "Learning dynamics are governed by the joint Gaussian statistics of teacher and student trajectories.",
+   "Recurrence creates temporal correlations that turn reward probability into a Gaussian persistence problem.",
+   "The dominant eigenvalue of a transfer operator determines the exponential decay of reward availability with episode length.",
+   "Depending on temporal alignment, recurrence can speed up or slow down escape from sparse‑reward plateaus."
+  ],
+  "why_it_matters": "Understanding how recurrent connectivity interacts with sparse rewards clarifies why some reinforcement‑learning systems learn quickly while others stall, guiding the design of more efficient algorithms for sequential decision‑making tasks.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "reinforcement learning",
+   "recurrent networks",
+   "sparse reward",
+   "theory"
+  ],
+  "concepts": [
+   {
+    "term": "REINFORCE",
+    "aliases": [
+     "REINFORCE"
+    ],
+    "definition": "A policy‑gradient algorithm that updates parameters in proportion to the gradient of expected reward, using sampled returns as a learning signal."
+   },
+   {
+    "term": "Linear recurrent network",
+    "aliases": [
+     "LRN"
+    ],
+    "definition": "A neural network where the hidden state evolves linearly over time via a fixed recurrent weight matrix, often used as a tractable model for studying dynamics."
+   },
+   {
+    "term": "Transfer operator",
+    "aliases": [
+     "operator"
+    ],
+    "definition": "An operator that maps probability distributions of system states from one time step to the next, whose dominant eigenvalue characterises long‑term decay rates."
+   }
+  ],
+  "importance": 3,
+  "id": "6b531e57483e8ead",
+  "url": "https://arxiv.org/abs/2612.06281v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:53:58Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:37:01.103256+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.98,
+   "confidence": 0.99
+  },
+  "related": [
+   "9ff08b6f7f73b85a",
+   "c34d1a0c884a6e29",
+   "770fedf6fe7a73a6",
+   "b6d8986dac67a474"
+  ],
+  "hype": {
+   "score": 0.686,
+   "headline": 0.69,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Revisiting Machine Learning for Koopman Operator Methods",
+  "tldr": "The paper analyzes how different training and prediction protocols affect the performance of learned Koopman operator models, comparing fixed and learned dictionaries across several chaotic systems.",
+  "key_points": [
+   "Distinguishes two prediction protocols: matrix-power propagation vs. reprojected state updates.",
+   "Evaluates fixed polynomial/radial-basis dictionaries against learned MLP and mixed-function dictionaries.",
+   "Emphasizes reporting prediction errors, closure residuals, and spectral tests alongside model results."
+  ],
+  "why_it_matters": "Understanding the limits of learned Koopman representations helps researchers develop more reliable data-driven models for nonlinear dynamical systems, which are common in physics, engineering, and climate science.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "Koopman",
+   "machine learning",
+   "dynamical systems",
+   "chaos"
+  ],
+  "concepts": [
+   {
+    "term": "Koopman operator",
+    "aliases": [],
+    "definition": "A linear operator that evolves observable functions of a system's state, enabling nonlinear dynamics to be studied via linear techniques."
+   },
+   {
+    "term": "Observable space",
+    "aliases": [],
+    "definition": "A set of functions (observables) of the system state on which the Koopman operator acts, ideally forming an invariant subspace."
+   },
+   {
+    "term": "Dictionary (in Koopman learning)",
+    "aliases": [],
+    "definition": "A collection of basis functions used to approximate the observable space for learning the Koopman operator from data."
+   }
+  ],
+  "importance": 2,
+  "id": "5c793e5e31af8cc7",
+  "url": "https://arxiv.org/abs/2612.06148v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:41:48Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 3,
+   "dropped": 1
+  },
+  "added": "2026-12-06T07:36:48.958738+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.99,
+   "confidence": 0.95
+  },
+  "related": [],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+  "tldr": "OpenAI refuted Martin Shkreli's claim that it proved P = BQP, a result that would have theoretical implications for RSA and Bitcoin cryptography, emphasizing the need for quantum‑resistant encryption.",
+  "key_points": [
+   "Shkreli alleged OpenAI proved P = BQP and reported it to US intelligence, but researchers denied it.",
+   "A P = BQP proof would mean classical computers could solve any problem a quantum computer can, threatening RSA and elliptic‑curve signatures.",
+   "The rumor sparked market concerns and highlighted ongoing pushes for quantum‑safe cryptography by agencies and companies."
+  ],
+  "why_it_matters": "Even unverified claims about breakthroughs in quantum computing can destabilize confidence in current encryption standards, accelerating the transition to post‑quantum cryptography.",
+  "category": "other",
+  "companies": [
+   "OpenAI",
+   "Anthropic",
+   "Cloudflare",
+   "NSA",
+   "CISA",
+   "BSI",
+   "UK National Cyber Security Centre"
+  ],
+  "tags": [
+   "cryptography",
+   "quantum computing",
+   "security",
+   "rumor"
+  ],
+  "concepts": [
+   {
+    "term": "P = BQP",
+    "aliases": [
+     "P equals BQP"
+    ],
+    "definition": "A theoretical equality stating that problems solvable by a quantum computer in polynomial time are also solvable by a classical computer in polynomial time."
+   },
+   {
+    "term": "RSA",
+    "aliases": [],
+    "definition": "A widely used public‑key cryptosystem based on the difficulty of factoring large integers."
+   },
+   {
+    "term": "Elliptic‑curve cryptography",
+    "aliases": [
+     "ECC"
+    ],
+    "definition": "A public‑key cryptography method that relies on the hardness of the elliptic‑curve discrete logarithm problem."
+   }
+  ],
+  "importance": 2,
+  "id": "7e185c587472300a",
+  "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+  "source": "The Decoder",
+  "date": "Sat, 05 Dec 2026 10:50:03 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 3,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:36:37.612378+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.28,
+   "confidence": 0.69
+  },
+  "related": [
+   "819f28e69b8a52d5",
+   "ed84570214287f93",
+   "ae817665979bff50",
+   "dd6541651691b1f1"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+  "tldr": "OpenAI and Anthropic used internal AI models to discover weaknesses in current internet cryptography, accelerating their shift to NIST post‑quantum standards in early 2027.",
+  "key_points": [
+   "Unreleased AI models identified mathematical flaws in widely used encryption algorithms.",
+   "Both companies moved up their migration to NIST post‑quantum cryptography to the first half of 2027.",
+   "Details of the weaknesses are being kept confidential and model access is being tightened.",
+   "US agencies (ONCD, NSA, CISA) urged rapid adoption of post‑quantum standards following the findings."
+  ],
+  "why_it_matters": "If current encryption can be broken by advanced AI, data security, financial transactions, and privacy are at risk; accelerating post‑quantum adoption helps protect global digital infrastructure.",
+  "category": "policy",
+  "companies": [
+   "OpenAI",
+   "Anthropic"
+  ],
+  "tags": [
+   "encryption",
+   "post-quantum",
+   "AI security",
+   "cryptography"
+  ],
+  "concepts": [
+   {
+    "term": "Post‑Quantum Cryptography",
+    "aliases": [
+     "PQC"
+    ],
+    "definition": "Cryptographic algorithms designed to be secure against attacks from quantum computers."
+   },
+   {
+    "term": "NIST Post‑Quantum Standards",
+    "aliases": [],
+    "definition": "A set of cryptographic algorithms selected by the U.S. National Institute of Standards and Technology to replace current algorithms vulnerable to quantum attacks."
+   }
+  ],
+  "importance": 4,
+  "id": "ae817665979bff50",
+  "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+  "source": "The Decoder",
+  "date": "Sat, 05 Dec 2026 20:04:56 +0000",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:36:25.390110+00:00",
+  "mlp": {
+   "category": "policy",
+   "importance": 2,
+   "expected_importance": 2.33,
+   "confidence": 0.62
+  },
+  "related": [
+   "ed84570214287f93",
+   "819f28e69b8a52d5",
+   "aee7a0c119df9bdc",
+   "f9f8898b065613c9"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Learning to Learn Experiential Knowledge",
+  "tldr": "The paper introduces NoteTaker, a notebook model that learns to update its memory from past task outcomes, boosting language model performance on sequential tasks.",
+  "key_points": [
+   "Experiential knowledge is stored as free-form text to aid future tasks.",
+   "NoteTaker is trained via supervised fine‑tuning on teacher updates then reinforcement learning on task streams.",
+   "On 40‑task streams, a 9B notebook model raises success from 33.6% to 53.8%, outperforming larger baselines.",
+   "The approach generalizes to new tools, longer streams, and other benchmarks."
+  ],
+  "why_it_matters": "Enabling language models to accumulate and reuse knowledge across tasks addresses a core limitation in continual learning, potentially reducing the need for retraining on each new problem.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "language models",
+   "memory",
+   "reinforcement learning",
+   "continual learning"
+  ],
+  "concepts": [
+   {
+    "term": "Reinforcement Learning",
+    "aliases": [
+     "RL"
+    ],
+    "definition": "A training paradigm where an agent learns to make decisions by receiving rewards or penalties from its environment."
+   },
+   {
+    "term": "Supervised Fine‑Tuning",
+    "aliases": [
+     "SFT"
+    ],
+    "definition": "A process of further training a pre‑trained model on labeled data to adapt it to a specific task."
+   }
+  ],
+  "importance": 3,
+  "id": "d841d0fc12a0db9b",
+  "url": "https://arxiv.org/abs/2612.06319v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:59:55Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:36:12.916122+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.99,
+   "confidence": 0.97
+  },
+  "related": [
+   "5ca7aa3692cd81df",
+   "dfeadb7150d8b14e",
+   "97d3633bdcb38575",
+   "9ff08b6f7f73b85a"
+  ],
+  "hype": {
+   "score": 0.842,
+   "headline": 0.629,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+  "tldr": "The paper introduces S$^2$Mem, a memory framework that lets vision‑language‑action models retain and use past visual information, achieving state‑of‑the‑art success rates on several robotic manipulation benchmarks.",
+  "key_points": [
+   "Addresses dual sparsity in VLA models by storing critical visual frames and proprioceptive history.",
+   "Uses Low‑Rank Adaptation (LoRA) to fine‑tune the action expert while preserving the vision‑language model's representations.",
+   "Masked past‑event reconstruction trains the system to recover frozen DINOv2 features of masked history.",
+   "Achieves 96.3% success on RoboTwin‑MeM and large gains on RMBench and real‑world bimanual tasks."
+  ],
+  "why_it_matters": "Long‑horizon robotic manipulation requires remembering past visual cues; S$^2$Mem demonstrates that explicit memory mechanisms dramatically improve performance, moving toward more reliable autonomous robots.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "vision-language",
+   "robotics",
+   "memory",
+   "manipulation"
+  ],
+  "concepts": [
+   {
+    "term": "Multi-Scale Event Memory",
+    "aliases": [],
+    "definition": "A memory structure that combines a short‑term visual window, compressed proprioceptive history, and a dynamic keyframe bank to retain important past frames for decision making."
+   },
+   {
+    "term": "Low-Rank Adaptation",
+    "aliases": [
+     "LoRA"
+    ],
+    "definition": "A technique for fine‑tuning large neural networks by adding low‑rank weight updates, allowing efficient adaptation without altering the core model weights."
+   },
+   {
+    "term": "DINOv2",
+    "aliases": [],
+    "definition": "A self‑supervised vision model that produces high‑quality image embeddings, often used as frozen feature extractors for downstream tasks."
+   }
+  ],
+  "importance": 3,
+  "id": "5a07f8a24ab7a627",
+  "url": "https://arxiv.org/abs/2612.06133v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:35:14Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:36:01.111851+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.0,
+   "confidence": 1.0
+  },
+  "related": [
+   "6c4a349bf8885dde",
+   "4dd75576157e6673",
+   "37463b9f97e9ceb4",
+   "07aff8529387b3ae"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Preference-guided Pareto enhancement for complementary low-light object detection",
+  "tldr": "A new multiobjective framework creates multiple low-light image enhancements that preserve complementary object information, improving detection performance across several datasets.",
+  "key_points": [
+   "Formulates light and contrast enhancement as a six-objective, detector-aware problem.",
+   "Uses preference-guided Pareto exploration to generate diverse image representations.",
+   "Introduces a validation-guided method to select a compact subset of useful representations.",
+   "Achieves higher mAP on YOLO11n and RT-DETR-L compared to single-exposure baselines."
+  ],
+  "why_it_matters": "Low-light conditions often hinder object detection; providing complementary enhanced views can recover missed objects and boost detection accuracy for safety‑critical and surveillance applications.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "low-light",
+   "object detection",
+   "multiobjective",
+   "image enhancement"
+  ],
+  "concepts": [
+   {
+    "term": "Pareto optimization",
+    "aliases": [
+     "Pareto front"
+    ],
+    "definition": "A method in multiobjective optimization that identifies solutions where no objective can be improved without worsening another."
+   },
+   {
+    "term": "Zero-reference light- and contrast-enhancement (LE-CE) network",
+    "aliases": [],
+    "definition": "A neural network that enhances image brightness and contrast without requiring a reference (ground‑truth) image for supervision."
+   },
+   {
+    "term": "YOLO11n",
+    "aliases": [],
+    "definition": "A version of the YOLO (You Only Look Once) family of real‑time object detectors, optimized for high accuracy and speed."
+   }
+  ],
+  "importance": 3,
+  "id": "5b1c784c36fbc821",
+  "url": "https://arxiv.org/abs/2612.06155v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:44:35Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:35:48.957432+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.0,
+   "confidence": 0.91
+  },
+  "related": [],
+  "hype": {
+   "score": 0.008,
+   "headline": 0.007,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain‑Language Sentence Retrieval",
+  "tldr": "GLANCE aligns intracranial brain recordings with sentence embeddings to retrieve heard sentences from movie‑watching sEEG data using global‑local matching and contrastive training.",
+  "key_points": [
+   "Introduces GLANCE, a framework combining global sentence‑level and local word‑level alignment between sEEG signals and text embeddings.",
+   "Uses a multi‑positive contrastive objective and frozen pretrained text features, requiring no word‑onset supervision.",
+   "Achieves 15.13% Recall@10 on 100‑way within‑movie sentence retrieval across 13 recordings, surpassing random baseline.",
+   "Evaluated on stereo‑electroencephalography (sEEG) data from naturalistic movie viewing."
+  ],
+  "why_it_matters": "Demonstrates that brain activity can be directly linked to linguistic representations without precise timing labels, advancing brain‑computer interfaces for language decoding and informing neuroscience models of speech perception.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "brain-computer interface",
+   "sentence retrieval",
+   "neural decoding",
+   "sEEG"
+  ],
+  "concepts": [
+   {
+    "term": "stereo-electroencephalography (sEEG)",
+    "aliases": [
+     "sEEG"
+    ],
+    "definition": "An invasive neuroimaging technique that records electrical activity from multiple depth electrodes implanted in the brain, providing high‑resolution temporal and spatial data."
+   },
+   {
+    "term": "contrastive learning",
+    "aliases": [],
+    "definition": "A self‑supervised training method that pulls together representations of related items while pushing apart those of unrelated items, often using positive and negative pairs."
+   },
+   {
+    "term": "embedding",
+    "aliases": [],
+    "definition": "A dense vector representation of data (e.g., words, sentences) that captures semantic information in a continuous space."
+   }
+  ],
+  "importance": 3,
+  "id": "c2e67109c69c2486",
+  "url": "https://arxiv.org/abs/2612.06225v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:30:10Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:35:37.289153+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.0,
+   "confidence": 0.94
+  },
+  "related": [
+   "71f4301ba2e1bd34",
+   "8ef183033608f885",
+   "5ed4e8911b4bb11b",
+   "1433dd7803a4bb8c"
+  ],
+  "hype": {
+   "score": 0.925,
+   "headline": 0.853,
+   "scored": "title"
+  },
+  "source_title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval"
+ },
+ {
+  "headline": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+  "tldr": "The paper introduces WAIT features—World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency—to predict failures in vision-language-action models earlier and more accurately than prior methods.",
+  "key_points": [
+   "Existing failure prediction methods ignore internal signal relationships like attention weights and hidden states.",
+   "WAIT features capture hypothesis-driven introspective patterns across four categories.",
+   "Temporal models trained on these features outperform baselines on three policy families and two LIBERO tasks.",
+   "The approach generalizes to unseen tasks, indicating robust failure prediction."
+  ],
+  "why_it_matters": "Early detection of failures in embodied AI systems can prevent costly errors in real-world robotics applications, improving safety and reliability.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "vision-language",
+   "failure prediction",
+   "robotics",
+   "introspection"
+  ],
+  "concepts": [
+   {
+    "term": "Vision-Language-Action model",
+    "aliases": [
+     "VLA"
+    ],
+    "definition": "A type of embodied AI model that processes visual inputs, language instructions, and generates actions to interact with an environment."
+   },
+   {
+    "term": "Attention-Attribution Agreement",
+    "aliases": [],
+    "definition": "A metric that assesses how well the model's attention aligns with the parts of the input that are most responsible for its decisions."
+   },
+   {
+    "term": "Temporal Consistency",
+    "aliases": [],
+    "definition": "The property that a model's internal signals change smoothly over time, indicating stable behavior across sequential steps."
+   }
+  ],
+  "importance": 3,
+  "id": "4bdec284b9748d01",
+  "url": "https://arxiv.org/abs/2612.06308v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:59:09Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:35:25.051158+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.0,
+   "confidence": 0.99
+  },
+  "related": [
+   "1433dd7803a4bb8c",
+   "00164f311d41670a",
+   "4dd75576157e6673",
+   "b9c250a146569122"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+  "tldr": "Wind2Damage is a lightweight model that combines physics-based wind damage knowledge with dual-task learning to predict both absolute damage levels and relative severity rankings before a hurricane makes landfall.",
+  "key_points": [
+   "Integrates a shared physics backbone with separate heads for absolute damage estimation and severity ranking.",
+   "Absolute damage head reduces prediction error by 14.1%–27.7% compared to baseline models.",
+   "Ranking head improves priority identification by 33.1%–79.4%, capturing 42.7% of severely damaged buildings in the top 10% priority cells.",
+   "Trained on three historic hurricanes and evaluated on Hurricane Ida."
+  ],
+  "why_it_matters": "Accurate pre‑landfall damage forecasts enable emergency managers to allocate resources and plan evacuations more effectively, potentially saving lives and reducing economic loss.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "hurricane",
+   "damage prediction",
+   "physics-informed learning",
+   "dual-task"
+  ],
+  "concepts": [
+   {
+    "term": "Physics-Informed Neural Networks",
+    "aliases": [
+     "PINN"
+    ],
+    "definition": "Neural networks that incorporate physical laws or domain knowledge into their architecture or loss functions to improve learning from limited data."
+   },
+   {
+    "term": "Dual-Task Learning",
+    "aliases": [],
+    "definition": "A machine‑learning approach where a single model is trained to perform two related tasks simultaneously, sharing representations to boost overall performance."
+   },
+   {
+    "term": "Residual Learning",
+    "aliases": [],
+    "definition": "A technique where a model learns to predict the difference (residual) between a baseline estimate and the true value, often improving accuracy and training stability."
+   }
+  ],
+  "importance": 3,
+  "id": "ca2bb34df5fa0243",
+  "url": "https://arxiv.org/abs/2612.06178v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:04:13Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:35:13.023958+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 3.01,
+   "confidence": 0.98
+  },
+  "related": [
+   "8aefea9a56a25c65"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "HealthOpsBench: Administrative Work in Outpatient Neurology",
+  "tldr": "The paper introduces HealthOpsBench, a benchmark of 40 real administrative tasks from US outpatient neurology practices, used to evaluate six frontier AI models on evidence‑gathering and computer‑use challenges.",
+  "key_points": [
+   "HealthOpsBench covers 40 de‑identified administrative tasks such as prior authorizations, claim decisions, and referral intakes.",
+   "Agents must navigate visit notes, scanned documents, billing history, a FHIR‑compatible server, and a simulated EHR/payer portal.",
+   "Gemini 4 Neon achieved the highest overall completion rate (46.7%); Claude Opus 5.5 excelled at conflict resolution; GPT‑6.2 Astra was best at computer‑use tasks.",
+   "Providing API access to charts improved performance of models weak at GUI interaction, raising the best completion rate to 56%."
+  ],
+  "why_it_matters": "Administrative work is a bottleneck in healthcare delivery and billing; a benchmark that captures these tasks enables systematic progress toward AI agents that can reliably handle non‑clinical duties, potentially reducing staff burden and costs.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "benchmark",
+   "healthcare",
+   "AI agents",
+   "neurology"
+  ],
+  "concepts": [
+   {
+    "term": "Fast Healthcare Interoperability Resources",
+    "aliases": [
+     "FHIR"
+    ],
+    "definition": "A standard for exchanging electronic health record data that defines how health information can be shared across systems."
+   },
+   {
+    "term": "Electronic Health Record",
+    "aliases": [
+     "EHR"
+    ],
+    "definition": "Digital version of a patient’s paper chart, containing medical history, diagnoses, medications, and other clinical data."
+   }
+  ],
+  "importance": 3,
+  "id": "8ed06afbfccd50da",
+  "url": "https://arxiv.org/abs/2612.06078v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:03:40Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:35:01.119751+00:00",
+  "mlp": {
+   "category": "product",
+   "importance": 3,
+   "expected_importance": 2.83,
+   "confidence": 0.47
+  },
+  "related": [
+   "eb8cf1f971d13e98",
+   "082deb83e2999c74",
+   "603403c78a7741ec",
+   "2823d63cdd315f6f"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+  "tldr": "The paper proposes a method to measure recursive self-improvement (RSI) by comparing agents as editors of the same targets, finding that self-modification boosts task performance but does not consistently yield better edits.",
+  "key_points": [
+   "Introduces a framework to isolate an agent's ability to improve itself versus benchmark gains.",
+   "Applies the method to five models across three benchmarks, showing performance gains but mixed editor quality.",
+   "Finds evolved editors use fewer tokens per edit and that prompt changes can affect perceived advantages.",
+   "Highlights the need for careful evaluation of RSI to guide future AI development."
+  ],
+  "why_it_matters": "Understanding true recursive self-improvement is crucial for predicting how AI systems might autonomously enhance themselves, impacting safety, alignment, and the trajectory of AI capabilities.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "recursive self-improvement",
+   "AI agents",
+   "benchmark evaluation",
+   "self-modification"
+  ],
+  "concepts": [
+   {
+    "term": "Recursive self-improvement",
+    "aliases": [
+     "RSI"
+    ],
+    "definition": "A feedback loop where an AI system's improvements enable it to make further, increasingly effective improvements."
+   },
+   {
+    "term": "Benchmark",
+    "aliases": [],
+    "definition": "A standardized test or dataset used to evaluate and compare the performance of AI models."
+   },
+   {
+    "term": "Editor (in self-modifying agents)",
+    "aliases": [],
+    "definition": "The component of an AI system that makes modifications to another component (the target) as part of a self-improvement process."
+   }
+  ],
+  "importance": 3,
+  "id": "16e79693b8c89d3a",
+  "url": "https://arxiv.org/abs/2612.06167v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:55:15Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:34:48.985799+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.91,
+   "confidence": 0.94
+  },
+  "related": [
+   "66fe800a733bf4d4",
+   "5587135a0d71e23b",
+   "886f21d44eae8a96",
+   "7b3febd5b7776b0c"
+  ],
+  "hype": {
+   "score": 0.001,
+   "headline": 0.001,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+  "tldr": "The paper introduces StageGate-RSI, a framework that enables large‑language‑model agents to self‑improve in finding code vulnerabilities by decoupling hypothesis generation from verification and using a statistically gated recursive loop to avoid overfitting and boost post‑fix specificity.",
+  "key_points": [
+   "Creates two zero‑leakage benchmark suites (PairVuln‑Multi and PairVuln‑Single) for unbiased evaluation.",
+   "Decouples hypothesis generation (Stage‑1) from verification (Stage‑2) using Teacher‑Forced Hypothesis Cards.",
+   "Implements a seven‑slot RSI outer loop with contrastive pair reflection and multi‑gate statistical defenses.",
+   "Improves post‑fix specificity from ~40% to 75% and overall accuracy by over 14 points."
+  ],
+  "why_it_matters": "Reliable autonomous vulnerability discovery can scale security auditing of large codebases, and the proposed methods address key failure modes that have limited prior LLM‑based agents, moving the field closer to practical, self‑improving security tools.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "vulnerability discovery",
+   "self-improvement",
+   "LLM",
+   "security"
+  ],
+  "concepts": [
+   {
+    "term": "Recursive Self-Improvement",
+    "aliases": [
+     "RSI"
+    ],
+    "definition": "A process where an AI system iteratively enhances its own performance by learning from its own outputs or experiences."
+   },
+   {
+    "term": "Teacher-Forced Hypothesis Cards",
+    "aliases": [],
+    "definition": "A technique that forces the hypothesis‑generation stage of an agent to follow predefined prompts, reducing topic drift and improving downstream verification."
+   },
+   {
+    "term": "Winner's Curse",
+    "aliases": [],
+    "definition": "A statistical phenomenon where the best‑performing model on validation data is likely overfitted, leading to poorer performance on unseen data."
+   }
+  ],
+  "importance": 3,
+  "id": "f93a84d762c28c27",
+  "url": "https://arxiv.org/abs/2612.06134v1",
+  "source": "arXiv",
+  "date": "2026-12-03T17:36:07Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 4,
+   "supported": 4,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:34:37.386726+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.94,
+   "confidence": 0.98
+  },
+  "related": [
+   "9090f2c5d4193c12",
+   "582c98ed8bd63dfe",
+   "86ca62b70587c03e",
+   "16e79693b8c89d3a"
+  ],
+  "hype": {
+   "score": 0.0,
+   "headline": 0.0,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+  "tldr": "A new method learns a device-wide Markovian noise model for quantum processors by jointly fitting many different circuits, achieving far more accurate predictions than single‑circuit models.",
+  "key_points": [
+   "Learns a generic Markovian noise model across all qubits and couplers using many circuit outputs.",
+   "Uses differentiable matrix product density operators to simulate circuits and train the model end‑to‑end.",
+   "Outperforms single‑circuit models on Google's Quantum Virtual Machine, reducing total‑variation distance 7–16×.",
+   "Fisher information analysis identifies which circuit families are needed for full model identifiability.",
+   "At 16 qubits the multi‑circuit model recovers coherent CZ‑gate errors 4–9× more accurately."
+  ],
+  "why_it_matters": "Accurate noise characterization is essential for scaling quantum computers; a unified, data‑efficient model enables better error mitigation and calibration across larger devices.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "quantum computing",
+   "noise modeling",
+   "Fisher information",
+   "quantum hardware"
+  ],
+  "concepts": [
+   {
+    "term": "Markovian noise model",
+    "aliases": [],
+    "definition": "A description of quantum noise where the system's evolution depends only on its current state, not on its history."
+   },
+   {
+    "term": "Kraus rank",
+    "aliases": [],
+    "definition": "The number of Kraus operators needed to represent a completely positive trace‑preserving quantum channel."
+   },
+   {
+    "term": "Fisher information",
+    "aliases": [],
+    "definition": "A measure of how much information an observable random variable carries about an unknown parameter, used here to assess model identifiability."
+   }
+  ],
+  "importance": 3,
+  "id": "beb4b64c295e5854",
+  "url": "https://arxiv.org/abs/2612.06305v1",
+  "source": "arXiv",
+  "date": "2026-12-03T18:59:02Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 5,
+   "supported": 5,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:34:25.101521+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.95,
+   "confidence": 0.97
+  },
+  "related": [],
+  "hype": {
+   "score": 0.013,
+   "headline": 0.019,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start",
+  "tldr": "A proposed AI‑focused datacentre in the Scottish village of Auchtertool has sparked local protests over its size, energy use and impact on the community.",
+  "key_points": [
+   "Intelligent Land Investments plans a 40‑football‑pitch datacentre that will consume electricity equal to 1.6 million households.",
+   "The project is part of a trio of Scottish datacentres named after Roman philosophers, with the Auchtertool site called “Cato”."
+  ],
+  "why_it_matters": "The story highlights growing tensions between AI infrastructure expansion and rural communities, raising questions about sustainable energy use, local consent, and the social cost of scaling AI services.",
+  "category": "policy",
+  "companies": [
+   "Intelligent Land Investments"
+  ],
+  "tags": [
+   "datacenter",
+   "AI",
+   "Scotland",
+   "protest"
+  ],
+  "concepts": [
+   {
+    "term": "Artificial Intelligence",
+    "aliases": [
+     "AI"
+    ],
+    "definition": "A field of computer science that creates systems capable of performing tasks that normally require human intelligence, such as learning, reasoning, and perception."
+   },
+   {
+    "term": "Renewable electricity",
+    "aliases": [],
+    "definition": "Electricity generated from naturally replenishing sources like wind, solar, or hydro, which emit little or no greenhouse gases."
+   }
+  ],
+  "importance": 2,
+  "id": "2bdd4de40c495561",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+  "source": "The Guardian AI",
+  "date": "Sun, 06 Dec 2026 06:00:48 GMT",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 2,
+   "dropped": 1
+  },
+  "added": "2026-12-06T07:34:13.822328+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 2,
+   "expected_importance": 2.74,
+   "confidence": 0.25
+  },
+  "related": [
+   "c24dd9d0be332682",
+   "74f939e081ec8d04",
+   "75c7ee7437ec7c0d",
+   "0cd17937bdc8feaa"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.002,
+   "scored": "title"
+  },
+  "source_title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris"
+ },
+ {
+  "headline": "I gave Claude a $100 drone and some instructions",
+  "tldr": "A proof‑of‑concept shows Claude using a depth model to safely pilot a cheap Ryze Tello drone in real‑time, highlighting challenges of aerial AI on edge devices.",
+  "key_points": [
+   "Claude does not send commands directly; a harness mediates safety using a depth model.",
+   "Real‑time control requires millisecond‑level latency and on‑device processing.",
+   "SWaP constraints limit model size, pushing toward specialized aerial intelligence."
+  ],
+  "why_it_matters": "It demonstrates how large language models can be integrated with low‑cost robotics for autonomous tasks, exposing the technical hurdles of latency and power that must be solved for wider deployment in search‑and‑rescue, delivery, and agriculture.",
+  "category": "other",
+  "companies": [],
+  "tags": [
+   "drone",
+   "AI",
+   "autonomy",
+   "edge-computing"
+  ],
+  "concepts": [
+   {
+    "term": "Depth Anything V2",
+    "aliases": [],
+    "definition": "A computer‑vision model that predicts per‑pixel depth from a single RGB image, enabling distance estimation for navigation."
+   },
+   {
+    "term": "Size, Weight, and Power (SWaP)",
+    "aliases": [
+     "SWaP"
+    ],
+    "definition": "A set of constraints describing the physical limits of hardware, especially important for battery‑powered edge devices like drones."
+   }
+  ],
+  "importance": 2,
+  "id": "4067f4c7924d40bf",
+  "url": "https://oleksgorpynich.com/blog/claude-drone",
+  "source": "Hacker News",
+  "date": "2026-12-05T23:13:03Z",
+  "model": "openai/gpt-oss-120b",
+  "grounding": {
+   "checked": 3,
+   "supported": 3,
+   "dropped": 0
+  },
+  "added": "2026-12-06T07:34:01.098624+00:00",
+  "mlp": {
+   "category": "other",
+   "importance": 2,
+   "expected_importance": 2.52,
+   "confidence": 0.44
+  },
+  "related": [
+   "2673c17362647d47",
+   "984c44d7e445f650",
+   "b8d920698c57f338",
+   "ce9f110ff065ce6a"
+  ],
+  "hype": {
+   "score": 0.997,
+   "headline": 0.997,
+   "scored": "title"
+  }
+ },
+ {
+  "headline": "The bitter lesson for agent memory",
+  "tldr": "A discussion on the challenges of storing and retrieving information in AI agents.",
+  "key_points": [
+   "Agent memory remains a bottleneck for long-term tasks",
+   "Current approaches struggle with scalability",
+   "The \"bitter lesson\" highlights the need for better memory architectures"
+  ],
+  "why_it_matters": "Effective memory mechanisms are crucial for building agents that can learn and act over extended horizons, impacting robotics, dialogue systems, and autonomous decision‑making.",
+  "category": "paper",
+  "companies": [],
+  "tags": [
+   "agent_memory",
+   "reinforcement_learning",
+   "AI_architecture"
+  ],
+  "concepts": [
+   {
+    "term": "Agent Memory",
+    "aliases": [],
+    "definition": "The component of an AI system that stores past observations, actions, and outcomes to inform future decisions."
+   },
+   {
+    "term": "Reinforcement Learning",
+    "aliases": [
+     "RL"
+    ],
+    "definition": "A learning paradigm where agents improve behavior through trial-and-error interactions with an environment, guided by reward signals."
+   }
+  ],
+  "importance": 2,
+  "id": "25ccf90f4c6eb2a6",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "source": "Hacker News",
+  "date": "2026-12-06T00:06:28Z",
+  "model": "openai/gpt-oss-120b",
+  "added": "2026-12-06T07:33:48.846184+00:00",
+  "mlp": {
+   "category": "paper",
+   "importance": 3,
+   "expected_importance": 2.89,
+   "confidence": 0.92
+  },
+  "related": [
+   "1f48ec4b503fbb71",
+   "770fedf6fe7a73a6",
+   "63437884c9c25089",
+   "3e0544e037aaca65"
+  ],
+  "hype": {
+   "score": 0.002,
+   "headline": 0.002,
+   "scored": "title"
+  }
+ },
+ {
   "headline": "FireAnt: Efficient on-device agentic phone control",
   "tldr": "FireAnt introduces an API‑first framework that lets agents control phone apps via lightweight FastAPI mocks instead of pixel‑based GUIs, achieving higher success rates with lower memory and latency on device.",
   "key_points": [
@@ -539,8 +2280,8 @@
   "related": [
    "707585796694a31e",
    "89e461bb482b4d1c",
-   "dd6541651691b1f1",
-   "adf86f8f1d2f2188"
+   "adf86f8f1d2f2188",
+   "dd6541651691b1f1"
   ],
   "hype": {
    "score": 0.0,
@@ -608,10 +2349,10 @@
    "confidence": 0.45
   },
   "related": [
+   "ae817665979bff50",
    "819f28e69b8a52d5",
    "03ab832ce1952ba7",
-   "f9f8898b065613c9",
-   "aee7a0c119df9bdc"
+   "f9f8898b065613c9"
   ],
   "hype": {
    "score": 0.001,
@@ -684,7 +2425,7 @@
    "adf86f8f1d2f2188",
    "707585796694a31e",
    "f9f8898b065613c9",
-   "ed84570214287f93"
+   "ae817665979bff50"
   ],
   "hype": {
    "score": 0.051,
@@ -736,7 +2477,8 @@
   },
   "related": [
    "4dbdfaaab6ef7f34",
-   "7b3f4e64074c14d4"
+   "7b3f4e64074c14d4",
+   "c82ab5c574080217"
   ],
   "hype": {
    "score": 0.998,
@@ -830,7 +2572,7 @@
    "868471174bd55a9d",
    "42e75c4eeacc3a39",
    "716c53fa8fcebb04",
-   "0cd17937bdc8feaa"
+   "9c493a96e3fa6482"
   ],
   "hype": {
    "score": 0.0,
@@ -936,8 +2678,8 @@
   "related": [
    "dd6541651691b1f1",
    "f9f8898b065613c9",
-   "aee7a0c119df9bdc",
-   "ed84570214287f93"
+   "ae817665979bff50",
+   "aee7a0c119df9bdc"
   ],
   "hype": {
    "score": 0.0,
@@ -1321,7 +3063,7 @@
    "636d1f8be489c002",
    "b5a755e51d76fef3",
    "16f0b60da1ddcdc3",
-   "8b0327eb0ad9274a"
+   "7b3febd5b7776b0c"
   ],
   "hype": {
    "score": 0.002,
@@ -1480,9 +3222,9 @@
   },
   "related": [
    "ed84570214287f93",
+   "ae817665979bff50",
    "819f28e69b8a52d5",
-   "f9f8898b065613c9",
-   "2ba6e89eb1d1bac7"
+   "f9f8898b065613c9"
   ],
   "hype": {
    "score": 0.0,
@@ -1550,8 +3292,7 @@
   "related": [
    "3a487cb157f7f817",
    "a60a79137558956a",
-   "4ad976db13fb0694",
-   "6f43119b789dcd1c"
+   "4ad976db13fb0694"
   ],
   "hype": {
    "score": 0.957,
@@ -1617,8 +3358,8 @@
    "confidence": 0.91
   },
   "related": [
-   "db5a7352d8a8f936",
    "57a5ba0acc697998",
+   "db5a7352d8a8f936",
    "c34d1a0c884a6e29",
    "cde2e1787774aa7b"
   ],
@@ -2159,7 +3900,7 @@
    "ef890fa13d4be292",
    "d344f882119e59bc",
    "db5a7352d8a8f936",
-   "d57d26fab13321ba"
+   "39f4553dceecce95"
   ],
   "hype": {
    "score": 0.001,
@@ -2220,10 +3961,10 @@
    "confidence": 0.99
   },
   "related": [
-   "541035c3aa2cc525",
    "37463b9f97e9ceb4",
+   "541035c3aa2cc525",
    "25beb808859df0b6",
-   "984c44d7e445f650"
+   "7334b8c860093761"
   ],
   "hype": {
    "score": 0.0,
@@ -2344,8 +4085,8 @@
   },
   "related": [
    "68058c5cf3dd25ed",
-   "d89b0219ac10279e",
    "f717d7d51a9f2328",
+   "d89b0219ac10279e",
    "c34d1a0c884a6e29"
   ],
   "hype": {
@@ -2731,10 +4472,10 @@
    "confidence": 0.81
   },
   "related": [
+   "2bdd4de40c495561",
    "f6f71d1a89245cdf",
    "4f11a50355e7f72a",
-   "8cf5b5a2e6812351",
-   "ad78ed51f500ce90"
+   "8cf5b5a2e6812351"
   ],
   "hype": {
    "score": 0.0,
@@ -3608,8 +5349,8 @@
   "related": [
    "4f11a50355e7f72a",
    "f6f71d1a89245cdf",
-   "2aece2863261c23c",
-   "a2738ba648550ddf"
+   "a2738ba648550ddf",
+   "2aece2863261c23c"
   ],
   "hype": {
    "score": 0.002,
@@ -3799,8 +5540,8 @@
   "related": [
    "01cdd83d3c55e905",
    "014c31aa9562034f",
-   "03ab832ce1952ba7",
-   "b16d7c2880ac9051"
+   "ae817665979bff50",
+   "03ab832ce1952ba7"
   ],
   "hype": {
    "score": 0.056,
@@ -4114,9 +5855,9 @@
   },
   "related": [
    "ed84570214287f93",
-   "03ab832ce1952ba7",
+   "ae817665979bff50",
    "97eeb16efc6f3bb5",
-   "f9f8898b065613c9"
+   "03ab832ce1952ba7"
   ],
   "hype": {
    "score": 0.0,
@@ -4174,6 +5915,7 @@
   },
   "related": [
    "c6c25b4435d2c7ec",
+   "204b71d3b481a796",
    "6717576b9778057c",
    "d9464fcdb6a00454"
   ],
@@ -4236,8 +5978,8 @@
   "related": [
    "819f28e69b8a52d5",
    "97eeb16efc6f3bb5",
-   "ed84570214287f93",
-   "bd0ad0ab08848bc1"
+   "ae817665979bff50",
+   "ed84570214287f93"
   ],
   "hype": {
    "score": 0.042,
@@ -4687,6 +6429,7 @@
   "related": [
    "ccb9331ad40681b7",
    "f0de26c04a690c78",
+   "4bdec284b9748d01",
    "077753344d38f542"
   ],
   "hype": {
@@ -5212,6 +6955,7 @@
   },
   "related": [
    "0cd17937bdc8feaa",
+   "2bdd4de40c495561",
    "8a546b15d29e6902",
    "74f939e081ec8d04"
   ],
@@ -5833,8 +7577,8 @@
   "related": [
    "f0510b51d3edb8ef",
    "f835f19ea21a5b88",
-   "b16d7c2880ac9051",
-   "bce8acca81d32af2"
+   "bce8acca81d32af2",
+   "b16d7c2880ac9051"
   ],
   "hype": {
    "score": 0.001,
@@ -6187,8 +7931,8 @@
   "related": [
    "28c6317fa2443555",
    "376037a3eed9b92d",
-   "127326b87b53e7a9",
-   "16be707787b9f9a2"
+   "16be707787b9f9a2",
+   "fb5a7d58c9a946b0"
   ],
   "hype": {
    "score": 0.0,
@@ -7094,9 +8838,9 @@
   "explore": true,
   "related": [
    "a2738ba648550ddf",
+   "ae817665979bff50",
    "707585796694a31e",
-   "dd6541651691b1f1",
-   "ed84570214287f93"
+   "dd6541651691b1f1"
   ],
   "hype": {
    "score": 0.0,
@@ -8377,7 +10121,8 @@
    "confidence": 0.62
   },
   "related": [
-   "2424137b9307ca5a"
+   "2424137b9307ca5a",
+   "c2e67109c69c2486"
   ],
   "hype": {
    "score": 0.509,
@@ -9198,10 +10943,10 @@
    "confidence": 0.99
   },
   "related": [
+   "5a07f8a24ab7a627",
    "1433dd7803a4bb8c",
-   "541035c3aa2cc525",
-   "ce9f110ff065ce6a",
-   "07aff8529387b3ae"
+   "4bdec284b9748d01",
+   "541035c3aa2cc525"
   ],
   "hype": {
    "score": 0.001,
@@ -9453,7 +11198,7 @@
    "0077f0e57a635e52",
    "97d3633bdcb38575",
    "e8fe73a2fbe832f4",
-   "82ab1241fac3e48a"
+   "c2e67109c69c2486"
   ],
   "hype": {
    "score": 0.0,
@@ -10040,7 +11785,7 @@
    "01e04018a78a164e",
    "03329e0b5db78d06",
    "21d0a515c8da529e",
-   "a9a9d5e638d8397e"
+   "05f887d0221c3adc"
   ],
   "hype": {
    "score": 0.0,
@@ -11147,7 +12892,7 @@
    "4dd75576157e6673",
    "ce9f110ff065ce6a",
    "07aff8529387b3ae",
-   "78477b7f2dbe2570"
+   "5a07f8a24ab7a627"
   ],
   "hype": {
    "score": 0.001,
@@ -11667,10 +13412,10 @@
    "confidence": 0.99
   },
   "related": [
+   "d841d0fc12a0db9b",
    "b105c1327912640b",
    "177e49b2414b70d9",
-   "3a53149520fc73f4",
-   "68058c5cf3dd25ed"
+   "3a53149520fc73f4"
   ],
   "hype": {
    "score": 0.012,
@@ -11865,9 +13610,9 @@
   },
   "related": [
    "c8e92f78ca47aa6a",
+   "f634d68b88986fac",
    "a60a79137558956a",
-   "5ee28dfc7d85eaea",
-   "1da6abe8d610a7f4"
+   "5ee28dfc7d85eaea"
   ],
   "hype": {
    "score": 0.013,
@@ -12105,7 +13850,7 @@
    "89e461bb482b4d1c",
    "5e53e110c5966edd",
    "ed84570214287f93",
-   "bd0ad0ab08848bc1"
+   "ae817665979bff50"
   ],
   "hype": {
    "score": 0.0,
@@ -12317,7 +14062,7 @@
    "16be707787b9f9a2",
    "d574763301c716dd",
    "b8ef15878878f62a",
-   "376037a3eed9b92d"
+   "a9a9d5e638d8397e"
   ],
   "hype": {
    "score": 0.002,
@@ -13163,8 +14908,8 @@
   "related": [
    "6d9a506381aa133f",
    "082deb83e2999c74",
-   "5568840391b08b4b",
-   "5633b5e86b83d7d9"
+   "8ed06afbfccd50da",
+   "5568840391b08b4b"
   ],
   "hype": {
    "score": 0.003,
@@ -14813,8 +16558,8 @@
   "related": [
    "f9f8898b065613c9",
    "aee7a0c119df9bdc",
-   "5e53e110c5966edd",
-   "dd6541651691b1f1"
+   "ae817665979bff50",
+   "5e53e110c5966edd"
   ],
   "hype": {
    "score": 0.999,
@@ -14864,9 +16609,9 @@
   },
   "related": [
    "6e5f032fb046721a",
+   "16e79693b8c89d3a",
    "f0510b51d3edb8ef",
-   "66fe800a733bf4d4",
-   "0b008bec0fef5493"
+   "66fe800a733bf4d4"
   ],
   "hype": {
    "score": 0.732,
@@ -15495,7 +17240,7 @@
    "819f28e69b8a52d5",
    "adf86f8f1d2f2188",
    "ed84570214287f93",
-   "dd6541651691b1f1"
+   "ae817665979bff50"
   ],
   "hype": {
    "score": 0.001,
@@ -17740,6 +19485,7 @@
    "confidence": 0.93
   },
   "related": [
+   "f93a84d762c28c27",
    "13348b75688a7899"
   ],
   "hype": {
@@ -18788,7 +20534,7 @@
    "4dd75576157e6673",
    "ce9f110ff065ce6a",
    "07aff8529387b3ae",
-   "13a6b8013ec3564c"
+   "5a07f8a24ab7a627"
   ],
   "hype": {
    "score": 0.006,
@@ -19403,10 +21149,10 @@
    "confidence": 0.89
   },
   "related": [
+   "ae817665979bff50",
    "ed84570214287f93",
    "c9294b80ec1c2553",
-   "5e53e110c5966edd",
-   "965a332eb5effb16"
+   "5e53e110c5966edd"
   ],
   "hype": {
    "score": 0.002,
@@ -20500,9 +22246,9 @@
   },
   "related": [
    "66fe800a733bf4d4",
+   "16e79693b8c89d3a",
    "13a6b8013ec3564c",
-   "279a073e0c692f17",
-   "f16134b84a40e94a"
+   "279a073e0c692f17"
   ],
   "hype": {
    "score": 0.0,
@@ -21330,8 +23076,8 @@
   "related": [
    "89e461bb482b4d1c",
    "5e53e110c5966edd",
-   "ed84570214287f93",
-   "bd0ad0ab08848bc1"
+   "ae817665979bff50",
+   "ed84570214287f93"
   ],
   "hype": {
    "score": 0.171,
@@ -21905,7 +23651,7 @@
    "c73b0da3ab05e071",
    "1da6abe8d610a7f4",
    "a60a79137558956a",
-   "3a487cb157f7f817"
+   "f634d68b88986fac"
   ],
   "hype": {
    "score": 0.003,
@@ -21951,10 +23697,10 @@
    "confidence": 0.82
   },
   "related": [
+   "f93a84d762c28c27",
    "790b2e1d548e5cac",
    "676bccdabb367bf4",
-   "39c5aa0c0843bc0f",
-   "9090f2c5d4193c12"
+   "39c5aa0c0843bc0f"
   ],
   "hype": {
    "score": 0.0,
@@ -22323,7 +24069,7 @@
    "f1e14208f0fedfca",
    "f37a914567128be7",
    "b75cf0f82f2942cf",
-   "5ed4e8911b4bb11b"
+   "1200576a72c3c4e3"
   ],
   "hype": {
    "score": 0.001,
@@ -24462,10 +26208,10 @@
    "confidence": 0.99
   },
   "related": [
+   "f634d68b88986fac",
    "a60a79137558956a",
    "c73b0da3ab05e071",
-   "1da6abe8d610a7f4",
-   "3676a0274414525c"
+   "1da6abe8d610a7f4"
   ],
   "hype": {
    "score": 0.0,
@@ -24977,10 +26723,10 @@
    "confidence": 0.96
   },
   "related": [
+   "5a07f8a24ab7a627",
    "5ee28dfc7d85eaea",
    "f1bffa96e54ae191",
-   "d524a36a0c03b203",
-   "b3bc1206fc202557"
+   "d524a36a0c03b203"
   ],
   "hype": {
    "score": 0.0,
@@ -28046,8 +29792,8 @@
   "related": [
    "11ac1d25eb0e562b",
    "6e8dbe3788a3467a",
-   "9e1370132e9bad74",
-   "3c4f4993adcaa465"
+   "25ccf90f4c6eb2a6",
+   "9e1370132e9bad74"
   ],
   "hype": {
    "score": 1.0,
@@ -28687,7 +30433,7 @@
    "148a75b422c2ea8b",
    "6359c2ce09004373",
    "0cd17937bdc8feaa",
-   "b47f021e12d7c019"
+   "2bdd4de40c495561"
   ],
   "hype": {
    "score": 0.0,
@@ -29893,7 +31639,7 @@
    "1da6abe8d610a7f4",
    "90578a11cebb01e6",
    "a60a79137558956a",
-   "3a487cb157f7f817"
+   "f634d68b88986fac"
   ],
   "hype": {
    "score": 0.025,
@@ -30099,7 +31845,7 @@
    "ab0cd7e6b2841f09",
    "96f472f90fa56e07",
    "1729f775f6187ada",
-   "0b008bec0fef5493"
+   "f93a84d762c28c27"
   ],
   "hype": {
    "score": 0.001,
@@ -30241,7 +31987,8 @@
   "related": [
    "7b3febd5b7776b0c",
    "c42ca8f219e62b8c",
-   "f16134b84a40e94a"
+   "f16134b84a40e94a",
+   "d841d0fc12a0db9b"
   ],
   "hype": {
    "score": 0.387,
@@ -30997,7 +32744,7 @@
    "bf1c5aa19e699bfb",
    "8ce253a3f85cd04a",
    "ccd68f9bb24b9629",
-   "964abff5bf4e7cc8"
+   "8ed06afbfccd50da"
   ],
   "hype": {
    "score": 0.001,
@@ -31350,9 +33097,9 @@
   "added": "2026-11-26T21:29:23.224663+00:00",
   "related": [
    "3cb6f8957f1309aa",
+   "d841d0fc12a0db9b",
    "97d3633bdcb38575",
-   "f16134b84a40e94a",
-   "dfeadb7150d8b14e"
+   "5a07f8a24ab7a627"
   ],
   "hype": {
    "score": 0.002,
@@ -32484,10 +34231,10 @@
   "date": "2026-11-15T19:00:00.000Z",
   "added": "2026-11-26T21:23:11.150635+00:00",
   "related": [
+   "16e79693b8c89d3a",
    "886f21d44eae8a96",
    "5587135a0d71e23b",
-   "279a073e0c692f17",
-   "84084d872d88964e"
+   "279a073e0c692f17"
   ],
   "hype": {
    "score": 0.001,
@@ -32522,10 +34269,10 @@
   "date": "2026-11-19T19:00:00.000Z",
   "added": "2026-11-26T21:22:59.120823+00:00",
   "related": [
+   "25ccf90f4c6eb2a6",
    "63437884c9c25089",
    "a755a0657f08ea86",
-   "770fedf6fe7a73a6",
-   "3a53149520fc73f4"
+   "770fedf6fe7a73a6"
   ],
   "hype": {
    "score": 0.001,
@@ -32863,7 +34610,7 @@
    "25beb808859df0b6",
    "4dd75576157e6673",
    "07aff8529387b3ae",
-   "2b92e46b637441fe"
+   "4bdec284b9748d01"
   ],
   "hype": {
    "score": 0.001,
@@ -32973,10 +34720,10 @@
   "date": "2026-11-24T19:00:00.000Z",
   "added": "2026-11-26T08:37:40.160446+00:00",
   "related": [
+   "e9b8ce78e6e1abce",
    "b3bc1206fc202557",
    "5a510f7cb2b2aa8f",
-   "5ee28dfc7d85eaea",
-   "52f09809260e978d"
+   "5ee28dfc7d85eaea"
   ],
   "hype": {
    "score": 0.001,
@@ -33121,10 +34868,10 @@
   "date": "2026-11-24T19:00:00.000Z",
   "added": "2026-11-26T08:36:52.573056+00:00",
   "related": [
+   "4bdec284b9748d01",
    "afb6e19cde341652",
    "84099a80f39a3bf6",
-   "78477b7f2dbe2570",
-   "5ee28dfc7d85eaea"
+   "78477b7f2dbe2570"
   ],
   "hype": {
    "score": 0.001,
@@ -33304,8 +35051,8 @@
   "related": [
    "176a8ef277edd41a",
    "0847dde62f837b47",
-   "816cc721de558a2f",
-   "1decdf49ac1e0160"
+   "1decdf49ac1e0160",
+   "816cc721de558a2f"
   ],
   "hype": {
    "score": 0.0,
@@ -33997,9 +35744,9 @@
   "added": "2026-11-26T08:32:03.616601+00:00",
   "related": [
    "c42ca8f219e62b8c",
+   "16e79693b8c89d3a",
    "f16134b84a40e94a",
-   "5ac53a30c09021a1",
-   "48f9fdb21c4aa631"
+   "5ac53a30c09021a1"
   ],
   "hype": {
    "score": 0.001,
@@ -34035,8 +35782,8 @@
   "related": [
    "78477b7f2dbe2570",
    "4dd75576157e6673",
-   "37463b9f97e9ceb4",
-   "25beb808859df0b6"
+   "4bdec284b9748d01",
+   "5a07f8a24ab7a627"
   ],
   "hype": {
    "score": 0.002,
@@ -34470,10 +36217,10 @@
   "date": "2026-11-23T19:00:00.000Z",
   "added": "2026-11-25T21:54:12.383350+00:00",
   "related": [
+   "d841d0fc12a0db9b",
    "5ed4e8911b4bb11b",
    "7b3febd5b7776b0c",
-   "c42ca8f219e62b8c",
-   "770fedf6fe7a73a6"
+   "c42ca8f219e62b8c"
   ],
   "hype": {
    "score": 0.002,
@@ -35910,6 +37657,7 @@
   "date": "2026-11-18T19:00:00.000Z",
   "added": "2026-11-25T08:52:13.614555+00:00",
   "related": [
+   "ca2bb34df5fa0243",
    "ea67f2ffed49b156"
   ],
   "hype": {
@@ -35947,7 +37695,7 @@
    "b3bc1206fc202557",
    "cab96f47a3a04ea5",
    "5ed4e8911b4bb11b",
-   "177e49b2414b70d9"
+   "1200576a72c3c4e3"
   ],
   "hype": {
    "score": 0.001,
@@ -36463,8 +38211,8 @@
   "related": [
    "1da6abe8d610a7f4",
    "c73b0da3ab05e071",
-   "3a487cb157f7f817",
-   "4ad976db13fb0694"
+   "f634d68b88986fac",
+   "3a487cb157f7f817"
   ],
   "hype": {
    "score": 0.0,
@@ -38667,7 +40415,7 @@
    "770fedf6fe7a73a6",
    "c34d1a0c884a6e29",
    "f717d7d51a9f2328",
-   "3cb6f8957f1309aa"
+   "d841d0fc12a0db9b"
   ],
   "hype": {
    "score": 0.001,
@@ -38851,7 +40599,7 @@
    "1da6abe8d610a7f4",
    "c73b0da3ab05e071",
    "a60a79137558956a",
-   "90578a11cebb01e6"
+   "f634d68b88986fac"
   ],
   "hype": {
    "score": 0.247,
@@ -38889,7 +40637,7 @@
    "0c3b5d46ca21a519",
    "39f4553dceecce95",
    "7334b8c860093761",
-   "d1658906fe21c593"
+   "1200576a72c3c4e3"
   ],
   "hype": {
    "score": 0.029,
@@ -39773,7 +41521,7 @@
    "cab96f47a3a04ea5",
    "ce9f110ff065ce6a",
    "37463b9f97e9ceb4",
-   "13a6b8013ec3564c"
+   "5a07f8a24ab7a627"
   ],
   "hype": {
    "score": 0.001,
@@ -40103,8 +41851,8 @@
   "related": [
    "8ab70d6f89cfc96b",
    "b7579835e4e7c6dd",
-   "127326b87b53e7a9",
-   "16be707787b9f9a2"
+   "16be707787b9f9a2",
+   "049542555c2cb3db"
   ],
   "hype": {
    "score": 0.017,
@@ -40767,8 +42515,8 @@
   "related": [
    "99043acd3b6a9c06",
    "21d0a515c8da529e",
-   "127326b87b53e7a9",
-   "9480138cb8b8d250"
+   "9480138cb8b8d250",
+   "bff1c51cc215b858"
   ],
   "hype": {
    "score": 0.999,
@@ -41207,8 +42955,7 @@
   "added": "2026-11-24T00:01:23.951468+00:00",
   "related": [
    "257bab04e1f6a924",
-   "cf4c73d79350a6db",
-   "03ab832ce1952ba7"
+   "cf4c73d79350a6db"
   ],
   "hype": {
    "score": 0.0,
@@ -41281,8 +43028,8 @@
   "related": [
    "7bede08253ad89cd",
    "92b5322e3a9e67ff",
-   "7b3febd5b7776b0c",
-   "b105c1327912640b"
+   "d841d0fc12a0db9b",
+   "7b3febd5b7776b0c"
   ],
   "hype": {
    "score": 0.001,
@@ -41315,6 +43062,7 @@
   "date": "2026-11-16T19:00:00.000Z",
   "added": "2026-11-24T00:00:48.088117+00:00",
   "related": [
+   "f93a84d762c28c27",
    "b6bef84628be4aee"
   ],
   "hype": {
@@ -41952,9 +43700,9 @@
   "added": "2026-11-23T07:55:19.484065+00:00",
   "related": [
    "60e40361655d6751",
+   "16e79693b8c89d3a",
    "886f21d44eae8a96",
-   "66fe800a733bf4d4",
-   "68058c5cf3dd25ed"
+   "66fe800a733bf4d4"
   ],
   "hype": {
    "score": 0.0,
@@ -42209,7 +43957,7 @@
    "a60a79137558956a",
    "c73b0da3ab05e071",
    "3a487cb157f7f817",
-   "90578a11cebb01e6"
+   "f634d68b88986fac"
   ],
   "hype": {
    "score": 0.8,
@@ -43077,10 +44825,10 @@
   "date": "Sun, 22 Nov 2026 18:08:43 +0000",
   "added": "2026-11-22T19:48:26.013661+00:00",
   "related": [
+   "2bdd4de40c495561",
    "75c7ee7437ec7c0d",
    "148a75b422c2ea8b",
-   "b47f021e12d7c019",
-   "968c691917a982bd"
+   "b47f021e12d7c019"
   ],
   "hype": {
    "score": 0.002,
@@ -43159,144 +44907,6 @@
   "hype": {
    "score": 1.0,
    "headline": 1.0,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "The UN fails to agree on rules regulating ‘killer robots’",
-  "tldr": "UN diplomats in Geneva could not reach a consensus on regulating autonomous weapons, but pledged to keep discussing options.",
-  "key_points": [
-   "Negotiations on autonomous weapon regulations ended without a concrete agreement.",
-   "Delegates agreed only to \"start discussing options\" moving forward.",
-   "The deadlock highlights challenges in achieving global AI weapon governance.",
-   "Calls for clearer rules intensify as AI-driven weapon systems advance."
-  ],
-  "why_it_matters": "Without international standards, autonomous weapons could be deployed without accountability, raising ethical, security, and humanitarian risks worldwide.",
-  "category": "policy",
-  "companies": [],
-  "tags": [
-   "autonomous weapons",
-   "UN",
-   "AI policy",
-   "ethics"
-  ],
-  "importance": 3,
-  "id": "234da3fc18675af9",
-  "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-  "source": "The Verge AI",
-  "date": "2026-11-21T15:03:37-05:00",
-  "added": "2026-11-22T07:00:59.033641+00:00",
-  "related": [
-   "37b5c9ba93266751",
-   "f6f71d1a89245cdf",
-   "141dcd2625dd2f41",
-   "4f11a50355e7f72a"
-  ],
-  "hype": {
-   "score": 0.002,
-   "headline": 0.002,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "A tale of two Nvidias",
-  "tldr": "TechCrunch contrasts Nvidia's latest earnings report with tech executives urging Jensen Huang's return.",
-  "key_points": [
-   "Two contrasting views of Nvidia",
-   "Latest earnings report shows performance",
-   "Tech executives call for Jensen Huang's return"
-  ],
-  "why_it_matters": "Highlights tension between Nvidia's financial results and industry sentiment about its leadership, indicating potential strategic shifts.",
-  "category": "other",
-  "companies": [
-   "Nvidia"
-  ],
-  "tags": [
-   "earnings",
-   "leadership",
-   "executives",
-   "Nvidia"
-  ],
-  "importance": 2,
-  "id": "127326b87b53e7a9",
-  "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-  "source": "TechCrunch AI",
-  "date": "Sat, 21 Nov 2026 21:07:42 +0000",
-  "added": "2026-11-22T07:00:47.169500+00:00",
-  "related": [
-   "de36b121eed67039",
-   "16be707787b9f9a2",
-   "2475b067992dd4ab",
-   "d2f90fb918d969fe"
-  ],
-  "hype": {
-   "score": 0.997,
-   "headline": 0.997,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-  "tldr": "Signal is adding a screenshot restriction on its Android and iOS apps to combat AI-driven surveillance concerns.",
-  "key_points": [
-   "Signal limits screenshot capability on both Android and iOS.",
-   "The move is framed as a response to AI surveillance threats.",
-   "Aims to enhance user privacy and security."
-  ],
-  "why_it_matters": "Limiting screenshots helps protect private conversations from being captured and potentially analyzed by AI surveillance tools, reinforcing Signal's privacy‑first stance.",
-  "category": "product",
-  "companies": [
-   "Signal"
-  ],
-  "tags": [
-   "privacy",
-   "security",
-   "screenshots",
-   "AI surveillance"
-  ],
-  "importance": 2,
-  "id": "8d54d4add32f2fcc",
-  "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-  "source": "TechCrunch AI",
-  "date": "Sat, 21 Nov 2026 21:37:10 +0000",
-  "added": "2026-11-22T07:00:35.217406+00:00",
-  "related": [
-   "4f11a50355e7f72a",
-   "0f50037c76f25ff3"
-  ],
-  "hype": {
-   "score": 0.031,
-   "headline": 0.031,
-   "scored": "headline"
-  }
- },
- {
-  "headline": "Data Processing Incidents on Inference Providers",
-  "tldr": "Recent incidents involving data handling by inference service providers have been reported.",
-  "key_points": [
-   "Incidents reported",
-   "Affect inference providers",
-   "Concern over data processing practices"
-  ],
-  "why_it_matters": "Highlights risks to user data privacy and reliability when using third‑party AI inference services.",
-  "category": "other",
-  "companies": [],
-  "tags": [
-   "data",
-   "incidents",
-   "inference",
-   "privacy"
-  ],
-  "importance": 2,
-  "id": "7893687ce6315731",
-  "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-  "source": "Hacker News",
-  "date": "2026-11-22T02:14:14Z",
-  "added": "2026-11-22T07:00:23.295867+00:00",
-  "related": [],
-  "hype": {
-   "score": 0.0,
-   "headline": 0.0,
    "scored": "headline"
   }
  }

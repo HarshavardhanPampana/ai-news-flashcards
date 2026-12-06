@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:13:12+00:00",
+ "updated": "2026-12-06T07:39:01+00:00",
  "concepts": [
   {
    "id": "large-language-model",
@@ -9,6 +9,8 @@
    ],
    "definition": "A type of AI model trained on massive text corpora to generate or understand human language, often used for tasks like translation, summarization, and code generation.",
    "cards": [
+    "68f55826a593a0b8",
+    "f93a84d762c28c27",
     "861090cc0b1e8a45",
     "3676a0274414525c",
     "6a56871471e17918",
@@ -89,9 +91,9 @@
     "97d3633bdcb38575",
     "3c4f4993adcaa465"
    ],
-   "count": 79,
+   "count": 81,
    "first_seen": "2026-11-22T19:48:02.625138+00:00",
-   "last_seen": "2026-12-06T00:08:47.791488+00:00"
+   "last_seen": "2026-12-06T07:37:49.061602+00:00"
   },
   {
    "id": "robotics",
@@ -99,6 +101,10 @@
    "aliases": [],
    "definition": "Robotics is the interdisciplinary field that designs, builds, and programs physical machines (robots) to perform tasks autonomously or semi‑autonomously. It matters because robots can operate in environments unsafe or inaccessible to humans.",
    "cards": [
+    "e9b8ce78e6e1abce",
+    "1200576a72c3c4e3",
+    "5a07f8a24ab7a627",
+    "4bdec284b9748d01",
     "bfc8cd8072afdf96",
     "f602784558153c6a",
     "29bc3a658258e429",
@@ -162,9 +168,9 @@
     "4b17f79747b00f07",
     "ca38829e73128713"
    ],
-   "count": 62,
+   "count": 66,
    "first_seen": "2026-11-24T00:04:00.082532+00:00",
-   "last_seen": "2026-12-06T00:12:35.770259+00:00"
+   "last_seen": "2026-12-06T07:38:25.121277+00:00"
   },
   {
    "id": "reinforcement-learning",
@@ -174,6 +180,10 @@
    ],
    "definition": "A learning paradigm where an agent learns to make decisions by receiving rewards from interactions with an environment.",
    "cards": [
+    "e9b8ce78e6e1abce",
+    "6b531e57483e8ead",
+    "d841d0fc12a0db9b",
+    "25ccf90f4c6eb2a6",
     "3069dbdb7675728f",
     "bc201ed9dd7d59b3",
     "c9465b91d3944323",
@@ -226,9 +236,9 @@
     "b03c94474886f6eb",
     "b105c1327912640b"
    ],
-   "count": 51,
+   "count": 55,
    "first_seen": "2026-11-23T07:55:19.484065+00:00",
-   "last_seen": "2026-12-06T00:05:23.780179+00:00"
+   "last_seen": "2026-12-06T07:38:25.121277+00:00"
   },
   {
    "id": "multimodal",
@@ -236,6 +246,7 @@
    "aliases": [],
    "definition": "Multimodal refers to models that process and combine multiple types of data—such as text, images, audio, or video—simultaneously. This enables richer understanding and more flexible interaction with real‑world information.",
    "cards": [
+    "1200576a72c3c4e3",
     "ab6efc768724c87e",
     "308b614dd96b62f0",
     "dbb2285f26a4166a",
@@ -285,9 +296,9 @@
     "15545c0e8aff21c7",
     "7fe8cccac47143a5"
    ],
-   "count": 48,
+   "count": 49,
    "first_seen": "2026-11-23T07:50:55.393387+00:00",
-   "last_seen": "2026-12-05T18:02:08.061662+00:00"
+   "last_seen": "2026-12-06T07:37:25.203392+00:00"
   },
   {
    "id": "artificial-intelligence-agent",
@@ -299,6 +310,8 @@
    ],
    "definition": "A software entity that uses artificial intelligence to perform tasks, make decisions, or interact with users autonomously.",
    "cards": [
+    "8ed06afbfccd50da",
+    "16e79693b8c89d3a",
     "e4b510f53247c525",
     "1b819ce6dafb5de9",
     "9de5b8e68768018f",
@@ -346,9 +359,9 @@
     "27065c561fbc5a7f",
     "d8a3338ebd25d234"
    ],
-   "count": 46,
+   "count": 48,
    "first_seen": "2026-11-23T07:49:55.390207+00:00",
-   "last_seen": "2026-12-06T00:09:23.585452+00:00"
+   "last_seen": "2026-12-06T07:35:01.119751+00:00"
   },
   {
    "id": "ai-safety",
@@ -463,6 +476,8 @@
    "aliases": [],
    "definition": "Vision‑language models jointly handle visual inputs and natural‑language text, learning to align images with descriptions or answer questions about pictures. They matter for tasks like image captioning, visual question answering, and human‑computer interaction.",
    "cards": [
+    "5a07f8a24ab7a627",
+    "4bdec284b9748d01",
     "3069dbdb7675728f",
     "ab6efc768724c87e",
     "1435e40ceeaa932b",
@@ -502,9 +517,9 @@
     "2673c17362647d47",
     "1d3a925c2ed7c52d"
    ],
-   "count": 38,
+   "count": 40,
    "first_seen": "2026-11-23T07:51:55.379226+00:00",
-   "last_seen": "2026-12-06T00:05:23.780179+00:00"
+   "last_seen": "2026-12-06T07:36:01.111851+00:00"
   },
   {
    "id": "diffusion",
@@ -542,6 +557,40 @@
    "last_seen": "2026-12-05T09:08:39.856596+00:00"
   },
   {
+   "id": "language-model",
+   "term": "Language models",
+   "aliases": [],
+   "definition": "Language models are neural networks trained on large text corpora to predict or generate language sequences. They power chatbots, translation, summarization, and many other natural‑language tasks.",
+   "cards": [
+    "18dbbdeba4e6f5cb",
+    "d841d0fc12a0db9b",
+    "bfc8cd8072afdf96",
+    "e4b510f53247c525",
+    "39a0273b34041c18",
+    "6f43119b789dcd1c",
+    "8dc63230fb07fecd",
+    "09cd1bd0b7425dc5",
+    "7bede08253ad89cd",
+    "4f77e9140cef9f5f",
+    "4dbb5820bd85079e",
+    "636d1f8be489c002",
+    "0c6ae471a22e4bb7",
+    "930a042a77ff3574",
+    "1b3746fc216615b2",
+    "95a3d283c043027b",
+    "28f9393549e333f8",
+    "850f6865c91bcf15",
+    "baef446fd6daa04e",
+    "794fa313b8d6325c",
+    "1da6abe8d610a7f4",
+    "541035c3aa2cc525",
+    "d8a3338ebd25d234"
+   ],
+   "count": 23,
+   "first_seen": "2026-11-23T07:49:55.390207+00:00",
+   "last_seen": "2026-12-06T07:39:01.094833+00:00"
+  },
+  {
    "id": "diffusion-model",
    "term": "Diffusion models",
    "aliases": [
@@ -574,38 +623,6 @@
    "count": 21,
    "first_seen": "2026-11-23T07:57:31.784519+00:00",
    "last_seen": "2026-12-05T09:10:39.931709+00:00"
-  },
-  {
-   "id": "language-model",
-   "term": "Language models",
-   "aliases": [],
-   "definition": "Language models are neural networks trained on large text corpora to predict or generate language sequences. They power chatbots, translation, summarization, and many other natural‑language tasks.",
-   "cards": [
-    "bfc8cd8072afdf96",
-    "e4b510f53247c525",
-    "39a0273b34041c18",
-    "6f43119b789dcd1c",
-    "8dc63230fb07fecd",
-    "09cd1bd0b7425dc5",
-    "7bede08253ad89cd",
-    "4f77e9140cef9f5f",
-    "4dbb5820bd85079e",
-    "636d1f8be489c002",
-    "0c6ae471a22e4bb7",
-    "930a042a77ff3574",
-    "1b3746fc216615b2",
-    "95a3d283c043027b",
-    "28f9393549e333f8",
-    "850f6865c91bcf15",
-    "baef446fd6daa04e",
-    "794fa313b8d6325c",
-    "1da6abe8d610a7f4",
-    "541035c3aa2cc525",
-    "d8a3338ebd25d234"
-   ],
-   "count": 21,
-   "first_seen": "2026-11-23T07:49:55.390207+00:00",
-   "last_seen": "2026-12-06T00:12:35.770259+00:00"
   },
   {
    "id": "video-generation",
@@ -858,6 +875,56 @@
    "last_seen": "2026-12-05T01:03:06.251935+00:00"
   },
   {
+   "id": "cryptography",
+   "term": "Cryptography",
+   "aliases": [],
+   "definition": "The science of securing information through encryption, hashing, and protocols; it matters for protecting privacy, authentication, and data integrity online.",
+   "cards": [
+    "7e185c587472300a",
+    "ae817665979bff50",
+    "ed84570214287f93",
+    "dd6541651691b1f1",
+    "03ab832ce1952ba7",
+    "819f28e69b8a52d5",
+    "64c9a7049ff6bbec",
+    "f9f8898b065613c9",
+    "89e461bb482b4d1c",
+    "97eeb16efc6f3bb5",
+    "bd0ad0ab08848bc1",
+    "5e53e110c5966edd",
+    "aee7a0c119df9bdc",
+    "abef7dcffe0c6e9b"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-25T21:49:36.276121+00:00",
+   "last_seen": "2026-12-06T07:36:37.612378+00:00"
+  },
+  {
+   "id": "memory",
+   "term": "Memory",
+   "aliases": [],
+   "definition": "Mechanisms that allow AI systems to retain and retrieve information across inputs, such as attention caches or external storage. It matters for maintaining context, learning incrementally, and solving sequential tasks.",
+   "cards": [
+    "ee2adf767537185b",
+    "d841d0fc12a0db9b",
+    "5a07f8a24ab7a627",
+    "e8fe73a2fbe832f4",
+    "f1e14208f0fedfca",
+    "4c8cfe53c0baac66",
+    "96f472f90fa56e07",
+    "6c4a349bf8885dde",
+    "8ef183033608f885",
+    "6cfbaf9eebee60c8",
+    "cc36a14ae281daa9",
+    "b75cf0f82f2942cf",
+    "7fc61acd4d15604b",
+    "97d3633bdcb38575"
+   ],
+   "count": 14,
+   "first_seen": "2026-11-23T07:50:19.650540+00:00",
+   "last_seen": "2026-12-06T07:38:49.146628+00:00"
+  },
+  {
    "id": "cybersecurity",
    "term": "Cybersecurity",
    "aliases": [],
@@ -880,29 +947,6 @@
    "count": 13,
    "first_seen": "2026-11-24T22:38:51.082468+00:00",
    "last_seen": "2026-12-06T00:11:35.570267+00:00"
-  },
-  {
-   "id": "cryptography",
-   "term": "Cryptography",
-   "aliases": [],
-   "definition": "The science of securing information through encryption, hashing, and protocols; it matters for protecting privacy, authentication, and data integrity online.",
-   "cards": [
-    "ed84570214287f93",
-    "dd6541651691b1f1",
-    "03ab832ce1952ba7",
-    "819f28e69b8a52d5",
-    "64c9a7049ff6bbec",
-    "f9f8898b065613c9",
-    "89e461bb482b4d1c",
-    "97eeb16efc6f3bb5",
-    "bd0ad0ab08848bc1",
-    "5e53e110c5966edd",
-    "aee7a0c119df9bdc",
-    "abef7dcffe0c6e9b"
-   ],
-   "count": 12,
-   "first_seen": "2026-11-25T21:49:36.276121+00:00",
-   "last_seen": "2026-12-06T00:11:23.740012+00:00"
   },
   {
    "id": "data-center",
@@ -951,6 +995,29 @@
    "last_seen": "2026-12-05T18:00:55.754037+00:00"
   },
   {
+   "id": "encryption",
+   "term": "Encryption",
+   "aliases": [],
+   "definition": "Mathematical process that transforms data into a coded form, readable only with a key, protecting confidentiality and integrity of information.",
+   "cards": [
+    "ae817665979bff50",
+    "a2738ba648550ddf",
+    "dd6541651691b1f1",
+    "adf86f8f1d2f2188",
+    "ee1fd140c698d953",
+    "e7b1025e691467f3",
+    "181ebe261a02b9b2",
+    "f9f8898b065613c9",
+    "89e461bb482b4d1c",
+    "aee7a0c119df9bdc",
+    "707585796694a31e",
+    "724878a26e68ea5b"
+   ],
+   "count": 12,
+   "first_seen": "2026-11-24T22:38:27.066587+00:00",
+   "last_seen": "2026-12-06T07:36:25.390110+00:00"
+  },
+  {
    "id": "image-generation",
    "term": "Image generation",
    "aliases": [],
@@ -997,50 +1064,6 @@
    "last_seen": "2026-12-04T18:01:11.039439+00:00"
   },
   {
-   "id": "encryption",
-   "term": "Encryption",
-   "aliases": [],
-   "definition": "Mathematical process that transforms data into a coded form, readable only with a key, protecting confidentiality and integrity of information.",
-   "cards": [
-    "a2738ba648550ddf",
-    "dd6541651691b1f1",
-    "adf86f8f1d2f2188",
-    "ee1fd140c698d953",
-    "e7b1025e691467f3",
-    "181ebe261a02b9b2",
-    "f9f8898b065613c9",
-    "89e461bb482b4d1c",
-    "aee7a0c119df9bdc",
-    "707585796694a31e",
-    "724878a26e68ea5b"
-   ],
-   "count": 11,
-   "first_seen": "2026-11-24T22:38:27.066587+00:00",
-   "last_seen": "2026-12-06T00:11:35.570267+00:00"
-  },
-  {
-   "id": "memory",
-   "term": "Memory",
-   "aliases": [],
-   "definition": "Mechanisms that allow AI systems to retain and retrieve information across inputs, such as attention caches or external storage. It matters for maintaining context, learning incrementally, and solving sequential tasks.",
-   "cards": [
-    "e8fe73a2fbe832f4",
-    "f1e14208f0fedfca",
-    "4c8cfe53c0baac66",
-    "96f472f90fa56e07",
-    "6c4a349bf8885dde",
-    "8ef183033608f885",
-    "6cfbaf9eebee60c8",
-    "cc36a14ae281daa9",
-    "b75cf0f82f2942cf",
-    "7fc61acd4d15604b",
-    "97d3633bdcb38575"
-   ],
-   "count": 11,
-   "first_seen": "2026-11-23T07:50:19.650540+00:00",
-   "last_seen": "2026-12-05T09:12:39.879975+00:00"
-  },
-  {
    "id": "search",
    "term": "Search",
    "aliases": [],
@@ -1061,6 +1084,31 @@
    "count": 11,
    "first_seen": "2026-11-23T07:55:19.484065+00:00",
    "last_seen": "2026-12-02T15:12:30.419027+00:00"
+  },
+  {
+   "id": "speculative-decoding",
+   "term": "Speculative decoding",
+   "aliases": [
+    "SD",
+    "Spec Dec"
+   ],
+   "definition": "A technique where a smaller model quickly drafts multiple tokens and a larger target model verifies them in a single pass, aiming to increase inference speed.",
+   "cards": [
+    "f634d68b88986fac",
+    "71b73b5dc14df828",
+    "383cbc0d48afec68",
+    "7ca658589243d0a0",
+    "90578a11cebb01e6",
+    "4ad976db13fb0694",
+    "5ee28dfc7d85eaea",
+    "c73b0da3ab05e071",
+    "a60a79137558956a",
+    "3a487cb157f7f817",
+    "1da6abe8d610a7f4"
+   ],
+   "count": 11,
+   "first_seen": "2026-11-23T07:53:55.190077+00:00",
+   "last_seen": "2026-12-06T07:37:36.962288+00:00"
   },
   {
    "id": "ai-research",
@@ -1128,27 +1176,25 @@
    "last_seen": "2026-12-05T18:00:19.864162+00:00"
   },
   {
-   "id": "speculative-decoding",
-   "term": "Speculative decoding",
-   "aliases": [
-    "SD"
-   ],
-   "definition": "A technique where a smaller model quickly drafts multiple tokens and a larger target model verifies them in a single pass, aiming to increase inference speed.",
+   "id": "self-improvement",
+   "term": "Self-improvement",
+   "aliases": [],
+   "definition": "The capability of an AI system to modify its own architecture or parameters to enhance performance. It matters because it can reduce the need for external re‑training and accelerate adaptation.",
    "cards": [
-    "71b73b5dc14df828",
-    "383cbc0d48afec68",
-    "7ca658589243d0a0",
-    "90578a11cebb01e6",
-    "4ad976db13fb0694",
-    "5ee28dfc7d85eaea",
-    "c73b0da3ab05e071",
-    "a60a79137558956a",
-    "3a487cb157f7f817",
-    "1da6abe8d610a7f4"
+    "f93a84d762c28c27",
+    "5587135a0d71e23b",
+    "f0510b51d3edb8ef",
+    "66fe800a733bf4d4",
+    "279a073e0c692f17",
+    "fda63a0aaa2cd3d9",
+    "5d02e171408cd9c4",
+    "13a6b8013ec3564c",
+    "b105c1327912640b",
+    "2673c17362647d47"
    ],
    "count": 10,
-   "first_seen": "2026-11-23T07:53:55.190077+00:00",
-   "last_seen": "2026-12-05T01:01:05.640596+00:00"
+   "first_seen": "2026-11-23T07:53:07.627786+00:00",
+   "last_seen": "2026-12-06T07:34:37.386726+00:00"
   },
   {
    "id": "transformers",
@@ -1214,6 +1260,26 @@
    "last_seen": "2026-12-04T18:04:35.664145+00:00"
   },
   {
+   "id": "ai-security",
+   "term": "AI security",
+   "aliases": [],
+   "definition": "The practice of protecting AI systems from attacks, manipulation, or unintended behavior to ensure they operate safely and reliably.",
+   "cards": [
+    "ae817665979bff50",
+    "a2738ba648550ddf",
+    "adf86f8f1d2f2188",
+    "8a2ce3715b90721a",
+    "f9f8898b065613c9",
+    "0b008bec0fef5493",
+    "a599c67566d2e729",
+    "abd4926eaff0987e",
+    "1dcc8d8f1fb2b307"
+   ],
+   "count": 9,
+   "first_seen": "2026-11-26T21:43:46.059104+00:00",
+   "last_seen": "2026-12-06T07:36:25.390110+00:00"
+  },
+  {
    "id": "deepfake",
    "term": "Deepfake",
    "aliases": [],
@@ -1272,26 +1338,6 @@
    "count": 9,
    "first_seen": "2026-11-24T00:05:35.926604+00:00",
    "last_seen": "2026-12-05T18:05:55.447592+00:00"
-  },
-  {
-   "id": "inference",
-   "term": "Inference",
-   "aliases": [],
-   "definition": "Inference is the process of applying a trained model to new inputs to produce predictions or outputs, typically requiring low latency and efficient resource use.",
-   "cards": [
-    "9a96ec1d45358487",
-    "28e8020381b280af",
-    "a4b23e620710e712",
-    "83fe5430a4ee5df0",
-    "d3aa48daa62df585",
-    "ce423dc885520d15",
-    "d8d6777ecf090783",
-    "30d463386b152b16",
-    "7893687ce6315731"
-   ],
-   "count": 9,
-   "first_seen": "2026-11-22T07:00:23.295867+00:00",
-   "last_seen": "2026-12-05T01:06:17.731318+00:00"
   },
   {
    "id": "long-horizon",
@@ -1354,6 +1400,26 @@
    "last_seen": "2026-12-04T08:47:37.634484+00:00"
   },
   {
+   "id": "post-quantum",
+   "term": "Post-quantum",
+   "aliases": [],
+   "definition": "Cryptographic algorithms designed to remain secure against attacks from future quantum computers, protecting data long‑term.",
+   "cards": [
+    "ae817665979bff50",
+    "ed84570214287f93",
+    "819f28e69b8a52d5",
+    "64c9a7049ff6bbec",
+    "f9f8898b065613c9",
+    "97eeb16efc6f3bb5",
+    "bd0ad0ab08848bc1",
+    "5e53e110c5966edd",
+    "aee7a0c119df9bdc"
+   ],
+   "count": 9,
+   "first_seen": "2026-12-01T02:32:47.386888+00:00",
+   "last_seen": "2026-12-06T07:36:25.390110+00:00"
+  },
+  {
    "id": "productivity",
    "term": "Productivity",
    "aliases": [],
@@ -1372,26 +1438,6 @@
    "count": 9,
    "first_seen": "2026-11-24T22:36:02.960209+00:00",
    "last_seen": "2026-12-05T18:06:31.507863+00:00"
-  },
-  {
-   "id": "self-improvement",
-   "term": "Self-improvement",
-   "aliases": [],
-   "definition": "The capability of an AI system to modify its own architecture or parameters to enhance performance. It matters because it can reduce the need for external re‑training and accelerate adaptation.",
-   "cards": [
-    "5587135a0d71e23b",
-    "f0510b51d3edb8ef",
-    "66fe800a733bf4d4",
-    "279a073e0c692f17",
-    "fda63a0aaa2cd3d9",
-    "5d02e171408cd9c4",
-    "13a6b8013ec3564c",
-    "b105c1327912640b",
-    "2673c17362647d47"
-   ],
-   "count": 9,
-   "first_seen": "2026-11-23T07:53:07.627786+00:00",
-   "last_seen": "2026-12-03T14:57:17.221031+00:00"
   },
   {
    "id": "ai-hardware",
@@ -1413,30 +1459,11 @@
    "last_seen": "2026-12-04T08:52:02.176363+00:00"
   },
   {
-   "id": "ai-security",
-   "term": "AI security",
-   "aliases": [],
-   "definition": "The practice of protecting AI systems from attacks, manipulation, or unintended behavior to ensure they operate safely and reliably.",
-   "cards": [
-    "a2738ba648550ddf",
-    "adf86f8f1d2f2188",
-    "8a2ce3715b90721a",
-    "f9f8898b065613c9",
-    "0b008bec0fef5493",
-    "a599c67566d2e729",
-    "abd4926eaff0987e",
-    "1dcc8d8f1fb2b307"
-   ],
-   "count": 8,
-   "first_seen": "2026-11-26T21:43:46.059104+00:00",
-   "last_seen": "2026-12-06T00:11:35.570267+00:00"
-  },
-  {
    "id": "artificial-intelligence-ethics",
    "term": "Artificial Intelligence Ethics",
    "aliases": [
-    "AI ethics",
-    "AI Ethics"
+    "AI Ethics",
+    "AI ethics"
    ],
    "definition": "A field that studies the moral implications and societal impact of AI systems, guiding responsible development and deployment.",
    "cards": [
@@ -1497,23 +1524,42 @@
    "last_seen": "2026-12-05T01:04:53.581783+00:00"
   },
   {
-   "id": "post-quantum",
-   "term": "Post-quantum",
+   "id": "inference",
+   "term": "Inference",
    "aliases": [],
-   "definition": "Cryptographic algorithms designed to remain secure against attacks from future quantum computers, protecting data long‑term.",
+   "definition": "Inference is the process of applying a trained model to new inputs to produce predictions or outputs, typically requiring low latency and efficient resource use.",
    "cards": [
-    "ed84570214287f93",
-    "819f28e69b8a52d5",
-    "64c9a7049ff6bbec",
-    "f9f8898b065613c9",
-    "97eeb16efc6f3bb5",
-    "bd0ad0ab08848bc1",
-    "5e53e110c5966edd",
-    "aee7a0c119df9bdc"
+    "9a96ec1d45358487",
+    "28e8020381b280af",
+    "a4b23e620710e712",
+    "83fe5430a4ee5df0",
+    "d3aa48daa62df585",
+    "ce423dc885520d15",
+    "d8d6777ecf090783",
+    "30d463386b152b16"
    ],
    "count": 8,
-   "first_seen": "2026-12-01T02:32:47.386888+00:00",
-   "last_seen": "2026-12-06T00:11:23.740012+00:00"
+   "first_seen": "2026-11-25T08:47:49.708405+00:00",
+   "last_seen": "2026-12-05T01:06:17.731318+00:00"
+  },
+  {
+   "id": "manipulation",
+   "term": "Manipulation",
+   "aliases": [],
+   "definition": "In AI contexts, influencing user behavior or perceptions through tailored content; it matters because it raises ethical concerns about consent and misinformation.",
+   "cards": [
+    "5a07f8a24ab7a627",
+    "f602784558153c6a",
+    "37463b9f97e9ceb4",
+    "6c4a349bf8885dde",
+    "0c6ae471a22e4bb7",
+    "d524a36a0c03b203",
+    "13a6b8013ec3564c",
+    "ca38829e73128713"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-24T00:04:00.082532+00:00",
+   "last_seen": "2026-12-06T07:36:01.111851+00:00"
   },
   {
    "id": "pretraining",
@@ -1533,6 +1579,27 @@
    "count": 8,
    "first_seen": "2026-11-23T07:56:19.179567+00:00",
    "last_seen": "2026-12-05T09:09:27.392258+00:00"
+  },
+  {
+   "id": "quantum-computing",
+   "term": "Quantum computing",
+   "aliases": [
+    "QC"
+   ],
+   "definition": "Computing paradigm that uses quantum bits and phenomena like superposition to solve certain problems faster than classical computers.",
+   "cards": [
+    "7e185c587472300a",
+    "beb4b64c295e5854",
+    "ed84570214287f93",
+    "965a332eb5effb16",
+    "5e53e110c5966edd",
+    "a3190c09669c7c83",
+    "8a04cca33c23ff71",
+    "c9294b80ec1c2553"
+   ],
+   "count": 8,
+   "first_seen": "2026-11-23T07:55:31.336720+00:00",
+   "last_seen": "2026-12-06T07:36:37.612378+00:00"
   },
   {
    "id": "video",
@@ -1590,6 +1657,27 @@
    "last_seen": "2026-12-05T01:00:05.675884+00:00"
   },
   {
+   "id": "edge-computing",
+   "term": "Edge Computing",
+   "aliases": [
+    "Edge AI",
+    "edge AI"
+   ],
+   "definition": "A computing paradigm where data processing occurs on devices close to the data source rather than in centralized cloud servers.",
+   "cards": [
+    "4067f4c7924d40bf",
+    "83fd611255bfe4e4",
+    "89c5d2b005a4a44c",
+    "294380d1fa5d8b93",
+    "3032eb2f1af83c2c",
+    "b8430bb386df9927",
+    "cdce8b014d55d776"
+   ],
+   "count": 7,
+   "first_seen": "2026-11-24T10:06:35.429148+00:00",
+   "last_seen": "2026-12-06T07:34:01.098624+00:00"
+  },
+  {
    "id": "export-control",
    "term": "Export controls",
    "aliases": [],
@@ -1606,24 +1694,6 @@
    "count": 7,
    "first_seen": "2026-11-24T10:04:35.118572+00:00",
    "last_seen": "2026-12-04T08:52:02.176363+00:00"
-  },
-  {
-   "id": "manipulation",
-   "term": "Manipulation",
-   "aliases": [],
-   "definition": "In AI contexts, influencing user behavior or perceptions through tailored content; it matters because it raises ethical concerns about consent and misinformation.",
-   "cards": [
-    "f602784558153c6a",
-    "37463b9f97e9ceb4",
-    "6c4a349bf8885dde",
-    "0c6ae471a22e4bb7",
-    "d524a36a0c03b203",
-    "13a6b8013ec3564c",
-    "ca38829e73128713"
-   ],
-   "count": 7,
-   "first_seen": "2026-11-24T00:04:00.082532+00:00",
-   "last_seen": "2026-12-06T00:09:35.829317+00:00"
   },
   {
    "id": "supply-chain",
@@ -1780,26 +1850,6 @@
    "last_seen": "2026-12-03T14:56:53.265434+00:00"
   },
   {
-   "id": "edge-computing",
-   "term": "Edge Computing",
-   "aliases": [
-    "Edge AI",
-    "edge AI"
-   ],
-   "definition": "A computing paradigm where data processing occurs on devices close to the data source rather than in centralized cloud servers.",
-   "cards": [
-    "83fd611255bfe4e4",
-    "89c5d2b005a4a44c",
-    "294380d1fa5d8b93",
-    "3032eb2f1af83c2c",
-    "b8430bb386df9927",
-    "cdce8b014d55d776"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-24T10:06:35.429148+00:00",
-   "last_seen": "2026-12-05T09:11:27.300398+00:00"
-  },
-  {
    "id": "formal-verification",
    "term": "Formal verification",
    "aliases": [],
@@ -1885,6 +1935,23 @@
    "last_seen": "2026-12-04T18:03:36.270601+00:00"
   },
   {
+   "id": "navigation",
+   "term": "Navigation",
+   "aliases": [],
+   "definition": "AI techniques that enable autonomous agents to determine optimal routes and move safely through physical or virtual environments.",
+   "cards": [
+    "1200576a72c3c4e3",
+    "177e49b2414b70d9",
+    "88cb9a87efe1c959",
+    "4475366555df5c67",
+    "6b9693cfecf6329a",
+    "437ba97640cd8007"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-25T08:52:01.806458+00:00",
+   "last_seen": "2026-12-06T07:37:25.203392+00:00"
+  },
+  {
    "id": "personalization",
    "term": "Personalization",
    "aliases": [],
@@ -1902,25 +1969,6 @@
    "last_seen": "2026-12-02T15:12:30.419027+00:00"
   },
   {
-   "id": "quantum-computing",
-   "term": "Quantum computing",
-   "aliases": [
-    "QC"
-   ],
-   "definition": "Computing paradigm that uses quantum bits and phenomena like superposition to solve certain problems faster than classical computers.",
-   "cards": [
-    "ed84570214287f93",
-    "965a332eb5effb16",
-    "5e53e110c5966edd",
-    "a3190c09669c7c83",
-    "8a04cca33c23ff71",
-    "c9294b80ec1c2553"
-   ],
-   "count": 6,
-   "first_seen": "2026-11-23T07:55:31.336720+00:00",
-   "last_seen": "2026-12-06T00:11:23.740012+00:00"
-  },
-  {
    "id": "real-time",
    "term": "Real-time",
    "aliases": [],
@@ -1936,6 +1984,25 @@
    "count": 6,
    "first_seen": "2026-11-24T10:02:11.003289+00:00",
    "last_seen": "2026-12-05T09:07:27.577832+00:00"
+  },
+  {
+   "id": "recursive-self-improvement",
+   "term": "Recursive self-improvement",
+   "aliases": [
+    "RSI"
+   ],
+   "definition": "A theoretical process where an AI system iteratively improves its own architecture and capabilities, potentially leading to rapid intelligence gains.",
+   "cards": [
+    "16e79693b8c89d3a",
+    "f93a84d762c28c27",
+    "5587135a0d71e23b",
+    "886f21d44eae8a96",
+    "f16134b84a40e94a",
+    "7b3febd5b7776b0c"
+   ],
+   "count": 6,
+   "first_seen": "2026-11-26T08:32:03.616601+00:00",
+   "last_seen": "2026-12-06T07:34:48.985799+00:00"
   },
   {
    "id": "robot-manipulation",
@@ -2149,6 +2216,24 @@
    "last_seen": "2026-12-04T18:04:00.028616+00:00"
   },
   {
+   "id": "continual-learning",
+   "term": "Continual learning",
+   "aliases": [
+    "CL"
+   ],
+   "definition": "A learning paradigm where an AI model incrementally updates its knowledge from new data over time, avoiding the need for full retraining and mitigating forgetting.",
+   "cards": [
+    "d841d0fc12a0db9b",
+    "3a53149520fc73f4",
+    "5ca7aa3692cd81df",
+    "fda63a0aaa2cd3d9",
+    "22dd9012d9d3f330"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-24T10:06:59.276245+00:00",
+   "last_seen": "2026-12-06T07:36:12.916122+00:00"
+  },
+  {
    "id": "control",
    "term": "Control",
    "aliases": [],
@@ -2216,6 +2301,24 @@
    "last_seen": "2026-12-05T18:02:20.347204+00:00"
   },
   {
+   "id": "low-rank-adaptation",
+   "term": "Low-Rank Adaptation",
+   "aliases": [
+    "LoRA"
+   ],
+   "definition": "A parameter‑efficient fine‑tuning technique that adds low‑rank matrices to a frozen pretrained model, allowing adaptation with minimal extra parameters.",
+   "cards": [
+    "5a07f8a24ab7a627",
+    "bffa8b6140ae889b",
+    "360a34154f388d1c",
+    "383cbc0d48afec68",
+    "6a82a1a928808b2b"
+   ],
+   "count": 5,
+   "first_seen": "2026-12-03T14:54:17.770501+00:00",
+   "last_seen": "2026-12-06T07:36:01.111851+00:00"
+  },
+  {
    "id": "model-evaluation",
    "term": "Model evaluation",
    "aliases": [],
@@ -2230,22 +2333,6 @@
    "count": 5,
    "first_seen": "2026-11-26T21:44:22.211701+00:00",
    "last_seen": "2026-12-05T01:01:28.935230+00:00"
-  },
-  {
-   "id": "navigation",
-   "term": "Navigation",
-   "aliases": [],
-   "definition": "AI techniques that enable autonomous agents to determine optimal routes and move safely through physical or virtual environments.",
-   "cards": [
-    "177e49b2414b70d9",
-    "88cb9a87efe1c959",
-    "4475366555df5c67",
-    "6b9693cfecf6329a",
-    "437ba97640cd8007"
-   ],
-   "count": 5,
-   "first_seen": "2026-11-25T08:52:01.806458+00:00",
-   "last_seen": "2026-12-01T02:28:34.313773+00:00"
   },
   {
    "id": "nvidia",
@@ -2278,6 +2365,22 @@
    "count": 5,
    "first_seen": "2026-11-23T07:52:55.248968+00:00",
    "last_seen": "2026-12-05T18:06:56.984861+00:00"
+  },
+  {
+   "id": "representation",
+   "term": "Representation",
+   "aliases": [],
+   "definition": "The way data or concepts are encoded for a model, such as vectors, embeddings, or feature sets; good representations capture essential information and simplify learning.",
+   "cards": [
+    "18dbbdeba4e6f5cb",
+    "ab6efc768724c87e",
+    "58d1747af8d3cb55",
+    "7864b5f1f637d14c",
+    "50feeb157090174b"
+   ],
+   "count": 5,
+   "first_seen": "2026-11-25T08:50:37.585486+00:00",
+   "last_seen": "2026-12-06T07:39:01.094833+00:00"
   },
   {
    "id": "retrieval",
@@ -2457,21 +2560,6 @@
    "last_seen": "2026-12-05T17:59:56.498670+00:00"
   },
   {
-   "id": "ai-policy",
-   "term": "AI policy",
-   "aliases": [],
-   "definition": "A set of principles and rules guiding the development, deployment, and use of artificial intelligence to ensure safety, fairness, and accountability.",
-   "cards": [
-    "1b3e322726c4bc12",
-    "8cf5b5a2e6812351",
-    "141dcd2625dd2f41",
-    "234da3fc18675af9"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-22T07:00:59.033641+00:00",
-   "last_seen": "2026-12-05T18:06:08.573325+00:00"
-  },
-  {
    "id": "ai-generated-content",
    "term": "AI-generated content",
    "aliases": [
@@ -2487,6 +2575,23 @@
    "count": 4,
    "first_seen": "2026-11-24T22:39:03.023362+00:00",
    "last_seen": "2026-12-05T18:04:08.506102+00:00"
+  },
+  {
+   "id": "brain-computer-interface",
+   "term": "Brain-computer interface",
+   "aliases": [
+    "BCI"
+   ],
+   "definition": "A system that enables direct communication between the brain and external devices by translating neural activity into digital signals.",
+   "cards": [
+    "c2e67109c69c2486",
+    "71f4301ba2e1bd34",
+    "f3352da593e78347",
+    "2424137b9307ca5a"
+   ],
+   "count": 4,
+   "first_seen": "2026-11-25T21:55:01.121815+00:00",
+   "last_seen": "2026-12-06T07:35:37.289153+00:00"
   },
   {
    "id": "chip",
@@ -2532,23 +2637,6 @@
    "count": 4,
    "first_seen": "2026-11-24T22:39:51.188822+00:00",
    "last_seen": "2026-12-06T00:09:59.025174+00:00"
-  },
-  {
-   "id": "continual-learning",
-   "term": "Continual learning",
-   "aliases": [
-    "CL"
-   ],
-   "definition": "A learning paradigm where an AI model incrementally updates its knowledge from new data over time, avoiding the need for full retraining and mitigating forgetting.",
-   "cards": [
-    "3a53149520fc73f4",
-    "5ca7aa3692cd81df",
-    "fda63a0aaa2cd3d9",
-    "22dd9012d9d3f330"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-24T10:06:59.276245+00:00",
-   "last_seen": "2026-12-05T18:00:55.754037+00:00"
   },
   {
    "id": "fine-tuning",
@@ -2624,23 +2712,6 @@
    "count": 4,
    "first_seen": "2026-11-25T21:55:36.765403+00:00",
    "last_seen": "2026-11-30T18:43:47.931230+00:00"
-  },
-  {
-   "id": "low-rank-adaptation",
-   "term": "Low-Rank Adaptation",
-   "aliases": [
-    "LoRA"
-   ],
-   "definition": "A parameter‑efficient fine‑tuning technique that adds low‑rank matrices to a frozen pretrained model, allowing adaptation with minimal extra parameters.",
-   "cards": [
-    "bffa8b6140ae889b",
-    "360a34154f388d1c",
-    "383cbc0d48afec68",
-    "6a82a1a928808b2b"
-   ],
-   "count": 4,
-   "first_seen": "2026-12-03T14:54:17.770501+00:00",
-   "last_seen": "2026-12-05T09:07:03.807949+00:00"
   },
   {
    "id": "misinformation",
@@ -2795,36 +2866,19 @@
    "last_seen": "2026-12-05T09:10:39.931709+00:00"
   },
   {
-   "id": "recursive-self-improvement",
-   "term": "Recursive self-improvement",
-   "aliases": [
-    "RSI"
-   ],
-   "definition": "A theoretical process where an AI system iteratively improves its own architecture and capabilities, potentially leading to rapid intelligence gains.",
-   "cards": [
-    "5587135a0d71e23b",
-    "886f21d44eae8a96",
-    "f16134b84a40e94a",
-    "7b3febd5b7776b0c"
-   ],
-   "count": 4,
-   "first_seen": "2026-11-26T08:32:03.616601+00:00",
-   "last_seen": "2026-12-03T14:57:17.221031+00:00"
-  },
-  {
-   "id": "representation",
-   "term": "Representation",
+   "id": "quantum",
+   "term": "Quantum",
    "aliases": [],
-   "definition": "The way data or concepts are encoded for a model, such as vectors, embeddings, or feature sets; good representations capture essential information and simplify learning.",
+   "definition": "A computing paradigm that uses quantum bits and superposition to solve certain problems faster than classical computers, potentially impacting cryptography and optimization.",
    "cards": [
-    "ab6efc768724c87e",
-    "58d1747af8d3cb55",
-    "7864b5f1f637d14c",
-    "50feeb157090174b"
+    "ee2adf767537185b",
+    "4f4cd8230eaabfd1",
+    "89e461bb482b4d1c",
+    "9dddeb89e408dae0"
    ],
    "count": 4,
-   "first_seen": "2026-11-25T08:50:37.585486+00:00",
-   "last_seen": "2026-12-05T18:02:08.061662+00:00"
+   "first_seen": "2026-11-24T00:01:48.356235+00:00",
+   "last_seen": "2026-12-06T07:38:49.146628+00:00"
   },
   {
    "id": "representation-learning",
@@ -3046,6 +3100,20 @@
    "last_seen": "2026-12-06T00:11:59.856235+00:00"
   },
   {
+   "id": "ai-policy",
+   "term": "AI policy",
+   "aliases": [],
+   "definition": "A set of principles and rules guiding the development, deployment, and use of artificial intelligence to ensure safety, fairness, and accountability.",
+   "cards": [
+    "1b3e322726c4bc12",
+    "8cf5b5a2e6812351",
+    "141dcd2625dd2f41"
+   ],
+   "count": 3,
+   "first_seen": "2026-12-05T09:10:15.569533+00:00",
+   "last_seen": "2026-12-05T18:06:08.573325+00:00"
+  },
+  {
    "id": "ai-risk",
    "term": "AI risk",
    "aliases": [],
@@ -3128,22 +3196,6 @@
    "count": 3,
    "first_seen": "2026-11-24T00:05:47.891618+00:00",
    "last_seen": "2026-11-27T00:19:48.014020+00:00"
-  },
-  {
-   "id": "brain-computer-interface",
-   "term": "Brain-computer interface",
-   "aliases": [
-    "BCI"
-   ],
-   "definition": "A system that enables direct communication between the brain and external devices by translating neural activity into digital signals.",
-   "cards": [
-    "71f4301ba2e1bd34",
-    "f3352da593e78347",
-    "2424137b9307ca5a"
-   ],
-   "count": 3,
-   "first_seen": "2026-11-25T21:55:01.121815+00:00",
-   "last_seen": "2026-12-05T01:02:53.352643+00:00"
   },
   {
    "id": "camera",
@@ -3288,6 +3340,20 @@
    "last_seen": "2026-12-04T08:49:14.068967+00:00"
   },
   {
+   "id": "datacenter",
+   "term": "Datacenter",
+   "aliases": [],
+   "definition": "A datacenter is a facility housing servers, networking, and storage equipment that runs digital services. It matters as the physical backbone of the internet, enabling data processing and cloud services.",
+   "cards": [
+    "2bdd4de40c495561",
+    "5cc76b6f6547d2f5",
+    "9480138cb8b8d250"
+   ],
+   "count": 3,
+   "first_seen": "2026-12-03T14:53:16.756288+00:00",
+   "last_seen": "2026-12-06T07:34:13.822328+00:00"
+  },
+  {
    "id": "depth",
    "term": "Depth",
    "aliases": [],
@@ -3333,6 +3399,20 @@
    "last_seen": "2026-12-04T08:48:26.212927+00:00"
   },
   {
+   "id": "drone",
+   "term": "Drone",
+   "aliases": [],
+   "definition": "An unmanned aerial vehicle controlled remotely or autonomously, used for tasks like imaging, delivery, or surveying.",
+   "cards": [
+    "4067f4c7924d40bf",
+    "75c7ee7437ec7c0d",
+    "11c9e9b6eedcb890"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-26T22:24:03.199494+00:00",
+   "last_seen": "2026-12-06T07:34:01.098624+00:00"
+  },
+  {
    "id": "efficient-training",
    "term": "Efficient training",
    "aliases": [],
@@ -3345,6 +3425,20 @@
    "count": 3,
    "first_seen": "2026-12-02T15:07:19.065326+00:00",
    "last_seen": "2026-12-05T09:05:40.019115+00:00"
+  },
+  {
+   "id": "embedding",
+   "term": "Embedding",
+   "aliases": [],
+   "definition": "A dense vector representation of items (words, images, etc.) that captures semantic relationships, enabling efficient similarity search and downstream modeling.",
+   "cards": [
+    "c2e67109c69c2486",
+    "7740893bf19b25c8",
+    "82ab1241fac3e48a"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-24T10:07:11.398352+00:00",
+   "last_seen": "2026-12-06T07:35:37.289153+00:00"
   },
   {
    "id": "enterprise-ai",
@@ -3401,6 +3495,20 @@
    "count": 3,
    "first_seen": "2026-11-23T07:57:31.784519+00:00",
    "last_seen": "2026-11-26T21:44:22.211701+00:00"
+  },
+  {
+   "id": "hallucination",
+   "term": "Hallucination",
+   "aliases": [],
+   "definition": "When an AI model produces output that is factually incorrect or unrelated to the input, reflecting a failure to ground its responses in reality.",
+   "cards": [
+    "68f55826a593a0b8",
+    "cc36a14ae281daa9",
+    "3cb6f8957f1309aa"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-24T22:35:26.961496+00:00",
+   "last_seen": "2026-12-06T07:37:49.061602+00:00"
   },
   {
    "id": "human-in-the-loop",
@@ -3674,6 +3782,22 @@
    "last_seen": "2026-12-05T00:59:29.533861+00:00"
   },
   {
+   "id": "postquantum-cryptography",
+   "term": "Post‑Quantum Cryptography",
+   "aliases": [
+    "PQC"
+   ],
+   "definition": "Cryptographic algorithms designed to be secure against attacks from quantum computers.",
+   "cards": [
+    "ae817665979bff50",
+    "dd6541651691b1f1",
+    "819f28e69b8a52d5"
+   ],
+   "count": 3,
+   "first_seen": "2026-12-05T18:01:55.831035+00:00",
+   "last_seen": "2026-12-06T07:36:25.390110+00:00"
+  },
+  {
    "id": "program-synthesis",
    "term": "Program synthesis",
    "aliases": [],
@@ -3688,18 +3812,18 @@
    "last_seen": "2026-12-04T08:47:01.934820+00:00"
   },
   {
-   "id": "quantum",
-   "term": "Quantum",
+   "id": "protest",
+   "term": "Protest",
    "aliases": [],
-   "definition": "A computing paradigm that uses quantum bits and superposition to solve certain problems faster than classical computers, potentially impacting cryptography and optimization.",
+   "definition": "A public expression of objection or demand, usually organized to influence policy or opinion. It matters as a key mechanism of democratic participation.",
    "cards": [
-    "4f4cd8230eaabfd1",
-    "89e461bb482b4d1c",
-    "9dddeb89e408dae0"
+    "2bdd4de40c495561",
+    "c24dd9d0be332682",
+    "f6f71d1a89245cdf"
    ],
    "count": 3,
-   "first_seen": "2026-11-24T00:01:48.356235+00:00",
-   "last_seen": "2026-12-05T01:05:42.742553+00:00"
+   "first_seen": "2026-12-05T18:05:55.447592+00:00",
+   "last_seen": "2026-12-06T07:34:13.822328+00:00"
   },
   {
    "id": "reliability",
@@ -3840,6 +3964,20 @@
    "count": 3,
    "first_seen": "2026-11-26T08:34:39.656255+00:00",
    "last_seen": "2026-12-05T09:06:27.889176+00:00"
+  },
+  {
+   "id": "theory",
+   "term": "Theory",
+   "aliases": [],
+   "definition": "The formal study of AI principles, including learning algorithms, statistical foundations, and computational limits.",
+   "cards": [
+    "6b531e57483e8ead",
+    "7e467c63f7c36041",
+    "bba2c81dd6b2ce18"
+   ],
+   "count": 3,
+   "first_seen": "2026-11-26T21:29:35.445205+00:00",
+   "last_seen": "2026-12-06T07:37:01.103256+00:00"
   },
   {
    "id": "tool-use",
@@ -4252,6 +4390,19 @@
    "last_seen": "2026-11-26T21:25:59.150118+00:00"
   },
   {
+   "id": "bias",
+   "term": "Bias",
+   "aliases": [],
+   "definition": "Systematic error that skews data or model outcomes, often reflecting assumptions or data imbalances; it matters because it can lead to unfair or inaccurate predictions.",
+   "cards": [
+    "68f55826a593a0b8",
+    "9a9169c3fa481349"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-26T21:40:58.102974+00:00",
+   "last_seen": "2026-12-06T07:37:49.061602+00:00"
+  },
+  {
    "id": "bioinformatics",
    "term": "Bioinformatics",
    "aliases": [],
@@ -4354,6 +4505,19 @@
    "count": 2,
    "first_seen": "2026-11-23T07:54:55.380720+00:00",
    "last_seen": "2026-11-25T08:52:49.824564+00:00"
+  },
+  {
+   "id": "clinical-trial",
+   "term": "Clinical trial",
+   "aliases": [],
+   "definition": "A controlled research study that tests the safety and effectiveness of medical interventions on human participants; it matters for validating new treatments before widespread use.",
+   "cards": [
+    "f12329410692afaf",
+    "f3352da593e78347"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-04T18:04:10.524974+00:00",
+   "last_seen": "2026-12-06T07:38:13.121404+00:00"
   },
   {
    "id": "co-design",
@@ -4473,6 +4637,19 @@
    "last_seen": "2026-11-26T21:22:59.120823+00:00"
   },
   {
+   "id": "contrastive-learning",
+   "term": "Contrastive learning",
+   "aliases": [],
+   "definition": "A self‑supervised training method that pulls together representations of related items while pushing apart those of unrelated items, often using positive and negative pairs.",
+   "cards": [
+    "c2e67109c69c2486",
+    "8e2af2bf4e33b371"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-30T08:44:47.924773+00:00",
+   "last_seen": "2026-12-06T07:35:37.289153+00:00"
+  },
+  {
    "id": "counterfactual",
    "term": "Counterfactual",
    "aliases": [],
@@ -4536,19 +4713,6 @@
    "count": 2,
    "first_seen": "2026-11-24T00:04:59.777071+00:00",
    "last_seen": "2026-11-25T21:52:48.487898+00:00"
-  },
-  {
-   "id": "datacenter",
-   "term": "Datacenter",
-   "aliases": [],
-   "definition": "A datacenter is a facility housing servers, networking, and storage equipment that runs digital services. It matters as the physical backbone of the internet, enabling data processing and cloud services.",
-   "cards": [
-    "5cc76b6f6547d2f5",
-    "9480138cb8b8d250"
-   ],
-   "count": 2,
-   "first_seen": "2026-12-03T14:53:16.756288+00:00",
-   "last_seen": "2026-12-06T00:12:11.128793+00:00"
   },
   {
    "id": "datacentre",
@@ -4629,6 +4793,19 @@
    "last_seen": "2026-12-06T00:09:35.829317+00:00"
   },
   {
+   "id": "dinov2",
+   "term": "DINOv2",
+   "aliases": [],
+   "definition": "A self‑supervised vision model that produces high‑quality image embeddings, often used as frozen feature extractors for downstream tasks.",
+   "cards": [
+    "5a07f8a24ab7a627",
+    "d76b6bd86c8da995"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-24T00:02:13.201074+00:00",
+   "last_seen": "2026-12-06T07:36:01.111851+00:00"
+  },
+  {
    "id": "document-understanding",
    "term": "Document-understanding",
    "aliases": [],
@@ -4668,19 +4845,6 @@
    "last_seen": "2026-12-02T15:11:53.855653+00:00"
   },
   {
-   "id": "drone",
-   "term": "Drone",
-   "aliases": [],
-   "definition": "An unmanned aerial vehicle controlled remotely or autonomously, used for tasks like imaging, delivery, or surveying.",
-   "cards": [
-    "75c7ee7437ec7c0d",
-    "11c9e9b6eedcb890"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-26T22:24:03.199494+00:00",
-   "last_seen": "2026-11-26T22:24:27.351470+00:00"
-  },
-  {
    "id": "e-commerce",
    "term": "E-commerce",
    "aliases": [],
@@ -4707,6 +4871,22 @@
    "last_seen": "2026-11-25T21:52:00.377120+00:00"
   },
   {
+   "id": "egocentric-video",
+   "term": "Egocentric Video",
+   "aliases": [
+    "first‑person video",
+    "First‑person video"
+   ],
+   "definition": "Video captured from the viewpoint of the observer or agent, showing the scene as it is experienced in real time.",
+   "cards": [
+    "1200576a72c3c4e3",
+    "c701216d9d5cfbca"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-05T09:06:27.889176+00:00",
+   "last_seen": "2026-12-06T07:37:25.203392+00:00"
+  },
+  {
    "id": "electroencephalography-eeg",
    "term": "Electroencephalography (EEG)",
    "aliases": [
@@ -4720,19 +4900,6 @@
    "count": 2,
    "first_seen": "2026-11-25T21:55:01.121815+00:00",
    "last_seen": "2026-12-05T01:02:53.352643+00:00"
-  },
-  {
-   "id": "embedding",
-   "term": "Embedding",
-   "aliases": [],
-   "definition": "A dense vector representation of items (words, images, etc.) that captures semantic relationships, enabling efficient similarity search and downstream modeling.",
-   "cards": [
-    "7740893bf19b25c8",
-    "82ab1241fac3e48a"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-24T10:07:11.398352+00:00",
-   "last_seen": "2026-11-26T21:40:46.029871+00:00"
   },
   {
    "id": "embodied-agents",
@@ -4787,6 +4954,21 @@
    "last_seen": "2026-12-04T18:04:23.752487+00:00"
   },
   {
+   "id": "fast-healthcare-interoperability-resources",
+   "term": "Fast Healthcare Interoperability Resources",
+   "aliases": [
+    "FHIR"
+   ],
+   "definition": "A standard for exchanging electronic health record data that defines how health information can be shared across systems.",
+   "cards": [
+    "8ed06afbfccd50da",
+    "808785e0ce7d2f2d"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-23T07:56:43.710738+00:00",
+   "last_seen": "2026-12-06T07:35:01.119751+00:00"
+  },
+  {
    "id": "finetuning",
    "term": "Fine‑tuning",
    "aliases": [],
@@ -4798,6 +4980,19 @@
    "count": 2,
    "first_seen": "2026-12-03T14:52:53.589665+00:00",
    "last_seen": "2026-12-05T17:59:56.498670+00:00"
+  },
+  {
+   "id": "forecasting",
+   "term": "Forecasting",
+   "aliases": [],
+   "definition": "The process of using historical data and statistical or machine‑learning models to predict future values or events; it matters for planning and decision‑making across many fields.",
+   "cards": [
+    "f12329410692afaf",
+    "329a8f2fe2240e7a"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-23T07:53:24.901027+00:00",
+   "last_seen": "2026-12-06T07:38:13.121404+00:00"
   },
   {
    "id": "freehand",
@@ -5008,19 +5203,6 @@
    "count": 2,
    "first_seen": "2026-11-24T00:04:12.879616+00:00",
    "last_seen": "2026-12-01T02:28:10.165404+00:00"
-  },
-  {
-   "id": "hallucination",
-   "term": "Hallucination",
-   "aliases": [],
-   "definition": "When an AI model produces output that is factually incorrect or unrelated to the input, reflecting a failure to ground its responses in reality.",
-   "cards": [
-    "cc36a14ae281daa9",
-    "3cb6f8957f1309aa"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-24T22:35:26.961496+00:00",
-   "last_seen": "2026-11-26T21:29:23.224663+00:00"
   },
   {
    "id": "handwriting",
@@ -5711,6 +5893,19 @@
    "last_seen": "2026-12-05T09:07:15.963604+00:00"
   },
   {
+   "id": "parallel-drafting",
+   "term": "Parallel drafting",
+   "aliases": [],
+   "definition": "Creating multiple versions of a document or model simultaneously, often by different contributors or algorithms, to explore alternatives quickly; it matters for efficiency and comparative analysis.",
+   "cards": [
+    "f634d68b88986fac",
+    "4ad976db13fb0694"
+   ],
+   "count": 2,
+   "first_seen": "2026-11-30T18:38:59.206737+00:00",
+   "last_seen": "2026-12-06T07:37:36.962288+00:00"
+  },
+  {
    "id": "pathology",
    "term": "Pathology",
    "aliases": [],
@@ -5791,21 +5986,6 @@
    "last_seen": "2026-12-06T00:11:12.713724+00:00"
   },
   {
-   "id": "postquantum-cryptography",
-   "term": "Post‑quantum cryptography",
-   "aliases": [
-    "PQC"
-   ],
-   "definition": "Cryptographic algorithms designed to be secure against attacks from quantum computers.",
-   "cards": [
-    "dd6541651691b1f1",
-    "819f28e69b8a52d5"
-   ],
-   "count": 2,
-   "first_seen": "2026-12-05T18:01:55.831035+00:00",
-   "last_seen": "2026-12-06T00:11:12.713724+00:00"
-  },
-  {
    "id": "posttraining",
    "term": "Post‑Training",
    "aliases": [],
@@ -5858,19 +6038,6 @@
    "count": 2,
    "first_seen": "2026-11-24T00:03:35.972140+00:00",
    "last_seen": "2026-11-30T18:41:34.535962+00:00"
-  },
-  {
-   "id": "protest",
-   "term": "Protest",
-   "aliases": [],
-   "definition": "A public expression of objection or demand, usually organized to influence policy or opinion. It matters as a key mechanism of democratic participation.",
-   "cards": [
-    "c24dd9d0be332682",
-    "f6f71d1a89245cdf"
-   ],
-   "count": 2,
-   "first_seen": "2026-12-05T18:05:55.447592+00:00",
-   "last_seen": "2026-12-05T18:06:44.648837+00:00"
   },
   {
    "id": "quantization",
@@ -6003,6 +6170,19 @@
    "count": 2,
    "first_seen": "2026-11-24T10:07:47.691291+00:00",
    "last_seen": "2026-11-26T08:33:03.593672+00:00"
+  },
+  {
+   "id": "rsa",
+   "term": "RSA",
+   "aliases": [],
+   "definition": "A widely used public‑key encryption algorithm based on the difficulty of factoring large integers.",
+   "cards": [
+    "7e185c587472300a",
+    "dd6541651691b1f1"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-06T00:11:12.713724+00:00",
+   "last_seen": "2026-12-06T07:36:37.612378+00:00"
   },
   {
    "id": "runtime",
@@ -6282,19 +6462,6 @@
    "last_seen": "2026-12-06T00:05:23.780179+00:00"
   },
   {
-   "id": "theory",
-   "term": "Theory",
-   "aliases": [],
-   "definition": "The formal study of AI principles, including learning algorithms, statistical foundations, and computational limits.",
-   "cards": [
-    "7e467c63f7c36041",
-    "bba2c81dd6b2ce18"
-   ],
-   "count": 2,
-   "first_seen": "2026-11-26T21:29:35.445205+00:00",
-   "last_seen": "2026-11-30T08:44:35.527129+00:00"
-  },
-  {
    "id": "throughput",
    "term": "Throughput",
    "aliases": [],
@@ -6557,6 +6724,21 @@
    "last_seen": "2026-11-26T21:26:23.003429+00:00"
   },
   {
+   "id": "vision-language-action-model",
+   "term": "Vision-Language-Action model",
+   "aliases": [
+    "VLA"
+   ],
+   "definition": "A neural network that takes visual inputs and textual instructions and outputs robot actions.",
+   "cards": [
+    "4bdec284b9748d01",
+    "294380d1fa5d8b93"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-04T18:01:23.608558+00:00",
+   "last_seen": "2026-12-06T07:35:25.051158+00:00"
+  },
+  {
    "id": "visual-agents",
    "term": "Visual agents",
    "aliases": [],
@@ -6771,6 +6953,18 @@
    "count": 1,
    "first_seen": "2026-12-04T08:48:49.550879+00:00",
    "last_seen": "2026-12-04T08:48:49.550879+00:00"
+  },
+  {
+   "id": "agent-memory",
+   "term": "Agent Memory",
+   "aliases": [],
+   "definition": "The component of an AI system that stores past observations, actions, and outcomes to inform future decisions.",
+   "cards": [
+    "25ccf90f4c6eb2a6"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:33:48.846184+00:00",
+   "last_seen": "2026-12-06T07:33:48.846184+00:00"
   },
   {
    "id": "agentic-shopping",
@@ -6995,6 +7189,18 @@
    "count": 1,
    "first_seen": "2026-12-05T09:12:39.879975+00:00",
    "last_seen": "2026-12-05T09:12:39.879975+00:00"
+  },
+  {
+   "id": "attention-attribution-agreement",
+   "term": "Attention-Attribution Agreement",
+   "aliases": [],
+   "definition": "A metric that assesses how well the model's attention aligns with the parts of the input that are most responsible for its decisions.",
+   "cards": [
+    "4bdec284b9748d01"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:25.051158+00:00",
+   "last_seen": "2026-12-06T07:35:25.051158+00:00"
   },
   {
    "id": "audiovisual-generation",
@@ -7223,6 +7429,34 @@
    "last_seen": "2026-12-03T14:53:53.973446+00:00"
   },
   {
+   "id": "bond-dimension",
+   "term": "Bond Dimension",
+   "aliases": [
+    "χ"
+   ],
+   "definition": "The size of the internal indices connecting tensors in a matrix product state or operator, controlling the amount of entanglement the representation can capture.",
+   "cards": [
+    "ee2adf767537185b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:49.146628+00:00",
+   "last_seen": "2026-12-06T07:38:49.146628+00:00"
+  },
+  {
+   "id": "brier-loss",
+   "term": "Brier loss",
+   "aliases": [
+    "Brier score"
+   ],
+   "definition": "A proper scoring rule that measures the accuracy of probabilistic predictions; lower values indicate better calibrated forecasts.",
+   "cards": [
+    "f12329410692afaf"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:13.121404+00:00",
+   "last_seen": "2026-12-06T07:38:13.121404+00:00"
+  },
+  {
    "id": "buildauditfix-loop",
    "term": "Build‑audit‑fix loop",
    "aliases": [],
@@ -7357,6 +7591,18 @@
    "count": 1,
    "first_seen": "2026-12-05T18:00:43.902364+00:00",
    "last_seen": "2026-12-05T18:00:43.902364+00:00"
+  },
+  {
+   "id": "chronoinsensitivity",
+   "term": "Chrono‑insensitivity",
+   "aliases": [],
+   "definition": "A model's inability to properly account for temporal context, causing it to treat events from different periods as interchangeable.",
+   "cards": [
+    "68f55826a593a0b8"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:49.061602+00:00",
+   "last_seen": "2026-12-06T07:37:49.061602+00:00"
   },
   {
    "id": "classifierfree-guidance",
@@ -7721,6 +7967,18 @@
    "last_seen": "2026-12-04T08:47:26.243357+00:00"
   },
   {
+   "id": "depth-anything-v2",
+   "term": "Depth Anything V2",
+   "aliases": [],
+   "definition": "A computer‑vision model that predicts per‑pixel depth from a single RGB image, enabling distance estimation for navigation.",
+   "cards": [
+    "4067f4c7924d40bf"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:01.098624+00:00",
+   "last_seen": "2026-12-06T07:34:01.098624+00:00"
+  },
+  {
    "id": "deidentified-data",
    "term": "De‑identified data",
    "aliases": [],
@@ -7743,6 +8001,18 @@
    "count": 1,
    "first_seen": "2026-12-05T18:06:08.573325+00:00",
    "last_seen": "2026-12-05T18:06:08.573325+00:00"
+  },
+  {
+   "id": "dictionary-in-koopman-learning",
+   "term": "Dictionary (in Koopman learning)",
+   "aliases": [],
+   "definition": "A collection of basis functions used to approximate the observable space for learning the Koopman operator from data.",
+   "cards": [
+    "5c793e5e31af8cc7"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:48.958738+00:00",
+   "last_seen": "2026-12-06T07:36:48.958738+00:00"
   },
   {
    "id": "differentiable-crop",
@@ -7915,6 +8185,30 @@
    "last_seen": "2026-12-05T18:04:08.506102+00:00"
   },
   {
+   "id": "dual-task-learning",
+   "term": "Dual-Task Learning",
+   "aliases": [],
+   "definition": "A machine‑learning approach where a single model is trained to perform two related tasks simultaneously, sharing representations to boost overall performance.",
+   "cards": [
+    "ca2bb34df5fa0243"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:13.023958+00:00",
+   "last_seen": "2026-12-06T07:35:13.023958+00:00"
+  },
+  {
+   "id": "dynamic-syntax",
+   "term": "Dynamic Syntax",
+   "aliases": [],
+   "definition": "A linguistic framework that models real‑time sentence processing using incremental construction of syntactic structure, often employing filler‑gap mechanisms.",
+   "cards": [
+    "a9d8b0dc3c6a735a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:37.071535+00:00",
+   "last_seen": "2026-12-06T07:38:37.071535+00:00"
+  },
+  {
    "id": "ebpf",
    "term": "eBPF",
    "aliases": [
@@ -7929,18 +8223,42 @@
    "last_seen": "2026-12-03T14:53:29.966104+00:00"
   },
   {
-   "id": "egocentric-video",
-   "term": "Egocentric video",
-   "aliases": [
-    "first‑person video"
-   ],
-   "definition": "Video captured from the viewpoint of the observer or agent, showing the scene as it is experienced in real time.",
+   "id": "echostate-property",
+   "term": "Echo‑State Property",
+   "aliases": [],
+   "definition": "A requirement for reservoir computers that the system’s state eventually depends only on the input history, not on initial conditions.",
    "cards": [
-    "c701216d9d5cfbca"
+    "ee2adf767537185b"
    ],
    "count": 1,
-   "first_seen": "2026-12-05T09:06:27.889176+00:00",
-   "last_seen": "2026-12-05T09:06:27.889176+00:00"
+   "first_seen": "2026-12-06T07:38:49.146628+00:00",
+   "last_seen": "2026-12-06T07:38:49.146628+00:00"
+  },
+  {
+   "id": "editor-in-self-modifying-agents",
+   "term": "Editor (in self-modifying agents)",
+   "aliases": [],
+   "definition": "The component of an AI system that makes modifications to another component (the target) as part of a self-improvement process.",
+   "cards": [
+    "16e79693b8c89d3a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:48.985799+00:00",
+   "last_seen": "2026-12-06T07:34:48.985799+00:00"
+  },
+  {
+   "id": "electronic-health-record",
+   "term": "Electronic Health Record",
+   "aliases": [
+    "EHR"
+   ],
+   "definition": "Digital version of a patient’s paper chart, containing medical history, diagnoses, medications, and other clinical data.",
+   "cards": [
+    "8ed06afbfccd50da"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:01.119751+00:00",
+   "last_seen": "2026-12-06T07:35:01.119751+00:00"
   },
   {
    "id": "elf-binary",
@@ -7969,6 +8287,20 @@
    "count": 1,
    "first_seen": "2026-12-06T00:11:12.713724+00:00",
    "last_seen": "2026-12-06T00:11:12.713724+00:00"
+  },
+  {
+   "id": "ellipticcurve-cryptography",
+   "term": "Elliptic‑curve cryptography",
+   "aliases": [
+    "ECC"
+   ],
+   "definition": "A public‑key cryptography method that relies on the hardness of the elliptic‑curve discrete logarithm problem.",
+   "cards": [
+    "7e185c587472300a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:37.612378+00:00",
+   "last_seen": "2026-12-06T07:36:37.612378+00:00"
   },
   {
    "id": "embedded-supervision",
@@ -8245,6 +8577,18 @@
    "last_seen": "2026-12-05T09:10:52.432182+00:00"
   },
   {
+   "id": "fisher-information",
+   "term": "Fisher information",
+   "aliases": [],
+   "definition": "A measure of how much information an observable random variable carries about an unknown parameter, used here to assess model identifiability.",
+   "cards": [
+    "beb4b64c295e5854"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:25.101521+00:00",
+   "last_seen": "2026-12-06T07:34:25.101521+00:00"
+  },
+  {
    "id": "flashattention-3",
    "term": "FlashAttention-3",
    "aliases": [],
@@ -8281,6 +8625,18 @@
    "count": 1,
    "first_seen": "2026-12-04T18:00:23.158375+00:00",
    "last_seen": "2026-12-04T18:00:23.158375+00:00"
+  },
+  {
+   "id": "foldedconcave-penalty",
+   "term": "Folded‑concave Penalty",
+   "aliases": [],
+   "definition": "A nonconvex regularizer whose derivative is Lipschitz continuous and concave, allowing stronger sparsity or low‑rank promotion than convex penalties.",
+   "cards": [
+    "66971462bd8f8b3b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:01.258399+00:00",
+   "last_seen": "2026-12-06T07:38:01.258399+00:00"
   },
   {
    "id": "frontier",
@@ -8559,6 +8915,18 @@
    "last_seen": "2026-12-03T14:52:29.610058+00:00"
   },
   {
+   "id": "gradient-flow",
+   "term": "Gradient flow",
+   "aliases": [],
+   "definition": "The continuous-time limit of gradient descent, describing how parameters evolve under infinitesimal learning steps.",
+   "cards": [
+    "204b71d3b481a796"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:12.931834+00:00",
+   "last_seen": "2026-12-06T07:37:12.931834+00:00"
+  },
+  {
    "id": "gradient-gating",
    "term": "Gradient Gating",
    "aliases": [],
@@ -8821,6 +9189,18 @@
    "last_seen": "2026-12-05T09:06:03.603603+00:00"
   },
   {
+   "id": "invariant-set",
+   "term": "Invariant set",
+   "aliases": [],
+   "definition": "A subset of the parameter space that remains unchanged under the dynamics of gradient flow; trajectories starting in the set stay within it.",
+   "cards": [
+    "204b71d3b481a796"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:12.931834+00:00",
+   "last_seen": "2026-12-06T07:37:12.931834+00:00"
+  },
+  {
    "id": "incontext-learning-icl",
    "term": "In‑context learning (ICL)",
    "aliases": [
@@ -8871,6 +9251,30 @@
    "count": 1,
    "first_seen": "2026-12-04T08:50:02.098487+00:00",
    "last_seen": "2026-12-04T08:50:02.098487+00:00"
+  },
+  {
+   "id": "koopman-operator",
+   "term": "Koopman operator",
+   "aliases": [],
+   "definition": "A linear operator that evolves observable functions of a system's state, enabling nonlinear dynamics to be studied via linear techniques.",
+   "cards": [
+    "5c793e5e31af8cc7"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:48.958738+00:00",
+   "last_seen": "2026-12-06T07:36:48.958738+00:00"
+  },
+  {
+   "id": "kraus-rank",
+   "term": "Kraus rank",
+   "aliases": [],
+   "definition": "The number of Kraus operators needed to represent a completely positive trace‑preserving quantum channel.",
+   "cards": [
+    "beb4b64c295e5854"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:25.101521+00:00",
+   "last_seen": "2026-12-06T07:34:25.101521+00:00"
   },
   {
    "id": "kv-writer",
@@ -8937,6 +9341,18 @@
    "last_seen": "2026-12-05T18:00:19.864162+00:00"
   },
   {
+   "id": "latent-code",
+   "term": "Latent Code",
+   "aliases": [],
+   "definition": "A compact vector representation produced by an encoder that captures the essential characteristics of a gait style for downstream control.",
+   "cards": [
+    "e9b8ce78e6e1abce"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:25.121277+00:00",
+   "last_seen": "2026-12-06T07:38:25.121277+00:00"
+  },
+  {
    "id": "latent-representation",
    "term": "Latent Representation",
    "aliases": [],
@@ -8985,6 +9401,48 @@
    "count": 1,
    "first_seen": "2026-12-05T09:08:51.723534+00:00",
    "last_seen": "2026-12-05T09:08:51.723534+00:00"
+  },
+  {
+   "id": "linear-indexed-languages",
+   "term": "Linear Indexed Languages",
+   "aliases": [
+    "LIL"
+   ],
+   "definition": "A class of mildly context‑sensitive languages that can be recognised in polynomial time, extending context‑free languages with a stack of indices to handle certain cross‑serial dependencies.",
+   "cards": [
+    "a9d8b0dc3c6a735a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:37.071535+00:00",
+   "last_seen": "2026-12-06T07:38:37.071535+00:00"
+  },
+  {
+   "id": "linear-recurrent-network",
+   "term": "Linear recurrent network",
+   "aliases": [
+    "LRN"
+   ],
+   "definition": "A neural network where the hidden state evolves linearly over time via a fixed recurrent weight matrix, often used as a tractable model for studying dynamics.",
+   "cards": [
+    "6b531e57483e8ead"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:01.103256+00:00",
+   "last_seen": "2026-12-06T07:37:01.103256+00:00"
+  },
+  {
+   "id": "linear-representation-hypothesis",
+   "term": "Linear Representation Hypothesis",
+   "aliases": [
+    "LRH"
+   ],
+   "definition": "The hypothesis that neural network activations can be linearly decoded to reveal underlying semantic or task-relevant information.",
+   "cards": [
+    "18dbbdeba4e6f5cb"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:39:01.094833+00:00",
+   "last_seen": "2026-12-06T07:39:01.094833+00:00"
   },
   {
    "id": "logical-qubit",
@@ -9047,6 +9505,18 @@
    "count": 1,
    "first_seen": "2026-12-05T01:01:17.304799+00:00",
    "last_seen": "2026-12-05T01:01:17.304799+00:00"
+  },
+  {
+   "id": "markovian-noise-model",
+   "term": "Markovian noise model",
+   "aliases": [],
+   "definition": "A description of quantum noise where the system's evolution depends only on its current state, not on its history.",
+   "cards": [
+    "beb4b64c295e5854"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:25.101521+00:00",
+   "last_seen": "2026-12-06T07:34:25.101521+00:00"
   },
   {
    "id": "mask-token",
@@ -9121,6 +9591,20 @@
    "count": 1,
    "first_seen": "2026-12-05T09:10:39.931709+00:00",
    "last_seen": "2026-12-05T09:10:39.931709+00:00"
+  },
+  {
+   "id": "matrix-product-density-operator",
+   "term": "Matrix Product Density Operator",
+   "aliases": [
+    "MPDO"
+   ],
+   "definition": "A tensor‑network representation of a mixed quantum state that compresses the state’s density matrix using a chain of low‑rank tensors.",
+   "cards": [
+    "ee2adf767537185b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:49.146628+00:00",
+   "last_seen": "2026-12-06T07:38:49.146628+00:00"
   },
   {
    "id": "mean-intersection-over-union",
@@ -9267,6 +9751,18 @@
    "last_seen": "2026-12-05T01:04:06.516601+00:00"
   },
   {
+   "id": "multi-scale-event-memory",
+   "term": "Multi-Scale Event Memory",
+   "aliases": [],
+   "definition": "A memory structure that combines a short‑term visual window, compressed proprioceptive history, and a dynamic keyframe bank to retain important past frames for decision making.",
+   "cards": [
+    "5a07f8a24ab7a627"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:01.111851+00:00",
+   "last_seen": "2026-12-06T07:36:01.111851+00:00"
+  },
+  {
    "id": "multilayer-perceptron-mlp",
    "term": "Multilayer Perceptron (MLP)",
    "aliases": [
@@ -9341,6 +9837,20 @@
    "count": 1,
    "first_seen": "2026-12-03T14:54:05.396633+00:00",
    "last_seen": "2026-12-03T14:54:05.396633+00:00"
+  },
+  {
+   "id": "named-entity-recognition",
+   "term": "Named Entity Recognition",
+   "aliases": [
+    "NER"
+   ],
+   "definition": "A natural‑language processing task that identifies and classifies proper names—such as people, places, and organizations—in text.",
+   "cards": [
+    "68f55826a593a0b8"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:49.061602+00:00",
+   "last_seen": "2026-12-06T07:37:49.061602+00:00"
   },
   {
    "id": "nccn",
@@ -9419,6 +9929,18 @@
    "count": 1,
    "first_seen": "2026-12-06T00:11:47.546839+00:00",
    "last_seen": "2026-12-06T00:11:47.546839+00:00"
+  },
+  {
+   "id": "nist-postquantum-standards",
+   "term": "NIST Post‑Quantum Standards",
+   "aliases": [],
+   "definition": "A set of cryptographic algorithms selected by the U.S. National Institute of Standards and Technology to replace current algorithms vulnerable to quantum attacks.",
+   "cards": [
+    "ae817665979bff50"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:25.390110+00:00",
+   "last_seen": "2026-12-06T07:36:25.390110+00:00"
   },
   {
    "id": "non-equilibrium-greens-function-negf",
@@ -9505,6 +10027,18 @@
    "count": 1,
    "first_seen": "2026-12-05T01:05:29.886776+00:00",
    "last_seen": "2026-12-05T01:05:29.886776+00:00"
+  },
+  {
+   "id": "observable-space",
+   "term": "Observable space",
+   "aliases": [],
+   "definition": "A set of functions (observables) of the system state on which the Koopman operator acts, ideally forming an invariant subspace.",
+   "cards": [
+    "5c793e5e31af8cc7"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:48.958738+00:00",
+   "last_seen": "2026-12-06T07:36:48.958738+00:00"
   },
   {
    "id": "omni-modal-large-language-model",
@@ -9629,6 +10163,20 @@
    "last_seen": "2026-12-05T18:01:08.064192+00:00"
   },
   {
+   "id": "p-bqp",
+   "term": "P = BQP",
+   "aliases": [
+    "P equals BQP"
+   ],
+   "definition": "A theoretical equality stating that problems solvable by a quantum computer in polynomial time are also solvable by a classical computer in polynomial time.",
+   "cards": [
+    "7e185c587472300a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:37.612378+00:00",
+   "last_seen": "2026-12-06T07:36:37.612378+00:00"
+  },
+  {
    "id": "parameter",
    "term": "Parameter",
    "aliases": [],
@@ -9665,6 +10213,32 @@
    "last_seen": "2026-12-06T00:13:11.621871+00:00"
   },
   {
+   "id": "pareto-optimization",
+   "term": "Pareto optimization",
+   "aliases": [
+    "Pareto front"
+   ],
+   "definition": "A method in multiobjective optimization that identifies solutions where no objective can be improved without worsening another.",
+   "cards": [
+    "5b1c784c36fbc821"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:48.957432+00:00",
+   "last_seen": "2026-12-06T07:35:48.957432+00:00"
+  },
+  {
+   "id": "path-grammars",
+   "term": "Path Grammars",
+   "aliases": [],
+   "definition": "A family of rewriting systems where derivations follow a stack‑controlled path through a phrase‑structure tree, ensuring left‑to‑right surface order while building the tree incrementally.",
+   "cards": [
+    "a9d8b0dc3c6a735a"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:37.071535+00:00",
+   "last_seen": "2026-12-06T07:38:37.071535+00:00"
+  },
+  {
    "id": "pdms",
    "term": "PDMS",
    "aliases": [],
@@ -9687,6 +10261,18 @@
    "count": 1,
    "first_seen": "2026-12-03T14:58:41.531876+00:00",
    "last_seen": "2026-12-03T14:58:41.531876+00:00"
+  },
+  {
+   "id": "phase-warp",
+   "term": "Phase Warp",
+   "aliases": [],
+   "definition": "A learned transformation that aligns the phase and timing of multiple gait cycles, allowing them to be combined despite differences in period and contact timing.",
+   "cards": [
+    "e9b8ce78e6e1abce"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:25.121277+00:00",
+   "last_seen": "2026-12-06T07:38:25.121277+00:00"
   },
   {
    "id": "physics-foundation-model",
@@ -9713,6 +10299,20 @@
    "last_seen": "2026-12-05T09:12:27.807108+00:00"
   },
   {
+   "id": "physics-informed-neural-networks",
+   "term": "Physics-Informed Neural Networks",
+   "aliases": [
+    "PINN"
+   ],
+   "definition": "Neural networks that incorporate physical laws or domain knowledge into their architecture or loss functions to improve learning from limited data.",
+   "cards": [
+    "ca2bb34df5fa0243"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:13.023958+00:00",
+   "last_seen": "2026-12-06T07:35:13.023958+00:00"
+  },
+  {
    "id": "physics-reward-optimization",
    "term": "Physics-reward optimization",
    "aliases": [],
@@ -9735,6 +10335,18 @@
    "count": 1,
    "first_seen": "2026-12-05T09:12:27.807108+00:00",
    "last_seen": "2026-12-05T09:12:27.807108+00:00"
+  },
+  {
+   "id": "point-in-time-forecasting",
+   "term": "Point-in-time forecasting",
+   "aliases": [],
+   "definition": "Predicting future events based on the data available at a specific moment, without using future information.",
+   "cards": [
+    "f12329410692afaf"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:13.121404+00:00",
+   "last_seen": "2026-12-06T07:38:13.121404+00:00"
   },
   {
    "id": "pointing-architecture",
@@ -9935,6 +10547,18 @@
    "last_seen": "2026-12-06T00:12:59.916943+00:00"
   },
   {
+   "id": "probe",
+   "term": "Probe",
+   "aliases": [],
+   "definition": "A simple classifier trained on frozen model representations to test whether specific information is linearly accessible.",
+   "cards": [
+    "18dbbdeba4e6f5cb"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:39:01.094833+00:00",
+   "last_seen": "2026-12-06T07:39:01.094833+00:00"
+  },
+  {
    "id": "procedural-residual",
    "term": "Procedural residual",
    "aliases": [],
@@ -10121,6 +10745,20 @@
    "last_seen": "2026-12-03T14:51:29.208919+00:00"
   },
   {
+   "id": "realtosim-reinforcement-learning",
+   "term": "Real‑to‑Sim Reinforcement Learning",
+   "aliases": [
+    "R2S RL"
+   ],
+   "definition": "A training approach that transfers policies learned from real‑world data into simulated environments for safe and efficient refinement.",
+   "cards": [
+    "1200576a72c3c4e3"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:25.203392+00:00",
+   "last_seen": "2026-12-06T07:37:25.203392+00:00"
+  },
+  {
    "id": "receiver-operating-characteristic-area-under-curve",
    "term": "Receiver Operating Characteristic Area Under Curve",
    "aliases": [
@@ -10145,6 +10783,18 @@
    "count": 1,
    "first_seen": "2026-12-05T09:06:51.439665+00:00",
    "last_seen": "2026-12-05T09:06:51.439665+00:00"
+  },
+  {
+   "id": "reinforce",
+   "term": "REINFORCE",
+   "aliases": [],
+   "definition": "A policy‑gradient algorithm that updates parameters in proportion to the gradient of expected reward, using sampled returns as a learning signal.",
+   "cards": [
+    "6b531e57483e8ead"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:01.103256+00:00",
+   "last_seen": "2026-12-06T07:37:01.103256+00:00"
   },
   {
    "id": "reinforcement-learning-posttraining",
@@ -10214,6 +10864,30 @@
    "last_seen": "2026-12-03T14:52:05.324547+00:00"
   },
   {
+   "id": "renewable-electricity",
+   "term": "Renewable electricity",
+   "aliases": [],
+   "definition": "Electricity generated from naturally replenishing sources like wind, solar, or hydro, which emit little or no greenhouse gases.",
+   "cards": [
+    "2bdd4de40c495561"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:13.822328+00:00",
+   "last_seen": "2026-12-06T07:34:13.822328+00:00"
+  },
+  {
+   "id": "rescaling-symmetry",
+   "term": "Rescaling symmetry",
+   "aliases": [],
+   "definition": "A property of neural networks with homogeneous activations where scaling weights in one layer can be compensated by inverse scaling in the next, leaving the network function unchanged.",
+   "cards": [
+    "204b71d3b481a796"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:12.931834+00:00",
+   "last_seen": "2026-12-06T07:37:12.931834+00:00"
+  },
+  {
    "id": "research-ethics-committee",
    "term": "Research ethics committee",
    "aliases": [
@@ -10226,6 +10900,18 @@
    "count": 1,
    "first_seen": "2026-12-05T09:11:52.006875+00:00",
    "last_seen": "2026-12-05T09:11:52.006875+00:00"
+  },
+  {
+   "id": "residual-learning",
+   "term": "Residual Learning",
+   "aliases": [],
+   "definition": "A technique where a model learns to predict the difference (residual) between a baseline estimate and the true value, often improving accuracy and training stability.",
+   "cards": [
+    "ca2bb34df5fa0243"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:13.023958+00:00",
+   "last_seen": "2026-12-06T07:35:13.023958+00:00"
   },
   {
    "id": "residual-network",
@@ -10241,6 +10927,18 @@
    "count": 1,
    "first_seen": "2026-12-06T00:07:47.758148+00:00",
    "last_seen": "2026-12-06T00:07:47.758148+00:00"
+  },
+  {
+   "id": "revision-history",
+   "term": "Revision history",
+   "aliases": [],
+   "definition": "A record of all changes made to a document or database entry over time, showing how the content evolved.",
+   "cards": [
+    "f12329410692afaf"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:13.121404+00:00",
+   "last_seen": "2026-12-06T07:38:13.121404+00:00"
   },
   {
    "id": "ritualism",
@@ -10279,18 +10977,6 @@
    "count": 1,
    "first_seen": "2026-12-04T08:47:26.243357+00:00",
    "last_seen": "2026-12-04T08:47:26.243357+00:00"
-  },
-  {
-   "id": "rsa",
-   "term": "RSA",
-   "aliases": [],
-   "definition": "A widely used public‑key encryption algorithm based on the difficulty of factoring large integers.",
-   "cards": [
-    "dd6541651691b1f1"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-06T00:11:12.713724+00:00",
-   "last_seen": "2026-12-06T00:11:12.713724+00:00"
   },
   {
    "id": "rulegrounded-model",
@@ -10457,6 +11143,32 @@
    "last_seen": "2026-12-04T18:05:51.215498+00:00"
   },
   {
+   "id": "singular-value-shrinkage",
+   "term": "Singular Value Shrinkage",
+   "aliases": [],
+   "definition": "A technique that reduces each singular value of a matrix by a certain amount, often to promote low‑rank structure in the reconstructed matrix.",
+   "cards": [
+    "66971462bd8f8b3b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:01.258399+00:00",
+   "last_seen": "2026-12-06T07:38:01.258399+00:00"
+  },
+  {
+   "id": "size-weight-and-power-swap",
+   "term": "Size, Weight, and Power (SWaP)",
+   "aliases": [
+    "SWaP"
+   ],
+   "definition": "A set of constraints describing the physical limits of hardware, especially important for battery‑powered edge devices like drones.",
+   "cards": [
+    "4067f4c7924d40bf"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:01.098624+00:00",
+   "last_seen": "2026-12-06T07:34:01.098624+00:00"
+  },
+  {
    "id": "skill-vector",
    "term": "Skill Vector",
    "aliases": [],
@@ -10565,6 +11277,18 @@
    "count": 1,
    "first_seen": "2026-12-03T14:58:53.622423+00:00",
    "last_seen": "2026-12-03T14:58:53.622423+00:00"
+  },
+  {
+   "id": "spatial-audio",
+   "term": "Spatial Audio",
+   "aliases": [],
+   "definition": "Audio processing that preserves directional cues, allowing a system to infer the location of sound sources.",
+   "cards": [
+    "1200576a72c3c4e3"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:25.203392+00:00",
+   "last_seen": "2026-12-06T07:37:25.203392+00:00"
   },
   {
    "id": "spatiotemporal-positional-encoding",
@@ -10713,6 +11437,20 @@
    "last_seen": "2026-12-05T09:13:03.908267+00:00"
   },
   {
+   "id": "stereo-electroencephalography-seeg",
+   "term": "stereo-electroencephalography (sEEG)",
+   "aliases": [
+    "sEEG"
+   ],
+   "definition": "An invasive neuroimaging technique that records electrical activity from multiple depth electrodes implanted in the brain, providing high‑resolution temporal and spatial data.",
+   "cards": [
+    "c2e67109c69c2486"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:37.289153+00:00",
+   "last_seen": "2026-12-06T07:35:37.289153+00:00"
+  },
+  {
    "id": "stochastic-dynamical-system",
    "term": "Stochastic Dynamical System",
    "aliases": [],
@@ -10747,6 +11485,20 @@
    "count": 1,
    "first_seen": "2026-12-04T08:46:50.094997+00:00",
    "last_seen": "2026-12-04T08:46:50.094997+00:00"
+  },
+  {
+   "id": "supervised-finetuning",
+   "term": "Supervised Fine‑Tuning",
+   "aliases": [
+    "SFT"
+   ],
+   "definition": "A process of further training a pre‑trained model on labeled data to adapt it to a specific task.",
+   "cards": [
+    "d841d0fc12a0db9b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:36:12.916122+00:00",
+   "last_seen": "2026-12-06T07:36:12.916122+00:00"
   },
   {
    "id": "synthid",
@@ -10799,6 +11551,18 @@
    "last_seen": "2026-12-06T00:07:59.683605+00:00"
   },
   {
+   "id": "teacher-forced-hypothesis-cards",
+   "term": "Teacher-Forced Hypothesis Cards",
+   "aliases": [],
+   "definition": "A technique that forces the hypothesis‑generation stage of an agent to follow predefined prompts, reducing topic drift and improving downstream verification.",
+   "cards": [
+    "f93a84d762c28c27"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:37.386726+00:00",
+   "last_seen": "2026-12-06T07:34:37.386726+00:00"
+  },
+  {
    "id": "teacherstudent-adaptation",
    "term": "Teacher‑student adaptation",
    "aliases": [],
@@ -10809,6 +11573,18 @@
    "count": 1,
    "first_seen": "2026-12-05T18:00:43.902364+00:00",
    "last_seen": "2026-12-05T18:00:43.902364+00:00"
+  },
+  {
+   "id": "temporal-consistency",
+   "term": "Temporal Consistency",
+   "aliases": [],
+   "definition": "The property that a model's internal signals change smoothly over time, indicating stable behavior across sequential steps.",
+   "cards": [
+    "4bdec284b9748d01"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:25.051158+00:00",
+   "last_seen": "2026-12-06T07:35:25.051158+00:00"
   },
   {
    "id": "temporal-token-reduction",
@@ -10981,6 +11757,32 @@
    "last_seen": "2026-12-05T09:07:15.963604+00:00"
   },
   {
+   "id": "transfer-across-prompts",
+   "term": "Transfer across prompts",
+   "aliases": [],
+   "definition": "The ability of a representation learned in one prompting context to generalize to different prompts or tasks.",
+   "cards": [
+    "18dbbdeba4e6f5cb"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:39:01.094833+00:00",
+   "last_seen": "2026-12-06T07:39:01.094833+00:00"
+  },
+  {
+   "id": "transfer-operator",
+   "term": "Transfer operator",
+   "aliases": [
+    "operator"
+   ],
+   "definition": "An operator that maps probability distributions of system states from one time step to the next, whose dominant eigenvalue characterises long‑term decay rates.",
+   "cards": [
+    "6b531e57483e8ead"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:01.103256+00:00",
+   "last_seen": "2026-12-06T07:37:01.103256+00:00"
+  },
+  {
    "id": "tsallis-q-logarithm",
    "term": "Tsallis q-logarithm",
    "aliases": [],
@@ -11069,6 +11871,18 @@
    "last_seen": "2026-12-06T00:06:59.788534+00:00"
   },
   {
+   "id": "verifier-guided-parallel-drafting",
+   "term": "Verifier-Guided Parallel Drafting",
+   "aliases": [],
+   "definition": "An approach that uses the verifier's intermediate representations to guide and overlap the drafting of token blocks, reducing idle time between drafting and verification.",
+   "cards": [
+    "f634d68b88986fac"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:37:36.962288+00:00",
+   "last_seen": "2026-12-06T07:37:36.962288+00:00"
+  },
+  {
    "id": "video-diffusion-model",
    "term": "Video diffusion model",
    "aliases": [],
@@ -11131,20 +11945,6 @@
    "count": 1,
    "first_seen": "2026-12-05T09:05:27.939643+00:00",
    "last_seen": "2026-12-05T09:05:27.939643+00:00"
-  },
-  {
-   "id": "vision-language-action-model",
-   "term": "Vision-Language-Action model",
-   "aliases": [
-    "VLA"
-   ],
-   "definition": "A neural network that takes visual inputs and textual instructions and outputs robot actions.",
-   "cards": [
-    "294380d1fa5d8b93"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-04T18:01:23.608558+00:00",
-   "last_seen": "2026-12-04T18:01:23.608558+00:00"
   },
   {
    "id": "visual-language-model-vlm",
@@ -11235,6 +12035,20 @@
    "last_seen": "2026-12-05T09:07:03.807949+00:00"
   },
   {
+   "id": "weighted-nuclear-norm-minimization",
+   "term": "Weighted Nuclear Norm Minimization",
+   "aliases": [
+    "WNNM"
+   ],
+   "definition": "An optimization method that penalizes the sum of singular values with individual weights, encouraging selective shrinkage of components.",
+   "cards": [
+    "66971462bd8f8b3b"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:38:01.258399+00:00",
+   "last_seen": "2026-12-06T07:38:01.258399+00:00"
+  },
+  {
    "id": "well-architected-framework",
    "term": "Well-Architected Framework",
    "aliases": [],
@@ -11245,6 +12059,18 @@
    "count": 1,
    "first_seen": "2026-12-04T08:48:03.609100+00:00",
    "last_seen": "2026-12-04T08:48:03.609100+00:00"
+  },
+  {
+   "id": "winners-curse",
+   "term": "Winner's Curse",
+   "aliases": [],
+   "definition": "A statistical phenomenon where the best‑performing model on validation data is likely overfitted, leading to poorer performance on unseen data.",
+   "cards": [
+    "f93a84d762c28c27"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:34:37.386726+00:00",
+   "last_seen": "2026-12-06T07:34:37.386726+00:00"
   },
   {
    "id": "word-error-rate",
@@ -11285,6 +12111,18 @@
    "last_seen": "2026-12-04T18:02:35.006859+00:00"
   },
   {
+   "id": "yolo11n",
+   "term": "YOLO11n",
+   "aliases": [],
+   "definition": "A version of the YOLO (You Only Look Once) family of real‑time object detectors, optimized for high accuracy and speed.",
+   "cards": [
+    "5b1c784c36fbc821"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:48.957432+00:00",
+   "last_seen": "2026-12-06T07:35:48.957432+00:00"
+  },
+  {
    "id": "z3",
    "term": "Z3",
    "aliases": [],
@@ -11307,6 +12145,18 @@
    "count": 1,
    "first_seen": "2026-12-05T18:02:56.395865+00:00",
    "last_seen": "2026-12-05T18:02:56.395865+00:00"
+  },
+  {
+   "id": "zero-reference-light-and-contrast-enhancement-le-ce-network",
+   "term": "Zero-reference light- and contrast-enhancement (LE-CE) network",
+   "aliases": [],
+   "definition": "A neural network that enhances image brightness and contrast without requiring a reference (ground‑truth) image for supervision.",
+   "cards": [
+    "5b1c784c36fbc821"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-06T07:35:48.957432+00:00",
+   "last_seen": "2026-12-06T07:35:48.957432+00:00"
   },
   {
    "id": "zeta-function",
