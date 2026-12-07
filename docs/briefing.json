@@ -1,92 +1,92 @@
 {
- "key": "896518132307",
- "made": "2026-12-06T23:26:23+00:00",
- "latest_added": "2026-12-06T23:24:42.475313+00:00",
+ "key": "646fec11853f",
+ "made": "2026-12-07T08:21:42+00:00",
+ "latest_added": "2026-12-07T08:19:58.479723+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=d341701acc",
- "bytes": 550339,
- "duration": 132.42,
- "generate_seconds": 60.2,
+ "file": "briefing.m4a?v=b6cc86c452",
+ "bytes": 558220,
+ "duration": 133.47,
+ "generate_seconds": 60.4,
  "cards": [
-  "3952a7933bda737b",
-  "ae817665979bff50",
-  "de9e873ad9967df9",
-  "7e7720b47e12c2af",
-  "5eaa5e64e0ad0d6a"
+  "9ced8ea163694169",
+  "7c85052108fa2712",
+  "db55796309aa63cc",
+  "bb0c990175e0db03",
+  "bb40de21ea22472c"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Sunday, December 6. Here are the top five stories.",
+   "text": "AI News Flashcards, Monday, December 7. Here are the top five stories.",
    "start": 0.2,
-   "end": 4.94
+   "end": 5.02
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. OpenAI model claims proof of smooth 4-dimensional Poincaré conjecture.",
-   "start": 5.69,
-   "end": 12.83
+   "text": "Story one, from arXiv. Capacity of dreaming Hopfield dynamics -- an RDT view.",
+   "start": 5.77,
+   "end": 11.19
   },
   {
    "story": 0,
-   "text": "OpenAI says its AI system has produced a proof that resolves the smooth 4-dimensional Poincaré conjecture, the last open case of the generalized conjecture, pending independent verification.",
-   "start": 13.13,
-   "end": 26.79
+   "text": "The paper introduces a Random Duality Theory (RDT) framework to analyze dreaming Hopfield dynamics, showing that memory capacity can approach the theoretical limit of α≈1, far beyond the classic Hopfield limit of 0.14, while retaining robustness.",
+   "start": 11.49,
+   "end": 30.14
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade.",
-   "start": 27.54,
-   "end": 39.53
+   "text": "Story two, from arXiv. Unifying Reasoning and Planning through Energy Minimization.",
+   "start": 30.89,
+   "end": 36.3
   },
   {
    "story": 1,
-   "text": "OpenAI and Anthropic used internal AI models to discover weaknesses in current internet cryptography, accelerating their shift to NIST post-quantum standards in early 2027.",
-   "start": 39.83,
-   "end": 53.12
+   "text": "The paper proposes Energy Minimization Search (EMS), a unified framework that learns a single energy function for reasoning and planning tasks, enabling efficient inference by searching a fixed energy landscape with fewer parameters and function evaluations than diffusion-based baselines.",
+   "start": 36.6,
+   "end": 55.08
   },
   {
    "story": 2,
-   "text": "Story three, from The Verge AI. Apple could build an App Store for AI agents.",
-   "start": 53.87,
-   "end": 59.09
+   "text": "Story three, from arXiv. Representing Uncertainty in Stochastic Programming Using SPNs.",
+   "start": 55.83,
+   "end": 62.02
   },
   {
    "story": 2,
-   "text": "Apple may create a dedicated App Store for third-party AI agents that can integrate with Siri, allowing developers to bundle apps with their own conversational assistants.",
-   "start": 59.39,
-   "end": 70.34
+   "text": "The paper proposes using sum-product networks as tractable probabilistic models to embed learned chance constraints directly into stochastic optimization problems, avoiding scenario expansion.",
+   "start": 62.32,
+   "end": 74.99
   },
   {
    "story": 3,
-   "text": "Story four, from HF Trending Models. sliderforthewin releases Looped-Qwen4-35B-A3B, an open model trending on Hugging Face.",
-   "start": 71.09,
-   "end": 81.31
+   "text": "Story four, from arXiv. Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts.",
+   "start": 75.74,
+   "end": 84.65
   },
   {
    "story": 3,
-   "text": "An open-source Looped-Qwen4-35B-A3B model boosts coding and math benchmark scores by up to 18 pp using zero-LoRA weights and a looped inference technique, with fast token throughput on H100 GPUs.",
-   "start": 81.61,
-   "end": 98.18
+   "text": "The paper proposes Distillation Without Completion (DWC), a method that speeds up on-policy distillation for language models by using sampled token subsets and early-window updates, achieving 29% higher token throughput and better benchmark accuracy.",
+   "start": 84.95,
+   "end": 102.77
   },
   {
    "story": 4,
-   "text": "Story five, from The Decoder. Clay Mathematics Institute says Riemann hypothesis proof must be understood by humans before awarding $1M prize.",
-   "start": 98.93,
-   "end": 108.89
+   "text": "Story five, from arXiv. Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents.",
+   "start": 103.52,
+   "end": 113.27
   },
   {
    "story": 4,
-   "text": "A formally verified proof of the Riemann hypothesis by Anthropic mathematician Levent Alpöge has been announced, but the Clay Mathematics Institute will only grant the $1 million Millennium Prize after mathematicians achieve a clear human understanding and broad acceptance of the proof.",
-   "start": 109.19,
-   "end": 128.01
+   "text": "Self-evolving LLM agents can unintentionally leak policy-denied information across unrelated authorization contexts; binding learned artifacts to their original policy scope dramatically reduces this cross-context disclosure.",
+   "start": 113.57,
+   "end": 129.06
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 128.76,
-   "end": 132.02
+   "start": 129.81,
+   "end": 133.07
   }
  ]
 }
