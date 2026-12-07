@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-07T08:20:08+00:00",
+   "collected": 292,
+   "after_fuzzy": 91,
+   "after_semantic": 90,
+   "fuzzy_removed": 201,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 39,
+   "points_checked": 167,
+   "points_dropped": 12,
+   "llm_calls": 41,
+   "llm_tokens": 58250,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 495,
+   "ml": true
+  },
+  {
    "time": "2026-12-06T23:24:54+00:00",
    "collected": 294,
    "after_fuzzy": 7,
@@ -460,26 +482,32 @@
    "ml": true
   }
  ],
- "updated": "2026-12-06T23:24:54+00:00",
+ "updated": "2026-12-07T08:20:08+00:00",
  "cards": 974,
  "mlp": {
   "category": {
    "accuracy": 0.759,
    "baseline_majority": 0.559,
-   "n_train": 778,
+   "n_train": 779,
    "n_test": 195,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.785,
-   "baseline_majority": 0.662,
-   "n_train": 778,
+   "accuracy": 0.754,
+   "baseline_majority": 0.646,
+   "n_train": 779,
    "n_test": 195,
    "params": 49925,
-   "within_1_star": 0.99
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "similarity": 0.819,
+   "source": "The Verge AI"
+  },
   {
    "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -545,24 +573,18 @@
    "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
    "similarity": 0.87,
    "source": "Wired AI"
-  },
-  {
-   "new": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "matches": "Google launches Gemini 4 Live, a faster voice model with proactive video capabilities",
-   "similarity": 0.804,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
-  "cards": 614,
-  "category": 0.699,
-  "importance_exact": 0.713,
-  "importance_within_1": 0.969
+  "cards": 654,
+  "category": 0.714,
+  "importance_exact": 0.726,
+  "importance_within_1": 0.971
  },
  "hype": {
   "cards": 974,
-  "hype_share": 0.121,
-  "mean_score": 0.125,
+  "hype_share": 0.119,
+  "mean_score": 0.123,
   "by_source": [
    {
     "source": "Wired AI",
@@ -578,15 +600,15 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 48,
-    "mean": 0.349,
-    "hype_share": 0.333
+    "cards": 47,
+    "mean": 0.335,
+    "hype_share": 0.319
    },
    {
     "source": "The Guardian AI",
-    "cards": 26,
-    "mean": 0.301,
-    "hype_share": 0.308
+    "cards": 29,
+    "mean": 0.292,
+    "hype_share": 0.31
    },
    {
     "source": "The Decoder",
@@ -608,9 +630,9 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 100,
-    "mean": 0.201,
-    "hype_share": 0.19
+    "cards": 98,
+    "mean": 0.202,
+    "hype_share": 0.194
    },
    {
     "source": "Ars Technica AI",
@@ -626,9 +648,9 @@
    },
    {
     "source": "Hacker News",
-    "cards": 64,
-    "mean": 0.118,
-    "hype_share": 0.109
+    "cards": 66,
+    "mean": 0.129,
+    "hype_share": 0.121
    },
    {
     "source": "NVIDIA",
@@ -650,15 +672,15 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 332,
-    "mean": 0.068,
-    "hype_share": 0.066
+    "cards": 346,
+    "mean": 0.061,
+    "hype_share": 0.058
    },
    {
     "source": "arXiv",
-    "cards": 181,
-    "mean": 0.053,
-    "hype_share": 0.05
+    "cards": 165,
+    "mean": 0.052,
+    "hype_share": 0.048
    },
    {
     "source": "Hugging Face Blog",
@@ -716,10 +738,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 429,
-   "mean_title": 0.145,
-   "mean_headline": 0.136,
-   "llm_calmer": 0.177
+   "cards": 469,
+   "mean_title": 0.137,
+   "mean_headline": 0.129,
+   "llm_calmer": 0.162
   }
  }
 }
