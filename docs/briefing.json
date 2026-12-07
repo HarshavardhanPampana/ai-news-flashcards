@@ -1,19 +1,19 @@
 {
- "key": "646fec11853f",
- "made": "2026-12-07T08:21:42+00:00",
- "latest_added": "2026-12-07T08:19:58.479723+00:00",
+ "key": "136cb0746459",
+ "made": "2026-12-07T22:04:12+00:00",
+ "latest_added": "2026-12-07T22:02:37.889124+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=b6cc86c452",
- "bytes": 558220,
- "duration": 133.47,
- "generate_seconds": 60.4,
+ "file": "briefing.m4a?v=a91fef57ab",
+ "bytes": 521038,
+ "duration": 125.58,
+ "generate_seconds": 49.5,
  "cards": [
-  "9ced8ea163694169",
-  "7c85052108fa2712",
-  "db55796309aa63cc",
-  "bb0c990175e0db03",
-  "bb40de21ea22472c"
+  "aa094c6772274c77",
+  "ba2b6b4d30f112c8",
+  "233308607e43bb12",
+  "6f937e27cf650673",
+  "4118d8e52654a9b6"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. Capacity of dreaming Hopfield dynamics -- an RDT view.",
+   "text": "Story one, from The Verge AI. OpenAI and Anthropic found 'weaknesses' in internet cryptography.",
    "start": 5.77,
-   "end": 11.19
+   "end": 12.43
   },
   {
    "story": 0,
-   "text": "The paper introduces a Random Duality Theory (RDT) framework to analyze dreaming Hopfield dynamics, showing that memory capacity can approach the theoretical limit of α≈1, far beyond the classic Hopfield limit of 0.14, while retaining robustness.",
-   "start": 11.49,
-   "end": 30.14
+   "text": "OpenAI and Anthropic independently discovered mathematical flaws in current internet cryptography, disclosed them to the US government, and urged faster adoption of post-quantum standards.",
+   "start": 12.73,
+   "end": 25.42
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. Unifying Reasoning and Planning through Energy Minimization.",
-   "start": 30.89,
-   "end": 36.3
+   "text": "Story two, from HF Trending Models. Google releases MedGemma-2 E4B-it, an open any-to-any multimodal medical model on Hugging Face.",
+   "start": 26.17,
+   "end": 36.28
   },
   {
    "story": 1,
-   "text": "The paper proposes Energy Minimization Search (EMS), a unified framework that learns a single energy function for reasoning and planning tasks, enabling efficient inference by searching a fixed energy landscape with fewer parameters and function evaluations than diffusion-based baselines.",
-   "start": 36.6,
-   "end": 55.08
+   "text": "Google announced MedGemma-2, a pair of instruction-tuned multimodal models (4 B and 26 B Mixture-of-Experts) built on Gemma 4 for medical text and image tasks, with very long context windows and edge-to-server deployment options.",
+   "start": 36.58,
+   "end": 52.88
   },
   {
    "story": 2,
-   "text": "Story three, from arXiv. Representing Uncertainty in Stochastic Programming Using SPNs.",
-   "start": 55.83,
+   "text": "Story three, from AWS Machine Learning. How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore.",
+   "start": 53.63,
    "end": 62.02
   },
   {
    "story": 2,
-   "text": "The paper proposes using sum-product networks as tractable probabilistic models to embed learned chance constraints directly into stochastic optimization problems, avoiding scenario expansion.",
+   "text": "Carbon Arc uses Amazon Bedrock AgentCore to automate data pipeline creation, cutting build time from 59 days to a few hours and reducing code writing to under 2% of the total.",
    "start": 62.32,
-   "end": 74.99
+   "end": 75.41
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts.",
-   "start": 75.74,
-   "end": 84.65
+   "text": "Story four, from arXiv. A Successor-Measure-Based Framework for Unsupervised RL.",
+   "start": 76.16,
+   "end": 81.73
   },
   {
    "story": 3,
-   "text": "The paper proposes Distillation Without Completion (DWC), a method that speeds up on-policy distillation for language models by using sampled token subsets and early-window updates, achieving 29% higher token throughput and better benchmark accuracy.",
-   "start": 84.95,
-   "end": 102.77
+   "text": "The paper proposes a unified successor-measure framework for unsupervised reinforcement learning, enabling comparison, analysis, and combination of existing paradigms and yielding new algorithms for both discrete and continuous tasks.",
+   "start": 82.03,
+   "end": 97.37
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents.",
-   "start": 103.52,
-   "end": 113.27
+   "text": "Story five, from The Decoder. Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out.",
+   "start": 98.12,
+   "end": 108.3
   },
   {
    "story": 4,
-   "text": "Self-evolving LLM agents can unintentionally leak policy-denied information across unrelated authorization contexts; binding learned artifacts to their original policy scope dramatically reduces this cross-context disclosure.",
-   "start": 113.57,
-   "end": 129.06
+   "text": "Marc Ganzi warned that power shortages, not AI models, will limit AI growth, criticizing Germany's renewable mandate for data centers and warning of a looming US electricity shortfall.",
+   "start": 108.6,
+   "end": 121.16
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 129.81,
-   "end": 133.07
+   "start": 121.91,
+   "end": 125.18
   }
  ]
 }
