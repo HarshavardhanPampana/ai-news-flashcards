@@ -4,54 +4,1316 @@
   "Qwen/Qwen2.5-0.5B-Instruct",
   "Qwen/Qwen2.5-1.5B-Instruct"
  ],
- "updated": "2026-11-30T14:50:42Z",
+ "updated": "2026-12-07T14:35:32Z",
  "summary": {
   "Qwen/Qwen2.5-0.5B-Instruct": {
-   "n": 35,
-   "valid": 12,
-   "json_valid_rate": 0.343,
+   "n": 50,
+   "valid": 16,
+   "json_valid_rate": 0.32,
    "json_valid_ci": [
     0.208,
-    0.508
+    0.458
    ],
-   "avg_seconds": 40.2,
-   "avg_tokens_per_second": 8.1,
+   "avg_seconds": 35.1,
+   "avg_tokens_per_second": 9.2,
    "category_agreement": 0.0,
    "category_ci": [
     0.0,
-    0.243
+    0.194
    ],
-   "importance_within_1": 0.0,
+   "importance_within_1": 0.188,
    "importance_ci": [
-    0.0,
-    0.243
+    0.066,
+    0.43
    ],
-   "avg_tldr_similarity": 0.68
+   "avg_tldr_similarity": 0.677
   },
   "Qwen/Qwen2.5-1.5B-Instruct": {
-   "n": 30,
-   "valid": 29,
-   "json_valid_rate": 0.967,
+   "n": 45,
+   "valid": 44,
+   "json_valid_rate": 0.978,
    "json_valid_ci": [
-    0.833,
-    0.994
+    0.884,
+    0.996
    ],
-   "avg_seconds": 53.6,
-   "avg_tokens_per_second": 2.8,
-   "category_agreement": 0.241,
+   "avg_seconds": 57.1,
+   "avg_tokens_per_second": 3.2,
+   "category_agreement": 0.409,
    "category_ci": [
-    0.122,
-    0.421
+    0.277,
+    0.556
    ],
-   "importance_within_1": 0.552,
+   "importance_within_1": 0.636,
    "importance_ci": [
-    0.375,
-    0.716
+    0.489,
+    0.762
    ],
-   "avg_tldr_similarity": 0.751
+   "avg_tldr_similarity": 0.732
   }
  },
  "items": [
+  {
+   "id": "816cc721de558a2f",
+   "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06233v1",
+   "api": {
+    "headline": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+    "tldr": "CADRoom3D reconstructs CAD objects and room layout from a single image using a feed‑forward geometry transformer, achieving state‑of‑the‑art accuracy while running in under 70 ms per image.",
+    "key_points": [
+     "Recovers CAD objects and room structure from a single image in a feed‑forward manner.",
+     "Uses shared scene‑wide geometric features for object‑normalized pose regression and CAD retrieval embeddings.",
+     "Improves retrieval‑aware alignment accuracy from 21.0% to 35.4% and plane AP from 50.5% to 69.6% on ScanNet.",
+     "Runs in 63 ms per image (excluding segmentation) and generalizes zero‑shot to new scenes."
+    ],
+    "why_it_matters": "Fast, single‑image 3D scene reconstruction enables real‑time applications in robotics, AR/VR, and interior design, reducing the need for multiple views or expensive scanning hardware.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 24.4,
+     "tokens": 296,
+     "tokens_per_second": 12.1,
+     "raw": "```json\n[\n    {\n        \"headline\": \"CADRoom3D: A New Way to Recover CAD Objects and Room Structure\",\n        \"tldr\": \"A lightweight feed-forward geometry transformer for recovering CAD objects and room structures from a single image.\",\n        \"key_points\": [\"Lightweight\", \"Feed-forward\", \"Geometry Transformer\"],\n        \"why_it_matters\": \"Improves state-of-the-art performance in CAD alignment an",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "tldr": "A new method called CADRoom3D recovers CAD objects and room structure from a single image using shared scene-wide geometric features.",
+      "key_points": [
+       "CADRoom3D recovers CAD objects and room structure from a single image",
+       "Uses shared scene-wide geometric features for object-normalized pose regression",
+       "Produces CAD retrieval embeddings and plane sets"
+      ],
+      "why_it_matters": "This method offers a novel approach to recovering structured scenes from images, potentially improving various computer vision tasks such as object recognition and scene understanding.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "computer vision",
+       "scene reconstruction",
+       "object detection"
+      ],
+      "concepts": [
+       {
+        "term": "CADRoom3D",
+        "aliases": [
+         "CADRoom3D"
+        ],
+        "definition": "A method for recovering CAD objects and room structure from a single image."
+       },
+       {
+        "term": "shared scene-wide geometric features",
+        "aliases": [
+         "shared features"
+        ],
+        "definition": "Features used across the entire scene to normalize poses and improve object recovery."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 65.0,
+     "tokens": 271,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.785
+    }
+   }
+  },
+  {
+   "id": "ad0bab3d154fde9c",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "api": {
+    "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "tldr": "YouTube will stop paying subscription revenue to tracks that are entirely generated by AI, though it isn’t fully demonetizing AI music.",
+    "key_points": [
+     "YouTube will not include fully AI‑generated tracks in subscription payout calculations",
+     "The platform stopped short of removing or fully demonetizing AI‑generated music",
+     "Policy targets only tracks that are 100% AI‑created"
+    ],
+    "why_it_matters": "The move reshapes revenue streams for creators using AI music tools and signals how major platforms will regulate AI‑generated content.",
+    "category": "policy",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 21.1,
+     "tokens": 268,
+     "tokens_per_second": 12.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"YouTube Announces New Policy for Music Subscriptions\",\n        \"tldr\": \"YouTube has announced that it will stop short of removing or fully demonetizing AI-generated music.\",\n        \"key_points\": [\"AI\", \"Music\", \"Subscriptions\"],\n        \"why_it_matters\": \"This announcement highlights the growing concern about the use of AI in content creation and its potential",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+      "tldr": "YouTube has decided to stop paying for songs that use artificial intelligence.",
+      "key_points": [
+       "YouTube",
+       "AI-generated music",
+       "subscription payouts"
+      ],
+      "why_it_matters": "This decision could impact artists who rely heavily on AI-generated content.",
+      "category": "other",
+      "companies": [],
+      "tags": [],
+      "concepts": [
+       {
+        "term": "YouTube",
+        "aliases": [
+         "YouTube"
+        ],
+        "definition": "A video-sharing platform owned by Google."
+       },
+       {
+        "term": "AI-generated music",
+        "aliases": [
+         "AI-generated music"
+        ],
+        "definition": "Music produced using artificial intelligence algorithms."
+       }
+      ],
+      "importance": 3
+     },
+     "valid_json": true,
+     "seconds": 42.1,
+     "tokens": 178,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.815
+    }
+   }
+  },
+  {
+   "id": "6a56871471e17918",
+   "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06258v1",
+   "api": {
+    "headline": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+    "tldr": "The authors create PLAIDEval, a 1,450‑item benchmark that standardizes instruction‑following evaluation for LLMs by using a shared set of 78 constraint types and uniform verification scripts.",
+    "key_points": [
+     "Analyzed 11 existing instruction‑following benchmarks and identified gaps in constraint coverage.",
+     "Compiled a unified suite of 78 constraint types and built PLAIDEval with five splits (Base, Reason, ICL, Agentic, Unsolvable).",
+     "Best frontier LLM scores only 0.37 on strict verification, far below scores on prior benchmarks, highlighting evaluation challenges.",
+     "Benchmark and verification code released under Apache 2.0."
+    ],
+    "why_it_matters": "Provides a common, fine‑grained evaluation framework for LLM instruction‑following, enabling fair comparison across models and exposing weaknesses in reasoning and in‑context learning that existing benchmarks miss.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 17.5,
+     "tokens": 208,
+     "tokens_per_second": 11.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"PLAIDEval Benchmark\",\n        \"tldr\": \"A prompt-level axis-controlled instruction dataset for instruction following.\",\n        \"key_points\": [\"instruction-following\", \"benchmark\"],\n        \"why_it_matters\": \"Improving the evaluation of large language models through structured instruction datasets.\",\n        \"category\": \"model_release\",\n        \"companies\": [\"Go",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "tldr": "PLAIDEval is a dataset of 1,450 items designed to evaluate Large Language Models' ability to follow instructions uniformly.",
+      "key_points": [
+       "PLAIDEval is a dataset of 1,450 items designed to evaluate LLMs' ability to follow instructions uniformly.",
+       "It includes reasoning directives and in-context examples but lacks unsolvable instructions."
+      ],
+      "why_it_matters": "This dataset addresses the limitations of existing IF benchmarks by providing a standardized set of constraints and evaluation criteria.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "instruction following",
+       "benchmark",
+       "large language models"
+      ],
+      "concepts": [
+       {
+        "term": "Prompt-level axis control",
+        "aliases": [
+         "axis-controlled"
+        ],
+        "definition": "The ability to control the parameters of prompts used in instruction-following tasks."
+       },
+       {
+        "term": "Uniform evaluation verifier",
+        "aliases": [
+         "verifier"
+        ],
+        "definition": "A system that evaluates whether an instruction has been followed correctly according to predefined rules."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 67.2,
+     "tokens": 273,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.548
+    }
+   }
+  },
+  {
+   "id": "f9c8f6bb2c9b4463",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "api": {
+    "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "tldr": "Pioneer Works apologized after criticism for renting its venue to Palantir, a government contractor, leading to artist resignations and a canceled festival.",
+    "key_points": [
+     "Pioneer Works hosted a private holiday party for Palantir, sparking protests from artists.",
+     "Several artists withdrew from scheduled events and installations.",
+     "The venue issued an apology and announced a formal policy for vetting corporate rentals.",
+     "A security guard was arrested for assaulting a reporter covering the protests."
+    ],
+    "why_it_matters": "The incident highlights tensions between arts institutions and corporate clients whose values may clash with community expectations, prompting calls for clearer rental policies.",
+    "category": "policy",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Brooklyn Art Space Faces Backlash After Hosting Palantir Holiday Party",
+      "tldr": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, faced intense backlash after hosting Palantir's holiday party.",
+      "key_points": [
+       "Art Venue",
+       "Backlash",
+       "Palantir Holiday Party"
+      ],
+      "why_it_matters": "This incident highlights the tension between the arts community and large corporations, particularly those involved in government contracts.",
+      "category": "model_release",
+      "companies": [
+       "Pioneer Works",
+       "Palantir"
+      ],
+      "tags": [
+       "model_release",
+       "backlash"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 19.0,
+     "tokens": 230,
+     "tokens_per_second": 12.1,
+     "raw": null,
+     "tldr_similarity": 0.652
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Brooklyn art space Pioneer Works faces backlash over hosting Palantir's holiday party",
+      "tldr": "Pioneer Works, a non-profit arts venue in Brooklyn, hosted a Palantir holiday party, leading to intense backlash and cancellation of events.",
+      "key_points": [
+       "Pioneer Works faced backlash and canceled events after hosting Palantir's holiday party.",
+       "Palantir is a government and military contractor working with ICE, seen as conflicting with Pioneer Works' mission."
+      ],
+      "why_it_matters": "This incident highlights tensions between commercial interests and nonprofit cultural spaces, potentially impacting future collaborations.",
+      "category": "other",
+      "companies": [
+       "Pioneer Works",
+       "Palantir"
+      ],
+      "tags": [],
+      "concepts": [],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 45.5,
+     "tokens": 176,
+     "tokens_per_second": 3.9,
+     "raw": null,
+     "tldr_similarity": 0.665
+    }
+   }
+  },
+  {
+   "id": "8976727f10a22358",
+   "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.04567",
+   "api": {
+    "headline": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+    "tldr": "SPRINT introduces a private vector search framework that lets clients steer query‑dependent search steps without revealing queries, using a hierarchical index and private information retrieval to achieve sublinear server work and better accuracy‑efficiency trade‑offs.",
+    "key_points": [
+     "Treats search as fixed‑size retrieval steps separating server candidate return and client scoring.",
+     "Uses a balanced hierarchical index with private information retrieval (PIR) to keep server computation sublinear.",
+     "Supports tunable logarithmic rounds and batch processing of queries for amortized efficiency.",
+     "Shows superior accuracy‑efficiency compared to prior private vector search methods on real datasets."
+    ],
+    "why_it_matters": "Private vector search is essential for recommendation and retrieval‑augmented generation systems where query embeddings can leak sensitive data; SPRINT offers a scalable, accurate solution that protects privacy without heavy server costs.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "tldr": "A scalable private vector search framework that separates search into fixed-size retrievals.",
+      "key_points": [
+       "Private vector search",
+       "Indexed neighbor trees",
+       "Separates search into fixed-size retrievals",
+       "Improves scalability and efficiency",
+       "Realizes hierarchical structure with private information retrieval"
+      ],
+      "why_it_matters": "This innovation addresses the challenge of hiding sensitive information during vector searches, which is crucial for secure and efficient recommendation systems.",
+      "category": "product",
+      "companies": [
+       "Google",
+       "Amazon"
+      ],
+      "tags": [
+       "private-vector-search",
+       "indexed-near-tree",
+       "scalability"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 15.0,
+     "tokens": 167,
+     "tokens_per_second": 11.1,
+     "raw": null,
+     "tldr_similarity": 0.713
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Sprint: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "tldr": "A new private-vector-search framework called SPRINT separates the server's role into returning candidates and scoring them, allowing clients to make query-dependent decisions.",
+      "key_points": [
+       "Separates server's role into returning candidates and scoring them",
+       "Supports progressive results and a tunable logarithmic number of rounds",
+       "Reduces total server-side computation to sublinear in database size"
+      ],
+      "why_it_matters": "This approach improves scalability and efficiency in private vector search, making it suitable for large-scale applications like recommendation and retrieval-augmented generation.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "private-vector-search",
+       "scalability",
+       "search-engine"
+      ],
+      "concepts": [
+       {
+        "term": "Private Vector Search",
+        "aliases": [
+         "Private Vector Search"
+        ],
+        "definition": "A method that hides both the query and the data-dependent search path while maintaining retrieval accuracy and affordability."
+       },
+       {
+        "term": "Scalability",
+        "aliases": [
+         "Scalable"
+        ],
+        "definition": "The ability to handle increasing amounts of data or users without a proportional increase in computational resources."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 70.2,
+     "tokens": 281,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.863
+    }
+   }
+  },
+  {
+   "id": "f135b040079fce42",
+   "title": "A possible path towards intelligence",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.02533",
+   "api": {
+    "headline": "A possible path towards intelligence",
+    "tldr": "The paper proposes that intelligence arises from neural networks poised at a structural phase transition between highly recurrent and random architectures, showing optimal learning and creative jumps in a critical regime.",
+    "key_points": [
+     "Intelligence may rely on networks at a critical point between large‑world and small‑world structures.",
+     "A toy model demonstrates self‑organization into loop‑rich regions with long‑range connections.",
+     "In the critical region the network’s spectral dimension matches the human connectome (2‑2.22).",
+     "Criticality yields optimal learning of fine and coarse features and Lévy‑type jumps between distant concepts."
+    ],
+    "why_it_matters": "Understanding the structural conditions that enable both coherent computation and distant associations could guide the design of more flexible and creative AI systems, bridging gaps between current deep learning models and human‑like cognition.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 20.5,
+     "tokens": 240,
+     "tokens_per_second": 11.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"A possible path towards intelligence\",\n        \"tldr\": \"The article proposes a critical neural network architecture that supports both coherence and association across distant concepts.\",\n        \"key_points\": [\"Critical Neural Network\", \"Coherence Support\", \"Association Across Concepts\"],\n        \"why_it_matters\": \"This opens up the possibility of understandin",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "A Possible Path Towards Intelligence",
+      "tldr": "Researchers propose a critical neural network that could support intelligence.",
+      "key_points": [
+       "Neural architecture supporting coherent computation and distant concept associations remains unknown.",
+       "Proposed that a critical neural network exists, transitioning between large-world and small-world architectures."
+      ],
+      "why_it_matters": "This suggests a potential pathway towards understanding how intelligence arises.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "neural networks",
+       "intelligence",
+       "critical point"
+      ],
+      "concepts": [
+       {
+        "term": "Critical Neural Network",
+        "aliases": [
+         "Critical Network",
+         "Critical Architecture"
+        ],
+        "definition": "An architecture that transitions between different states based on its structure, potentially leading to intelligence."
+       },
+       {
+        "term": "Spectral Dimension",
+        "aliases": [],
+        "definition": "The number of dimensions along which the spectrum of eigenvalues of a matrix varies."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 55.9,
+     "tokens": 223,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.562
+    }
+   }
+  },
+  {
+   "id": "07da8ba03819f247",
+   "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.05855",
+   "api": {
+    "headline": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+    "tldr": "A new dataset, PunctumOmni, and benchmark are introduced to evaluate how omni-modal LLMs locate audiovisual evidence and answer questions, with fine‑tuned Qwen models showing significant gains but still low overall performance.",
+    "key_points": [
+     "PunctumOmni provides explicit supervision for temporal evidence grounding and answer prediction in audiovisual QA.",
+     "PunctumOmni-Bench is a human‑reviewed benchmark that jointly tests evidence grounding and answer accuracy.",
+     "Fine‑tuning Qwen2.5‑Omni (SFT + RL) raises temporal grounding mIoU to 38.02%, a 29.93‑point improvement over the base model.",
+     "Evaluations show the learned grounding skills transfer to other benchmarks."
+    ],
+    "why_it_matters": "Understanding and verifying the evidence behind multimodal model predictions is crucial for trustworthy AI, especially as such models are deployed in video analysis, education, and decision‑support systems.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 33.5,
+     "tokens": 410,
+     "tokens_per_second": 12.3,
+     "raw": "```json\n[\n    {\n        \"headline\": \"PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs\",\n        \"tldr\": \"A dataset for training and evaluating temporally grounded omnimodels using open-weight models.\",\n        \"key_points\": [\n            \"Temporal evidence grounding\",\n            \"Joint answer--evidence performance\",\n            \"Developed ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "tldr": "A new dataset called PunctumOmni was introduced to provide explicit supervision for temporal evidence grounding and answer prediction.",
+      "key_points": [
+       "PunctumOmni is a dataset constructed entirely with open-weight models",
+       "It provides explicit supervision for temporal evidence grounding and answer prediction",
+       "PunctumOmni-Bench is a human-reviewed benchmark that jointly challenges both capabilities"
+      ],
+      "why_it_matters": "The introduction of PunctumOmni highlights the importance of providing explicit supervision for temporal evidence grounding and answer prediction in omni-modal large language models.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "audiovisual",
+       "question answering",
+       "temporal grounding",
+       "omnimag"
+      ],
+      "concepts": [
+       {
+        "term": "Evidence-centric",
+        "aliases": [
+         "Evidence-centered"
+        ],
+        "definition": "Focusing on the use of evidence to support conclusions or decisions."
+       },
+       {
+        "term": "Audiovisual",
+        "aliases": [
+         "AV"
+        ],
+        "definition": "Combining audio and visual information."
+       },
+       {
+        "term": "Question Answering",
+        "aliases": [
+         "QA"
+        ],
+        "definition": "The process of determining the answer to a question based on available knowledge."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 79.3,
+     "tokens": 320,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.577
+    }
+   }
+  },
+  {
+   "id": "d43ce859d2a7fc1a",
+   "title": "IPE: Inverse Physics Engine for Video",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.06280",
+   "api": {
+    "headline": "IPE: Inverse Physics Engine for Video",
+    "tldr": "A new feed‑forward network, IPE, estimates dense physical property maps from real videos by fusing appearance priors with kinematic likelihoods in a Bayesian framework, using counterfactual training to isolate motion cues.",
+    "key_points": [
+     "IPE recovers pixel‑aligned dense maps of motion‑governing physical properties directly from video.",
+     "Estimation is performed via Bayesian fusion of an appearance prior and a kinematic likelihood in a shared latent space.",
+     "Counterfactual mid‑training adapts a pretrained video generator to isolate physical attributes from motion.",
+     "The model outputs a posterior that weights cues by their predicted precision, handling scenes with or without interaction.",
+     "IPE outperforms the closed‑source GPT‑6 Astra baseline on several real‑world video benchmarks."
+    ],
+    "why_it_matters": "Understanding physical properties from raw video enables more accurate scene understanding, robotics planning, and simulation without hand‑crafted modeling, pushing video‑based perception toward true physical reasoning.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 29.9,
+     "tokens": 367,
+     "tokens_per_second": 12.3,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Innovative Video Motion Estimation Framework\",\n        \"tldr\": \"IPE: An inverse physics engine for video motion estimation that leverages shared latent space for accurate density mapping.\",\n        \"key_points\": [\"Inverse Physics Engine\", \"Video Motion Estimation\", \"Shared Latent Space\"],\n        \"why_it_matters\": \"This innovation addresses the challenge of acc",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "IPE: Inverse Physics Engine for Video",
+      "tldr": "A new feed-forward network called IPE recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos.",
+      "key_points": [
+       "Inference-based approach",
+       "No need to fit a simulator to each scene",
+       "Bayesian fusion in a shared latent space"
+      ],
+      "why_it_matters": "This method offers a novel way to infer physical properties from videos without relying on simulations, potentially enabling more accurate and efficient analysis of dynamic scenes.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "inverse physics",
+       "video analysis",
+       "motion modeling"
+      ],
+      "concepts": [
+       {
+        "term": "Inverse Physics Engine",
+        "aliases": [
+         "IPE"
+        ],
+        "definition": "A feed-forward network designed to recover pixel-aligned dense maps of motion-governing physical properties directly from real videos."
+       },
+       {
+        "term": "Bayesian Fusion",
+        "aliases": [],
+        "definition": "A technique used in IPE to combine multiple sources of information in a shared latent space."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 63.1,
+     "tokens": 258,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.66
+    }
+   }
+  },
+  {
+   "id": "29bc3a658258e429",
+   "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.03699",
+   "api": {
+    "headline": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+    "tldr": "The paper introduces LPEGS, a lightweight comparator that uses frozen VGGT-Ω features to measure geometric-state similarity of robots across viewpoints, showing zero-shot transfer and sensitivity to physical changes.",
+    "key_points": [
+     "LPEGS extracts salient geometric consistency cues from pretrained VGGT-Ω features with minimal supervision.",
+     "Experiments demonstrate sensitivity to object pose, contact state, and lighting while being invariant to viewpoint.",
+     "The method transfers zero-shot across different robots, camera angles, and scene appearances.",
+     "Findings suggest geometric transformers encode strong geometric consistency information."
+    ],
+    "why_it_matters": "Understanding and measuring fine-grained geometric similarity is crucial for reliable robotic manipulation, especially when visual conditions vary, enabling more robust perception without heavy retraining.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 31.2,
+     "tokens": 378,
+     "tokens_per_second": 12.1,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$\\Omega$\",\n        \"tldr\": \"A method for learning geometric-state similarity from pre-trained VGGT-$\\Omega$ features.\",\n        \"key_points\": [\n            \"In robotic manipulation, task success depends on fine-grained geometric detail.\",\n            \"We use pretrained VGGT-$\\Omega$ fe",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-$\\Omega$",
+      "tldr": "Researchers propose LPEGS, a compact comparator that learns geometric-state similarity using pretrained VGGT-$\\Omega$ features.",
+      "key_points": [
+       "Pretrained VGGT-$\\Omega$ features contain strong evidence of geometric consistency or the lack thereof.",
+       "LPEGS extracts salient information from these features to achieve robust cross-view comparison.",
+       "The method shows promise in transferring zero-shot across different scenarios."
+      ],
+      "why_it_matters": "This approach leverages pre-trained models to extract meaningful geometric information, potentially enabling better cross-view comparisons in robotics tasks.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "geometric similarity",
+       "pretrained models",
+       "robotics"
+      ],
+      "concepts": [
+       {
+        "term": "VGGT-$\\Omega$",
+        "aliases": [
+         "VGGT Omega"
+        ],
+        "definition": "A type of deep learning architecture used for feature extraction."
+       },
+       {
+        "term": "LPEGS",
+        "aliases": [
+         "Learned Perceptual Geometric-State Similarity"
+        ],
+        "definition": "A method for comparing geometric states across views using pretrained VGGT-$\\Omega$ features."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 71.8,
+     "tokens": 298,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.696
+    }
+   }
+  },
+  {
+   "id": "855cfa58f814fbfb",
+   "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2611.28177",
+   "api": {
+    "headline": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+    "tldr": "The authors show that the NAVSIMv1 benchmark heavily overlaps test and training locations, inflating driving performance scores, and propose a geographically disjoint split that reveals a 3‑6 PDMS drop for state‑of‑the‑art models.",
+    "key_points": [
+     "89.6% of NAVSIMv1 test scenes are within 4 m of a training scene, causing data leakage.",
+     "A new geographic split reduces scores of DiffusionDrive, Latent TransFuser, DrivoR, and SparseDrive by 3.4‑6.1 PDMS.",
+     "Models memorize location cues even without explicit map supervision.",
+     "The split also cuts SparseDrive's mapping accuracy on nuScenes by 59% and harms planning.",
+     "The authors release the split for future generalization evaluation."
+    ],
+    "why_it_matters": "It exposes a critical flaw in a widely used autonomous driving benchmark, showing that reported performance may reflect memorization rather than true generalization to new environments, prompting the community to adopt more robust evaluation practices.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.7,
+     "tokens": 318,
+     "tokens_per_second": 11.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores\",\n        \"tldr\": \"Geographic overlap in navigation benchmarks inflated end-to-end driving scores.\",\n        \"key_points\": [\n            \"NavSimv1\", \"end-to-end driving\", \"geographic overlap\", \"inflates scores\"\n        ],\n        \"why_it_matters\": \"Understanding how geographic o",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science > Computer Vision and Pattern Recognition",
+      "tldr": "NAVSIMv1 end-to-end driving benchmarks suffer from geographic overlap, leading to inflated scores.",
+      "key_points": [
+       "Geographic overlap in NAVSIMv1 test scenes near training scenes inflates end-to-end driving scores.",
+       "Models tested (DiffusionDrive, Latent TransFuser, DrivoR) lose 3.4 to 6.1 PDMS points compared to a baseline without sensors.",
+       "The loss occurs primarily at locations where the original training drive passed successfully."
+      ],
+      "why_it_matters": "This finding highlights the importance of considering geographical context when evaluating end-to-end driving models, as it can lead to misleading performance metrics.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "geographical overlap",
+       "end-to-end driving",
+       "navsim"
+      ],
+      "concepts": [
+       {
+        "term": "NAVSIMv1",
+        "aliases": [
+         "NAV-SIM v1"
+        ],
+        "definition": "Standard benchmark for end-to-end driving"
+       },
+       {
+        "term": "PDMS",
+        "aliases": [
+         "Point-Distance Metric Score"
+        ],
+        "definition": "A metric used to quantify the performance of autonomous driving systems"
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 68.9,
+     "tokens": 287,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.809
+    }
+   }
+  },
+  {
+   "id": "3069dbdb7675728f",
+   "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2611.40308",
+   "api": {
+    "headline": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+    "tldr": "The paper introduces Visual-Dependence Reward (ViDeR), a method that evaluates how much a vision-language model’s answer relies on visual evidence by occluding attention‑highlighted regions, improving test‑time reinforcement learning without extra labels.",
+    "key_points": [
+     "Consensus‑based test‑time RL rewards answer agreement but ignores visual evidence usage.",
+     "ViDeR uses token‑level attention to identify evidence regions and selectively occludes them.",
+     "The attention‑weighted drop in token likelihood measures visual dependence and adjusts rewards.",
+     "ViDeR outperforms prior methods across eight benchmarks and six model backbones."
+    ],
+    "why_it_matters": "It enables vision‑language models to learn from unlabeled test data while distinguishing between answers driven by image content versus language priors, leading to more reliable and robust performance.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 30.5,
+     "tokens": 372,
+     "tokens_per_second": 12.2,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Visual Dependence Rewards for Test-Time Reinforcement Learning\",\n        \"tldr\": \"Reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers.\",\n        \"key_points\": [\n            \"Consensus-based test-time reinforcement learning\",\n            \"Adapting vision-language models\",\n            \"Rewarding",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+      "tldr": "A new method called Visual-Dependence Reward (ViDeR) improves reinforcement learning by evaluating how much visual information each response relies on.",
+      "key_points": [
+       "Test-time reinforcement learning using visual dependence rewards",
+       "Responses with the same final answer can differ in their reliance on visual evidence",
+       "Visual dependence should be tested on the evidence each response actually uses"
+      ],
+      "why_it_matters": "This approach enhances the diversity and quality of reinforcement learning solutions, potentially leading to better decision-making in various applications.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "reinforcement learning",
+       "test-time reinforcement learning",
+       "visual dependence"
+      ],
+      "concepts": [
+       {
+        "term": "Reinforcement Learning",
+        "aliases": [
+         "RL"
+        ],
+        "definition": "An area of machine learning concerned with how software agents ought to take actions in an environment so as to maximize some notion of cumulative reward."
+       },
+       {
+        "term": "Test-Time Reinforcement Learning",
+        "aliases": [
+         "TTRL"
+        ],
+        "definition": "The process of training a reinforcement learning agent during testing time instead of during training time."
+       },
+       {
+        "term": "Visual Dependence Rewards",
+        "aliases": [
+         "VD"
+        ],
+        "definition": "A mechanism that evaluates how much visual information each response relies on."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 77.9,
+     "tokens": 327,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.782
+    }
+   }
+  },
+  {
+   "id": "18dbbdeba4e6f5cb",
+   "title": "Linear? Representation? Hypothesis?",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06321v1",
+   "api": {
+    "headline": "Linear? Representation? Hypothesis?",
+    "tldr": "The paper proposes a framework that categorizes the varied claims made under the Linear Representation Hypothesis (LRH) and provides criteria to assess them, finding consistent support for linear decodability but mixed results for geometry, transfer, and behavioral control.",
+    "key_points": [
+     "Defines seven categories of claims associated with the LRH and assessment criteria for each.",
+     "Empirical analysis shows strong evidence for linear decodability of representations.",
+     "Findings are more variable for geometric structure, transfer across prompts, and behavioral control interventions.",
+     "Demonstrates the framework with experiments on number representations, revealing accurate decoding but limited transfer.",
+     "The framework is intended to clarify existing results and guide future representational studies beyond linearity."
+    ],
+    "why_it_matters": "A clear taxonomy helps researchers compare and interpret studies that invoke the LRH, reducing confusion and enabling more rigorous testing of representational claims in language models and other neural systems.",
+    "category": "paper",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Linear? Representation? Hypothesis?",
+      "tldr": "The article discusses the distinction between linear representation and hypothesis, focusing on their implications for research.",
+      "key_points": [
+       "Linear representation hypothesis (LRH)",
+       "Assumptions about linear and representation",
+       "Developing a framework for assessing LRH studies",
+       "Clarifying evidence for LRH versus addressing different questions",
+       "Evidence broadly supports linear decodability, with mixed findings for geometry, transfer, and behavioral control"
+      ],
+      "why_it_matters": "Understanding the distinction between LRH and hypothesis is crucial for evaluating research methods and interpreting results accurately.",
+      "category": "model_release",
+      "companies": [
+       "arXiv"
+      ],
+      "tags": [
+       "other"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 20.2,
+     "tokens": 244,
+     "tokens_per_second": 12.1,
+     "raw": null,
+     "tldr_similarity": 0.666
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science > Computation and Language",
+      "tldr": "A framework has been developed to organize and assess studies using the linear representation hypothesis.",
+      "key_points": [
+       "Developed a framework to organize claims made using the linear representation hypothesis.",
+       "Defined assessment criteria for each category of claims.",
+       "Clarified when studies invoke the LRH provide evidence for the same claim versus addressing different questions."
+      ],
+      "why_it_matters": "The framework helps researchers and practitioners better understand and interpret results involving the linear representation hypothesis, leading to more informed conclusions and potentially guiding future experiments.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "linear representation hypothesis",
+       "framework development"
+      ],
+      "concepts": [
+       {
+        "term": "Linear Representation Hypothesis (LRH)",
+        "aliases": [
+         "LRH"
+        ],
+        "definition": "An assumption about what 'linear' and 'representation' mean in computer science, used to generate hypotheses with distinct empirical claims."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 54.3,
+     "tokens": 227,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.591
+    }
+   }
+  },
+  {
+   "id": "ee2adf767537185b",
+   "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06309v1",
+   "api": {
+    "headline": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "tldr": "The authors propose a tensor‑network reservoir computer (TNRC) that uses low‑bond‑dimension matrix product density operators to achieve memory through the width of a quantum Ising chain, restoring the echo‑state property with a tapered truncation scheme.",
+    "key_points": [
+     "TNRC treats a low‑bond‑dimension simulation as an actual reservoir, not just an approximation.",
+     "Standard singular‑value truncation prevents the echo‑state property; a tapered truncation restores it for chains up to 64 qubits.",
+     "Memory capacity scales with the chain width (number of qubits) and exceeds that of comparable echo‑state networks.",
+     "Entanglement remains low, staying far below the theoretical maximum set by the bond dimension."
+    ],
+    "why_it_matters": "Demonstrates that quantum reservoir computers can achieve high memory with minimal entanglement, making them more feasible for near‑term quantum hardware and offering a new avenue for quantum‑enhanced temporal processing.",
+    "category": "paper",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Tensor-Network Reservoir Computing with Memory Provided by Width",
+      "tldr": "A novel approach to reservoir computing using a tapered truncation for memory.",
+      "key_points": [
+       "Tapered Truncation",
+       "Memory Provided by Width",
+       "Echo-State Property"
+      ],
+      "why_it_matters": "This method addresses the issue of chaotic behavior in reservoir computing without relying on approximations.",
+      "category": "model_release",
+      "companies": [
+       "arXivLabs"
+      ],
+      "tags": [
+       "open-source",
+       "tensor-network",
+       "memory-provided-by-width"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 12.8,
+     "tokens": 135,
+     "tokens_per_second": 10.5,
+     "raw": null,
+     "tldr_similarity": 0.643
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "tldr": "A new method called Tensor-Network Reservoir Computing (TNRC) simulates quantum reservoirs using matrix product density operators.",
+      "key_points": [
+       "TNRC treats quantum reservoirs as independent systems rather than approximations.",
+       "With a suitable taper exponent, TNRC can restore the echo-state property for large chains."
+      ],
+      "why_it_matters": "This method provides a way to simulate complex quantum systems efficiently without losing their properties, making it valuable for studying quantum dynamics and developing quantum algorithms.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "reservoir computing",
+       "tensor networks",
+       "quantum physics"
+      ],
+      "concepts": [
+       {
+        "term": "Tensor Network",
+        "aliases": [
+         "TNT",
+         "Tensor Network Theory"
+        ],
+        "definition": "A mathematical representation used to describe multi-partite quantum states."
+       },
+       {
+        "term": "Reservoir Computing",
+        "aliases": [
+         "RNN",
+         "Recurrent Neural Network"
+        ],
+        "definition": "A type of artificial neural network where the output depends on the entire history of inputs."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 65.4,
+     "tokens": 271,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.765
+    }
+   }
+  },
+  {
+   "id": "a9d8b0dc3c6a735a",
+   "title": "Path Grammars: Separating Surface Order from Structure in Incremental Syntax",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06231v1",
+   "api": {
+    "headline": "Path Grammars: Separating Surface Order from Structure in Incremental Syntax",
+    "tldr": "The paper introduces Path Grammars, a stack‑controlled rewriting system that models incremental human sentence processing while preserving context‑free properties, and shows how extending it yields mildly context‑sensitive languages like linear indexed languages.",
+    "key_points": [
+     "Path Grammars derive exactly the unlabelled derivation trees of context‑free grammars.",
+     "A control stack enforces left‑to‑right surface order while maintaining a partial tree.",
+     "Extending with slashed categories and LINK structures adds syntactic richness without losing polynomial‑time recognisability.",
+     "When slashed categories carry a filler stack, the formalism captures linear indexed languages and cross‑serial dependencies (e.g., Swiss German)."
+    ],
+    "why_it_matters": "It provides a formal model that aligns computational parsing with the incremental nature of human language processing, bridging a gap between linguistic theory and efficient parsing algorithms, and offers a foundation for building more human‑like NLP systems.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 24.7,
+     "tokens": 291,
+     "tokens_per_second": 11.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Path Grammars: A New Framework for Phrase-Structure Grammar\",\n        \"tldr\": \"A family of rewriting systems in which derivations follow a stack-controlled path traversing a phrase-structure tree from left to right.\",\n        \"key_points\": [\"Phrase-structure grammar\", \"Rewriting systems\", \"Stack-controlled path traversal\"],\n        \"why_it_matters\": \"This paper",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Path Grammars: A Family of Rewriting Systems for Incremental Syntax",
+      "tldr": "Researchers introduced Path Grammars, a novel approach to syntax that separates surface order from structural rules.",
+      "key_points": [
+       "Path Grammars separate surface order from structural rules in incremental syntax.",
+       "They use a stack-controlled path traversal through a phrase-structure tree."
+      ],
+      "why_it_matters": "This innovation could revolutionize how natural language processing models handle syntax, potentially leading to more accurate and efficient language understanding.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "path grammars",
+       "incremental syntax",
+       "phrase-structure grammar"
+      ],
+      "concepts": [
+       {
+        "term": "Path Grammars",
+        "aliases": [
+         "Path Grammars"
+        ],
+        "definition": "A family of rewriting systems where derivations follow a stack-controlled path traversing a phrase-structure tree from left to right."
+       },
+       {
+        "term": "Incremental Syntax",
+        "aliases": [
+         "Incremental Syntax"
+        ],
+        "definition": "The process of deriving a sentence based on its surface form rather than its internal structure."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 62.7,
+     "tokens": 262,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.543
+    }
+   }
+  },
+  {
+   "id": "e9b8ce78e6e1abce",
+   "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06111v1",
+   "api": {
+    "headline": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+    "tldr": "StyleWarp introduces a two‑stage framework that aligns sparse gait cycles with a learned phase warp and uses a reinforcement‑learning policy to achieve stylized, velocity‑controllable locomotion across diverse robot morphologies.",
+    "key_points": [
+     "Encoder‑decoder gait model jointly learns a phase‑warp to align sparse gait cycles and contact timings.",
+     "RL policy conditioned on the model's latent code tracks the generated kinematic references.",
+     "Outperforms motion blending and adversarial imitation learning in both simulation and real‑world tests on three robot morphologies.",
+     "Demonstrates stylized, velocity‑controllable locomotion on a simulated humanoid using only a few gait cycles from the 100STYLE dataset."
+    ],
+    "why_it_matters": "Enables animators to create believable, stylized robot motion with precise speed control using minimal data, advancing the practicality of robot animation and control in both research and industry applications.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 23.8,
+     "tokens": 286,
+     "tokens_per_second": 12.0,
+     "raw": "```json\n[\n    {\n        \"headline\": \"StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion\",\n        \"tldr\": \"A two-stage framework for realistic, velocity-controlled robot locomotion using phase alignment.\",\n        \"key_points\": [\n            \"Encoder-decoder gait model\",\n            \"Phase warp\",\n            \"Reinforcement learning\",\n            \"Stylized, ve",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+      "tldr": "A new approach called StyleWarp improves robotic locomotion by aligning gait models with phase warps, enabling more realistic and controllable movements.",
+      "key_points": [
+       "Phase-aligned gait models improve robotic locomotion",
+       "Preserves artistic style while achieving velocity control",
+       "Two-stage framework combining encoder-decoder gait model and RL policy"
+      ],
+      "why_it_matters": "This approach enhances the realism and controllability of robotic locomotion, which has applications in various fields such as robotics, animation, and virtual reality.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "robotics",
+       "gait modeling",
+       "velocity control"
+      ],
+      "concepts": [
+       {
+        "term": "Phase-alignment",
+        "aliases": [
+         "phase alignment",
+         "phase warping"
+        ],
+        "definition": "Aligning gait models based on phase information to ensure consistency between different frames."
+       },
+       {
+        "term": "Gait models",
+        "aliases": [
+         "motion models",
+         "kinematic models"
+        ],
+        "definition": "Models used to predict the movement of a robot or character."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 70.1,
+     "tokens": 289,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.791
+    }
+   }
+  },
   {
    "id": "cb4782794f2ff0ad",
    "title": "AI is straining America’s open records systems",
