@@ -1,92 +1,92 @@
 {
- "key": "136cb0746459",
- "made": "2026-12-07T22:04:12+00:00",
- "latest_added": "2026-12-07T22:02:37.889124+00:00",
+ "key": "17c14636c9cd",
+ "made": "2026-12-08T07:52:24+00:00",
+ "latest_added": "2026-12-08T07:51:19.829001+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=a91fef57ab",
- "bytes": 521038,
- "duration": 125.58,
- "generate_seconds": 49.5,
+ "file": "briefing.m4a?v=c1bf272999",
+ "bytes": 589507,
+ "duration": 142.49,
+ "generate_seconds": 28.7,
  "cards": [
-  "aa094c6772274c77",
-  "ba2b6b4d30f112c8",
-  "233308607e43bb12",
-  "6f937e27cf650673",
-  "4118d8e52654a9b6"
+  "163b306f0809c168",
+  "f54128ca3bfc8923",
+  "dc2cc279532f4986",
+  "7c67a7bc43e11d4a",
+  "73a9fc6bae9e12a5"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Monday, December 7. Here are the top five stories.",
+   "text": "AI News Flashcards, Tuesday, December 8. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.02
+   "end": 4.89
   },
   {
    "story": 0,
-   "text": "Story one, from The Verge AI. OpenAI and Anthropic found 'weaknesses' in internet cryptography.",
-   "start": 5.77,
-   "end": 12.43
+   "text": "Story one, from The Decoder. G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident.",
+   "start": 5.64,
+   "end": 17.1
   },
   {
    "story": 0,
-   "text": "OpenAI and Anthropic independently discovered mathematical flaws in current internet cryptography, disclosed them to the US government, and urged faster adoption of post-quantum standards.",
-   "start": 12.73,
-   "end": 25.42
+   "text": "At GITEX AI Summit 2026, G42 CEO Peng Xiao warned that autonomous AI agents and recursive self-improvement pose severe risks and that binding global AI regulations are unlikely until a major cyber-or biotech disaster forces action, even as the UAE expands AI data-center capacity.",
+   "start": 17.4,
+   "end": 40.97
   },
   {
    "story": 1,
-   "text": "Story two, from HF Trending Models. Google releases MedGemma-2 E4B-it, an open any-to-any multimodal medical model on Hugging Face.",
-   "start": 26.17,
-   "end": 36.28
+   "text": "Story two, from NVIDIA. NVIDIA Open Models Invite Researchers to Break Ground Across Fields.",
+   "start": 41.72,
+   "end": 48.21
   },
   {
    "story": 1,
-   "text": "Google announced MedGemma-2, a pair of instruction-tuned multimodal models (4 B and 26 B Mixture-of-Experts) built on Gemma 4 for medical text and image tasks, with very long context windows and edge-to-server deployment options.",
-   "start": 36.58,
-   "end": 52.88
+   "text": "NVIDIA unveiled open-source Nemotron models at NeurIPS, including Nemotron-Cascade and Nemotron-Labs-Sigma, to accelerate research in reasoning, agents, and physical AI.",
+   "start": 48.51,
+   "end": 60.56
   },
   {
    "story": 2,
-   "text": "Story three, from AWS Machine Learning. How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore.",
-   "start": 53.63,
-   "end": 62.02
+   "text": "Story three, from arXiv. MiniMax-M4: Scaling Model Intelligence Under Compute Constraints.",
+   "start": 61.31,
+   "end": 67.88
   },
   {
    "story": 2,
-   "text": "Carbon Arc uses Amazon Bedrock AgentCore to automate data pipeline creation, cutting build time from 59 days to a few hours and reducing code writing to under 2% of the total.",
-   "start": 62.32,
-   "end": 75.41
+   "text": "MiniMax-M4 is an open-weight, multimodal Mixture-of-Experts model with 2.74 T parameters (66 B active per token) and a 1 M-token context window, designed for high compute efficiency across diverse accelerators using sparse attention, KV-offload to SSDs, and a scale-out-then-scale-in training strategy.",
+   "start": 68.18,
+   "end": 90.94
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. A Successor-Measure-Based Framework for Unsupervised RL.",
-   "start": 76.16,
-   "end": 81.73
+   "text": "Story four, from HF Daily Papers. Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "start": 91.69,
+   "end": 98.95
   },
   {
    "story": 3,
-   "text": "The paper proposes a unified successor-measure framework for unsupervised reinforcement learning, enabling comparison, analysis, and combination of existing paradigms and yielding new algorithms for both discrete and continuous tasks.",
-   "start": 82.03,
-   "end": 97.37
+   "text": "Vidu S3 introduces a suite of real-time 1080p video models powered by a mixture-of-experts backbone for avatar generation, video editing, and code-driven game rendering, with weights releasing on Hugging Face.",
+   "start": 99.25,
+   "end": 114.05
   },
   {
    "story": 4,
-   "text": "Story five, from The Decoder. Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out.",
-   "start": 98.12,
-   "end": 108.3
+   "text": "Story five, from arXiv. Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs.",
+   "start": 114.8,
+   "end": 121.84
   },
   {
    "story": 4,
-   "text": "Marc Ganzi warned that power shortages, not AI models, will limit AI growth, criticizing Germany's renewable mandate for data centers and warning of a looming US electricity shortfall.",
-   "start": 108.6,
-   "end": 121.16
+   "text": "The study shows that recursive self-correction abilities in frozen LLMs diminish after multimodal continual pretraining, supervised fine-tuning, and RL, and proposes a recursion-aware post-training method that restores some benefits.",
+   "start": 122.14,
+   "end": 138.08
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 121.91,
-   "end": 125.18
+   "start": 138.83,
+   "end": 142.09
   }
  ]
 }
