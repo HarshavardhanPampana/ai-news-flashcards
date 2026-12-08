@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-08T07:51:31+00:00",
+   "collected": 315,
+   "after_fuzzy": 129,
+   "after_semantic": 128,
+   "fuzzy_removed": 186,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 36,
+   "points_checked": 145,
+   "points_dropped": 8,
+   "llm_calls": 41,
+   "llm_tokens": 59202,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 495,
+   "ml": true
+  },
+  {
    "time": "2026-12-07T22:02:48+00:00",
    "collected": 312,
    "after_fuzzy": 120,
@@ -504,26 +526,32 @@
    "ml": true
   }
  ],
- "updated": "2026-12-07T22:02:48+00:00",
+ "updated": "2026-12-08T07:51:31+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.795,
-   "baseline_majority": 0.554,
-   "n_train": 779,
-   "n_test": 195,
+   "accuracy": 0.805,
+   "baseline_majority": 0.545,
+   "n_train": 800,
+   "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.759,
-   "baseline_majority": 0.621,
-   "n_train": 779,
-   "n_test": 195,
-   "params": 49796,
-   "within_1_star": 0.99
+   "accuracy": 0.835,
+   "baseline_majority": 0.66,
+   "n_train": 800,
+   "n_test": 200,
+   "params": 49925,
+   "within_1_star": 0.995
   }
  },
  "semantic_examples": [
+  {
+   "new": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model trending on Hugging Face",
+   "similarity": 0.805,
+   "source": "The Decoder"
+  },
   {
    "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -589,24 +617,18 @@
    "matches": "DoorDash systems were hacked using ‘automated AI tools’",
    "similarity": 0.875,
    "source": "The Decoder"
-  },
-  {
-   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "similarity": 0.87,
-   "source": "Wired AI"
   }
  ],
  "agreement": {
-  "cards": 694,
-  "category": 0.707,
-  "importance_exact": 0.726,
+  "cards": 734,
+  "category": 0.704,
+  "importance_exact": 0.718,
   "importance_within_1": 0.97
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.118,
-  "mean_score": 0.121,
+  "hype_share": 0.112,
+  "mean_score": 0.116,
   "by_source": [
    {
     "source": "Wired AI",
@@ -616,27 +638,21 @@
    },
    {
     "source": "Google AI",
-    "cards": 8,
-    "mean": 0.386,
-    "hype_share": 0.5
+    "cards": 7,
+    "mean": 0.347,
+    "hype_share": 0.429
    },
    {
     "source": "The Verge AI",
-    "cards": 48,
-    "mean": 0.328,
-    "hype_share": 0.312
+    "cards": 41,
+    "mean": 0.321,
+    "hype_share": 0.293
    },
    {
     "source": "The Guardian AI",
-    "cards": 31,
-    "mean": 0.296,
-    "hype_share": 0.323
-   },
-   {
-    "source": "The Decoder",
-    "cards": 27,
-    "mean": 0.264,
-    "hype_share": 0.259
+    "cards": 35,
+    "mean": 0.279,
+    "hype_share": 0.314
    },
    {
     "source": "MIT Technology Review AI",
@@ -645,40 +661,40 @@
     "hype_share": 0.273
    },
    {
+    "source": "The Decoder",
+    "cards": 29,
+    "mean": 0.246,
+    "hype_share": 0.241
+   },
+   {
     "source": "IEEE Spectrum AI",
-    "cards": 5,
-    "mean": 0.264,
-    "hype_share": 0.2
+    "cards": 6,
+    "mean": 0.22,
+    "hype_share": 0.167
    },
    {
     "source": "TechCrunch AI",
-    "cards": 103,
-    "mean": 0.192,
-    "hype_share": 0.184
+    "cards": 95,
+    "mean": 0.197,
+    "hype_share": 0.189
    },
    {
     "source": "Ars Technica AI",
-    "cards": 31,
-    "mean": 0.168,
-    "hype_share": 0.161
+    "cards": 33,
+    "mean": 0.188,
+    "hype_share": 0.182
    },
    {
     "source": "OpenAI",
-    "cards": 23,
-    "mean": 0.147,
-    "hype_share": 0.174
+    "cards": 22,
+    "mean": 0.154,
+    "hype_share": 0.182
    },
    {
     "source": "Hacker News",
     "cards": 63,
     "mean": 0.133,
     "hype_share": 0.127
-   },
-   {
-    "source": "NVIDIA",
-    "cards": 21,
-    "mean": 0.1,
-    "hype_share": 0.095
    },
    {
     "source": "BAIR Blog",
@@ -694,26 +710,32 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 347,
-    "mean": 0.062,
-    "hype_share": 0.058
+    "cards": 345,
+    "mean": 0.059,
+    "hype_share": 0.052
    },
    {
     "source": "arXiv",
-    "cards": 169,
+    "cards": 171,
     "mean": 0.051,
     "hype_share": 0.047
    },
    {
+    "source": "NVIDIA",
+    "cards": 22,
+    "mean": 0.05,
+    "hype_share": 0.045
+   },
+   {
     "source": "Hugging Face Blog",
-    "cards": 25,
-    "mean": 0.044,
-    "hype_share": 0.04
+    "cards": 24,
+    "mean": 0.046,
+    "hype_share": 0.042
    },
    {
     "source": "HF Trending Models",
-    "cards": 6,
-    "mean": 0.031,
+    "cards": 7,
+    "mean": 0.027,
     "hype_share": 0.0
    },
    {
@@ -754,15 +776,15 @@
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 11,
+    "cards": 18,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 509,
-   "mean_title": 0.13,
-   "mean_headline": 0.121,
+   "cards": 549,
+   "mean_title": 0.128,
+   "mean_headline": 0.12,
    "llm_calmer": 0.157
   }
  }
