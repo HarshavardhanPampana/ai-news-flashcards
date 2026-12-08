@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-08T20:36:15+00:00",
+   "collected": 329,
+   "after_fuzzy": 161,
+   "after_semantic": 157,
+   "fuzzy_removed": 168,
+   "semantic_removed": 4,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 2,
+   "fulltext": 27,
+   "points_checked": 112,
+   "points_dropped": 17,
+   "llm_calls": 41,
+   "llm_tokens": 51733,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 499,
+   "ml": true
+  },
+  {
    "time": "2026-12-08T07:51:31+00:00",
    "collected": 315,
    "after_fuzzy": 129,
@@ -526,26 +548,50 @@
    "ml": true
   }
  ],
- "updated": "2026-12-08T07:51:31+00:00",
+ "updated": "2026-12-08T20:36:15+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.805,
+   "accuracy": 0.76,
    "baseline_majority": 0.545,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.835,
-   "baseline_majority": 0.66,
+   "accuracy": 0.785,
+   "baseline_majority": 0.705,
    "n_train": 800,
    "n_test": 200,
    "params": 49925,
-   "within_1_star": 0.995
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+   "matches": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "similarity": 0.821,
+   "source": "The Decoder"
+  },
+  {
+   "new": "New York Times sues SpaceX over Grok copyright infringement",
+   "matches": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "similarity": 0.922,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+   "matches": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "similarity": 0.816,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model",
+   "similarity": 0.839,
+   "source": "The Decoder"
+  },
   {
    "new": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
    "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model trending on Hugging Face",
@@ -593,42 +639,18 @@
    "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
    "similarity": 0.808,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
-   "similarity": 0.875,
-   "source": "The Decoder"
-  },
-  {
-   "new": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "matches": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "similarity": 0.87,
-   "source": "Wired AI"
-  },
-  {
-   "new": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
-   "matches": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-   "similarity": 0.829,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
-   "similarity": 0.875,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
-  "cards": 734,
-  "category": 0.704,
-  "importance_exact": 0.718,
+  "cards": 774,
+  "category": 0.703,
+  "importance_exact": 0.714,
   "importance_within_1": 0.97
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.112,
-  "mean_score": 0.116,
+  "hype_share": 0.12,
+  "mean_score": 0.123,
   "by_source": [
    {
     "source": "Wired AI",
@@ -638,15 +660,21 @@
    },
    {
     "source": "Google AI",
-    "cards": 7,
-    "mean": 0.347,
-    "hype_share": 0.429
+    "cards": 9,
+    "mean": 0.402,
+    "hype_share": 0.444
    },
    {
     "source": "The Verge AI",
-    "cards": 41,
-    "mean": 0.321,
-    "hype_share": 0.293
+    "cards": 45,
+    "mean": 0.329,
+    "hype_share": 0.311
+   },
+   {
+    "source": "MIT Technology Review AI",
+    "cards": 23,
+    "mean": 0.296,
+    "hype_share": 0.304
    },
    {
     "source": "The Guardian AI",
@@ -655,16 +683,10 @@
     "hype_share": 0.314
    },
    {
-    "source": "MIT Technology Review AI",
-    "cards": 22,
-    "mean": 0.264,
-    "hype_share": 0.273
-   },
-   {
     "source": "The Decoder",
-    "cards": 29,
-    "mean": 0.246,
-    "hype_share": 0.241
+    "cards": 30,
+    "mean": 0.27,
+    "hype_share": 0.267
    },
    {
     "source": "IEEE Spectrum AI",
@@ -674,15 +696,21 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 95,
-    "mean": 0.197,
-    "hype_share": 0.189
+    "cards": 100,
+    "mean": 0.212,
+    "hype_share": 0.2
    },
    {
     "source": "Ars Technica AI",
-    "cards": 33,
-    "mean": 0.188,
-    "hype_share": 0.182
+    "cards": 36,
+    "mean": 0.173,
+    "hype_share": 0.167
+   },
+   {
+    "source": "Google DeepMind",
+    "cards": 6,
+    "mean": 0.163,
+    "hype_share": 0.167
    },
    {
     "source": "OpenAI",
@@ -692,9 +720,9 @@
    },
    {
     "source": "Hacker News",
-    "cards": 63,
-    "mean": 0.133,
-    "hype_share": 0.127
+    "cards": 64,
+    "mean": 0.14,
+    "hype_share": 0.141
    },
    {
     "source": "BAIR Blog",
@@ -710,38 +738,32 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 345,
-    "mean": 0.059,
-    "hype_share": 0.052
+    "cards": 322,
+    "mean": 0.058,
+    "hype_share": 0.053
    },
    {
     "source": "arXiv",
-    "cards": 171,
-    "mean": 0.051,
-    "hype_share": 0.047
+    "cards": 174,
+    "mean": 0.05,
+    "hype_share": 0.046
    },
    {
     "source": "NVIDIA",
-    "cards": 22,
-    "mean": 0.05,
-    "hype_share": 0.045
+    "cards": 23,
+    "mean": 0.048,
+    "hype_share": 0.043
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 24,
-    "mean": 0.046,
-    "hype_share": 0.042
+    "cards": 25,
+    "mean": 0.044,
+    "hype_share": 0.04
    },
    {
     "source": "HF Trending Models",
     "cards": 7,
     "mean": 0.027,
-    "hype_share": 0.0
-   },
-   {
-    "source": "Google DeepMind",
-    "cards": 5,
-    "mean": 0.011,
     "hype_share": 0.0
    },
    {
@@ -782,10 +804,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 549,
-   "mean_title": 0.128,
-   "mean_headline": 0.12,
-   "llm_calmer": 0.157
+   "cards": 589,
+   "mean_title": 0.136,
+   "mean_headline": 0.127,
+   "llm_calmer": 0.158
   }
  }
 }
