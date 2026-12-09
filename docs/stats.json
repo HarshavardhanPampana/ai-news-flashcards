@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-09T05:55:10+00:00",
+   "collected": 332,
+   "after_fuzzy": 154,
+   "after_semantic": 150,
+   "fuzzy_removed": 178,
+   "semantic_removed": 4,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 28,
+   "points_checked": 120,
+   "points_dropped": 9,
+   "llm_calls": 41,
+   "llm_tokens": 54826,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 498,
+   "ml": true
+  },
+  {
    "time": "2026-12-08T20:36:15+00:00",
    "collected": 329,
    "after_fuzzy": 161,
@@ -548,26 +570,50 @@
    "ml": true
   }
  ],
- "updated": "2026-12-08T20:36:15+00:00",
+ "updated": "2026-12-09T05:55:10+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.76,
-   "baseline_majority": 0.545,
+   "accuracy": 0.725,
+   "baseline_majority": 0.525,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.785,
-   "baseline_majority": 0.705,
+   "accuracy": 0.7,
+   "baseline_majority": 0.635,
    "n_train": 800,
    "n_test": 200,
    "params": 49925,
-   "within_1_star": 0.985
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "matches": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "similarity": 0.852,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "New York Times sues SpaceX over Grok copyright infringement",
+   "matches": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "similarity": 0.922,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "matches": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "similarity": 0.817,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model",
+   "similarity": 0.839,
+   "source": "The Decoder"
+  },
   {
    "new": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
    "matches": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -615,60 +661,36 @@
    "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
    "similarity": 0.819,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
-   "similarity": 0.875,
-   "source": "The Decoder"
-  },
-  {
-   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "similarity": 0.819,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "matches": "DoorDash systems were hacked using ‘automated AI tools’",
-   "similarity": 0.875,
-   "source": "The Decoder"
-  },
-  {
-   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "similarity": 0.808,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
-  "cards": 774,
-  "category": 0.703,
-  "importance_exact": 0.714,
-  "importance_within_1": 0.97
+  "cards": 814,
+  "category": 0.705,
+  "importance_exact": 0.713,
+  "importance_within_1": 0.969
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.12,
-  "mean_score": 0.123,
+  "hype_share": 0.117,
+  "mean_score": 0.121,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 13,
-    "mean": 0.468,
-    "hype_share": 0.462
+    "cards": 15,
+    "mean": 0.473,
+    "hype_share": 0.467
    },
    {
     "source": "Google AI",
-    "cards": 9,
-    "mean": 0.402,
-    "hype_share": 0.444
+    "cards": 8,
+    "mean": 0.382,
+    "hype_share": 0.375
    },
    {
     "source": "The Verge AI",
-    "cards": 45,
-    "mean": 0.329,
-    "hype_share": 0.311
+    "cards": 40,
+    "mean": 0.304,
+    "hype_share": 0.3
    },
    {
     "source": "MIT Technology Review AI",
@@ -678,15 +700,15 @@
    },
    {
     "source": "The Guardian AI",
-    "cards": 35,
-    "mean": 0.279,
-    "hype_share": 0.314
+    "cards": 39,
+    "mean": 0.293,
+    "hype_share": 0.308
    },
    {
     "source": "The Decoder",
-    "cards": 30,
-    "mean": 0.27,
-    "hype_share": 0.267
+    "cards": 34,
+    "mean": 0.238,
+    "hype_share": 0.235
    },
    {
     "source": "IEEE Spectrum AI",
@@ -696,9 +718,9 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 100,
-    "mean": 0.212,
-    "hype_share": 0.2
+    "cards": 97,
+    "mean": 0.215,
+    "hype_share": 0.206
    },
    {
     "source": "Ars Technica AI",
@@ -714,15 +736,15 @@
    },
    {
     "source": "OpenAI",
-    "cards": 22,
-    "mean": 0.154,
-    "hype_share": 0.182
+    "cards": 21,
+    "mean": 0.16,
+    "hype_share": 0.19
    },
    {
     "source": "Hacker News",
-    "cards": 64,
-    "mean": 0.14,
-    "hype_share": 0.141
+    "cards": 61,
+    "mean": 0.132,
+    "hype_share": 0.131
    },
    {
     "source": "BAIR Blog",
@@ -732,19 +754,19 @@
    },
    {
     "source": "Politico Europe Tech",
-    "cards": 12,
-    "mean": 0.078,
-    "hype_share": 0.083
+    "cards": 13,
+    "mean": 0.072,
+    "hype_share": 0.077
    },
    {
     "source": "HF Daily Papers",
-    "cards": 322,
-    "mean": 0.058,
-    "hype_share": 0.053
+    "cards": 320,
+    "mean": 0.055,
+    "hype_share": 0.05
    },
    {
     "source": "arXiv",
-    "cards": 174,
+    "cards": 175,
     "mean": 0.05,
     "hype_share": 0.046
    },
@@ -756,20 +778,26 @@
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 25,
-    "mean": 0.044,
-    "hype_share": 0.04
+    "cards": 24,
+    "mean": 0.046,
+    "hype_share": 0.042
    },
    {
     "source": "HF Trending Models",
-    "cards": 7,
-    "mean": 0.027,
+    "cards": 8,
+    "mean": 0.04,
     "hype_share": 0.0
    },
    {
     "source": "Meta Engineering (ML)",
     "cards": 3,
     "mean": 0.009,
+    "hype_share": 0.0
+   },
+   {
+    "source": "Google Research",
+    "cards": 5,
+    "mean": 0.001,
     "hype_share": 0.0
    },
    {
@@ -785,12 +813,6 @@
     "hype_share": 0.0
    },
    {
-    "source": "Google Research",
-    "cards": 4,
-    "mean": 0.001,
-    "hype_share": 0.0
-   },
-   {
     "source": "Microsoft Research",
     "cards": 1,
     "mean": 0.001,
@@ -798,16 +820,16 @@
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 18,
+    "cards": 20,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 589,
-   "mean_title": 0.136,
+   "cards": 629,
+   "mean_title": 0.135,
    "mean_headline": 0.127,
-   "llm_calmer": 0.158
+   "llm_calmer": 0.159
   }
  }
 }
