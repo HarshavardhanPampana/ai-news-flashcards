@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-09T21:07:27+00:00",
+   "collected": 342,
+   "after_fuzzy": 156,
+   "after_semantic": 152,
+   "fuzzy_removed": 186,
+   "semantic_removed": 4,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 29,
+   "points_checked": 123,
+   "points_dropped": 10,
+   "llm_calls": 41,
+   "llm_tokens": 53736,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 493,
+   "ml": true
+  },
+  {
    "time": "2026-12-09T05:55:10+00:00",
    "collected": 332,
    "after_fuzzy": 154,
@@ -570,26 +592,50 @@
    "ml": true
   }
  ],
- "updated": "2026-12-09T05:55:10+00:00",
+ "updated": "2026-12-09T21:07:27+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.725,
-   "baseline_majority": 0.525,
+   "accuracy": 0.775,
+   "baseline_majority": 0.52,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.7,
-   "baseline_majority": 0.635,
+   "accuracy": 0.765,
+   "baseline_majority": 0.66,
    "n_train": 800,
    "n_test": 200,
    "params": 49925,
-   "within_1_star": 0.99
+   "within_1_star": 0.98
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google is rolling out its Gemini AI agent for work",
+   "matches": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+   "similarity": 0.836,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "matches": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "similarity": 0.852,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "matches": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "similarity": 0.817,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "matches": "Enable safe agentic payments through your agent with AgentCore payments",
+   "similarity": 0.88,
+   "source": "AWS Machine Learning"
+  },
   {
    "new": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "matches": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -637,42 +683,18 @@
    "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model",
    "similarity": 0.839,
    "source": "The Decoder"
-  },
-  {
-   "new": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "matches": "CohereLabs releases cohere-transcribe-2.0, an open automatic speech recognition model trending on Hugging Face",
-   "similarity": 0.805,
-   "source": "The Decoder"
-  },
-  {
-   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "similarity": 0.819,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "similarity": 0.819,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "matches": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "similarity": 0.819,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
-  "cards": 814,
-  "category": 0.705,
-  "importance_exact": 0.713,
-  "importance_within_1": 0.969
+  "cards": 854,
+  "category": 0.699,
+  "importance_exact": 0.714,
+  "importance_within_1": 0.97
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.117,
-  "mean_score": 0.121,
+  "hype_share": 0.124,
+  "mean_score": 0.128,
   "by_source": [
    {
     "source": "Wired AI",
@@ -682,9 +704,15 @@
    },
    {
     "source": "Google AI",
-    "cards": 8,
-    "mean": 0.382,
-    "hype_share": 0.375
+    "cards": 9,
+    "mean": 0.45,
+    "hype_share": 0.444
+   },
+   {
+    "source": "MIT Technology Review AI",
+    "cards": 25,
+    "mean": 0.309,
+    "hype_share": 0.32
    },
    {
     "source": "The Verge AI",
@@ -693,22 +721,28 @@
     "hype_share": 0.3
    },
    {
-    "source": "MIT Technology Review AI",
-    "cards": 23,
-    "mean": 0.296,
-    "hype_share": 0.304
-   },
-   {
     "source": "The Guardian AI",
-    "cards": 39,
-    "mean": 0.293,
-    "hype_share": 0.308
+    "cards": 40,
+    "mean": 0.286,
+    "hype_share": 0.3
    },
    {
     "source": "The Decoder",
-    "cards": 34,
+    "cards": 38,
     "mean": 0.238,
-    "hype_share": 0.235
+    "hype_share": 0.237
+   },
+   {
+    "source": "Google DeepMind",
+    "cards": 4,
+    "mean": 0.238,
+    "hype_share": 0.25
+   },
+   {
+    "source": "TechCrunch AI",
+    "cards": 102,
+    "mean": 0.227,
+    "hype_share": 0.216
    },
    {
     "source": "IEEE Spectrum AI",
@@ -717,40 +751,34 @@
     "hype_share": 0.167
    },
    {
-    "source": "TechCrunch AI",
-    "cards": 97,
-    "mean": 0.215,
-    "hype_share": 0.206
-   },
-   {
     "source": "Ars Technica AI",
     "cards": 36,
     "mean": 0.173,
     "hype_share": 0.167
    },
    {
-    "source": "Google DeepMind",
-    "cards": 6,
-    "mean": 0.163,
-    "hype_share": 0.167
-   },
-   {
     "source": "OpenAI",
-    "cards": 21,
-    "mean": 0.16,
-    "hype_share": 0.19
+    "cards": 22,
+    "mean": 0.153,
+    "hype_share": 0.182
    },
    {
     "source": "Hacker News",
-    "cards": 61,
-    "mean": 0.132,
-    "hype_share": 0.131
+    "cards": 64,
+    "mean": 0.142,
+    "hype_share": 0.141
    },
    {
     "source": "BAIR Blog",
     "cards": 14,
     "mean": 0.091,
     "hype_share": 0.071
+   },
+   {
+    "source": "Hugging Face Blog",
+    "cards": 26,
+    "mean": 0.079,
+    "hype_share": 0.077
    },
    {
     "source": "Politico Europe Tech",
@@ -760,27 +788,21 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 320,
-    "mean": 0.055,
-    "hype_share": 0.05
+    "cards": 302,
+    "mean": 0.058,
+    "hype_share": 0.053
    },
    {
     "source": "arXiv",
-    "cards": 175,
+    "cards": 176,
     "mean": 0.05,
-    "hype_share": 0.046
+    "hype_share": 0.045
    },
    {
     "source": "NVIDIA",
     "cards": 23,
     "mean": 0.048,
     "hype_share": 0.043
-   },
-   {
-    "source": "Hugging Face Blog",
-    "cards": 24,
-    "mean": 0.046,
-    "hype_share": 0.042
    },
    {
     "source": "HF Trending Models",
@@ -826,10 +848,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 629,
-   "mean_title": 0.135,
-   "mean_headline": 0.127,
-   "llm_calmer": 0.159
+   "cards": 669,
+   "mean_title": 0.14,
+   "mean_headline": 0.133,
+   "llm_calmer": 0.16
   }
  }
 }
