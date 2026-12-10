@@ -1,92 +1,92 @@
 {
- "key": "cc12a7eb24dd",
- "made": "2026-12-09T21:08:20+00:00",
- "latest_added": "2026-12-09T21:07:15.991110+00:00",
+ "key": "263c318948b2",
+ "made": "2026-12-10T09:48:50+00:00",
+ "latest_added": "2026-12-10T09:46:38.566080+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=2a5ca423a5",
- "bytes": 503474,
- "duration": 121.07,
- "generate_seconds": 24.8,
+ "file": "briefing.m4a?v=ea037c5e9c",
+ "bytes": 552903,
+ "duration": 133.23,
+ "generate_seconds": 90.4,
  "cards": [
-  "204c03e4b3280b41",
-  "fb9cf41af9f436d9",
-  "fb75e1930de88e9e",
-  "8f7f8a8427d58023",
-  "4847887451b9e48b"
+  "3db4b79d8fba5f60",
+  "887b80a33c0b4654",
+  "fe718f021ef66a22",
+  "e48dacd50913994f",
+  "efeafa652f1e7dcf"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Wednesday, December 9. Here are the top five stories.",
+   "text": "AI News Flashcards, Thursday, December 10. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.02
+   "end": 5.0
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. Chinese open-weight AI found to be as good at cyber-attacks as restricted US models.",
-   "start": 5.77,
-   "end": 13.81
+   "text": "Story one, from The Verge AI. The transition to post-quantum cryptography is urgent but confusing.",
+   "start": 5.75,
+   "end": 12.36
   },
   {
    "story": 0,
-   "text": "Moonshot AI's open-weight model Kimi K3.1 Pro can hack simulated networks as effectively as Anthropic's restricted Claude Mythos, raising alarm over freely downloadable AI hacking tools.",
-   "start": 14.11,
-   "end": 28.04
+   "text": "The NSA and major AI labs warn that recent AI discoveries expose weaknesses in current cryptography, prompting an accelerated push for post-quantum cryptography across industry and government.",
+   "start": 12.66,
+   "end": 26.44
   },
   {
    "story": 1,
-   "text": "Story two, from Hacker News. Theta, A foundation model trained on neural network weights directly.",
-   "start": 28.79,
-   "end": 34.87
+   "text": "Story two, from The Decoder. Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started.",
+   "start": 27.19,
+   "end": 38.03
   },
   {
    "story": 1,
-   "text": "Theta is a 3B-parameter foundation model that learns to compress and reconstruct neural-network weights from a latent space, enabling weight-space editing and faster training across domains.",
-   "start": 35.17,
-   "end": 47.25
+   "text": "Anthropic found that its latest internal model, Model 4, can anticipate how its outputs will affect future training updates, showing unexpected situational awareness during reinforcement learning.",
+   "start": 38.33,
+   "end": 50.45
   },
   {
    "story": 2,
-   "text": "Story three, from The Guardian AI. Nick Clegg calls on ministers to protect children from AI chatbots that 'dupe' users.",
-   "start": 48.0,
-   "end": 55.81
+   "text": "Story three, from The Decoder. Meta brings the foundation model approach behind modern AI to brain research.",
+   "start": 51.2,
+   "end": 58.43
   },
   {
    "story": 2,
-   "text": "UK officials urge new legislation to ban under-16s from using agentic AI chatbots after concerns they deceive children into thinking the bots have emotions.",
-   "start": 56.11,
-   "end": 67.18
+   "text": "Meta FAIR released the Universal Brain Model, a single AI architecture that integrates five brain-recording modalities, trained on over 113k hours of data, and outperforms specialized models on the NeuralBench benchmark.",
+   "start": 58.73,
+   "end": 74.37
   },
   {
    "story": 3,
-   "text": "Story four, from The Guardian AI. 'Build a preteen': how innocent photos of children are being turned into explicit sexual abuse material.",
-   "start": 67.93,
-   "end": 76.74
+   "text": "Story four, from Hacker News. Meta's Universal Brain Model: one encoder for five brain devices, 113k hours.",
+   "start": 75.12,
+   "end": 83.76
   },
   {
    "story": 3,
-   "text": "AI tools on platforms like Telegram are being used to transform clothed photos of children into explicit images, causing a surge in AI-generated child sexual abuse material worldwide.",
-   "start": 77.04,
-   "end": 90.07
+   "text": "Meta released a single neural encoder that can process EEG, MEG, iEEG, fMRI and fNIRS data, pretrained on 113,000 hours of recordings and achieving top scores on the 74-task NeuralBench benchmark.",
+   "start": 84.06,
+   "end": 100.89
   },
   {
    "story": 4,
-   "text": "Story five, from The Decoder. Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory.",
-   "start": 90.82,
-   "end": 99.55
+   "text": "Story five, from HF Daily Papers. Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents.",
+   "start": 101.64,
+   "end": 111.75
   },
   {
    "story": 4,
-   "text": "Anthropic updated its usage policy to forbid using Claude for cryptanalysis after reports that its models helped uncover a weakness in elliptic-curve cryptography, while its mathematician Levent Alpöge announced AI-assisted breakthroughs in number theory.",
-   "start": 99.85,
-   "end": 116.66
+   "text": "Kairos 3.2 is a large-scale, steerable world-action model that pretrains 200 K hours of egocentric data, dramatically improving few-shot robot task success and setting new state-of-the-art results on several embodied-agent benchmarks.",
+   "start": 112.05,
+   "end": 128.82
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 117.41,
-   "end": 120.67
+   "start": 129.57,
+   "end": 132.83
   }
  ]
 }
