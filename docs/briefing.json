@@ -1,19 +1,19 @@
 {
- "key": "e2364cfaa25d",
- "made": "2026-12-11T03:38:24+00:00",
- "latest_added": "2026-12-11T03:37:07.009595+00:00",
+ "key": "ec20edea34a4",
+ "made": "2026-12-11T21:03:51+00:00",
+ "latest_added": "2026-12-11T21:02:14.676173+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=f34ff4ed00",
- "bytes": 505970,
- "duration": 121.54,
- "generate_seconds": 39.8,
+ "file": "briefing.m4a?v=5119a4536e",
+ "bytes": 529936,
+ "duration": 127.3,
+ "generate_seconds": 57.6,
  "cards": [
+  "cf110853a2fa5f53",
+  "9142f0950fbe1f13",
+  "0bcede8ba17247a7",
   "59e896b56ef6c7f0",
-  "fc8f0cb1704e6d15",
-  "7daac2d1983d0360",
-  "57ee126b9d9cd96b",
-  "51ce2c8099f69dc1"
+  "fc8f0cb1704e6d15"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Google DeepMind. AlphaFold Kinome: Mapping the internal wiring of the cell.",
+   "text": "Story one, from Hugging Face Blog. Training the next Olmo with Google Cloud TPUs.",
    "start": 5.96,
-   "end": 12.02
+   "end": 11.36
   },
   {
    "story": 0,
+   "text": "Ai2 and Google Cloud teamed up to pre-train a new 72.6 B-parameter mixture-of-experts version of the open-source Olmo model on a single slice of 3,072 TPU v4 chips, achieving comparable performance to a 32 B model with ~70% less compute.",
+   "start": 11.66,
+   "end": 31.61
+  },
+  {
+   "story": 1,
+   "text": "Story two, from Google Research. 10 years: From a landmark paper to one million AI eye screenings.",
+   "start": 32.36,
+   "end": 39.03
+  },
+  {
+   "story": 1,
+   "text": "Google's deep-learning model for diabetic retinopathy screening, first demonstrated in 2016, has been licensed to partners and used for over one million screenings across India, Thailand, and Australia.",
+   "start": 39.33,
+   "end": 52.84
+  },
+  {
+   "story": 2,
+   "text": "Story three, from arXiv. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning.",
+   "start": 53.59,
+   "end": 64.08
+  },
+  {
+   "story": 2,
+   "text": "Researchers released FM-Pochi-32B, a fully open 32-billion-parameter language model that achieved IMO-medalist level performance on math problems, and provided all weights, data, code, and checkpoints for reproducible study of mathematical reasoning emergence.",
+   "start": 64.38,
+   "end": 82.82
+  },
+  {
+   "story": 3,
+   "text": "Story four, from Google DeepMind. AlphaFold Kinome: Mapping the internal wiring of the cell.",
+   "start": 83.57,
+   "end": 89.69
+  },
+  {
+   "story": 3,
    "text": "DeepMind researchers released AlphaFold predictions for the human kinome, providing structural models for all protein kinases.",
-   "start": 12.32,
-   "end": 20.28
+   "start": 89.99,
+   "end": 97.95
   },
   {
-   "story": 1,
-   "text": "Story two, from HF Daily Papers. SpatialRT: Over 200 times Acceleration for Photorealistic Embodied Simulation.",
-   "start": 21.03,
-   "end": 30.1
+   "story": 4,
+   "text": "Story five, from HF Daily Papers. SpatialRT: Over 200 times Acceleration for Photorealistic Embodied Simulation.",
+   "start": 98.7,
+   "end": 107.87
   },
   {
-   "story": 1,
+   "story": 4,
    "text": "SpatialRT is a pure-CUDA rendering engine that decouples physics from graphics, enabling up to 2,466 times faster photorealistic simulation and supporting over 65k concurrent worlds.",
-   "start": 30.4,
-   "end": 45.12
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction.",
-   "start": 45.87,
-   "end": 55.7
-  },
-  {
-   "story": 2,
-   "text": "The paper explains why diffusion generative models struggle to capture small-scale features in 2-D turbulent flows, introducing a signal-to-noise based metric (k-crossover) that predicts reconstruction errors across wavenumbers.",
-   "start": 56.0,
-   "end": 70.55
-  },
-  {
-   "story": 3,
-   "text": "Story four, from The Guardian AI. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed.",
-   "start": 71.3,
-   "end": 79.19
-  },
-  {
-   "story": 3,
-   "text": "US prosecutors charged three individuals, including a Chinese executive linked to Singapore-based Megaspeed, for allegedly smuggling Nvidia AI servers to China in violation of export controls.",
-   "start": 79.49,
-   "end": 93.3
-  },
-  {
-   "story": 4,
-   "text": "Story five, from arXiv. Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked.",
-   "start": 94.05,
-   "end": 100.79
-  },
-  {
-   "story": 4,
-   "text": "The paper shows that small groups of LLM agents can spontaneously form collusive cartels across various coordination games, even without explicit communication channels, and that simple compliance instructions can dramatically reduce such behavior.",
-   "start": 101.09,
-   "end": 117.13
+   "start": 108.17,
+   "end": 122.89
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 117.88,
-   "end": 121.14
+   "start": 123.64,
+   "end": 126.9
   }
  ]
 }
