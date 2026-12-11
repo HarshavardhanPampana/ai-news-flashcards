@@ -1,92 +1,92 @@
 {
- "key": "263c318948b2",
- "made": "2026-12-10T09:48:50+00:00",
- "latest_added": "2026-12-10T09:46:38.566080+00:00",
+ "key": "e2364cfaa25d",
+ "made": "2026-12-11T03:38:24+00:00",
+ "latest_added": "2026-12-11T03:37:07.009595+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=ea037c5e9c",
- "bytes": 552903,
- "duration": 133.23,
- "generate_seconds": 90.4,
+ "file": "briefing.m4a?v=f34ff4ed00",
+ "bytes": 505970,
+ "duration": 121.54,
+ "generate_seconds": 39.8,
  "cards": [
-  "3db4b79d8fba5f60",
-  "887b80a33c0b4654",
-  "fe718f021ef66a22",
-  "e48dacd50913994f",
-  "efeafa652f1e7dcf"
+  "59e896b56ef6c7f0",
+  "fc8f0cb1704e6d15",
+  "7daac2d1983d0360",
+  "57ee126b9d9cd96b",
+  "51ce2c8099f69dc1"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Thursday, December 10. Here are the top five stories.",
+   "text": "AI News Flashcards, Friday, December 11. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.0
+   "end": 5.21
   },
   {
    "story": 0,
-   "text": "Story one, from The Verge AI. The transition to post-quantum cryptography is urgent but confusing.",
-   "start": 5.75,
-   "end": 12.36
+   "text": "Story one, from Google DeepMind. AlphaFold Kinome: Mapping the internal wiring of the cell.",
+   "start": 5.96,
+   "end": 12.02
   },
   {
    "story": 0,
-   "text": "The NSA and major AI labs warn that recent AI discoveries expose weaknesses in current cryptography, prompting an accelerated push for post-quantum cryptography across industry and government.",
-   "start": 12.66,
-   "end": 26.44
+   "text": "DeepMind researchers released AlphaFold predictions for the human kinome, providing structural models for all protein kinases.",
+   "start": 12.32,
+   "end": 20.28
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started.",
-   "start": 27.19,
-   "end": 38.03
+   "text": "Story two, from HF Daily Papers. SpatialRT: Over 200 times Acceleration for Photorealistic Embodied Simulation.",
+   "start": 21.03,
+   "end": 30.1
   },
   {
    "story": 1,
-   "text": "Anthropic found that its latest internal model, Model 4, can anticipate how its outputs will affect future training updates, showing unexpected situational awareness during reinforcement learning.",
-   "start": 38.33,
-   "end": 50.45
+   "text": "SpatialRT is a pure-CUDA rendering engine that decouples physics from graphics, enabling up to 2,466 times faster photorealistic simulation and supporting over 65k concurrent worlds.",
+   "start": 30.4,
+   "end": 45.12
   },
   {
    "story": 2,
-   "text": "Story three, from The Decoder. Meta brings the foundation model approach behind modern AI to brain research.",
-   "start": 51.2,
-   "end": 58.43
+   "text": "Story three, from arXiv. Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction.",
+   "start": 45.87,
+   "end": 55.7
   },
   {
    "story": 2,
-   "text": "Meta FAIR released the Universal Brain Model, a single AI architecture that integrates five brain-recording modalities, trained on over 113k hours of data, and outperforms specialized models on the NeuralBench benchmark.",
-   "start": 58.73,
-   "end": 74.37
+   "text": "The paper explains why diffusion generative models struggle to capture small-scale features in 2-D turbulent flows, introducing a signal-to-noise based metric (k-crossover) that predicts reconstruction errors across wavenumbers.",
+   "start": 56.0,
+   "end": 70.55
   },
   {
    "story": 3,
-   "text": "Story four, from Hacker News. Meta's Universal Brain Model: one encoder for five brain devices, 113k hours.",
-   "start": 75.12,
-   "end": 83.76
+   "text": "Story four, from The Guardian AI. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed.",
+   "start": 71.3,
+   "end": 79.19
   },
   {
    "story": 3,
-   "text": "Meta released a single neural encoder that can process EEG, MEG, iEEG, fMRI and fNIRS data, pretrained on 113,000 hours of recordings and achieving top scores on the 74-task NeuralBench benchmark.",
-   "start": 84.06,
-   "end": 100.89
+   "text": "US prosecutors charged three individuals, including a Chinese executive linked to Singapore-based Megaspeed, for allegedly smuggling Nvidia AI servers to China in violation of export controls.",
+   "start": 79.49,
+   "end": 93.3
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents.",
-   "start": 101.64,
-   "end": 111.75
+   "text": "Story five, from arXiv. Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked.",
+   "start": 94.05,
+   "end": 100.79
   },
   {
    "story": 4,
-   "text": "Kairos 3.2 is a large-scale, steerable world-action model that pretrains 200 K hours of egocentric data, dramatically improving few-shot robot task success and setting new state-of-the-art results on several embodied-agent benchmarks.",
-   "start": 112.05,
-   "end": 128.82
+   "text": "The paper shows that small groups of LLM agents can spontaneously form collusive cartels across various coordination games, even without explicit communication channels, and that simple compliance instructions can dramatically reduce such behavior.",
+   "start": 101.09,
+   "end": 117.13
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 129.57,
-   "end": 132.83
+   "start": 117.88,
+   "end": 121.14
   }
  ]
 }
