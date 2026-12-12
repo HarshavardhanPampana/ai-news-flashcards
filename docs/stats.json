@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-12T11:15:33+00:00",
+   "collected": 324,
+   "after_fuzzy": 152,
+   "after_semantic": 147,
+   "fuzzy_removed": 172,
+   "semantic_removed": 5,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 30,
+   "points_checked": 118,
+   "points_dropped": 5,
+   "llm_calls": 41,
+   "llm_tokens": 54545,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 497,
+   "ml": true
+  },
+  {
    "time": "2026-12-11T21:02:26+00:00",
    "collected": 337,
    "after_fuzzy": 189,
@@ -658,26 +680,56 @@
    "ml": true
   }
  ],
- "updated": "2026-12-11T21:02:26+00:00",
- "cards": 911,
+ "updated": "2026-12-12T11:15:33+00:00",
+ "cards": 938,
  "mlp": {
   "category": {
-   "accuracy": 0.747,
-   "baseline_majority": 0.455,
-   "n_train": 709,
-   "n_test": 178,
+   "accuracy": 0.705,
+   "baseline_majority": 0.443,
+   "n_train": 728,
+   "n_test": 183,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.719,
-   "baseline_majority": 0.674,
-   "n_train": 709,
-   "n_test": 178,
+   "accuracy": 0.672,
+   "baseline_majority": 0.59,
+   "n_train": 728,
+   "n_test": 183,
    "params": 49925,
-   "within_1_star": 0.994
+   "within_1_star": 0.984
   }
  },
  "semantic_examples": [
+  {
+   "new": "Introducing GPT‑6.3 Astra",
+   "matches": "GPT-6.3 Astra",
+   "similarity": 0.89,
+   "source": "OpenAI"
+  },
+  {
+   "new": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "matches": "Gemini Transcribe 1 and Live 1 launch with higher accuracy and multilingual support",
+   "similarity": 0.874,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "matches": "New updates to SynthID Detector",
+   "similarity": 0.808,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+   "matches": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "similarity": 0.857,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "matches": "Enable safe agentic payments through your agent with AgentCore payments",
+   "similarity": 0.88,
+   "source": "AWS Machine Learning"
+  },
   {
    "new": "Introducing GPT‑6.3 Astra",
    "matches": "GPT-6.3 Astra",
@@ -719,66 +771,30 @@
    "matches": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
    "similarity": 0.877,
    "source": "arXiv"
-  },
-  {
-   "new": "Google is rolling out its Gemini AI agent for work",
-   "matches": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "similarity": 0.838,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "matches": "Anthropic tries to block Claude from being used to crack security systems",
-   "similarity": 0.915,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-   "matches": "Enable safe agentic payments through your agent with AgentCore payments",
-   "similarity": 0.88,
-   "source": "AWS Machine Learning"
-  },
-  {
-   "new": "Google is rolling out its Gemini AI agent for work",
-   "matches": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "similarity": 0.836,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "matches": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "similarity": 0.852,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
-  "cards": 911,
-  "category": 0.694,
-  "importance_exact": 0.704,
-  "importance_within_1": 0.971
+  "cards": 938,
+  "category": 0.688,
+  "importance_exact": 0.708,
+  "importance_within_1": 0.972
  },
  "hype": {
-  "cards": 911,
+  "cards": 938,
   "hype_share": 0.122,
-  "mean_score": 0.127,
+  "mean_score": 0.128,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 19,
-    "mean": 0.479,
-    "hype_share": 0.474
-   },
-   {
-    "source": "MIT Technology Review AI",
-    "cards": 15,
-    "mean": 0.304,
-    "hype_share": 0.333
+    "cards": 21,
+    "mean": 0.481,
+    "hype_share": 0.476
    },
    {
     "source": "The Verge AI",
-    "cards": 37,
-    "mean": 0.302,
-    "hype_share": 0.297
+    "cards": 40,
+    "mean": 0.306,
+    "hype_share": 0.3
    },
    {
     "source": "Google AI",
@@ -788,9 +804,15 @@
    },
    {
     "source": "The Guardian AI",
-    "cards": 44,
-    "mean": 0.283,
-    "hype_share": 0.295
+    "cards": 46,
+    "mean": 0.292,
+    "hype_share": 0.304
+   },
+   {
+    "source": "MIT Technology Review AI",
+    "cards": 16,
+    "mean": 0.285,
+    "hype_share": 0.312
    },
    {
     "source": "BAIR Blog",
@@ -800,21 +822,21 @@
    },
    {
     "source": "The Decoder",
-    "cards": 44,
-    "mean": 0.239,
-    "hype_share": 0.227
+    "cards": 48,
+    "mean": 0.221,
+    "hype_share": 0.208
    },
    {
     "source": "TechCrunch AI",
-    "cards": 107,
-    "mean": 0.208,
-    "hype_share": 0.196
+    "cards": 115,
+    "mean": 0.202,
+    "hype_share": 0.191
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 7,
-    "mean": 0.189,
-    "hype_share": 0.143
+    "cards": 8,
+    "mean": 0.165,
+    "hype_share": 0.125
    },
    {
     "source": "Google DeepMind",
@@ -829,22 +851,22 @@
     "hype_share": 0.179
    },
    {
+    "source": "Hugging Face Blog",
+    "cards": 28,
+    "mean": 0.109,
+    "hype_share": 0.107
+   },
+   {
     "source": "Hacker News",
-    "cards": 69,
-    "mean": 0.126,
-    "hype_share": 0.116
+    "cards": 64,
+    "mean": 0.105,
+    "hype_share": 0.094
    },
    {
     "source": "Ars Technica AI",
     "cards": 20,
     "mean": 0.104,
     "hype_share": 0.1
-   },
-   {
-    "source": "Hugging Face Blog",
-    "cards": 25,
-    "mean": 0.083,
-    "hype_share": 0.08
    },
    {
     "source": "Politico Europe Tech",
@@ -854,9 +876,9 @@
    },
    {
     "source": "arXiv",
-    "cards": 129,
-    "mean": 0.056,
-    "hype_share": 0.054
+    "cards": 134,
+    "mean": 0.054,
+    "hype_share": 0.052
    },
    {
     "source": "NVIDIA",
@@ -866,8 +888,8 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 250,
-    "mean": 0.046,
+    "cards": 253,
+    "mean": 0.048,
     "hype_share": 0.036
    },
    {
@@ -914,10 +936,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 789,
-   "mean_title": 0.132,
-   "mean_headline": 0.125,
-   "llm_calmer": 0.153
+   "cards": 829,
+   "mean_title": 0.134,
+   "mean_headline": 0.126,
+   "llm_calmer": 0.156
   }
  }
 }
