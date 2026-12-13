@@ -1,92 +1,92 @@
 {
- "key": "64b712106df8",
- "made": "2026-12-12T11:16:37+00:00",
- "latest_added": "2026-12-12T11:15:21.583176+00:00",
+ "key": "5e3cccb939ba",
+ "made": "2026-12-13T03:05:49+00:00",
+ "latest_added": "2026-12-13T03:04:16.936537+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=05dfe9b9ac",
- "bytes": 536269,
- "duration": 129.54,
- "generate_seconds": 41.2,
+ "file": "briefing.m4a?v=4aa1e9aa6b",
+ "bytes": 504040,
+ "duration": 121.99,
+ "generate_seconds": 56.0,
  "cards": [
-  "2334c301ae10cba8",
-  "179ed62c1c310dc1",
-  "c9066cbdc01608b9",
-  "485471e41fc548fa",
-  "3b535143f8aa33bc"
+  "704abe9d6f54f3ee",
+  "e00583a93afdb1ea",
+  "2153fe773f719a06",
+  "8133262b30a1c01c",
+  "59d26c23f9461262"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Saturday, December 12. Here are the top five stories.",
+   "text": "AI News Flashcards, Sunday, December 13. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.06
+   "end": 5.13
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. A reliable AI-powered Kaplan-Meier estimator.",
-   "start": 5.81,
-   "end": 10.68
+   "text": "Story one, from IEEE Spectrum AI. Humans Have Rights. Machines Do Not.",
+   "start": 5.88,
+   "end": 11.1
   },
   {
    "story": 0,
-   "text": "The paper introduces an AI-augmented Kaplan-Meier estimator that combines trial data with covariate information and machine-learning predictions to improve survival-function estimation and statistical power in clinical trials.",
-   "start": 10.98,
-   "end": 25.8
+   "text": "AI firms are arguing that chatbot outputs are protected speech to avoid liability, while courts reject these claims, highlighting a gap in law for AI-generated content and actions.",
+   "start": 11.4,
+   "end": 23.39
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models.",
-   "start": 26.55,
-   "end": 33.08
+   "text": "Story two, from The Decoder. Molmo 3 brings open-source 3D spatial understanding to compact vision models.",
+   "start": 24.14,
+   "end": 31.61
   },
   {
    "story": 1,
-   "text": "A new algorithm lets discrete diffusion models be fine-tuned using only black-box reward evaluations by alternating value estimation and model updates.",
-   "start": 33.38,
-   "end": 43.75
+   "text": "Allen Institute for AI released Molmo 3, a 4B/8B parameter open-source vision model that excels at estimating distances and spatial relationships, improving robot arm control and offering a DoPoints feature for step-by-step visual instructions.",
+   "start": 31.91,
+   "end": 49.6
   },
   {
    "story": 2,
-   "text": "Story three, from IEEE Spectrum AI. New Data Center Demos an Energy-Saving Mode.",
-   "start": 44.5,
-   "end": 50.6
+   "text": "Story three, from AWS Machine Learning. Jamf builds an agentic AI assistant with Amazon Bedrock AgentCore.",
+   "start": 50.35,
+   "end": 58.62
   },
   {
    "story": 2,
-   "text": "Nvidia and Emerald AI are building a 96-MW AI data center that can automatically reduce its power draw by throttling compute workloads when the grid is strained, aiming to make AI workloads more energy-flexible.",
-   "start": 50.9,
-   "end": 66.69
+   "text": "Jamf created a natural-language AI assistant for Apple device management using AWS serverless services and Amazon Bedrock AgentCore, cutting hours of admin work into a single query.",
+   "start": 58.92,
+   "end": 72.24
   },
   {
    "story": 3,
-   "text": "Story four, from The Guardian AI. Maryland declares state of emergency as cyber-attacks affect government websites across US.",
-   "start": 67.44,
-   "end": 76.08
+   "text": "Story four, from arXiv. Validating the Decision Basis of LLM Resume Screeners.",
+   "start": 72.99,
+   "end": 78.55
   },
   {
    "story": 3,
-   "text": "Maryland Governor Wes Moore declared a state of emergency after AI-assisted cyber-attacks forced the shutdown of the state's unemployment portal and other government sites, prompting deployment of National Guard cyber experts and calls for federal AI regulation.",
-   "start": 76.38,
-   "end": 93.36
+   "text": "The paper proposes a framework to measure how much each qualification on a resume influences an LLM's hiring score, revealing that models often ignore or even penalize improvements and treat similar qualifications inconsistently.",
+   "start": 78.85,
+   "end": 94.04
   },
   {
    "story": 4,
-   "text": "Story five, from Hugging Face Blog. Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations.",
-   "start": 94.11,
-   "end": 103.03
+   "text": "Story five, from The Decoder. OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds.",
+   "start": 94.79,
+   "end": 103.3
   },
   {
    "story": 4,
-   "text": "The European Commission released a standardized schema (EEE) and Evaluation Cards to make the details of harmful-manipulation benchmarks transparent and reproducible, covering 19 benchmarks across 10 risk scenarios and testing models like GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash.",
-   "start": 103.33,
-   "end": 125.13
+   "text": "A new arXiv study shows that OpenAI, Google, and Anthropic obtain most of their training data from a highly overlapping set of suppliers, raising systemic risk if those providers fail or supply bad data.",
+   "start": 103.6,
+   "end": 117.58
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 125.88,
-   "end": 129.14
+   "start": 118.33,
+   "end": 121.59
   }
  ]
 }
