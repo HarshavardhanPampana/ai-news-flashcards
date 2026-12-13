@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-13T17:51:39+00:00",
+   "collected": 295,
+   "after_fuzzy": 90,
+   "after_semantic": 88,
+   "fuzzy_removed": 205,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 33,
+   "points_checked": 134,
+   "points_dropped": 8,
+   "llm_calls": 41,
+   "llm_tokens": 57519,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-13T03:04:28+00:00",
    "collected": 308,
    "after_fuzzy": 122,
@@ -702,26 +724,38 @@
    "ml": true
   }
  ],
- "updated": "2026-12-13T03:04:28+00:00",
- "cards": 972,
+ "updated": "2026-12-13T17:51:39+00:00",
+ "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.75,
-   "baseline_majority": 0.441,
-   "n_train": 750,
-   "n_test": 188,
+   "accuracy": 0.764,
+   "baseline_majority": 0.436,
+   "n_train": 777,
+   "n_test": 195,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.729,
-   "baseline_majority": 0.681,
-   "n_train": 750,
-   "n_test": 188,
-   "params": 49925,
-   "within_1_star": 0.979
+   "accuracy": 0.728,
+   "baseline_majority": 0.667,
+   "n_train": 777,
+   "n_test": 195,
+   "params": 49796,
+   "within_1_star": 0.974
   }
  },
  "semantic_examples": [
+  {
+   "new": "Researchers derailed AI cyberattacks with video games",
+   "matches": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "similarity": 0.823,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "matches": "Enable safe agentic payments through your agent with AgentCore payments",
+   "similarity": 0.815,
+   "source": "AWS Machine Learning"
+  },
   {
    "new": "Introducing GPT‑6.3 Astra",
    "matches": "GPT-6.3 Astra",
@@ -781,36 +815,24 @@
    "matches": "Gemini Transcribe 1 and Live 1 launch with higher accuracy and multilingual support",
    "similarity": 0.874,
    "source": "The Decoder"
-  },
-  {
-   "new": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
-   "matches": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "similarity": 0.857,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-   "matches": "Enable safe agentic payments through your agent with AgentCore payments",
-   "similarity": 0.88,
-   "source": "AWS Machine Learning"
   }
  ],
  "agreement": {
-  "cards": 972,
-  "category": 0.692,
-  "importance_exact": 0.704,
-  "importance_within_1": 0.972
+  "cards": 1000,
+  "category": 0.697,
+  "importance_exact": 0.696,
+  "importance_within_1": 0.97
  },
  "hype": {
-  "cards": 972,
-  "hype_share": 0.118,
-  "mean_score": 0.124,
+  "cards": 1000,
+  "hype_share": 0.123,
+  "mean_score": 0.129,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 22,
-    "mean": 0.459,
-    "hype_share": 0.455
+    "cards": 26,
+    "mean": 0.465,
+    "hype_share": 0.462
    },
    {
     "source": "Google AI",
@@ -826,15 +848,15 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 43,
-    "mean": 0.28,
-    "hype_share": 0.279
+    "cards": 44,
+    "mean": 0.274,
+    "hype_share": 0.273
    },
    {
     "source": "The Guardian AI",
-    "cards": 52,
-    "mean": 0.259,
-    "hype_share": 0.269
+    "cards": 61,
+    "mean": 0.27,
+    "hype_share": 0.279
    },
    {
     "source": "BAIR Blog",
@@ -843,16 +865,16 @@
     "hype_share": 0.25
    },
    {
-    "source": "The Decoder",
-    "cards": 51,
-    "mean": 0.208,
-    "hype_share": 0.196
-   },
-   {
     "source": "TechCrunch AI",
     "cards": 116,
-    "mean": 0.201,
-    "hype_share": 0.19
+    "mean": 0.209,
+    "hype_share": 0.198
+   },
+   {
+    "source": "The Decoder",
+    "cards": 56,
+    "mean": 0.208,
+    "hype_share": 0.196
    },
    {
     "source": "Google DeepMind",
@@ -862,9 +884,9 @@
    },
    {
     "source": "OpenAI",
-    "cards": 28,
-    "mean": 0.156,
-    "hype_share": 0.179
+    "cards": 29,
+    "mean": 0.15,
+    "hype_share": 0.172
    },
    {
     "source": "IEEE Spectrum AI",
@@ -874,9 +896,9 @@
    },
    {
     "source": "Hacker News",
-    "cards": 61,
-    "mean": 0.11,
-    "hype_share": 0.098
+    "cards": 60,
+    "mean": 0.112,
+    "hype_share": 0.1
    },
    {
     "source": "Hugging Face Blog",
@@ -897,16 +919,16 @@
     "hype_share": 0.071
    },
    {
-    "source": "arXiv",
-    "cards": 139,
-    "mean": 0.053,
-    "hype_share": 0.05
-   },
-   {
     "source": "HF Daily Papers",
     "cards": 262,
+    "mean": 0.055,
+    "hype_share": 0.042
+   },
+   {
+    "source": "arXiv",
+    "cards": 145,
     "mean": 0.051,
-    "hype_share": 0.038
+    "hype_share": 0.048
    },
    {
     "source": "NVIDIA",
@@ -928,7 +950,7 @@
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 27,
+    "cards": 30,
     "mean": 0.004,
     "hype_share": 0.0
    },
@@ -958,10 +980,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 869,
-   "mean_title": 0.13,
-   "mean_headline": 0.123,
-   "llm_calmer": 0.159
+   "cards": 909,
+   "mean_title": 0.134,
+   "mean_headline": 0.127,
+   "llm_calmer": 0.158
   }
  }
 }
