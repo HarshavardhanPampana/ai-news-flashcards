@@ -1,98 +1,92 @@
 {
- "key": "649ce37fc45a",
- "made": "2026-12-13T17:52:23+00:00",
- "latest_added": "2026-12-13T17:51:28.185001+00:00",
+ "key": "7e46e91f3ba2",
+ "made": "2026-12-14T08:04:11+00:00",
+ "latest_added": "2026-12-14T08:03:07.032540+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=bdfa6cb16e",
- "bytes": 475437,
- "duration": 114.48,
- "generate_seconds": 21.2,
+ "file": "briefing.m4a?v=8c5d1cd506",
+ "bytes": 569717,
+ "duration": 137.29,
+ "generate_seconds": 27.2,
  "cards": [
-  "b2d30294be70d640",
-  "c9d045da766ff6f1",
-  "488e04c8a41835e4",
-  "ca8f811b58544f48",
-  "54204154201bc888"
+  "69faaf25ab1d8c6a",
+  "30e0c28c816b8c48",
+  "ecfc2e1d2206beb9",
+  "1f2c9c906954a2f5",
+  "56787ca6a85d158c"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Sunday, December 13. Here are the top five stories.",
+   "text": "AI News Flashcards, Monday, December 14. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.13
+   "end": 5.17
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. Britain's AI safety watchdog laid out its first playbook for frontier models.",
-   "start": 5.88,
-   "end": 12.73
+   "text": "Story one, from HF Daily Papers. OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling.",
+   "start": 5.92,
+   "end": 14.69
   },
   {
    "story": 0,
-   "text": "The AI Security Institute released draft technical guidelines for safely developing high-risk, frontier AI systems, covering monitoring, transparency, risk documentation, and executive responsibility.",
-   "start": 13.03,
-   "end": 26.74
+   "text": "OmniDiMM is a 1-billion-parameter foundation model that jointly learns from 1D text, 2D images, and diverse 3D data (meshes, NeRFs, Gaussian splats, voxels) using tokenizers that turn 3D representations into discrete tokens, enabling any-to-any multimodal generation and improved downstream 3D tasks.",
+   "start": 14.99,
+   "end": 38.18
   },
   {
    "story": 1,
-   "text": "Story two, from The Guardian AI. We can't let billionaire tech CEOs set the rules | Elizabeth Warren.",
-   "start": 27.49,
-   "end": 34.17
+   "text": "Story two, from The Guardian AI. 'Gambling with our survival': Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses.",
+   "start": 38.93,
+   "end": 49.51
   },
   {
    "story": 1,
-   "text": "Senator Elizabeth Warren warns that letting AI firms self-regulate poses national-security, economic, and safety risks, calling for government-led rules and export controls.",
-   "start": 34.47,
-   "end": 46.2
+   "text": "Australian Greens leader David Shoebridge urges the government to enact strict legislation banning recursive self-improvement in AI and to work with global partners on safeguards, warning that unchecked AI development threatens humanity's survival.",
+   "start": 49.81,
+   "end": 65.87
   },
   {
    "story": 2,
-   "text": "Story three, from The Guardian AI. AI risks need checking before tech is deployed, not after.",
-   "start": 46.95,
-   "end": 53.2
+   "text": "Story three, from HF Daily Papers. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence.",
+   "start": 66.62,
+   "end": 74.05
   },
   {
    "story": 2,
-   "text": "Experts call for pre-deployment safeguards and independent oversight for AI, similar to regulations for medicines, aviation, and nuclear tech.",
-   "start": 53.5,
-   "end": 62.98
+   "text": "An open-weight 560B Mixture-of-Experts model designed for medical reasoning, featuring 25B active parameters per token and a multi-stage training pipeline.",
+   "start": 74.35,
+   "end": 86.08
   },
   {
    "story": 3,
-   "text": "Story four, from The Guardian AI. The AI 'race' is pushing Australia into dangerous territory. We must slow down before it's too late.",
-   "start": 63.73,
-   "end": 72.67
+   "text": "Story four, from arXiv. CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs.",
+   "start": 86.83,
+   "end": 94.06
   },
   {
    "story": 3,
-   "text": "Experts warn that the rapid, unregulated development of frontier AI models threatens safety, sovereignty and social licence in Australia, urging a pause and global governance similar to nuclear regulation.",
-   "start": 72.97,
-   "end": 87.05
+   "text": "CoreEnt introduces a coreset-based method that learns fact representations and fuses saliency, informativeness, and complementarity using Bhattacharyya Distance to produce compact, semantically coherent entity summaries in knowledge graphs.",
+   "start": 94.36,
+   "end": 110.73
   },
   {
    "story": 4,
-   "text": "Story five, from The Verge AI. Elizabeth Warren is sharpening her knives for the AI industry.",
-   "start": 87.8,
-   "end": 93.9
+   "text": "Story five, from arXiv. TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection.",
+   "start": 111.48,
+   "end": 118.54
   },
   {
    "story": 4,
-   "text": "Sen.",
-   "start": 94.2,
-   "end": 94.88
-  },
-  {
-   "story": 4,
-   "text": "Elizabeth Warren, as incoming Senate Banking Committee chair, vows to pursue civil and criminal accountability for AI harms, push for a new AI regulator, ban self-improving models, and enforce antitrust rules on AI firms.",
-   "start": 95.18,
-   "end": 110.07
+   "text": "TRACER introduces a dual-stream architecture that jointly captures fine-grained and logical evidence to detect a wide range of image forgeries, achieving state-of-the-art accuracy and strong zero-shot performance.",
+   "start": 118.84,
+   "end": 132.87
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 110.82,
-   "end": 114.08
+   "start": 133.62,
+   "end": 136.89
   }
  ]
 }
