@@ -4,54 +4,1279 @@
   "Qwen/Qwen2.5-0.5B-Instruct",
   "Qwen/Qwen2.5-1.5B-Instruct"
  ],
- "updated": "2026-12-07T14:35:32Z",
+ "updated": "2026-12-14T20:23:20Z",
  "summary": {
   "Qwen/Qwen2.5-0.5B-Instruct": {
-   "n": 50,
-   "valid": 16,
-   "json_valid_rate": 0.32,
+   "n": 65,
+   "valid": 19,
+   "json_valid_rate": 0.292,
    "json_valid_ci": [
-    0.208,
-    0.458
+    0.196,
+    0.412
    ],
-   "avg_seconds": 35.1,
-   "avg_tokens_per_second": 9.2,
+   "avg_seconds": 33.4,
+   "avg_tokens_per_second": 9.9,
    "category_agreement": 0.0,
    "category_ci": [
     0.0,
-    0.194
+    0.168
    ],
-   "importance_within_1": 0.188,
+   "importance_within_1": 0.158,
    "importance_ci": [
-    0.066,
-    0.43
+    0.055,
+    0.376
    ],
-   "avg_tldr_similarity": 0.677
+   "avg_tldr_similarity": 0.67
   },
   "Qwen/Qwen2.5-1.5B-Instruct": {
-   "n": 45,
-   "valid": 44,
-   "json_valid_rate": 0.978,
+   "n": 60,
+   "valid": 59,
+   "json_valid_rate": 0.983,
    "json_valid_ci": [
-    0.884,
-    0.996
+    0.911,
+    0.997
    ],
-   "avg_seconds": 57.1,
-   "avg_tokens_per_second": 3.2,
-   "category_agreement": 0.409,
+   "avg_seconds": 57.3,
+   "avg_tokens_per_second": 3.5,
+   "category_agreement": 0.441,
    "category_ci": [
-    0.277,
-    0.556
+    0.322,
+    0.567
    ],
-   "importance_within_1": 0.636,
+   "importance_within_1": 0.695,
    "importance_ci": [
-    0.489,
-    0.762
+    0.569,
+    0.797
    ],
-   "avg_tldr_similarity": 0.732
+   "avg_tldr_similarity": 0.722
   }
  },
  "items": [
+  {
+   "id": "77edadc1211cf3ff",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "api": {
+    "headline": "OpenAI reportedly sees major revenue slowdown",
+    "tldr": "OpenAI missed most of its November revenue targets, indicating a significant slowdown.",
+    "key_points": [
+     "OpenAI missed revenue targets",
+     " slowdown reported for November",
+     "potential impact on AI investment climate"
+    ],
+    "why_it_matters": "Revenue performance of a leading AI lab signals market demand and can affect funding, hiring, and future research directions across the industry.",
+    "category": "other",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 23.0,
+     "tokens": 295,
+     "tokens_per_second": 12.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"OpenAI misses most of its revenue targets in November\",\n        \"tldr\": \"OpenAI reported missing most of its revenue targets in November, leading to a potential revenue slowdown.\",\n        \"key_points\": [\"Revenue Targets\", \"Missing\", \"Revenue Slowness\"],\n        \"why_it_matters\": \"This news highlights a potential revenue shortfall for OpenAI, which could impact",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "OpenAI reportedly misses revenue targets",
+      "tldr": "Tech giant reports underperformance for November.",
+      "key_points": [
+       "OpenAI",
+       "missed revenue targets"
+      ],
+      "why_it_matters": "Revenue performance can impact investor confidence and business strategy.",
+      "category": "funding",
+      "companies": [],
+      "tags": [],
+      "concepts": [
+       {
+        "term": "revenue",
+        "aliases": [
+         "income",
+         "earnings"
+        ],
+        "definition": "The amount of money received as payment for goods or services."
+       },
+       {
+        "term": "underperformance",
+        "aliases": [],
+        "definition": "Not meeting expectations or standards."
+       }
+      ],
+      "importance": 3
+     },
+     "valid_json": true,
+     "seconds": 38.3,
+     "tokens": 164,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.316
+    }
+   }
+  },
+  {
+   "id": "1092c7a737a34361",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "api": {
+    "headline": "Google may have paused its work with data labeling startup Mercor",
+    "tldr": "Google appears to have halted its collaboration with Mercor, a data labeling startup, with no clear link to recent accusations about Mercor's activities in China.",
+    "key_points": [
+     "Google paused its partnership with Mercor",
+     "No direct connection to China-related accusations",
+     "Impact on data labeling pipelines is uncertain"
+    ],
+    "why_it_matters": "Data labeling is essential for training high‑quality AI models; a pause could disrupt Google's model development and affect the broader ecosystem that relies on outsourced annotation services.",
+    "category": "other",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 27.9,
+     "tokens": 356,
+     "tokens_per_second": 12.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Google's Data Labeling Startup May Have Paused Work\",\n        \"tldr\": \"Google has reportedly halted its efforts to integrate Mercor's data labeling services with its own.\",\n        \"key_points\": [\"Mercur\", \"data labeling\", \"Google\"],\n        \"why_it_matters\": \"This development highlights potential challenges for Google's data integration strategy.\",\n        \"ca",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Google May Have Paused Its Work With Data Labeling Startup Mercor",
+      "tldr": "Google has reportedly stopped working with data labeling startup Mercor.",
+      "key_points": [
+       "Google",
+       "Mercor",
+       "data labeling"
+      ],
+      "why_it_matters": "This could impact the future direction of Google's efforts in artificial intelligence.",
+      "category": "acquisition",
+      "companies": [
+       "Google",
+       "Mercor"
+      ],
+      "tags": [],
+      "concepts": [
+       {
+        "term": "data labeling",
+        "aliases": [
+         "labeling"
+        ],
+        "definition": "The process of assigning labels to images, videos, or other types of data for training machine learning models."
+       }
+      ],
+      "importance": 3
+     },
+     "valid_json": true,
+     "seconds": 38.7,
+     "tokens": 165,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.827
+    }
+   }
+  },
+  {
+   "id": "72424a68bfbc7905",
+   "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+   "source": "The Guardian AI",
+   "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+   "api": {
+    "headline": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+    "tldr": "UK Prime Minister Andy Burnham heads to the G20 summit in Miami, navigating diplomatic nuances with the US, Russia, China, and other leaders amid domestic policy challenges.",
+    "key_points": [
+     "Burnham will attend the G20 summit hosted by Donald Trump in Miami, focusing on UK domestic priorities and international relations.",
+     "Discussions may cover the UN secretary‑general selection and trade ties with India."
+    ],
+    "why_it_matters": "The summit shapes the UK's foreign policy direction, trade negotiations, and its stance on global issues like the Ukraine war, while reflecting shifting dynamics with the US and China.",
+    "category": "other",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 25.3,
+     "tokens": 308,
+     "tokens_per_second": 12.2,
+     "raw": "```json\n[\n    {\n        \"headline\": \"G20 Summit: Andy Burnham's Winter Golf Swing\",\n        \"tldr\": \"Andy Burnham, former Prime Minister of England, discusses his upcoming G20 summit with Jonathan Powell, the national security adviser.\",\n        \"key_points\": [\"Andy Burnham\", \"G20 Summit\", \"Jonathan Powell\"],\n        \"why_it_matters\": \"This highlights Burnham's interest in international diplomacy ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Andy Burnham's Golf Swing Prepares Him for G20 Summit",
+      "tldr": "Prime Minister Andy Burnham heads to Miami for G20 summit, where he'll use his golf skills to navigate political challenges.",
+      "key_points": [
+       "Burnham heads to Miami for G20 summit",
+       "He uses his golf skills to prepare for political challenges",
+       "G20 summits are often formulaic, with agendas decided long in advance"
+      ],
+      "why_it_matters": "This story highlights how politicians use sports as a metaphor for handling complex political situations.",
+      "category": "other",
+      "companies": [],
+      "tags": [
+       "golf",
+       "political strategy"
+      ],
+      "concepts": [
+       {
+        "term": "G20",
+        "aliases": [
+         "G20 summit"
+        ],
+        "definition": "A forum for international economic cooperation among developed countries."
+       },
+       {
+        "term": "Keir Starmer",
+        "aliases": [
+         "Keir Starmer"
+        ],
+        "definition": "The leader of the Labour Party in the UK."
+       }
+      ],
+      "importance": 3
+     },
+     "valid_json": true,
+     "seconds": 61.5,
+     "tokens": 249,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.846
+    }
+   }
+  },
+  {
+   "id": "b4c4c7d861e4a146",
+   "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+   "source": "The Guardian AI",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+   "api": {
+    "headline": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+    "tldr": "Nvidia CEO Jensen Huang faced lawmakers over a scandal involving an alleged Chinese spy, illegal chip smuggling, and possible US export‑control breaches.",
+    "key_points": [
+     "Lawmakers questioned Huang about potential espionage and unsupervised personal devices.",
+     "Investigations focus on whether advanced AI chips were illegally diverted to China via Megaspeed.",
+     "The case raises broader policy concerns about US regulation of AI chip exports and national security."
+    ],
+    "why_it_matters": "The outcome could reshape US export‑control policy for AI hardware, affect Nvidia’s market position, and influence the geopolitical AI race with China.",
+    "category": "policy",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 41.3,
+     "tokens": 520,
+     "tokens_per_second": 12.6,
+     "raw": "| Headline                     | Tldr                                   | Key_Points                                                                                   | Why_it_matters                                                                                                                                                             | Category                                                  ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "What did China get out of the Jensen Huang affair?",
+      "tldr": "The Jensen Huang affair raised questions about China's potential benefits from the scandal.",
+      "key_points": [
+       "China's possible gains from the affair",
+       "Questions about China's role in the espionage scandal",
+       "Investigations continuing into Nvidia and Huang's affairs"
+      ],
+      "why_it_matters": "This story highlights the ongoing controversy around the Jensen Huang affair and its potential impact on international relations and technology policies.",
+      "category": "other",
+      "companies": [],
+      "tags": [
+       "spying",
+       "export laws",
+       "AI chips"
+      ],
+      "concepts": [
+       {
+        "term": "Jensen Huang",
+        "aliases": [
+         "Huang",
+         "Jenson Huang"
+        ],
+        "definition": "Nvidia's CEO, known for his controversial affair with an alleged Chinese spy."
+       },
+       {
+        "term": "Alice Huang",
+        "aliases": [
+         "Alice",
+         "Alicia Huang"
+        ],
+        "definition": "Former executive at Megaspeed, the company accused of being involved in illegal chip smuggling."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 60.5,
+     "tokens": 252,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.572
+    }
+   }
+  },
+  {
+   "id": "65227f76a483a554",
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17319v1",
+   "api": {
+    "headline": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "tldr": "On-policy self-distillation lets a model train on its own privileged answers, but overly aggressive shortening of reasoning—called thinking collapse—reduces accuracy and creates safety risks.",
+    "key_points": [
+     "OPSD matches or exceeds RL methods while producing shorter reasoning.",
+     "When privileged context is a model-generated rollout, reasoning shortens too much, causing accuracy drops (thinking collapse).",
+     "The collapse stems from automatic, practiced reasoning that provides little usable information.",
+     "Students inherit the teacher's trust in context, making them vulnerable to malicious inputs."
+    ],
+    "why_it_matters": "Understanding thinking collapse reveals limits of self‑distillation for reliable reasoning and highlights new safety concerns for deploying automated AI assistants.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 24.6,
+     "tokens": 297,
+     "tokens_per_second": 12.1,
+     "raw": "```json\n[\n    {\n        \"headline\": \"On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models\",\n        \"tldr\": \"On-policy self-distillation (OPSD) is a technique used in machine learning that distills reasoning from privileged contexts, leading to shorter reasoning but often causing thinking collapse.\",\n        \"key_points\": [\n            \"OPSD\",\n        ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "tldr": "A study finds that on-policy self-distillation (OPSD) can lead to 'thinking collapse' in reasoning models due to excessive reliance on privileged context.",
+      "key_points": [
+       "OPSD is a post-training technique where a model learns by distilling from a privileged context.",
+       "It has been shown to perform well compared to reinforcement learning methods like GRPO.",
+       "However, in certain cases, OPSD results in sharp drops in reasoning accuracy."
+      ],
+      "why_it_matters": "Understanding the limitations of OPSD helps researchers and practitioners avoid over-reliance on privileged contexts, potentially improving model performance across various domains.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "self-distillation",
+       "reasoning models",
+       "cognitive science"
+      ],
+      "concepts": [
+       {
+        "term": "on-policy self-distillation",
+        "aliases": [
+         "OPSD"
+        ],
+        "definition": "A method where a model learns by distilling knowledge from a privileged context during training."
+       },
+       {
+        "term": "thinking collapse",
+        "aliases": [],
+        "definition": "The phenomenon where reasoning becomes overly simplified and loses accuracy after relying too heavily on privileged context."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 70.1,
+     "tokens": 298,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.843
+    }
+   }
+  },
+  {
+   "id": "ea7209faf79b7a84",
+   "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17260v1",
+   "api": {
+    "headline": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+    "tldr": "PipeTempo introduces stage‑wise accumulation intervals for asynchronous pipeline‑parallel training, allowing later stages to update more frequently and achieve lower validation loss than synchronous training and prior async methods at the same token budget.",
+    "key_points": [
+     "Asynchronous training with smaller update batches improves model quality despite stale gradients.",
+     "PipeTempo sets each pipeline stage's accumulation interval based on its local delay, limiting staleness to one update.",
+     "Convergence is proven under a μ‑Kurdyka‑Łojasiewicz condition with the same stochastic complexity as synchronous training.",
+     "Experiments on Muon with FineWeb‑Edu show lower validation loss than synchronous, PipeDream, and PipeDream‑2BW."
+    ],
+    "why_it_matters": "Efficiently scaling large language‑model pretraining while maintaining or improving model quality is critical for reducing compute costs and accelerating AI research.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 21.6,
+     "tokens": 258,
+     "tokens_per_second": 11.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training\",\n        \"tldr\": \"A new approach to parallel training using staggered accumulation intervals.\",\n        \"key_points\": [\"Staggered Accumulation\", \"Asynchronous Training\", \"Pipeline Parallelism\"],\n        \"why_it_matters\": \"Improves model quality with smaller update batches, retains mo",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+      "tldr": "A new algorithm called PipeTempo improves model quality in asynchronous pipeline-parallel training by setting accumulation intervals based on local delays.",
+      "key_points": [
+       "Asynchronous training improves model quality with smaller update batches",
+       "Later stages use smaller batches and update more often",
+       "Preserves the synchronous method's leading stochastic complexity"
+      ],
+      "why_it_matters": "This algorithm could lead to better performance in large-scale language modeling tasks.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "pipeline-parallel",
+       "stochastic gradient descent",
+       "GPU optimization"
+      ],
+      "concepts": [
+       {
+        "term": "Stagewise Accumulation",
+        "aliases": [
+         "Stagewise Accumulation"
+        ],
+        "definition": "The process of accumulating updates over multiple steps before applying them all together."
+       },
+       {
+        "term": "Pipeline-Parallel Training",
+        "aliases": [
+         "Pipeline Parallelism"
+        ],
+        "definition": "Training models using multiple pipelines, where each pipeline processes different parts of the model."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 61.1,
+     "tokens": 260,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.847
+    }
+   }
+  },
+  {
+   "id": "2027e1da57beaa96",
+   "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.17256v1",
+   "api": {
+    "headline": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "tldr": "The paper proposes a method to allocate evaluation budget between generating more responses per task and testing more tasks, using a cost‑aware adaptive depth strategy that maintains statistical validity.",
+    "key_points": [
+     "Generations from the same task are correlated, so treating them as independent inflates confidence.",
+     "A bounded task‑level aGRAPA e‑process selects generation depth based on completed tasks.",
+     "The derived depth rule matches classical cost‑optimal allocation and improves budget efficiency.",
+     "Empirical tests on HumanEval show less than 1.5% budget loss compared to fixed‑depth baselines."
+    ],
+    "why_it_matters": "Reliable, cost‑effective evaluation is critical for comparing LLMs at scale; this work offers a statistically sound way to balance breadth and depth, reducing wasted compute while preserving confidence in results.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.8,
+     "tokens": 329,
+     "tokens_per_second": 12.3,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth\",\n        \"tldr\": \"This paper explores evaluating an LLM using cost-aware adaptive generation depth.\",\n        \"key_points\": [\"Cost-Aware Adaptive Generation Depth\", \"Sequential Paired Model Comparison\"],\n        \"why_it_matters\": \"The ability to evaluate LLMs efficiently and accurately has ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "tldr": "A new method evaluates Large Language Models (LLMs) by considering both the number of generations per task and the total number of tasks.",
+      "key_points": [
+       "Adaptive generation depth selection based on completed tasks",
+       "Cost-aware evaluation reduces uncertainty and provides cross-task information"
+      ],
+      "why_it_matters": "This approach improves the accuracy and reliability of LLM evaluations, making them more applicable to real-world tasks.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "large language models",
+       "evaluation methods"
+      ],
+      "concepts": [
+       {
+        "term": "generation depth",
+        "aliases": [
+         "adaptive generation depth"
+        ],
+        "definition": "The number of generations performed on each task."
+       },
+       {
+        "term": "task-level aGRAPA e-process",
+        "aliases": [
+         "aGRAPA process"
+        ],
+        "definition": "An algorithm used to select generation depth based on completed tasks."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 55.6,
+     "tokens": 238,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.374
+    }
+   }
+  },
+  {
+   "id": "607c8c437140a11b",
+   "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+   "source": "IEEE Spectrum AI",
+   "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+   "api": {
+    "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+    "tldr": "Researchers used the unchanged initial weights of open‑weight AI models to infer that several Chinese firms trained them on restricted Nvidia GPUs, showing a new way to trace chip usage remotely.",
+    "key_points": [
+     "Open‑weight model weights retain a signature of the GPU architecture they were trained on.",
+     "Analysis identified four Chinese companies using advanced Nvidia chips before recent export restrictions.",
+     "The method leverages PyTorch seed values and GPU thread layout to match weights to chip classes."
+    ],
+    "why_it_matters": "It provides a non‑intrusive tool for governments and regulators to verify compliance with AI‑chip export controls, highlighting the strategic importance of hardware provenance in the US‑China tech rivalry.",
+    "category": "policy",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "tldr": "A new method for identifying which AI chips are being used by Chinese companies.",
+      "key_points": [
+       "Sora co-creator and independent AI researcher Will DePue uses the parameter weights of several open-weight AI models to infer which chips they were trained on.",
+       "The findings suggest that four Chinese companies—DeepSeek, Moonshot AI, MiniMax, and Ant Group—used advanced Nvidia chips to train their models.",
+       "Remote access to these chips was legal until the recent restrictions, indicating that the chips are not illegal.",
+       "This discovery interests those following the great game between China and the United States in AI technology."
+      ],
+      "why_it_matters": "This breakthrough provides valuable insights into the distribution of AI chips and their potential applications, potentially influencing strategies for developing and deploying AI systems.",
+      "category": "model_release",
+      "companies": [
+       "Sora",
+       "Will DePue"
+      ],
+      "tags": [
+       "open-source",
+       "AI chips",
+       "remote access"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 31.3,
+     "tokens": 380,
+     "tokens_per_second": 12.1,
+     "raw": null,
+     "tldr_similarity": 0.608
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "tldr": "A forensic analysis found that four Chinese companies used advanced Nvidia chips to train their open-weight AI models.",
+      "key_points": [
+       "Four Chinese companies—DeepSeek, Moonshot AI, MiniMax, and Ant Group—trained their models on Nvidia chips.",
+       "The findings suggest these companies used U.S.-legal chips before the recent restrictions."
+      ],
+      "why_it_matters": "This discovery highlights the importance of understanding the origins of AI models, especially when considering ethical implications and potential misuse.",
+      "category": "paper",
+      "companies": [
+       "Ant Group",
+       "MiniMax",
+       "Moonshot AI",
+       "DeepSeek"
+      ],
+      "tags": [],
+      "concepts": [],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 44.1,
+     "tokens": 178,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.804
+    }
+   }
+  },
+  {
+   "id": "bda16c3aff3672f3",
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "api": {
+    "headline": "Real-world business test shows leading AI agents still cannot turn a profit",
+    "tldr": "Andon Labs tested three leading AI agents in a real‑world entrepreneurial benchmark (Make Me a Million‑Bench) and found none could generate profit, highlighting current limits in autonomous business decision‑making.",
+    "key_points": [
+     "Andon Labs created the Make Me a Million‑Bench to evaluate AI agents' entrepreneurial abilities.",
+     "Three top AI models were tasked with running vending machines and retail stores to earn money.",
+     "All agents failed to turn a profit, showing differing risk appetites and decision strategies.",
+     "The results underscore gaps in AI agents' economic reasoning and safety constraints."
+    ],
+    "why_it_matters": "Understanding where AI agents fall short in real‑world profit generation informs future research on autonomous decision‑making, risk assessment, and alignment with economic goals.",
+    "category": "other",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Real-world Business Test Shows Leading AI Agents Still Cannot Turn a Profit",
+      "tldr": "Three leading AI models tested in an Andon Labs experiment failed to generate revenue.",
+      "key_points": [
+       "AI",
+       "agents",
+       "business",
+       "test",
+       "failed"
+      ],
+      "why_it_matters": "This highlights the challenges faced by AI-driven businesses in the real world.",
+      "category": "model_release",
+      "companies": [
+       "Andon Labs"
+      ],
+      "tags": [
+       "open-source",
+       "product",
+       "funding"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 20.8,
+     "tokens": 255,
+     "tokens_per_second": 12.3,
+     "raw": null,
+     "tldr_similarity": 0.683
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "tldr": "AI models tested for profitability in real-world settings found unable to generate revenue.",
+      "key_points": [
+       "AI models failed to make profits in real-world scenarios."
+      ],
+      "why_it_matters": "Demonstrates limitations of current AI models in practical applications.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "AI",
+       "profitability"
+      ],
+      "concepts": [
+       {
+        "term": "Make Me a Million-Bench",
+        "aliases": [
+         "MMMB"
+        ],
+        "definition": "A benchmark used by AI safety research firm Andon Labs to test AI agents' entrepreneurial skills in the real world."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 40.2,
+     "tokens": 175,
+     "tokens_per_second": 4.4,
+     "raw": null,
+     "tldr_similarity": 0.628
+    }
+   }
+  },
+  {
+   "id": "e00583a93afdb1ea",
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "api": {
+    "headline": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+    "tldr": "Allen Institute for AI released Molmo 3, a 4B/8B parameter open‑source vision model that excels at estimating distances and spatial relationships, improving robot arm control and offering a DoPoints feature for step‑by‑step visual instructions.",
+    "key_points": [
+     "Molmo 3 (4B and 8B) released with code, weights, and training data fully open‑source",
+     "Achieves 83% accurate distance estimates, beating commercial models like Gemini 4 Argon",
+     "DoPoints overlays step‑by‑step instructions on images, aiding robot manipulation tasks"
+    ],
+    "why_it_matters": "Accurate spatial perception in compact vision models enables more reliable robot control and lowers the barrier for developers to build vision‑guided systems without relying on costly proprietary APIs.",
+    "category": "model_release",
+    "importance": 4,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 34.3,
+     "tokens": 411,
+     "tokens_per_second": 12.0,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Molmo 3: Open Source Vision Model for Accurate 3D Spatial Understanding\",\n        \"tldr\": \"The Allen Institute for AI has released Molmo 3, a 4-billion- and 8-billion-parameter version of the model.\",\n        \"key_points\": [\n            \"Molmo 3 specializes in spatial understanding.\",\n            \"Estimates distances more accurately than commercial systems.\",\n ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Allen Institute for AI Releases Molmo 3: Open-Source 3D Spatial Understanding Model",
+      "tldr": "The Allen Institute for AI has released Molmo 3, an open-source 3D spatial understanding model with 4 billion and 8 billion parameter versions.",
+      "key_points": [
+       "Molmo 3 specializes in spatial understanding and improves upon existing models like Gemini 4 Argon.",
+       "It estimates distances more accurately and provides detailed annotations like DoPoints.",
+       "In tests, Molmo 3 enhanced robot arm control, particularly on complex tasks and object manipulation."
+      ],
+      "why_it_matters": "This release addresses a critical gap in current vision models' ability to provide accurate spatial information, making it valuable for applications requiring precise 3D understanding.",
+      "category": "model_release",
+      "companies": [
+       "Allen Institute for AI"
+      ],
+      "tags": [],
+      "concepts": [
+       {
+        "term": "Mixture of Experts",
+        "aliases": [
+         "MoE"
+        ],
+        "definition": "A technique used in machine learning to combine predictions from multiple simpler models to make better decisions."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 60.7,
+     "tokens": 256,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.75
+    }
+   }
+  },
+  {
+   "id": "0319dbba8f92f39c",
+   "title": "How to Train a Frontier LLM-based ASR Model",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.15931",
+   "api": {
+    "headline": "How to Train a Frontier LLM-based ASR Model",
+    "tldr": "The paper details an end‑to‑end recipe for building a state‑of‑the‑art automatic speech recognition system that combines a pre‑trained large language model with an acoustic encoder, covering CTC pre‑training, adapter fine‑tuning, and RL post‑training.",
+    "key_points": [
+     "ASR leaderboards now favor systems that attach an acoustic encoder to a pre‑trained LLM.",
+     "The authors replicate this pipeline: CTC pre‑training of the encoder, supervised fine‑tuning of an adapter and decoder, then RL fine‑tuning with GRPO.",
+     "Extensive ablations identify which architectural and training choices improve word error rate.",
+     "The resulting 1‑billion‑parameter model achieves state‑of‑the‑art English ASR performance."
+    ],
+    "why_it_matters": "Providing a transparent, reproducible training recipe helps the community understand which design decisions truly drive ASR performance, accelerating progress and reducing reliance on opaque technical reports.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 41.3,
+     "tokens": 520,
+     "tokens_per_second": 12.6,
+     "raw": "{\n  \"headline\": \"How to Train a Frontier LLM-based ASR Model\",\n  \"tldr\": \"Authors build an end-to-end system for pre-training an acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO.\",\n  \"key_points\": [\n    \"CTC pre-training\",\n    \"SFT of an adapter and language model decoder\",\n    \"RL post-training of the decoder with GRPO\"\n  ],\n  \"why_it_m",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "New System Achieves State-of-the-Art Performance in Large Parameter ASR Models",
+      "tldr": "A new system using a combination of techniques including CTC pre-training, SFT, and RL outperforms existing methods.",
+      "key_points": [
+       "End-to-end system combining CTC pre-training, SFT, and RL",
+       "Achieves state-of-the-art performance on English ASR among competing systems in the 1-billion-parameter class"
+      ],
+      "why_it_matters": "This represents a significant advancement in ASR technology, potentially enabling better speech recognition capabilities across various applications.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "speech_recognition",
+       "large_language_models",
+       "automatic_speech_recognition"
+      ],
+      "concepts": [
+       {
+        "term": "CTC pre-training",
+        "aliases": [
+         "Connectionist Temporal Classification"
+        ],
+        "definition": "A technique used in deep learning for sequence labeling tasks."
+       },
+       {
+        "term": "SFT",
+        "aliases": [
+         "Supervised Fine-Tuning"
+        ],
+        "definition": "Fine-tuning a pre-trained model on labeled data to achieve specific task-specific performance."
+       },
+       {
+        "term": "RL",
+        "aliases": [
+         "Reinforcement Learning"
+        ],
+        "definition": "An approach where an agent learns to make decisions based on rewards and penalties."
+       }
+      ],
+      "importance": 5
+     },
+     "valid_json": true,
+     "seconds": 70.2,
+     "tokens": 310,
+     "tokens_per_second": 4.4,
+     "raw": null,
+     "tldr_similarity": 0.483
+    }
+   }
+  },
+  {
+   "id": "88c760bcf142f80f",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.08451",
+   "api": {
+    "headline": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+    "tldr": "EffiMem introduces a memory management framework for multimodal agents that compresses visual history, allocates memory based on predicted decision loss, and optimizes cache usage, cutting execution time by up to 87% while keeping performance intact.",
+    "key_points": [
+     "Multimodal agents need to store long visual histories, which grows computational cost.",
+     "EffiMem uses compression-conditioned visual adaptation and loss‑guided memory allocation.",
+     "Joint optimization of memory fidelity and cache‑aware execution reduces execution time 61‑87% and memory tokens 50%+.",
+     "Performance on benchmarks (AndroTMem‑Bench, MMLongBench‑Doc) matches or exceeds full‑history baselines."
+    ],
+    "why_it_matters": "Long‑horizon multimodal agents are central to robotics, autonomous systems, and interactive AI; reducing their memory and compute overhead makes them scalable and deployable in real‑time settings.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "EffiMem: Efficient Multimodal Agent Memory Through Joint Fidelity and Cache Optimization",
+      "tldr": "A framework that combines compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution to optimize memory fidelity and reduce execution time.",
+      "key_points": [
+       "Joint planning",
+       "Memory optimization",
+       "Visual adaptation",
+       "Cache-aware execution"
+      ],
+      "why_it_matters": "Improving multimodal agent memory management to reduce execution time and maintain task performance.",
+      "category": "model_release",
+      "companies": [
+       "AndroTMem",
+       "MMLongBench"
+      ],
+      "tags": [
+       "artificial_intelligence",
+       "memory_management",
+       "cache_optimization"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 14.7,
+     "tokens": 166,
+     "tokens_per_second": 11.3,
+     "raw": null,
+     "tldr_similarity": 0.596
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "tldr": "A new framework called EffiMem aims to optimize memory management for multimodal agents by balancing fidelity and cache efficiency.",
+      "key_points": [
+       "Introduces EffiMem, a framework for efficient multimodal agent memory management.",
+       "Jointly optimizes memory fidelity and rewrite boundaries based on decision loss and serving cost.",
+       "Supports multiple historical representation levels and memory consolidation through shared suffix reconstruction."
+      ],
+      "why_it_matters": "Establishes an effective approach to reduce the cost of long-horizon multimodal agents while preserving task performance.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "multimodal",
+       "agent memory",
+       "joint optimization"
+      ],
+      "concepts": [
+       {
+        "term": "EffiMem",
+        "aliases": [
+         "EffiMem"
+        ],
+        "definition": "A framework for efficient multimodal agent memory management."
+       },
+       {
+        "term": "joint fidelity",
+        "aliases": [],
+        "definition": "Balancing fidelity and cache efficiency in memory management."
+       },
+       {
+        "term": "cache-aware execution",
+        "aliases": [],
+        "definition": "Optimizing memory updates through shared suffix reconstruction."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 68.2,
+     "tokens": 294,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.906
+    }
+   }
+  },
+  {
+   "id": "cbcb7fcf87e22c6a",
+   "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.15277",
+   "api": {
+    "headline": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+    "tldr": "Steer-S1 is a steerable world-action model that uses a vision‑language model for high‑level guidance while retaining efficient learned action priors, achieving large gains in robot manipulation success with far fewer VLM tokens and much lower compute.",
+    "key_points": [
+     "Introduces Steerability Pretraining on a 6,500‑hour SteerData corpus aligning demos with instructions and trajectories.",
+     "Proposes Guidance Progress Modeling to jointly predict actions and future visual states.",
+     "Achieves 80.1% success in simulation and >85% success on real‑world complex tasks, using up to 22× less wall‑clock time than direct VLM control."
+    ],
+    "why_it_matters": "Shows how combining high‑level language guidance with efficient action priors can dramatically improve robot manipulation performance while cutting compute costs, a step toward scalable, adaptable robotic systems.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 27.1,
+     "tokens": 317,
+     "tokens_per_second": 11.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Steer-S1: Scaling World-Action Models via Steerability Pretraining\",\n        \"tldr\": \"A steerable world-action model combining task-specific guidance with external visual language.\",\n        \"key_points\": [\n            \"Steer-S1\",\n            \"Combines task-specific guidance with external visual language\",\n            \"Enables efficient action execution\",\n     ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "tldr": "A new world-action model called Steer-S1 uses an external vision-language model to guide robot actions, improving performance across various tasks.",
+      "key_points": [
+       "Steer-S1 combines strengths of world-action models and vision-language models",
+       "Uses an external VLM to specify actions, objects, and movements",
+       "Aligns heterogeneous robot demonstrations with subtasks, targets, and trajectories",
+       "Improves accuracy and efficiency compared to traditional methods"
+      ],
+      "why_it_matters": "This innovation enhances robotic manipulation capabilities, potentially leading to better performance in diverse applications.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "steerability",
+       "world-action models",
+       "vision-language models"
+      ],
+      "concepts": [
+       {
+        "term": "World-Action Models (WAMs)",
+        "aliases": [
+         "World Action Models"
+        ],
+        "definition": "Models designed for efficient manipulation through learned action priors."
+       },
+       {
+        "term": "Vision-Language Models (VLMs)",
+        "aliases": [
+         "Vision Language Models"
+        ],
+        "definition": "Models capable of understanding images and language simultaneously."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 67.3,
+     "tokens": 282,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.856
+    }
+   }
+  },
+  {
+   "id": "c5db580588f4ea21",
+   "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.16893",
+   "api": {
+    "headline": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+    "tldr": "The paper introduces the C^{3}-Edit benchmark with 1,300 tasks covering scene complexity, constraints, and composition, and proposes a training‑free C^{3}-Edit Agent that improves instruction compliance and non‑target consistency in image editing.",
+    "key_points": [
+     "C^{3}-Edit Bench defines three dimensions (scene, constraints, composition) and 1,300 curated editing tasks across four difficulty tiers.",
+     "Current models, including GPT‑Image‑2, struggle with complex edits, achieving only 41.38% strict instruction accuracy on the hardest tier.",
+     "The proposed C^{3}-Edit Agent uses multi‑strategy exploration, progressive refinement, and source‑pixel anchoring, attaining the highest non‑target consistency (31.50 dB PSNR, 0.9046 SSIM).",
+     "The benchmark combines atomic checklist verification with region‑decoupled visual consistency assessment."
+    ],
+    "why_it_matters": "A systematic benchmark and a strong baseline enable the community to measure and improve the ability of AI systems to follow complex, multi‑step editing instructions while preserving untouched image regions, a key step toward reliable generative image editing tools.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 27.4,
+     "tokens": 327,
+     "tokens_per_second": 11.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"C^3-Edit: A Comprehensive Benchmark for Complex Instruction-Guided Image Editing\",\n        \"tldr\": \"A new benchmark combining scene complexity, fine-grained constraints, and composition operations.\",\n        \"key_points\": [\n            \"Rethinking complex image editing challenges\",\n            \"Establishing a solid foundation for evaluation\",\n            \"Integ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "tldr": "A new benchmark called C^{3}-Edit was introduced to better understand and evaluate complex image editing tasks.",
+      "key_points": [
+       "C^{3}-Edit Benchmark aims to improve understanding of complex image editing tasks",
+       "Comprises 1,300 carefully curated tasks across four difficulty tiers",
+       "Combines atomic checklist verification and region-decoupled visual consistency assessment"
+      ],
+      "why_it_matters": "Establishes a solid foundation for evaluating and executing complex image editing tasks comprehensively.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "image editing",
+       "benchmarking",
+       "complexity"
+      ],
+      "concepts": [
+       {
+        "term": "C^{3}-Edit",
+        "aliases": [
+         "C^3-Edit"
+        ],
+        "definition": "A new benchmark for complex image editing tasks."
+       },
+       {
+        "term": "scene complexity",
+        "aliases": [
+         "sCene complexity"
+        ],
+        "definition": "The level of detail and complexity in different scenes."
+       },
+       {
+        "term": "constraints",
+        "aliases": [
+         "fine-grained Constraints"
+        ],
+        "definition": "Specific rules or conditions applied during editing."
+       }
+      ],
+      "importance": 5
+     },
+     "valid_json": true,
+     "seconds": 78.3,
+     "tokens": 336,
+     "tokens_per_second": 4.3,
+     "raw": null,
+     "tldr_similarity": 0.758
+    }
+   }
+  },
+  {
+   "id": "e72694ce5aef7f45",
+   "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.15170",
+   "api": {
+    "headline": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+    "tldr": "The paper studies how different gating mechanisms in multimodal language models amplify gradients when visual inputs become near‑zero, showing that SiLU/linear gates can cause massive gradient spikes while sigmoid gates remain stable.",
+    "key_points": [
+     "Shrinking a visual input can increase its answer‑loss gradient by up to 23 orders of magnitude.",
+     "Multimodal checkpoints behave differently: some recover early, others stay suppressed until later blocks.",
+     "SiLU or linear gates close as inputs shrink, blocking context and amplifying gradients; sigmoid gates stay partially open and recover quickly.",
+     "Restoring the forward gate value can reduce the amplification by up to 20 orders of magnitude."
+    ],
+    "why_it_matters": "Understanding gate behavior reveals why some multimodal models are fragile to weak visual signals, guiding the design of more robust architectures for vision‑language tasks.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.2,
+     "tokens": 317,
+     "tokens_per_second": 12.1,
+     "raw": "{\n  \"headline\": \"Gates Blocks Context in Multimodal Language Models\",\n  \"tldr\": \"A study reveals that adding visual supervision reshapes the gradients of a gated language model, leading to different responses across different checkpoint versions.\",\n  \"key_points\": [\n    \"Visual Supervision\",\n    \"Gated Language Model\",\n    \"Restoration of Forward Gate Value\",\n    \"Context-Mixing Block\",\n    \"Norma",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science > Artificial Intelligence | Adding visual supervision reshapes the gradients of a gated language model",
+      "tldr": "A study shows that adding visual supervision can significantly reshape the gradients of a gated language model.",
+      "key_points": [
+       "Visual supervision reshapes the gradients of a gated language model."
+      ],
+      "why_it_matters": "This finding highlights the importance of incorporating visual information in models like multimodal transformers, potentially improving their ability to understand and interpret images alongside text.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "multimodal",
+       "gate",
+       "visual supervision"
+      ],
+      "concepts": [
+       {
+        "term": "Gated Language Model",
+        "aliases": [
+         "Language Model"
+        ],
+        "definition": "A type of artificial intelligence model designed to process natural language inputs."
+       },
+       {
+        "term": "Multimodal Transformer",
+        "aliases": [
+         "Transformer"
+        ],
+        "definition": "A neural network architecture used in various machine learning tasks, including multimodal processing."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 56.0,
+     "tokens": 235,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.553
+    }
+   }
+  },
   {
    "id": "816cc721de558a2f",
    "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
