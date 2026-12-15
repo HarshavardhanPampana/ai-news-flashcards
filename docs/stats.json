@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-15T05:16:25+00:00",
+   "collected": 303,
+   "after_fuzzy": 151,
+   "after_semantic": 150,
+   "fuzzy_removed": 152,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 28,
+   "points_checked": 117,
+   "points_dropped": 9,
+   "llm_calls": 41,
+   "llm_tokens": 54792,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 498,
+   "ml": true
+  },
+  {
    "time": "2026-12-14T08:03:18+00:00",
    "collected": 292,
    "after_fuzzy": 105,
@@ -746,26 +768,32 @@
    "ml": true
   }
  ],
- "updated": "2026-12-14T08:03:18+00:00",
- "cards": 1000,
+ "updated": "2026-12-15T05:16:25+00:00",
+ "cards": 969,
  "mlp": {
   "category": {
-   "accuracy": 0.725,
-   "baseline_majority": 0.435,
+   "accuracy": 0.74,
+   "baseline_majority": 0.425,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
    "accuracy": 0.725,
-   "baseline_majority": 0.66,
+   "baseline_majority": 0.69,
    "n_train": 800,
    "n_test": 200,
    "params": 49925,
-   "within_1_star": 0.985
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "matches": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "similarity": 0.833,
+   "source": "The Decoder"
+  },
   {
    "new": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
    "matches": "Enable safe agentic payments through your agent with AgentCore payments",
@@ -831,84 +859,78 @@
    "matches": "Enable safe agentic payments through your agent with AgentCore payments",
    "similarity": 0.88,
    "source": "AWS Machine Learning"
-  },
-  {
-   "new": "Introducing GPT‑6.3 Astra",
-   "matches": "GPT-6.3 Astra",
-   "similarity": 0.839,
-   "source": "OpenAI"
   }
  ],
  "agreement": {
-  "cards": 1000,
-  "category": 0.698,
-  "importance_exact": 0.692,
-  "importance_within_1": 0.969
+  "cards": 969,
+  "category": 0.704,
+  "importance_exact": 0.69,
+  "importance_within_1": 0.97
  },
  "hype": {
-  "cards": 1000,
-  "hype_share": 0.122,
-  "mean_score": 0.128,
+  "cards": 969,
+  "hype_share": 0.129,
+  "mean_score": 0.133,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 27,
-    "mean": 0.448,
-    "hype_share": 0.444
+    "cards": 29,
+    "mean": 0.452,
+    "hype_share": 0.448
    },
    {
     "source": "Google AI",
-    "cards": 14,
-    "mean": 0.294,
-    "hype_share": 0.286
+    "cards": 12,
+    "mean": 0.343,
+    "hype_share": 0.333
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 16,
-    "mean": 0.285,
-    "hype_share": 0.312
+    "cards": 12,
+    "mean": 0.297,
+    "hype_share": 0.333
    },
    {
     "source": "The Verge AI",
-    "cards": 44,
-    "mean": 0.274,
-    "hype_share": 0.273
+    "cards": 41,
+    "mean": 0.28,
+    "hype_share": 0.293
    },
    {
     "source": "The Guardian AI",
-    "cards": 66,
-    "mean": 0.26,
-    "hype_share": 0.273
-   },
-   {
-    "source": "BAIR Blog",
-    "cards": 4,
-    "mean": 0.25,
-    "hype_share": 0.25
+    "cards": 67,
+    "mean": 0.271,
+    "hype_share": 0.284
    },
    {
     "source": "The Decoder",
-    "cards": 57,
-    "mean": 0.222,
-    "hype_share": 0.211
+    "cards": 60,
+    "mean": 0.221,
+    "hype_share": 0.217
    },
    {
     "source": "TechCrunch AI",
-    "cards": 116,
-    "mean": 0.205,
-    "hype_share": 0.19
+    "cards": 107,
+    "mean": 0.22,
+    "hype_share": 0.206
+   },
+   {
+    "source": "BAIR Blog",
+    "cards": 6,
+    "mean": 0.167,
+    "hype_share": 0.167
+   },
+   {
+    "source": "OpenAI",
+    "cards": 33,
+    "mean": 0.164,
+    "hype_share": 0.182
    },
    {
     "source": "Google DeepMind",
     "cards": 6,
     "mean": 0.156,
     "hype_share": 0.167
-   },
-   {
-    "source": "OpenAI",
-    "cards": 29,
-    "mean": 0.15,
-    "hype_share": 0.172
    },
    {
     "source": "IEEE Spectrum AI",
@@ -918,21 +940,21 @@
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 28,
-    "mean": 0.109,
-    "hype_share": 0.107
+    "cards": 24,
+    "mean": 0.127,
+    "hype_share": 0.125
    },
    {
     "source": "Ars Technica AI",
-    "cards": 22,
-    "mean": 0.095,
-    "hype_share": 0.091
+    "cards": 19,
+    "mean": 0.107,
+    "hype_share": 0.105
    },
    {
     "source": "Hacker News",
-    "cards": 58,
-    "mean": 0.077,
-    "hype_share": 0.069
+    "cards": 56,
+    "mean": 0.079,
+    "hype_share": 0.071
    },
    {
     "source": "Politico Europe Tech",
@@ -942,21 +964,21 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 254,
-    "mean": 0.057,
-    "hype_share": 0.043
+    "cards": 245,
+    "mean": 0.059,
+    "hype_share": 0.045
+   },
+   {
+    "source": "arXiv",
+    "cards": 137,
+    "mean": 0.051,
+    "hype_share": 0.051
    },
    {
     "source": "NVIDIA",
     "cards": 22,
     "mean": 0.05,
     "hype_share": 0.045
-   },
-   {
-    "source": "arXiv",
-    "cards": 144,
-    "mean": 0.049,
-    "hype_share": 0.049
    },
    {
     "source": "HF Trending Models",
@@ -989,23 +1011,23 @@
     "hype_share": 0.0
    },
    {
-    "source": "Microsoft Research",
-    "cards": 2,
-    "mean": 0.001,
-    "hype_share": 0.0
-   },
-   {
     "source": "Apple ML Research",
     "cards": 11,
     "mean": 0.001,
     "hype_share": 0.0
+   },
+   {
+    "source": "Microsoft Research",
+    "cards": 2,
+    "mean": 0.0,
+    "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
-   "cards": 949,
-   "mean_title": 0.132,
-   "mean_headline": 0.125,
-   "llm_calmer": 0.156
+   "cards": 969,
+   "mean_title": 0.133,
+   "mean_headline": 0.127,
+   "llm_calmer": 0.153
   }
  }
 }
