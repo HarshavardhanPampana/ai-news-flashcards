@@ -1,92 +1,92 @@
 {
- "key": "7e46e91f3ba2",
- "made": "2026-12-14T08:04:11+00:00",
- "latest_added": "2026-12-14T08:03:07.032540+00:00",
+ "key": "5eae0edf875b",
+ "made": "2026-12-15T05:17:50+00:00",
+ "latest_added": "2026-12-15T05:16:13.091102+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=8c5d1cd506",
- "bytes": 569717,
- "duration": 137.29,
- "generate_seconds": 27.2,
+ "file": "briefing.m4a?v=85482293fd",
+ "bytes": 514589,
+ "duration": 124.21,
+ "generate_seconds": 58.3,
  "cards": [
-  "69faaf25ab1d8c6a",
-  "30e0c28c816b8c48",
-  "ecfc2e1d2206beb9",
-  "1f2c9c906954a2f5",
-  "56787ca6a85d158c"
+  "b6c654697312b51b",
+  "0bd469110052ec27",
+  "0eca7a59cd0b38e6",
+  "6a752d016cc5a9d0",
+  "b88b2ab15285e497"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Monday, December 14. Here are the top five stories.",
+   "text": "AI News Flashcards, Tuesday, December 15. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.17
+   "end": 5.13
   },
   {
    "story": 0,
-   "text": "Story one, from HF Daily Papers. OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling.",
-   "start": 5.92,
-   "end": 14.69
+   "text": "Story one, from BAIR Blog. Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization.",
+   "start": 5.88,
+   "end": 13.49
   },
   {
    "story": 0,
-   "text": "OmniDiMM is a 1-billion-parameter foundation model that jointly learns from 1D text, 2D images, and diverse 3D data (meshes, NeRFs, Gaussian splats, voxels) using tokenizers that turn 3D representations into discrete tokens, enabling any-to-any multimodal generation and improved downstream 3D tasks.",
-   "start": 14.99,
-   "end": 38.18
+   "text": "A new NeurIPS 2026 paper studies how universal Rosetta Neurons grow with model size, revealing scaling laws that link universality, specialization, and superposition in neural networks.",
+   "start": 13.79,
+   "end": 28.11
   },
   {
    "story": 1,
-   "text": "Story two, from The Guardian AI. 'Gambling with our survival': Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses.",
-   "start": 38.93,
-   "end": 49.51
+   "text": "Story two, from The Decoder. Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant.",
+   "start": 28.86,
+   "end": 37.05
   },
   {
    "story": 1,
-   "text": "Australian Greens leader David Shoebridge urges the government to enact strict legislation banning recursive self-improvement in AI and to work with global partners on safeguards, warning that unchecked AI development threatens humanity's survival.",
-   "start": 49.81,
-   "end": 65.87
+   "text": "Google rolls out Gemini agent and Gemini 4 Live, enabling AI to act autonomously across devices, manage tasks, and provide personalized briefings.",
+   "start": 37.35,
+   "end": 48.27
   },
   {
    "story": 2,
-   "text": "Story three, from HF Daily Papers. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence.",
-   "start": 66.62,
-   "end": 74.05
+   "text": "Story three, from HF Daily Papers. NexTron: Next-Generation Training Engine for Frontier Models.",
+   "start": 49.02,
+   "end": 55.89
   },
   {
    "story": 2,
-   "text": "An open-weight 560B Mixture-of-Experts model designed for medical reasoning, featuring 25B active parameters per token and a multi-stage training pipeline.",
-   "start": 74.35,
-   "end": 86.08
+   "text": "Physion Labs' GPU-agnostic engine NexTron stores model states in host RAM and uses GPU memory only for active computation, boosting throughput and enabling training of much larger models on existing hardware.",
+   "start": 56.19,
+   "end": 71.92
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs.",
-   "start": 86.83,
-   "end": 94.06
+   "text": "Story four, from The Guardian AI. 'It was abuse': Paris Hilton leads charge against pornographic deepfakes.",
+   "start": 72.67,
+   "end": 79.58
   },
   {
    "story": 3,
-   "text": "CoreEnt introduces a coreset-based method that learns fact representations and fuses saliency, informativeness, and complementarity using Bhattacharyya Distance to produce compact, semantically coherent entity summaries in knowledge graphs.",
-   "start": 94.36,
-   "end": 110.73
+   "text": "Paris Hilton is campaigning for the Defiance Act, a bipartisan bill that would let victims of sexually explicit deepfakes sue creators and distributors, highlighting the growing harm of AI-generated pornographic content.",
+   "start": 79.88,
+   "end": 93.98
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection.",
-   "start": 111.48,
-   "end": 118.54
+   "text": "Story five, from arXiv. Compact Relational Evidence for Language-Model Policy Selection under Complex Behavioral Requirements.",
+   "start": 94.73,
+   "end": 103.37
   },
   {
    "story": 4,
-   "text": "TRACER introduces a dual-stream architecture that jointly captures fine-grained and logical evidence to detect a wide range of image forgeries, achieving state-of-the-art accuracy and strong zero-shot performance.",
-   "start": 118.84,
-   "end": 132.87
+   "text": "The paper introduces a compact record that links actions, context, and outcomes to help language models differentiate policies with identical returns, showing significant gains in policy selection accuracy across several test configurations.",
+   "start": 103.67,
+   "end": 119.8
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 133.62,
-   "end": 136.89
+   "start": 120.55,
+   "end": 123.81
   }
  ]
 }
