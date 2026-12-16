@@ -1,19 +1,19 @@
 {
- "key": "8fdd91abd67d",
- "made": "2026-12-16T01:21:53+00:00",
- "latest_added": "2026-12-16T01:20:16.340327+00:00",
+ "key": "1a9c67089526",
+ "made": "2026-12-16T12:35:14+00:00",
+ "latest_added": "2026-12-16T12:33:34.152868+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=3eb6354c58",
- "bytes": 504343,
- "duration": 121.33,
- "generate_seconds": 55.3,
+ "file": "briefing.m4a?v=f25273c6b3",
+ "bytes": 568648,
+ "duration": 137.61,
+ "generate_seconds": 62.9,
  "cards": [
+  "7b1a45eb0a6a905c",
   "c47799078b661643",
   "c082269cff0e940c",
   "79155542d04e6473",
-  "4c8e7aa07bec6362",
-  "18e6c81fd4546399"
+  "7d31c81f9aae0730"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Google Research. Google Research 2026: Asking bold questions, accelerating breakthroughs.",
+   "text": "Story one, from Hugging Face Blog. Building Robust and Domain-Adapted Tabular Foundation Models.",
    "start": 6.03,
-   "end": 13.94
+   "end": 12.06
   },
   {
    "story": 0,
+   "text": "Hugging Face introduces RAD-TFM, a framework that uses targeted synthetic data to expose and fix blind spots in tabular foundation models, boosting performance by up to 10.8 % AUC with only 0.1 % of the original pre-training data.",
+   "start": 12.36,
+   "end": 31.35
+  },
+  {
+   "story": 1,
+   "text": "Story two, from Google Research. Google Research 2026: Asking bold questions, accelerating breakthroughs.",
+   "start": 32.1,
+   "end": 39.97
+  },
+  {
+   "story": 1,
    "text": "In 2026 Google Research delivered major AI advances—including agentic multi-agent tools like Co-Scientist and ERA, a public Deep Review system, the largest fruit-fly brain map, and the first on-premises commercial quantum computer at MIT—showcasing rapid translation of research into real-world impact.",
-   "start": 14.24,
-   "end": 36.92
+   "start": 40.27,
+   "end": 62.95
   },
   {
-   "story": 1,
-   "text": "Story two, from Google DeepMind. How Gemini 4 is helping scientists accelerate their research.",
-   "start": 37.67,
-   "end": 44.15
+   "story": 2,
+   "text": "Story three, from Google DeepMind. How Gemini 4 is helping scientists accelerate their research.",
+   "start": 63.7,
+   "end": 70.23
   },
   {
-   "story": 1,
+   "story": 2,
    "text": "Google DeepMind's Gemini 4 agents are being used across quantum physics, protein folding and other scientific domains to automate analysis, generate data, and improve model predictions, demonstrating the power of agentic AI for research acceleration.",
-   "start": 44.45,
-   "end": 61.97
+   "start": 70.53,
+   "end": 88.04
   },
   {
-   "story": 2,
-   "text": "Story three, from Hacker News. Gemini Decision 2.",
-   "start": 62.72,
-   "end": 65.98
+   "story": 3,
+   "text": "Story four, from Hacker News. Gemini Decision 2.",
+   "start": 88.79,
+   "end": 92.1
   },
   {
-   "story": 2,
+   "story": 3,
    "text": "Google launches Gemini Decision 2, a faster, more accurate decision model that handles multimodal inputs and up to 256K token contexts, available via API at $0.10 per 1M input tokens.",
-   "start": 66.28,
-   "end": 83.07
-  },
-  {
-   "story": 3,
-   "text": "Story four, from The Verge AI. The New York Times reaches AI licensing deal with Google.",
-   "start": 83.82,
-   "end": 89.75
-  },
-  {
-   "story": 3,
-   "text": "Google can train its AI models on NYT articles and display summaries under a new multiyear licensing agreement.",
-   "start": 90.05,
-   "end": 97.48
+   "start": 92.4,
+   "end": 109.19
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Weight-Space Programming Needs a Standard Library.",
-   "start": 98.23,
-   "end": 102.86
+   "text": "Story five, from arXiv. Recency Decayed Prioritization for Context Estimation in Contextual MDPs.",
+   "start": 109.94,
+   "end": 117.56
   },
   {
    "story": 4,
-   "text": "The paper introduces wsp_toolkit, an open-source library that gives coding agents primitives for weight-space programming, dramatically improving performance on benchmark tasks without requiring forward passes.",
-   "start": 103.16,
-   "end": 116.92
+   "text": "The paper proposes Recency Decayed Prioritization (RDP) to weight recent, informative experiences higher when training context estimators for contextual MDPs, improving robustness over uniform sampling.",
+   "start": 117.86,
+   "end": 133.19
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 117.67,
-   "end": 120.93
+   "start": 133.94,
+   "end": 137.21
   }
  ]
 }
