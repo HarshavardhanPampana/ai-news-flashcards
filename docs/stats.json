@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-16T12:33:45+00:00",
+   "collected": 328,
+   "after_fuzzy": 184,
+   "after_semantic": 180,
+   "fuzzy_removed": 144,
+   "semantic_removed": 4,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 3,
+   "fulltext": 32,
+   "points_checked": 136,
+   "points_dropped": 12,
+   "llm_calls": 41,
+   "llm_tokens": 57152,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-16T01:20:27+00:00",
    "collected": 323,
    "after_fuzzy": 194,
@@ -790,26 +812,50 @@
    "ml": true
   }
  ],
- "updated": "2026-12-16T01:20:27+00:00",
- "cards": 969,
+ "updated": "2026-12-16T12:33:45+00:00",
+ "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.747,
-   "baseline_majority": 0.423,
+   "accuracy": 0.722,
+   "baseline_majority": 0.418,
    "n_train": 775,
    "n_test": 194,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.665,
-   "baseline_majority": 0.619,
+   "accuracy": 0.711,
+   "baseline_majority": 0.66,
    "n_train": 775,
    "n_test": 194,
    "params": 49925,
-   "within_1_star": 0.995
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "matches": "Lyria 4: Evolving music generation into co‑production",
+   "similarity": 0.869,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "matches": "Lyria 4: Evolving music generation into co‑production",
+   "similarity": 0.826,
+   "source": "Ars Technica AI"
+  },
+  {
+   "new": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+   "matches": "What can slime mould teach us about intelligence? - video",
+   "similarity": 0.977,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Nvidia halts shipments of four US-compliant AI chips to China",
+   "matches": "Nvidia reportedly pauses AI chip shipments to China",
+   "similarity": 0.886,
+   "source": "The Decoder"
+  },
   {
    "new": "Nvidia halts shipments of four US-compliant AI chips to China",
    "matches": "Nvidia reportedly pauses AI chip shipments to China",
@@ -857,78 +903,60 @@
    "matches": "Enable safe agentic payments through your agent with AgentCore payments",
    "similarity": 0.88,
    "source": "AWS Machine Learning"
-  },
-  {
-   "new": "Introducing GPT‑6.3 Astra",
-   "matches": "GPT-6.3 Astra",
-   "similarity": 0.89,
-   "source": "OpenAI"
-  },
-  {
-   "new": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "matches": "Gemini Transcribe 1 and Live 1 launch with higher accuracy and multilingual support",
-   "similarity": 0.874,
-   "source": "The Decoder"
-  },
-  {
-   "new": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "matches": "New updates to SynthID Detector",
-   "similarity": 0.808,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
-   "matches": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "similarity": 0.857,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
-  "cards": 969,
-  "category": 0.706,
-  "importance_exact": 0.691,
-  "importance_within_1": 0.971
+  "cards": 1000,
+  "category": 0.705,
+  "importance_exact": 0.694,
+  "importance_within_1": 0.972
  },
  "hype": {
-  "cards": 969,
-  "hype_share": 0.135,
-  "mean_score": 0.139,
+  "cards": 1000,
+  "hype_share": 0.141,
+  "mean_score": 0.144,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 29,
-    "mean": 0.452,
-    "hype_share": 0.448
-   },
-   {
-    "source": "Google AI",
-    "cards": 14,
-    "mean": 0.365,
-    "hype_share": 0.357
+    "cards": 30,
+    "mean": 0.47,
+    "hype_share": 0.467
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 10,
-    "mean": 0.356,
-    "hype_share": 0.4
+    "cards": 12,
+    "mean": 0.423,
+    "hype_share": 0.5
+   },
+   {
+    "source": "Google AI",
+    "cards": 15,
+    "mean": 0.343,
+    "hype_share": 0.333
    },
    {
     "source": "The Guardian AI",
-    "cards": 67,
-    "mean": 0.271,
-    "hype_share": 0.284
+    "cards": 70,
+    "mean": 0.288,
+    "hype_share": 0.3
    },
    {
     "source": "The Verge AI",
-    "cards": 43,
-    "mean": 0.269,
-    "hype_share": 0.279
+    "cards": 45,
+    "mean": 0.279,
+    "hype_share": 0.289
    },
    {
     "source": "TechCrunch AI",
-    "cards": 106,
-    "mean": 0.238,
-    "hype_share": 0.226
+    "cards": 112,
+    "mean": 0.23,
+    "hype_share": 0.214
+   },
+   {
+    "source": "The Decoder",
+    "cards": 65,
+    "mean": 0.22,
+    "hype_share": 0.215
    },
    {
     "source": "Google DeepMind",
@@ -937,16 +965,10 @@
     "hype_share": 0.286
    },
    {
-    "source": "The Decoder",
-    "cards": 63,
-    "mean": 0.211,
-    "hype_share": 0.206
-   },
-   {
     "source": "OpenAI",
-    "cards": 36,
-    "mean": 0.177,
-    "hype_share": 0.194
+    "cards": 37,
+    "mean": 0.173,
+    "hype_share": 0.189
    },
    {
     "source": "BAIR Blog",
@@ -956,15 +978,15 @@
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 23,
-    "mean": 0.131,
-    "hype_share": 0.13
+    "cards": 27,
+    "mean": 0.149,
+    "hype_share": 0.148
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 11,
-    "mean": 0.128,
-    "hype_share": 0.091
+    "cards": 12,
+    "mean": 0.118,
+    "hype_share": 0.083
    },
    {
     "source": "Ars Technica AI",
@@ -973,15 +995,15 @@
     "hype_share": 0.1
    },
    {
-    "source": "NVIDIA",
-    "cards": 13,
-    "mean": 0.084,
-    "hype_share": 0.077
-   },
-   {
     "source": "Hacker News",
     "cards": 56,
     "mean": 0.079,
+    "hype_share": 0.071
+   },
+   {
+    "source": "NVIDIA",
+    "cards": 14,
+    "mean": 0.078,
     "hype_share": 0.071
    },
    {
@@ -992,15 +1014,15 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 244,
-    "mean": 0.058,
-    "hype_share": 0.045
+    "cards": 245,
+    "mean": 0.066,
+    "hype_share": 0.053
    },
    {
     "source": "arXiv",
-    "cards": 136,
-    "mean": 0.056,
-    "hype_share": 0.059
+    "cards": 142,
+    "mean": 0.054,
+    "hype_share": 0.056
    },
    {
     "source": "HF Trending Models",
@@ -1046,10 +1068,10 @@
    }
   ],
   "title_vs_headline": {
-   "cards": 969,
-   "mean_title": 0.139,
-   "mean_headline": 0.132,
-   "llm_calmer": 0.152
+   "cards": 1000,
+   "mean_title": 0.144,
+   "mean_headline": 0.138,
+   "llm_calmer": 0.153
   }
  }
 }
