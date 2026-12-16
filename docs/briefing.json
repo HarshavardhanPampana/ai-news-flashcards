@@ -1,19 +1,19 @@
 {
- "key": "1a9c67089526",
- "made": "2026-12-16T12:35:14+00:00",
- "latest_added": "2026-12-16T12:33:34.152868+00:00",
+ "key": "373874d36339",
+ "made": "2026-12-16T21:54:20+00:00",
+ "latest_added": "2026-12-16T21:52:50.092161+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=f25273c6b3",
- "bytes": 568648,
- "duration": 137.61,
- "generate_seconds": 62.9,
+ "file": "briefing.m4a?v=26ff6cddad",
+ "bytes": 609062,
+ "duration": 147.12,
+ "generate_seconds": 38.3,
  "cards": [
+  "0f0c0fb8ebca91a4",
+  "d94e71d204404dfb",
+  "05865f2fd7b53585",
   "7b1a45eb0a6a905c",
-  "c47799078b661643",
-  "c082269cff0e940c",
-  "79155542d04e6473",
-  "7d31c81f9aae0730"
+  "c47799078b661643"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Hugging Face Blog. Building Robust and Domain-Adapted Tabular Foundation Models.",
+   "text": "Story one, from The Guardian AI. Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal.",
    "start": 6.03,
-   "end": 12.06
+   "end": 15.18
   },
   {
    "story": 0,
+   "text": "Google will pay $1 billion to settle FTC claims it violated children's privacy laws and will offer a version of Search without generative AI for K-12 schools and families.",
+   "start": 15.48,
+   "end": 27.7
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Decoder. Google DeepMind launches Gemini Titanium, a cybersecurity AI model that discovers 100+ zero-day bugs in 48 hours.",
+   "start": 28.45,
+   "end": 40.55
+  },
+  {
+   "story": 1,
+   "text": "Google DeepMind's new Gemini Titanium model, accessed via the CodeMender agent, found over 100 previously unknown vulnerabilities in critical internet systems within two days, outperforming competing models by a large margin.",
+   "start": 40.85,
+   "end": 56.64
+  },
+  {
+   "story": 2,
+   "text": "Story three, from Hacker News. Google launches Gemini Live 1 and Gemini Live Duplex 1 for real-time audio-video conversation.",
+   "start": 57.39,
+   "end": 66.62
+  },
+  {
+   "story": 2,
+   "text": "Google unveiled Gemini Live 1, a multilingual real-time dialogue model, and Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk simultaneously, both available via Google AI Studio and the Live Interactions API.",
+   "start": 66.92,
+   "end": 84.76
+  },
+  {
+   "story": 3,
+   "text": "Story four, from Hugging Face Blog. Building Robust and Domain-Adapted Tabular Foundation Models.",
+   "start": 85.51,
+   "end": 91.69
+  },
+  {
+   "story": 3,
    "text": "Hugging Face introduces RAD-TFM, a framework that uses targeted synthetic data to expose and fix blind spots in tabular foundation models, boosting performance by up to 10.8 % AUC with only 0.1 % of the original pre-training data.",
-   "start": 12.36,
-   "end": 31.35
+   "start": 91.99,
+   "end": 110.98
   },
   {
-   "story": 1,
-   "text": "Story two, from Google Research. Google Research 2026: Asking bold questions, accelerating breakthroughs.",
-   "start": 32.1,
-   "end": 39.97
+   "story": 4,
+   "text": "Story five, from Google Research. Google Research 2026: Asking bold questions, accelerating breakthroughs.",
+   "start": 111.73,
+   "end": 119.75
   },
   {
-   "story": 1,
+   "story": 4,
    "text": "In 2026 Google Research delivered major AI advances—including agentic multi-agent tools like Co-Scientist and ERA, a public Deep Review system, the largest fruit-fly brain map, and the first on-premises commercial quantum computer at MIT—showcasing rapid translation of research into real-world impact.",
-   "start": 40.27,
-   "end": 62.95
-  },
-  {
-   "story": 2,
-   "text": "Story three, from Google DeepMind. How Gemini 4 is helping scientists accelerate their research.",
-   "start": 63.7,
-   "end": 70.23
-  },
-  {
-   "story": 2,
-   "text": "Google DeepMind's Gemini 4 agents are being used across quantum physics, protein folding and other scientific domains to automate analysis, generate data, and improve model predictions, demonstrating the power of agentic AI for research acceleration.",
-   "start": 70.53,
-   "end": 88.04
-  },
-  {
-   "story": 3,
-   "text": "Story four, from Hacker News. Gemini Decision 2.",
-   "start": 88.79,
-   "end": 92.1
-  },
-  {
-   "story": 3,
-   "text": "Google launches Gemini Decision 2, a faster, more accurate decision model that handles multimodal inputs and up to 256K token contexts, available via API at $0.10 per 1M input tokens.",
-   "start": 92.4,
-   "end": 109.19
-  },
-  {
-   "story": 4,
-   "text": "Story five, from arXiv. Recency Decayed Prioritization for Context Estimation in Contextual MDPs.",
-   "start": 109.94,
-   "end": 117.56
-  },
-  {
-   "story": 4,
-   "text": "The paper proposes Recency Decayed Prioritization (RDP) to weight recent, informative experiences higher when training context estimators for contextual MDPs, improving robustness over uniform sampling.",
-   "start": 117.86,
-   "end": 133.19
+   "start": 120.05,
+   "end": 142.71
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 133.94,
-   "end": 137.21
+   "start": 143.46,
+   "end": 146.72
   }
  ]
 }
