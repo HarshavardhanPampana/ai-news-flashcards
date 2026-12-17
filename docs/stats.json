@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-17T16:43:50+00:00",
+   "collected": 337,
+   "after_fuzzy": 145,
+   "after_semantic": 139,
+   "fuzzy_removed": 192,
+   "semantic_removed": 6,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 3,
+   "fulltext": 34,
+   "points_checked": 144,
+   "points_dropped": 18,
+   "llm_calls": 41,
+   "llm_tokens": 58166,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 497,
+   "ml": true
+  },
+  {
    "time": "2026-12-17T09:59:26+00:00",
    "collected": 338,
    "after_fuzzy": 165,
@@ -856,30 +878,36 @@
    "ml": true
   }
  ],
- "updated": "2026-12-17T09:59:26+00:00",
+ "updated": "2026-12-17T16:43:50+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.765,
-   "baseline_majority": 0.415,
+   "accuracy": 0.755,
+   "baseline_majority": 0.41,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.73,
-   "baseline_majority": 0.6,
+   "accuracy": 0.64,
+   "baseline_majority": 0.605,
    "n_train": 800,
    "n_test": 200,
    "params": 49925,
-   "within_1_star": 0.985
+   "within_1_star": 0.975
   }
  },
  "semantic_examples": [
   {
-   "new": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "matches": "Lyria 4: Evolving music generation into co‑production",
-   "similarity": 0.869,
+   "new": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "matches": "Google launches Gemini Live 1 and Gemini Live Duplex 1 for real-time audio‑video conversation",
+   "similarity": 0.911,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "matches": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "similarity": 0.886,
    "source": "The Decoder"
   },
   {
@@ -891,14 +919,14 @@
   {
    "new": "Google’s hard stance on AI search in schools just cost it $1 billion",
    "matches": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "similarity": 0.826,
+   "similarity": 0.848,
    "source": "Ars Technica AI"
   },
   {
-   "new": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "matches": "Lyria 4: Evolving music generation into co‑production",
-   "similarity": 0.826,
-   "source": "Ars Technica AI"
+   "new": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+   "matches": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "similarity": 0.816,
+   "source": "IEEE Spectrum AI"
   },
   {
    "new": "Four states sue US and Chinese AI giants in demand for safety oversight",
@@ -941,42 +969,36 @@
    "matches": "Lyria 4: Evolving music generation into co‑production",
    "similarity": 0.869,
    "source": "The Decoder"
-  },
-  {
-   "new": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "matches": "Lyria 4: Evolving music generation into co‑production",
-   "similarity": 0.826,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.708,
-  "importance_exact": 0.694,
-  "importance_within_1": 0.97
+  "category": 0.71,
+  "importance_exact": 0.697,
+  "importance_within_1": 0.969
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.141,
-  "mean_score": 0.144,
+  "hype_share": 0.145,
+  "mean_score": 0.148,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 29,
-    "mean": 0.495,
-    "hype_share": 0.483
+    "cards": 30,
+    "mean": 0.512,
+    "hype_share": 0.5
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 14,
-    "mean": 0.363,
-    "hype_share": 0.429
+    "cards": 16,
+    "mean": 0.44,
+    "hype_share": 0.5
    },
    {
     "source": "Google AI",
-    "cards": 15,
-    "mean": 0.343,
-    "hype_share": 0.333
+    "cards": 14,
+    "mean": 0.368,
+    "hype_share": 0.357
    },
    {
     "source": "Google DeepMind",
@@ -986,27 +1008,27 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 41,
-    "mean": 0.282,
-    "hype_share": 0.293
+    "cards": 42,
+    "mean": 0.272,
+    "hype_share": 0.286
    },
    {
     "source": "The Guardian AI",
-    "cards": 76,
+    "cards": 80,
     "mean": 0.253,
     "hype_share": 0.263
    },
    {
     "source": "The Decoder",
-    "cards": 64,
-    "mean": 0.238,
-    "hype_share": 0.234
+    "cards": 66,
+    "mean": 0.237,
+    "hype_share": 0.227
    },
    {
     "source": "TechCrunch AI",
-    "cards": 112,
-    "mean": 0.215,
-    "hype_share": 0.196
+    "cards": 110,
+    "mean": 0.224,
+    "hype_share": 0.209
    },
    {
     "source": "BAIR Blog",
@@ -1016,15 +1038,15 @@
    },
    {
     "source": "OpenAI",
-    "cards": 32,
-    "mean": 0.182,
-    "hype_share": 0.188
+    "cards": 29,
+    "mean": 0.18,
+    "hype_share": 0.172
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 29,
-    "mean": 0.173,
-    "hype_share": 0.172
+    "cards": 30,
+    "mean": 0.167,
+    "hype_share": 0.167
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1033,39 +1055,39 @@
     "hype_share": 0.143
    },
    {
-    "source": "Ars Technica AI",
-    "cards": 20,
-    "mean": 0.102,
-    "hype_share": 0.1
+    "source": "Hacker News",
+    "cards": 48,
+    "mean": 0.111,
+    "hype_share": 0.104
    },
    {
-    "source": "Hacker News",
-    "cards": 54,
-    "mean": 0.1,
-    "hype_share": 0.093
+    "source": "Ars Technica AI",
+    "cards": 21,
+    "mean": 0.097,
+    "hype_share": 0.095
    },
    {
     "source": "HF Daily Papers",
-    "cards": 247,
-    "mean": 0.067,
-    "hype_share": 0.053
+    "cards": 248,
+    "mean": 0.066,
+    "hype_share": 0.052
    },
    {
     "source": "Politico Europe Tech",
-    "cards": 16,
-    "mean": 0.059,
-    "hype_share": 0.062
+    "cards": 15,
+    "mean": 0.063,
+    "hype_share": 0.067
    },
    {
     "source": "arXiv",
-    "cards": 140,
-    "mean": 0.056,
-    "hype_share": 0.064
+    "cards": 139,
+    "mean": 0.057,
+    "hype_share": 0.065
    },
    {
     "source": "HF Trending Models",
-    "cards": 8,
-    "mean": 0.021,
+    "cards": 11,
+    "mean": 0.015,
     "hype_share": 0.0
    },
    {
@@ -1082,19 +1104,19 @@
    },
    {
     "source": "Google Research",
-    "cards": 6,
+    "cards": 5,
     "mean": 0.004,
     "hype_share": 0.0
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 41,
+    "cards": 43,
     "mean": 0.003,
     "hype_share": 0.0
    },
    {
     "source": "Apple ML Research",
-    "cards": 11,
+    "cards": 8,
     "mean": 0.001,
     "hype_share": 0.0
    },
@@ -1113,9 +1135,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.144,
-   "mean_headline": 0.135,
-   "llm_calmer": 0.154
+   "mean_title": 0.148,
+   "mean_headline": 0.14,
+   "llm_calmer": 0.16
   }
  }
 }
