@@ -1,19 +1,19 @@
 {
- "key": "a24594197af7",
- "made": "2026-12-18T00:49:13+00:00",
- "latest_added": "2026-12-18T00:47:29.675319+00:00",
+ "key": "8eb069774ee1",
+ "made": "2026-12-18T06:46:18+00:00",
+ "latest_added": "2026-12-18T06:44:41.397879+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=13f1eee1b0",
- "bytes": 599705,
- "duration": 144.71,
- "generate_seconds": 64.4,
+ "file": "briefing.m4a?v=578bead5e4",
+ "bytes": 537746,
+ "duration": 130.35,
+ "generate_seconds": 50.2,
  "cards": [
-  "5133a256bb64f199",
-  "4c727588d77a3a81",
-  "6b12ca68d702ce9e",
-  "1d3ea37243877ba3",
-  "00e6f8ce9d578423"
+  "89e5c34f5b2b599d",
+  "466c26b8dc63a874",
+  "b58f395e0bf10354",
+  "2e42b90dc685c398",
+  "5133a256bb64f199"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from HF Trending Models. Mistral releases NemoChonk-Nano-95B-A7B-Preview, an open-source Mixture-of-Experts model.",
+   "text": "Story one, from The Guardian AI. Meta planned to scan and destroy books to train AI systems, documents show.",
    "start": 5.9,
-   "end": 15.95
+   "end": 13.15
   },
   {
    "story": 0,
+   "text": "Meta drafted a plan called Project Vellum to buy, strip the spines off, and scan millions of physical books for training its AI models, arguing the practice is fair use after a court ruling involving Anthropic.",
+   "start": 13.45,
+   "end": 26.7
+  },
+  {
+   "story": 1,
+   "text": "Story two, from Wired AI. 'I Didn't Betray Anyone': Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal.",
+   "start": 27.45,
+   "end": 36.2
+  },
+  {
+   "story": 1,
+   "text": "Mira Murati's startup Thinking Machines raised $2 billion, launched open-weight models Inkling and Inkling 2, and aims to diversify AI ownership while navigating a Hollywood film about OpenAI.",
+   "start": 36.5,
+   "end": 50.15
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Verge AI. OpenAI thinks AI agents need to get simpler.",
+   "start": 50.9,
+   "end": 56.47
+  },
+  {
+   "story": 2,
+   "text": "OpenAI plans to streamline its AI agents, merging capabilities into a single interface and focusing on enterprise use in 2027, while highlighting recent launches like Skydive and GPT-6.3 Astra.",
+   "start": 56.77,
+   "end": 72.53
+  },
+  {
+   "story": 3,
+   "text": "Story four, from HF Daily Papers. ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices.",
+   "start": 73.28,
+   "end": 83.42
+  },
+  {
+   "story": 3,
+   "text": "ESPA enables on-device inference of trillion-parameter AI assistants by chunking tokens and hierarchically caching model weights, achieving up to 15 times faster decoding and supporting models far larger than previous local systems.",
+   "start": 83.72,
+   "end": 99.59
+  },
+  {
+   "story": 4,
+   "text": "Story five, from HF Trending Models. Mistral releases NemoChonk-Nano-95B-A7B-Preview, an open-source Mixture-of-Experts model.",
+   "start": 100.34,
+   "end": 110.49
+  },
+  {
+   "story": 4,
    "text": "Mistral's new NemoChonk-Nano model packs 95 B total parameters but only 6.7 B active ones, delivering frontier-class language-vision performance on a single GPU with a 1 M-token context window.",
-   "start": 16.25,
-   "end": 31.39
-  },
-  {
-   "story": 1,
-   "text": "Story two, from AWS Machine Learning. Build agentic customer research workflows with AWS Quick and Listen Labs.",
-   "start": 32.14,
-   "end": 40.85
-  },
-  {
-   "story": 1,
-   "text": "AWS Quick provides an agentic AI workspace that, together with Listen Labs' AI-moderated interview service and the Model Context Protocol (MCP), lets teams design, launch, and analyze customer research studies end-to-end in a single reusable workflow.",
-   "start": 41.15,
-   "end": 59.37
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. Object-side Representation Engineering: Social Representations and their Function in Large Language Models.",
-   "start": 60.12,
-   "end": 69.4
-  },
-  {
-   "story": 2,
-   "text": "The paper introduces Object-side Representation Engineering (ORepE), a method to extract linear directions in LLM activation space that capture how models internally represent social traits of entities, showing these representations are human-like, entity-specific, and can causally steer model behavior.",
-   "start": 69.7,
-   "end": 90.03
-  },
-  {
-   "story": 3,
-   "text": "Story four, from arXiv. Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning.",
-   "start": 90.78,
-   "end": 98.18
-  },
-  {
-   "story": 3,
-   "text": "Lyncia-o1 is a Chinese counseling model that combines supervised fine-tuning with interactive reinforcement learning using a simulated client to improve multi-session dialogue performance, achieving top scores on Omni-PsyBench and PsychEval benchmarks.",
-   "start": 98.48,
-   "end": 115.78
-  },
-  {
-   "story": 4,
-   "text": "Story five, from Apple ML Research. Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search.",
-   "start": 116.53,
-   "end": 124.51
-  },
-  {
-   "story": 4,
-   "text": "Apple introduces a lightweight relevance-gated personalization layer for Music search that uses mean-pooled user embeddings, improving conversion by 0.26% overall and 0.56% on affected sessions.",
-   "start": 124.81,
-   "end": 140.3
+   "start": 110.79,
+   "end": 125.94
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 141.05,
-   "end": 144.31
+   "start": 126.69,
+   "end": 129.95
   }
  ]
 }
