@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-18T06:44:53+00:00",
+   "collected": 334,
+   "after_fuzzy": 134,
+   "after_semantic": 131,
+   "fuzzy_removed": 200,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 32,
+   "points_checked": 134,
+   "points_dropped": 6,
+   "llm_calls": 41,
+   "llm_tokens": 58239,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 498,
+   "ml": true
+  },
+  {
    "time": "2026-12-18T00:47:41+00:00",
    "collected": 325,
    "after_fuzzy": 134,
@@ -900,26 +922,44 @@
    "ml": true
   }
  ],
- "updated": "2026-12-18T00:47:41+00:00",
+ "updated": "2026-12-18T06:44:53+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.765,
-   "baseline_majority": 0.405,
+   "accuracy": 0.695,
+   "baseline_majority": 0.4,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.635,
-   "baseline_majority": 0.605,
+   "accuracy": 0.695,
+   "baseline_majority": 0.655,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.995
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "matches": "Anthropic adds Quick Write dictation to Claude desktop app",
+   "similarity": 0.894,
+   "source": "The Decoder"
+  },
+  {
+   "new": "You can talk to Muse on Meta’s AI smart glasses now",
+   "matches": "Muse arrives on Meta AI glasses in the US",
+   "similarity": 0.839,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "matches": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "similarity": 0.848,
+   "source": "Ars Technica AI"
+  },
   {
    "new": "You can talk to Muse on Meta’s AI smart glasses now",
    "matches": "Muse arrives on Meta AI glasses in the US",
@@ -973,48 +1013,30 @@
    "matches": "States sue AI giants to halt ‘ultrahazardous’ AI development",
    "similarity": 0.832,
    "source": "The Guardian AI"
-  },
-  {
-   "new": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "matches": "Lyria 4: Evolving music generation into co‑production",
-   "similarity": 0.869,
-   "source": "The Decoder"
-  },
-  {
-   "new": "You can talk to Muse on Meta’s AI smart glasses now",
-   "matches": "Muse arrives on Meta AI glasses in the US",
-   "similarity": 0.842,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "matches": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "similarity": 0.826,
-   "source": "Ars Technica AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.711,
-  "importance_exact": 0.705,
-  "importance_within_1": 0.973
+  "category": 0.715,
+  "importance_exact": 0.71,
+  "importance_within_1": 0.972
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.144,
-  "mean_score": 0.147,
+  "hype_share": 0.143,
+  "mean_score": 0.146,
   "by_source": [
    {
-    "source": "Wired AI",
-    "cards": 29,
-    "mean": 0.492,
-    "hype_share": 0.483
+    "source": "MIT Technology Review AI",
+    "cards": 14,
+    "mean": 0.503,
+    "hype_share": 0.571
    },
    {
-    "source": "MIT Technology Review AI",
-    "cards": 15,
-    "mean": 0.469,
-    "hype_share": 0.533
+    "source": "Wired AI",
+    "cards": 34,
+    "mean": 0.493,
+    "hype_share": 0.5
    },
    {
     "source": "Google DeepMind",
@@ -1029,28 +1051,28 @@
     "hype_share": 0.267
    },
    {
+    "source": "The Guardian AI",
+    "cards": 82,
+    "mean": 0.253,
+    "hype_share": 0.256
+   },
+   {
     "source": "The Verge AI",
-    "cards": 42,
-    "mean": 0.272,
-    "hype_share": 0.286
+    "cards": 43,
+    "mean": 0.243,
+    "hype_share": 0.256
    },
    {
     "source": "The Decoder",
-    "cards": 62,
-    "mean": 0.252,
-    "hype_share": 0.242
-   },
-   {
-    "source": "The Guardian AI",
-    "cards": 79,
-    "mean": 0.244,
-    "hype_share": 0.253
+    "cards": 64,
+    "mean": 0.228,
+    "hype_share": 0.219
    },
    {
     "source": "TechCrunch AI",
-    "cards": 117,
-    "mean": 0.216,
-    "hype_share": 0.205
+    "cards": 113,
+    "mean": 0.215,
+    "hype_share": 0.204
    },
    {
     "source": "BAIR Blog",
@@ -1060,51 +1082,51 @@
    },
    {
     "source": "OpenAI",
-    "cards": 29,
-    "mean": 0.18,
-    "hype_share": 0.172
+    "cards": 28,
+    "mean": 0.186,
+    "hype_share": 0.179
    },
    {
     "source": "Hugging Face Blog",
     "cards": 28,
-    "mean": 0.144,
+    "mean": 0.147,
     "hype_share": 0.143
+   },
+   {
+    "source": "Ars Technica AI",
+    "cards": 24,
+    "mean": 0.126,
+    "hype_share": 0.125
+   },
+   {
+    "source": "Hacker News",
+    "cards": 44,
+    "mean": 0.121,
+    "hype_share": 0.114
+   },
+   {
+    "source": "HF Daily Papers",
+    "cards": 249,
+    "mean": 0.066,
+    "hype_share": 0.052
+   },
+   {
+    "source": "Politico Europe Tech",
+    "cards": 15,
+    "mean": 0.063,
+    "hype_share": 0.067
+   },
+   {
+    "source": "arXiv",
+    "cards": 142,
+    "mean": 0.062,
+    "hype_share": 0.063
    },
    {
     "source": "IEEE Spectrum AI",
     "cards": 12,
-    "mean": 0.135,
-    "hype_share": 0.167
-   },
-   {
-    "source": "Hacker News",
-    "cards": 48,
-    "mean": 0.111,
-    "hype_share": 0.104
-   },
-   {
-    "source": "Ars Technica AI",
-    "cards": 21,
-    "mean": 0.097,
-    "hype_share": 0.095
-   },
-   {
-    "source": "HF Daily Papers",
-    "cards": 248,
-    "mean": 0.07,
-    "hype_share": 0.056
-   },
-   {
-    "source": "Politico Europe Tech",
-    "cards": 14,
-    "mean": 0.067,
-    "hype_share": 0.071
-   },
-   {
-    "source": "arXiv",
-    "cards": 141,
-    "mean": 0.064,
-    "hype_share": 0.071
+    "mean": 0.051,
+    "hype_share": 0.083
    },
    {
     "source": "HF Trending Models",
@@ -1116,18 +1138,6 @@
     "source": "Apple ML Research",
     "cards": 9,
     "mean": 0.009,
-    "hype_share": 0.0
-   },
-   {
-    "source": "Meta Engineering (ML)",
-    "cards": 4,
-    "mean": 0.007,
-    "hype_share": 0.0
-   },
-   {
-    "source": "NVIDIA",
-    "cards": 9,
-    "mean": 0.007,
     "hype_share": 0.0
    },
    {
@@ -1143,9 +1153,21 @@
     "hype_share": 0.0
    },
    {
+    "source": "Meta Engineering (ML)",
+    "cards": 2,
+    "mean": 0.001,
+    "hype_share": 0.0
+   },
+   {
     "source": "Import AI",
     "cards": 2,
     "mean": 0.001,
+    "hype_share": 0.0
+   },
+   {
+    "source": "NVIDIA",
+    "cards": 4,
+    "mean": 0.0,
     "hype_share": 0.0
    },
    {
@@ -1157,9 +1179,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.147,
+   "mean_title": 0.146,
    "mean_headline": 0.138,
-   "llm_calmer": 0.167
+   "llm_calmer": 0.164
   }
  }
 }
