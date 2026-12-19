@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-19T08:03:50+00:00",
+   "collected": 344,
+   "after_fuzzy": 83,
+   "after_semantic": 79,
+   "fuzzy_removed": 261,
+   "semantic_removed": 4,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 34,
+   "points_checked": 141,
+   "points_dropped": 10,
+   "llm_calls": 41,
+   "llm_tokens": 56710,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 512,
+   "ml": true
+  },
+  {
    "time": "2026-12-18T22:57:36+00:00",
    "collected": 333,
    "after_fuzzy": 105,
@@ -966,26 +988,50 @@
    "ml": true
   }
  ],
- "updated": "2026-12-18T22:57:36+00:00",
+ "updated": "2026-12-19T08:03:50+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.75,
-   "baseline_majority": 0.4,
+   "accuracy": 0.715,
+   "baseline_majority": 0.405,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.7,
+   "accuracy": 0.705,
    "baseline_majority": 0.665,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.995
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "matches": "Introducing GPT-Live-1.2 with full-duplex video",
+   "similarity": 0.814,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "similarity": 0.856,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "You can talk to Muse on Meta’s AI smart glasses now",
+   "matches": "Muse arrives on Meta AI glasses in the US",
+   "similarity": 0.839,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "matches": "I’m resigning from Google DeepMind. We must slow AI development – now",
+   "similarity": 0.826,
+   "source": "The Guardian AI"
+  },
   {
    "new": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
    "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
@@ -1033,48 +1079,24 @@
    "matches": "Muse arrives on Meta AI glasses in the US",
    "similarity": 0.839,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "matches": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "similarity": 0.848,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "You can talk to Muse on Meta’s AI smart glasses now",
-   "matches": "Muse arrives on Meta AI glasses in the US",
-   "similarity": 0.842,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "matches": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "similarity": 0.848,
-   "source": "Ars Technica AI"
-  },
-  {
-   "new": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "matches": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "similarity": 0.832,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.721,
-  "importance_exact": 0.707,
-  "importance_within_1": 0.972
+  "category": 0.722,
+  "importance_exact": 0.709,
+  "importance_within_1": 0.969
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.144,
-  "mean_score": 0.147,
+  "hype_share": 0.142,
+  "mean_score": 0.146,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 34,
-    "mean": 0.546,
-    "hype_share": 0.559
+    "cards": 31,
+    "mean": 0.567,
+    "hype_share": 0.581
    },
    {
     "source": "MIT Technology Review AI",
@@ -1096,39 +1118,33 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 40,
-    "mean": 0.262,
-    "hype_share": 0.275
+    "cards": 39,
+    "mean": 0.267,
+    "hype_share": 0.282
    },
    {
     "source": "The Guardian AI",
-    "cards": 77,
-    "mean": 0.255,
-    "hype_share": 0.26
-   },
-   {
-    "source": "The Decoder",
-    "cards": 60,
-    "mean": 0.243,
-    "hype_share": 0.233
+    "cards": 74,
+    "mean": 0.252,
+    "hype_share": 0.257
    },
    {
     "source": "TechCrunch AI",
-    "cards": 111,
-    "mean": 0.227,
-    "hype_share": 0.216
+    "cards": 110,
+    "mean": 0.238,
+    "hype_share": 0.227
    },
    {
-    "source": "BAIR Blog",
-    "cards": 5,
-    "mean": 0.2,
-    "hype_share": 0.2
+    "source": "The Decoder",
+    "cards": 65,
+    "mean": 0.235,
+    "hype_share": 0.231
    },
    {
     "source": "OpenAI",
-    "cards": 32,
-    "mean": 0.194,
-    "hype_share": 0.188
+    "cards": 34,
+    "mean": 0.184,
+    "hype_share": 0.176
    },
    {
     "source": "Hugging Face Blog",
@@ -1138,27 +1154,27 @@
    },
    {
     "source": "Ars Technica AI",
-    "cards": 22,
-    "mean": 0.137,
-    "hype_share": 0.136
+    "cards": 23,
+    "mean": 0.132,
+    "hype_share": 0.13
    },
    {
     "source": "Hacker News",
-    "cards": 48,
-    "mean": 0.129,
-    "hype_share": 0.125
+    "cards": 47,
+    "mean": 0.11,
+    "hype_share": 0.106
    },
    {
     "source": "HF Trending Models",
-    "cards": 14,
-    "mean": 0.071,
-    "hype_share": 0.071
+    "cards": 15,
+    "mean": 0.066,
+    "hype_share": 0.067
    },
    {
     "source": "HF Daily Papers",
-    "cards": 250,
-    "mean": 0.059,
-    "hype_share": 0.044
+    "cards": 261,
+    "mean": 0.061,
+    "hype_share": 0.046
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1168,9 +1184,15 @@
    },
    {
     "source": "arXiv",
-    "cards": 145,
-    "mean": 0.053,
-    "hype_share": 0.055
+    "cards": 138,
+    "mean": 0.05,
+    "hype_share": 0.051
+   },
+   {
+    "source": "AWS Machine Learning",
+    "cards": 51,
+    "mean": 0.011,
+    "hype_share": 0.0
    },
    {
     "source": "Apple ML Research",
@@ -1185,27 +1207,27 @@
     "hype_share": 0.0
    },
    {
-    "source": "AWS Machine Learning",
-    "cards": 49,
-    "mean": 0.002,
-    "hype_share": 0.0
-   },
-   {
-    "source": "Politico Europe Tech",
-    "cards": 10,
-    "mean": 0.001,
-    "hype_share": 0.0
-   },
-   {
     "source": "Meta Engineering (ML)",
     "cards": 2,
     "mean": 0.001,
     "hype_share": 0.0
    },
    {
-    "source": "Import AI",
+    "source": "BAIR Blog",
     "cards": 2,
     "mean": 0.001,
+    "hype_share": 0.0
+   },
+   {
+    "source": "Import AI",
+    "cards": 1,
+    "mean": 0.001,
+    "hype_share": 0.0
+   },
+   {
+    "source": "Politico Europe Tech",
+    "cards": 8,
+    "mean": 0.0,
     "hype_share": 0.0
    },
    {
@@ -1223,9 +1245,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.147,
-   "mean_headline": 0.139,
-   "llm_calmer": 0.157
+   "mean_title": 0.146,
+   "mean_headline": 0.136,
+   "llm_calmer": 0.164
   }
  }
 }
