@@ -1,92 +1,92 @@
 {
- "key": "e2fd27863573",
- "made": "2026-12-18T22:58:31+00:00",
- "latest_added": "2026-12-18T22:57:25.713387+00:00",
+ "key": "2f561c2b154b",
+ "made": "2026-12-19T08:05:14+00:00",
+ "latest_added": "2026-12-19T08:03:26.176254+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=f85fd1dfa2",
- "bytes": 471483,
- "duration": 113.71,
- "generate_seconds": 24.5,
+ "file": "briefing.m4a?v=391347edb2",
+ "bytes": 574078,
+ "duration": 139.17,
+ "generate_seconds": 52.3,
  "cards": [
-  "b932eca5cb12ff73",
-  "7adb1b2fe86a9e2e",
-  "2311d667b1478598",
-  "7ce5239169bd4195",
-  "30be574f6391ccf3"
+  "5dff4c69c91a5296",
+  "9a9d591df1ef0616",
+  "a377a07b8ee69785",
+  "53dcb33cbd442c72",
+  "f22b260258114b44"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Friday, December 18. Here are the top five stories.",
+   "text": "AI News Flashcards, Saturday, December 19. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.15
+   "end": 5.3
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. I'm resigning from Google DeepMind. We must slow AI development, now.",
-   "start": 5.9,
-   "end": 12.79
+   "text": "Story one, from The Decoder. Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks.",
+   "start": 6.05,
+   "end": 15.54
   },
   {
    "story": 0,
-   "text": "Former DeepMind interpretability lead Neel Nanda resigns, warning that AI is advancing too fast for current safety tools and urging governments to impose slowdown measures.",
-   "start": 13.09,
-   "end": 24.52
+   "text": "Microsoft will transition its critical products to quantum-safe and hybrid cryptography by late 2027, accelerating from a 2029 target after AI labs showed potential attacks on current algorithms.",
+   "start": 15.84,
+   "end": 31.1
   },
   {
    "story": 1,
-   "text": "Story two, from Google Research. Why Europe's search data sharing mandate puts users' privacy at risk.",
-   "start": 25.27,
-   "end": 31.82
+   "text": "Story two, from The Decoder. Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China.",
+   "start": 31.85,
+   "end": 41.0
   },
   {
    "story": 1,
-   "text": "Google researchers show that the EU's mandated sharing of search logs, even with the Commission's new anonymization rules, leaves millions of users vulnerable to re-identification attacks, especially when modern AI tools are used.",
-   "start": 32.12,
-   "end": 46.89
+   "text": "Mistral released two new open-weight models, Flash (422B parameters) and Nano (95B parameters), that achieve the highest Intelligence Index score among non-Chinese open models, offering strong performance at lower cost.",
+   "start": 41.3,
+   "end": 57.36
   },
   {
    "story": 2,
-   "text": "Story three, from Google AI. Google's 2026 year in review: Research breakthroughs for the agentic era.",
-   "start": 47.64,
-   "end": 55.36
+   "text": "Story three, from The Decoder. Google launches Gemini Helium, a fast new AI model for everyday work and AI agents.",
+   "start": 58.11,
+   "end": 66.52
   },
   {
    "story": 2,
-   "text": "Google announced a suite of new Gemini models—including Helium, Titanium, Omni, and open-source Gemma—covering foundation, multimodal, robotics, and cybersecurity capabilities, marking a push into an agentic era of AI.",
-   "start": 55.66,
-   "end": 71.42
+   "text": "Google introduced Gemini Helium, a cheap, fast 1-million-token model optimized for routine workflows, coding and as a sub-agent alongside larger Gemini models.",
+   "start": 66.82,
+   "end": 78.36
   },
   {
    "story": 3,
-   "text": "Story four, from Google Research. Mathematical proof discovery with Gemini.",
-   "start": 72.17,
-   "end": 77.1
+   "text": "Story four, from HF Trending Models. Meta releases Muse-Glimmer-1.5-30B, an open-weight multimodal LLM for agentic and coding tasks.",
+   "start": 79.11,
+   "end": 90.2
   },
   {
    "story": 3,
-   "text": "Google's Gemini models power Cogentic, a multi-agent system that autonomously discovers, tests, and formalizes research-level mathematical proofs across several domains.",
-   "start": 77.4,
-   "end": 89.2
+   "text": "Meta Superintelligence Labs open-sourced a 30 B parameter causal language model with a perception encoder, 1 M+ token context, multimodal image/video input, and fast local inference via quantization-aware distillation and speculative decoding.",
+   "start": 90.5,
+   "end": 107.95
   },
   {
    "story": 4,
-   "text": "Story five, from Hacker News. Gemini Helium.",
-   "start": 89.95,
-   "end": 92.92
+   "text": "Story five, from arXiv. SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation.",
+   "start": 108.7,
+   "end": 118.13
   },
   {
    "story": 4,
-   "text": "Google launches Gemini Helium, a faster, cheaper, and more efficient LLM optimized for high-volume coding and enterprise workflows, offering up to 40% token savings and 2 times faster coding turns compared to Gemini Hydrogen.",
-   "start": 93.22,
-   "end": 109.3
+   "text": "SwiftWAM introduces a lightweight, from-scratch trained world-action model that runs at 15-30 Hz on a single RTX 4090, outperforming larger pretrained baselines on several robot manipulation benchmarks.",
+   "start": 118.43,
+   "end": 134.75
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 110.05,
-   "end": 113.31
+   "start": 135.5,
+   "end": 138.77
   }
  ]
 }
