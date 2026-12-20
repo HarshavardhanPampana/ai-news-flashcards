@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:15:03+00:00",
+ "updated": "2026-12-20T06:20:44+00:00",
  "concepts": [
   {
    "id": "large-language-model",
@@ -9,6 +9,7 @@
    ],
    "definition": "A type of AI model trained on massive text corpora to generate or understand human language, often used for tasks like translation, summarization, and code generation.",
    "cards": [
+    "7bbd39d1de256f50",
     "de823d64d09e9370",
     "62ac0a4ffafce5f9",
     "2d01740fb775e6fe",
@@ -136,9 +137,9 @@
     "5807d6838c510b13",
     "a3ee686de9e4a213"
    ],
-   "count": 126,
+   "count": 127,
    "first_seen": "2026-12-07T08:18:08.783460+00:00",
-   "last_seen": "2026-12-19T22:13:02.216092+00:00"
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
   },
   {
    "id": "robotics",
@@ -216,11 +217,10 @@
     "72b38a09f281dbee",
     "c38a0a953fd51d78",
     "de0fa1a7d82b30cf",
-    "fc63dca6b9b6b34e",
-    "beb49ed5e68e7f3f"
+    "fc63dca6b9b6b34e"
    ],
-   "count": 72,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
+   "count": 71,
+   "first_seen": "2026-12-07T08:18:34.398059+00:00",
    "last_seen": "2026-12-19T22:14:38.056638+00:00"
   },
   {
@@ -545,11 +545,10 @@
     "a23fa6e5602056ac",
     "097478422d6933e9",
     "fc63dca6b9b6b34e",
-    "47e1dac28be771cf",
-    "f8776c39023d240c"
+    "47e1dac28be771cf"
    ],
-   "count": 39,
-   "first_seen": "2026-12-07T08:17:45.210941+00:00",
+   "count": 38,
+   "first_seen": "2026-12-07T08:18:20.934978+00:00",
    "last_seen": "2026-12-19T22:12:26.139054+00:00"
   },
   {
@@ -605,6 +604,7 @@
    "aliases": [],
    "definition": "Protecting computer systems and data from unauthorized access, attacks, and damage. AI matters here both as a tool for detecting threats and as a target requiring robust defenses.",
    "cards": [
+    "282956d092089d24",
     "0a5d666f9e613012",
     "45e0d3d1be6cfedd",
     "2cdcfbd5f187b6d6",
@@ -636,9 +636,53 @@
     "4d9f4febe2f96e80",
     "713b61aeaf8082df"
    ],
-   "count": 30,
+   "count": 31,
    "first_seen": "2026-12-07T21:59:36.307530+00:00",
-   "last_seen": "2026-12-19T22:11:14.440621+00:00"
+   "last_seen": "2026-12-20T06:20:44.556434+00:00"
+  },
+  {
+   "id": "generative-ai",
+   "term": "Generative AI",
+   "aliases": [
+    "GAI",
+    "GenAI"
+   ],
+   "definition": "A class of models that create new content such as text, images, or audio rather than just classifying existing data; it matters because it enables automated creation and creative assistance.",
+   "cards": [
+    "282956d092089d24",
+    "eec795efd12e5a4b",
+    "e6d959b1ae835dec",
+    "27a9cbe6349b5bf0",
+    "dd59bb9586aabd45",
+    "a7813bcbc1153898",
+    "624cc6e8f0812054",
+    "5d87fe81885ad24b",
+    "df2fb08c2cf30894",
+    "c89a305ded372f40",
+    "1bea0156f7642239",
+    "596894ac2d3e333e",
+    "1c96249141fd561b",
+    "e93be141c3dbd0d8",
+    "dd1b91e8176a1420",
+    "564005f230ad7667",
+    "392619e752cb566f",
+    "c4d283eb67132a0e",
+    "179ed62c1c310dc1",
+    "b4e87c7f7e28aee3",
+    "6d270b3d2387d12c",
+    "950960376221d264",
+    "b3f11b2dc03060b2",
+    "8f7f8a8427d58023",
+    "393a7630f0662157",
+    "2bf5ef28f4ddfcc5",
+    "e31688b98db9f2ea",
+    "7afd873653051fa4",
+    "15e5063e68bd5b27",
+    "988ddbdba7e23ac6"
+   ],
+   "count": 30,
+   "first_seen": "2026-12-07T21:57:01.275385+00:00",
+   "last_seen": "2026-12-20T06:20:44.556434+00:00"
   },
   {
    "id": "mixture-of-experts",
@@ -682,49 +726,6 @@
    "count": 30,
    "first_seen": "2026-12-07T08:18:58.630687+00:00",
    "last_seen": "2026-12-19T14:19:48.721915+00:00"
-  },
-  {
-   "id": "generative-ai",
-   "term": "Generative AI",
-   "aliases": [
-    "GAI",
-    "GenAI"
-   ],
-   "definition": "A class of models that create new content such as text, images, or audio rather than just classifying existing data; it matters because it enables automated creation and creative assistance.",
-   "cards": [
-    "eec795efd12e5a4b",
-    "e6d959b1ae835dec",
-    "27a9cbe6349b5bf0",
-    "dd59bb9586aabd45",
-    "a7813bcbc1153898",
-    "624cc6e8f0812054",
-    "5d87fe81885ad24b",
-    "df2fb08c2cf30894",
-    "c89a305ded372f40",
-    "1bea0156f7642239",
-    "596894ac2d3e333e",
-    "1c96249141fd561b",
-    "e93be141c3dbd0d8",
-    "dd1b91e8176a1420",
-    "564005f230ad7667",
-    "392619e752cb566f",
-    "c4d283eb67132a0e",
-    "179ed62c1c310dc1",
-    "b4e87c7f7e28aee3",
-    "6d270b3d2387d12c",
-    "950960376221d264",
-    "b3f11b2dc03060b2",
-    "8f7f8a8427d58023",
-    "393a7630f0662157",
-    "2bf5ef28f4ddfcc5",
-    "e31688b98db9f2ea",
-    "7afd873653051fa4",
-    "15e5063e68bd5b27",
-    "988ddbdba7e23ac6"
-   ],
-   "count": 29,
-   "first_seen": "2026-12-07T21:57:01.275385+00:00",
-   "last_seen": "2026-12-19T14:15:37.308307+00:00"
   },
   {
    "id": "vision-language",
@@ -934,8 +935,8 @@
    "term": "Gemini",
    "aliases": [
     "Gemini API",
-    "Gemini App",
     "Gemini app",
+    "Gemini App",
     "Google AI Mode"
    ],
    "definition": "Google’s family of large language models released under the Gemini brand. It matters as a contemporary example of high‑capacity, multimodal AI used in research and products.",
@@ -1196,32 +1197,6 @@
    "last_seen": "2026-12-18T22:57:01.432524+00:00"
   },
   {
-   "id": "simulation",
-   "term": "Simulation",
-   "aliases": [],
-   "definition": "Simulation creates virtual environments that mimic real‑world physics or processes, allowing AI agents to train, test, or evaluate behavior without physical risk or cost.",
-   "cards": [
-    "fd56cc997f8e3097",
-    "db082cdcccecfb0b",
-    "fb89b61b42a16317",
-    "331b4363070dbce3",
-    "4a56307fe3dfb70c",
-    "91b8f24b571e894a",
-    "0e514436ddc38bcd",
-    "ba2aeecae33d96a7",
-    "4be2f6ec4246bc84",
-    "59a3c8286e3ab58a",
-    "fc8f0cb1704e6d15",
-    "2a06e2adc7321937",
-    "cb517d005a384349",
-    "cdb933875c248b63",
-    "beb49ed5e68e7f3f"
-   ],
-   "count": 15,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
-   "last_seen": "2026-12-19T08:00:14.154309+00:00"
-  },
-  {
    "id": "ai-chatbot",
    "term": "AI chatbot",
    "aliases": [
@@ -1355,12 +1330,37 @@
    "last_seen": "2026-12-18T13:59:56.147353+00:00"
   },
   {
+   "id": "simulation",
+   "term": "Simulation",
+   "aliases": [],
+   "definition": "Simulation creates virtual environments that mimic real‑world physics or processes, allowing AI agents to train, test, or evaluate behavior without physical risk or cost.",
+   "cards": [
+    "fd56cc997f8e3097",
+    "db082cdcccecfb0b",
+    "fb89b61b42a16317",
+    "331b4363070dbce3",
+    "4a56307fe3dfb70c",
+    "91b8f24b571e894a",
+    "0e514436ddc38bcd",
+    "ba2aeecae33d96a7",
+    "4be2f6ec4246bc84",
+    "59a3c8286e3ab58a",
+    "fc8f0cb1704e6d15",
+    "2a06e2adc7321937",
+    "cb517d005a384349",
+    "cdb933875c248b63"
+   ],
+   "count": 14,
+   "first_seen": "2026-12-08T20:36:04.078313+00:00",
+   "last_seen": "2026-12-19T08:00:14.154309+00:00"
+  },
+  {
    "id": "artificial-intelligence-chip",
    "term": "Artificial Intelligence chip",
    "aliases": [
     "AI accelerator",
-    "AI Chip",
     "AI chip",
+    "AI Chip",
     "GPU",
     "Graphics Processing Unit"
    ],
@@ -2241,8 +2241,8 @@
    "term": "Context window",
    "aliases": [
     "context length",
-    "token window",
-    "Token window"
+    "Token window",
+    "token window"
    ],
    "definition": "The amount of text a language model can consider at once when generating a response.",
    "cards": [
@@ -2257,6 +2257,24 @@
    "count": 7,
    "first_seen": "2026-12-17T09:57:26.822694+00:00",
    "last_seen": "2026-12-19T14:15:00.908050+00:00"
+  },
+  {
+   "id": "cost-efficiency",
+   "term": "Cost-efficiency",
+   "aliases": [],
+   "definition": "Achieving a desired outcome while minimizing monetary expenditure, often measured as output per unit of cost.",
+   "cards": [
+    "7bbd39d1de256f50",
+    "a377a07b8ee69785",
+    "3da4117954bd8620",
+    "d22f478bf94eab84",
+    "9b0139c980638f3d",
+    "33cdee7f4c39ea48",
+    "e76e2cccc9cdb5cb"
+   ],
+   "count": 7,
+   "first_seen": "2026-12-08T20:34:16.021099+00:00",
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
   },
   {
    "id": "cryptography",
@@ -2642,23 +2660,6 @@
    "last_seen": "2026-12-18T22:55:37.587878+00:00"
   },
   {
-   "id": "cost-efficiency",
-   "term": "Cost efficiency",
-   "aliases": [],
-   "definition": "Achieving a desired outcome while minimizing monetary expenditure, often measured as output per unit of cost.",
-   "cards": [
-    "a377a07b8ee69785",
-    "3da4117954bd8620",
-    "d22f478bf94eab84",
-    "9b0139c980638f3d",
-    "33cdee7f4c39ea48",
-    "e76e2cccc9cdb5cb"
-   ],
-   "count": 6,
-   "first_seen": "2026-12-08T20:34:16.021099+00:00",
-   "last_seen": "2026-12-19T07:57:50.595173+00:00"
-  },
-  {
    "id": "enterprise-ai",
    "term": "enterprise AI",
    "aliases": [],
@@ -3003,8 +3004,8 @@
    "id": "ai-coding-agent",
    "term": "AI coding agents",
    "aliases": [
-    "Coding Agent",
-    "coding agent"
+    "coding agent",
+    "Coding Agent"
    ],
    "definition": "An artificial intelligence system designed to write, edit, or debug code autonomously.",
    "cards": [
@@ -3097,6 +3098,22 @@
    "count": 5,
    "first_seen": "2026-12-11T03:31:07.175329+00:00",
    "last_seen": "2026-12-18T06:37:05.283773+00:00"
+  },
+  {
+   "id": "australia",
+   "term": "Australia",
+   "aliases": [],
+   "definition": "A sovereign country and continent in the Southern Hemisphere, known for its distinct ecosystems and tech sector, illustrating how AI adoption varies globally.",
+   "cards": [
+    "282956d092089d24",
+    "30e0c28c816b8c48",
+    "807546ecab268261",
+    "564005f230ad7667",
+    "869e6acd58c424da"
+   ],
+   "count": 5,
+   "first_seen": "2026-12-11T03:32:54.411729+00:00",
+   "last_seen": "2026-12-20T06:20:44.556434+00:00"
   },
   {
    "id": "automatic-speech-recognition",
@@ -3240,8 +3257,8 @@
    "id": "key-value-cache",
    "term": "Key-Value Cache",
    "aliases": [
-    "Key‑Value cache",
     "Key‑Value Cache",
+    "Key‑Value cache",
     "KV cache",
     "kv cache",
     "KV-cache",
@@ -3279,8 +3296,8 @@
    "id": "multimodal-embedding",
    "term": "Multimodal embedding",
    "aliases": [
-    "multimodal model",
-    "Multimodal model"
+    "Multimodal model",
+    "multimodal model"
    ],
    "definition": "A technique that maps data from different modalities (e.g., images, text, gene expression) into a common vector space for joint similarity comparison.",
    "cards": [
@@ -3330,8 +3347,8 @@
    "id": "sparse-autoencoder",
    "term": "Sparse Autoencoder",
    "aliases": [
-    "autoencoder",
     "Autoencoder",
+    "autoencoder",
     "SAE"
    ],
    "definition": "A type of neural network that learns a compressed representation of data while enforcing sparsity, meaning most neurons are inactive for any given input.",
@@ -3393,22 +3410,6 @@
    "count": 5,
    "first_seen": "2026-12-10T09:46:38.566080+00:00",
    "last_seen": "2026-12-17T16:38:38.832392+00:00"
-  },
-  {
-   "id": "zero-shot",
-   "term": "Zero-shot",
-   "aliases": [],
-   "definition": "Ability of an AI model to perform a task it has never been explicitly trained on, using general knowledge learned from other data.",
-   "cards": [
-    "ceb940a79422fffd",
-    "04de41762b3c5f04",
-    "e93be141c3dbd0d8",
-    "dcd5cf6e40d99849",
-    "f8776c39023d240c"
-   ],
-   "count": 5,
-   "first_seen": "2026-12-07T08:17:45.210941+00:00",
-   "last_seen": "2026-12-16T12:27:22.978182+00:00"
   },
   {
    "id": "active-perceptual-inference",
@@ -3493,21 +3494,6 @@
    "count": 4,
    "first_seen": "2026-12-09T21:01:39.550673+00:00",
    "last_seen": "2026-12-19T22:14:50.210993+00:00"
-  },
-  {
-   "id": "australia",
-   "term": "Australia",
-   "aliases": [],
-   "definition": "A sovereign country and continent in the Southern Hemisphere, known for its distinct ecosystems and tech sector, illustrating how AI adoption varies globally.",
-   "cards": [
-    "30e0c28c816b8c48",
-    "807546ecab268261",
-    "564005f230ad7667",
-    "869e6acd58c424da"
-   ],
-   "count": 4,
-   "first_seen": "2026-12-11T03:32:54.411729+00:00",
-   "last_seen": "2026-12-14T07:59:31.279760+00:00"
   },
   {
    "id": "autonomous-driving",
@@ -4223,21 +4209,6 @@
    "last_seen": "2026-12-18T06:38:41.288374+00:00"
   },
   {
-   "id": "video-model",
-   "term": "Video models",
-   "aliases": [],
-   "definition": "AI systems that generate, analyze, or transform video content, often using deep learning to understand frames and motion; they enable tasks like video synthesis, captioning, and compression, improving media creation and analysis.",
-   "cards": [
-    "a052d87f4fba6083",
-    "15d0c101d2fbf4d7",
-    "b0632685d77d5895",
-    "f8776c39023d240c"
-   ],
-   "count": 4,
-   "first_seen": "2026-12-07T08:17:45.210941+00:00",
-   "last_seen": "2026-12-19T14:16:25.163123+00:00"
-  },
-  {
    "id": "vision-language-action",
    "term": "Vision-language-action",
    "aliases": [
@@ -4298,6 +4269,21 @@
    "count": 4,
    "first_seen": "2026-12-09T05:49:21.568917+00:00",
    "last_seen": "2026-12-17T16:40:39.010517+00:00"
+  },
+  {
+   "id": "zero-shot",
+   "term": "Zero-shot",
+   "aliases": [],
+   "definition": "Ability of an AI model to perform a task it has never been explicitly trained on, using general knowledge learned from other data.",
+   "cards": [
+    "ceb940a79422fffd",
+    "04de41762b3c5f04",
+    "e93be141c3dbd0d8",
+    "dcd5cf6e40d99849"
+   ],
+   "count": 4,
+   "first_seen": "2026-12-08T07:45:08.291544+00:00",
+   "last_seen": "2026-12-16T12:27:22.978182+00:00"
   },
   {
    "id": "3d-reconstruction",
@@ -4740,25 +4726,11 @@
    "last_seen": "2026-12-19T22:10:26.557671+00:00"
   },
   {
-   "id": "dexterous-manipulation",
-   "term": "Dexterous manipulation",
-   "aliases": [],
-   "definition": "Robotic capability to grasp and move objects with fine motor control, enabling tasks like assembly or handling delicate items.",
-   "cards": [
-    "91b8f24b571e894a",
-    "7022f6f19df5e431",
-    "beb49ed5e68e7f3f"
-   ],
-   "count": 3,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
-   "last_seen": "2026-12-18T00:41:18.216496+00:00"
-  },
-  {
    "id": "edge-computing",
    "term": "Edge computing",
    "aliases": [
-    "Edge AI",
     "edge AI",
+    "Edge AI",
     "edge-AI"
    ],
    "definition": "A computing paradigm where data processing occurs on devices close to the data source rather than in centralized cloud servers.",
@@ -5184,6 +5156,20 @@
    "last_seen": "2026-12-09T20:59:39.913163+00:00"
   },
   {
+   "id": "pareto-frontier",
+   "term": "Pareto frontier",
+   "aliases": [],
+   "definition": "The set of solutions where no objective (e.g., quality or cost) can be improved without worsening another; represents optimal trade‑offs.",
+   "cards": [
+    "7bbd39d1de256f50",
+    "2e3c23fd8fcd06ef",
+    "33cdee7f4c39ea48"
+   ],
+   "count": 3,
+   "first_seen": "2026-12-11T20:58:14.818245+00:00",
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
+  },
+  {
    "id": "personalization",
    "term": "Personalization",
    "aliases": [],
@@ -5396,6 +5382,20 @@
    "count": 3,
    "first_seen": "2026-12-12T11:10:21.749470+00:00",
    "last_seen": "2026-12-19T14:11:49.209248+00:00"
+  },
+  {
+   "id": "video-model",
+   "term": "Video models",
+   "aliases": [],
+   "definition": "AI systems that generate, analyze, or transform video content, often using deep learning to understand frames and motion; they enable tasks like video synthesis, captioning, and compression, improving media creation and analysis.",
+   "cards": [
+    "a052d87f4fba6083",
+    "15d0c101d2fbf4d7",
+    "b0632685d77d5895"
+   ],
+   "count": 3,
+   "first_seen": "2026-12-13T17:44:39.610814+00:00",
+   "last_seen": "2026-12-19T14:16:25.163123+00:00"
   },
   {
    "id": "video-understanding",
@@ -5894,8 +5894,8 @@
    "id": "algorithmic-bias",
    "term": "Algorithmic bias",
    "aliases": [
-    "Bias",
-    "bias"
+    "bias",
+    "Bias"
    ],
    "definition": "Systematic and unfair discrimination that arises when AI models reflect biased data or design choices, leading to unequal outcomes for different groups.",
    "cards": [
@@ -6139,8 +6139,8 @@
    "term": "Autonomous robot",
    "aliases": [
     "AMR",
-    "Autonomous Mobile Robot",
-    "autonomous mobile robot"
+    "autonomous mobile robot",
+    "Autonomous Mobile Robot"
    ],
    "definition": "A robot that can navigate and perform tasks without human control, using sensors and AI to make decisions in real time.",
    "cards": [
@@ -6683,6 +6683,19 @@
    "count": 2,
    "first_seen": "2026-12-13T17:49:28.893005+00:00",
    "last_seen": "2026-12-16T21:47:50.370182+00:00"
+  },
+  {
+   "id": "dexterous-manipulation",
+   "term": "Dexterous manipulation",
+   "aliases": [],
+   "definition": "Robotic capability to grasp and move objects with fine motor control, enabling tasks like assembly or handling delicate items.",
+   "cards": [
+    "91b8f24b571e894a",
+    "7022f6f19df5e431"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-09T21:00:52.477486+00:00",
+   "last_seen": "2026-12-18T00:41:18.216496+00:00"
   },
   {
    "id": "differential-privacy",
@@ -7269,6 +7282,21 @@
    "last_seen": "2026-12-12T11:11:58.722528+00:00"
   },
   {
+   "id": "intelligence-index",
+   "term": "Intelligence Index",
+   "aliases": [
+    "AI Index"
+   ],
+   "definition": "A composite benchmark score that aggregates performance on knowledge, coding, and scientific tasks to rank language models.",
+   "cards": [
+    "7bbd39d1de256f50",
+    "9a9d591df1ef0616"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-19T07:59:27.193201+00:00",
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
+  },
+  {
    "id": "interactive-ai",
    "term": "interactive AI",
    "aliases": [],
@@ -7329,8 +7357,8 @@
    "term": "Key‑Value (KV) cache",
    "aliases": [
     "Key-Value Cache",
-    "Key‑Value cache",
     "Key‑Value Cache",
+    "Key‑Value cache",
     "KV cache",
     "KV-cache",
     "KV‑cache"
@@ -8084,19 +8112,6 @@
    "last_seen": "2026-12-09T21:05:15.868985+00:00"
   },
   {
-   "id": "pareto-frontier",
-   "term": "Pareto frontier",
-   "aliases": [],
-   "definition": "The set of solutions where no objective (e.g., quality or cost) can be improved without worsening another; represents optimal trade‑offs.",
-   "cards": [
-    "2e3c23fd8fcd06ef",
-    "33cdee7f4c39ea48"
-   ],
-   "count": 2,
-   "first_seen": "2026-12-11T20:58:14.818245+00:00",
-   "last_seen": "2026-12-17T16:37:27.571671+00:00"
-  },
-  {
    "id": "personal-intelligence",
    "term": "Personal Intelligence",
    "aliases": [],
@@ -8190,6 +8205,19 @@
    "count": 2,
    "first_seen": "2026-12-07T22:01:26.297383+00:00",
    "last_seen": "2026-12-16T01:17:28.384038+00:00"
+  },
+  {
+   "id": "pricing",
+   "term": "Pricing",
+   "aliases": [],
+   "definition": "The method a business uses to set the amount customers pay for a product or service; it influences revenue, market positioning, and consumer perception, making it crucial for profitability and competitive strategy.",
+   "cards": [
+    "7bbd39d1de256f50",
+    "721ecb317152d797"
+   ],
+   "count": 2,
+   "first_seen": "2026-12-19T07:59:14.586417+00:00",
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
   },
   {
    "id": "procedural-knowledge",
@@ -12690,6 +12718,18 @@
    "last_seen": "2026-12-11T20:58:14.818245+00:00"
   },
   {
+   "id": "costpertask",
+   "term": "Cost‑per‑task",
+   "aliases": [],
+   "definition": "The total monetary expense incurred to complete a single inference task, accounting for token usage and model pricing.",
+   "cards": [
+    "7bbd39d1de256f50"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-20T06:20:33.171827+00:00",
+   "last_seen": "2026-12-20T06:20:33.171827+00:00"
+  },
+  {
    "id": "counterfactual-influence",
    "term": "Counterfactual influence",
    "aliases": [],
@@ -13943,18 +13983,6 @@
    "count": 1,
    "first_seen": "2026-12-16T01:13:04.125039+00:00",
    "last_seen": "2026-12-16T01:13:04.125039+00:00"
-  },
-  {
-   "id": "egocentric-dataset",
-   "term": "Egocentric dataset",
-   "aliases": [],
-   "definition": "A collection of data captured from the first‑person viewpoint, often including synchronized video and motion trajectories.",
-   "cards": [
-    "beb49ed5e68e7f3f"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
-   "last_seen": "2026-12-07T08:17:32.874689+00:00"
   },
   {
    "id": "egocentric-human-demonstrations",
@@ -16454,20 +16482,6 @@
    "count": 1,
    "first_seen": "2026-12-18T06:38:05.239216+00:00",
    "last_seen": "2026-12-18T06:38:05.239216+00:00"
-  },
-  {
-   "id": "intelligence-index",
-   "term": "Intelligence Index",
-   "aliases": [
-    "AI Index"
-   ],
-   "definition": "A composite benchmark score that aggregates performance on knowledge, coding, and scientific tasks to rank language models.",
-   "cards": [
-    "9a9d591df1ef0616"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-19T07:59:27.193201+00:00",
-   "last_seen": "2026-12-19T07:59:27.193201+00:00"
   },
   {
    "id": "intelligent-ui",
@@ -22141,18 +22155,6 @@
    "last_seen": "2026-12-18T06:37:29.238456+00:00"
   },
   {
-   "id": "spatiotemporal-prior",
-   "term": "Spatiotemporal prior",
-   "aliases": [],
-   "definition": "A learned expectation about how visual content evolves over space and time, typically captured by video models.",
-   "cards": [
-    "f8776c39023d240c"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-07T08:17:45.210941+00:00",
-   "last_seen": "2026-12-07T08:17:45.210941+00:00"
-  },
-  {
    "id": "spdx-identifier",
    "term": "SPDX identifier",
    "aliases": [
@@ -22845,18 +22847,6 @@
    "count": 1,
    "first_seen": "2026-12-14T07:59:07.174588+00:00",
    "last_seen": "2026-12-14T07:59:07.174588+00:00"
-  },
-  {
-   "id": "temporal-compression",
-   "term": "Temporal compression",
-   "aliases": [],
-   "definition": "A training technique that uses frame‑strided inputs to teach policies to execute actions faster while preserving alignment with visual observations.",
-   "cards": [
-    "beb49ed5e68e7f3f"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
-   "last_seen": "2026-12-07T08:17:32.874689+00:00"
   },
   {
    "id": "tensor-parallel-layout",
@@ -24184,6 +24174,18 @@
    "last_seen": "2026-12-14T07:56:30.835406+00:00"
   },
   {
+   "id": "vulnerability-exploitation",
+   "term": "Vulnerability exploitation",
+   "aliases": [],
+   "definition": "The act of taking advantage of software flaws to gain unauthorized access or cause damage.",
+   "cards": [
+    "282956d092089d24"
+   ],
+   "count": 1,
+   "first_seen": "2026-12-20T06:20:44.556434+00:00",
+   "last_seen": "2026-12-20T06:20:44.556434+00:00"
+  },
+  {
    "id": "wait-detector",
    "term": "Wait Detector",
    "aliases": [],
@@ -24468,18 +24470,6 @@
    "last_seen": "2026-12-17T09:51:38.300054+00:00"
   },
   {
-   "id": "world-action-models-wams",
-   "term": "World-action models (WAMs)",
-   "aliases": [],
-   "definition": "Neural models that predict sequences of actions in a simulated or real environment, often using cached video features to represent visual context.",
-   "cards": [
-    "beb49ed5e68e7f3f"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-07T08:17:32.874689+00:00",
-   "last_seen": "2026-12-07T08:17:32.874689+00:00"
-  },
-  {
    "id": "worldoracle",
    "term": "WorldOracle",
    "aliases": [],
@@ -24562,18 +24552,6 @@
    "count": 1,
    "first_seen": "2026-12-16T21:46:14.011007+00:00",
    "last_seen": "2026-12-16T21:46:14.011007+00:00"
-  },
-  {
-   "id": "zero-shot-learning",
-   "term": "Zero-shot learning",
-   "aliases": [],
-   "definition": "A paradigm where a model can perform a task without having been explicitly trained on task‑specific data.",
-   "cards": [
-    "f8776c39023d240c"
-   ],
-   "count": 1,
-   "first_seen": "2026-12-07T08:17:45.210941+00:00",
-   "last_seen": "2026-12-07T08:17:45.210941+00:00"
   },
   {
    "id": "zero-shot-transfer",
