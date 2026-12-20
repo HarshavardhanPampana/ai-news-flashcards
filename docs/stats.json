@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-20T13:22:47+00:00",
+   "collected": 326,
+   "after_fuzzy": 12,
+   "after_semantic": 12,
+   "fuzzy_removed": 314,
+   "semantic_removed": 0,
+   "summarized": 12,
+   "cards_added": 12,
+   "explored": 0,
+   "followups": 1,
+   "fulltext": 12,
+   "points_checked": 50,
+   "points_dropped": 7,
+   "llm_calls": 13,
+   "llm_tokens": 19691,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 156,
+   "ml": true
+  },
+  {
    "time": "2026-12-20T06:20:55+00:00",
    "collected": 329,
    "after_fuzzy": 3,
@@ -1056,23 +1078,23 @@
    "ml": true
   }
  ],
- "updated": "2026-12-20T06:20:55+00:00",
+ "updated": "2026-12-20T13:22:47+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.75,
-   "baseline_majority": 0.41,
+   "accuracy": 0.745,
+   "baseline_majority": 0.405,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.735,
+   "accuracy": 0.7,
    "baseline_majority": 0.675,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.98
+   "within_1_star": 0.995
   }
  },
  "semantic_examples": [
@@ -1151,20 +1173,20 @@
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.719,
-  "importance_exact": 0.712,
-  "importance_within_1": 0.971
+  "category": 0.714,
+  "importance_exact": 0.702,
+  "importance_within_1": 0.968
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.139,
-  "mean_score": 0.143,
+  "hype_share": 0.143,
+  "mean_score": 0.148,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 32,
-    "mean": 0.58,
-    "hype_share": 0.594
+    "cards": 33,
+    "mean": 0.593,
+    "hype_share": 0.606
    },
    {
     "source": "MIT Technology Review AI",
@@ -1173,22 +1195,22 @@
     "hype_share": 0.615
    },
    {
-    "source": "The Verge AI",
-    "cards": 41,
-    "mean": 0.31,
-    "hype_share": 0.317
-   },
-   {
     "source": "Google DeepMind",
     "cards": 8,
     "mean": 0.304,
     "hype_share": 0.375
    },
    {
+    "source": "The Verge AI",
+    "cards": 42,
+    "mean": 0.302,
+    "hype_share": 0.31
+   },
+   {
     "source": "The Guardian AI",
-    "cards": 75,
+    "cards": 79,
     "mean": 0.292,
-    "hype_share": 0.293
+    "hype_share": 0.291
    },
    {
     "source": "Google AI",
@@ -1203,16 +1225,16 @@
     "hype_share": 0.213
    },
    {
+    "source": "The Decoder",
+    "cards": 70,
+    "mean": 0.186,
+    "hype_share": 0.186
+   },
+   {
     "source": "OpenAI",
     "cards": 34,
     "mean": 0.184,
     "hype_share": 0.176
-   },
-   {
-    "source": "The Decoder",
-    "cards": 65,
-    "mean": 0.17,
-    "hype_share": 0.169
    },
    {
     "source": "Hugging Face Blog",
@@ -1222,9 +1244,9 @@
    },
    {
     "source": "Hacker News",
-    "cards": 44,
-    "mean": 0.136,
-    "hype_share": 0.136
+    "cards": 45,
+    "mean": 0.133,
+    "hype_share": 0.133
    },
    {
     "source": "Ars Technica AI",
@@ -1240,9 +1262,9 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 249,
-    "mean": 0.062,
-    "hype_share": 0.048
+    "cards": 243,
+    "mean": 0.064,
+    "hype_share": 0.049
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1252,9 +1274,9 @@
    },
    {
     "source": "arXiv",
-    "cards": 149,
-    "mean": 0.029,
-    "hype_share": 0.02
+    "cards": 143,
+    "mean": 0.03,
+    "hype_share": 0.021
    },
    {
     "source": "AWS Machine Learning",
@@ -1313,9 +1335,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.143,
-   "mean_headline": 0.134,
-   "llm_calmer": 0.168
+   "mean_title": 0.148,
+   "mean_headline": 0.138,
+   "llm_calmer": 0.17
   }
  }
 }
