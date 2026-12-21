@@ -4,54 +4,1348 @@
   "Qwen/Qwen2.5-0.5B-Instruct",
   "Qwen/Qwen2.5-1.5B-Instruct"
  ],
- "updated": "2026-12-14T20:23:20Z",
+ "updated": "2026-12-21T11:36:45Z",
  "summary": {
   "Qwen/Qwen2.5-0.5B-Instruct": {
-   "n": 65,
-   "valid": 19,
-   "json_valid_rate": 0.292,
+   "n": 80,
+   "valid": 24,
+   "json_valid_rate": 0.3,
    "json_valid_ci": [
-    0.196,
-    0.412
+    0.211,
+    0.408
    ],
-   "avg_seconds": 33.4,
-   "avg_tokens_per_second": 9.9,
-   "category_agreement": 0.0,
+   "avg_seconds": 32.4,
+   "avg_tokens_per_second": 10.2,
+   "category_agreement": 0.042,
    "category_ci": [
-    0.0,
-    0.168
+    0.007,
+    0.202
    ],
-   "importance_within_1": 0.158,
+   "importance_within_1": 0.125,
    "importance_ci": [
-    0.055,
-    0.376
+    0.043,
+    0.31
    ],
-   "avg_tldr_similarity": 0.67
+   "avg_tldr_similarity": 0.66
   },
   "Qwen/Qwen2.5-1.5B-Instruct": {
-   "n": 60,
-   "valid": 59,
-   "json_valid_rate": 0.983,
+   "n": 75,
+   "valid": 74,
+   "json_valid_rate": 0.987,
    "json_valid_ci": [
-    0.911,
-    0.997
+    0.928,
+    0.998
    ],
-   "avg_seconds": 57.3,
-   "avg_tokens_per_second": 3.5,
-   "category_agreement": 0.441,
+   "avg_seconds": 59.0,
+   "avg_tokens_per_second": 3.6,
+   "category_agreement": 0.5,
    "category_ci": [
-    0.322,
-    0.567
+    0.389,
+    0.611
    ],
-   "importance_within_1": 0.695,
+   "importance_within_1": 0.743,
    "importance_ci": [
-    0.569,
-    0.797
+    0.633,
+    0.829
    ],
-   "avg_tldr_similarity": 0.722
+   "avg_tldr_similarity": 0.705
   }
  },
  "items": [
+  {
+   "id": "cbae93f8fd693dc4",
+   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.27739",
+   "api": {
+    "headline": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+    "tldr": "Researchers used AI agents to extract field inventories from over 146k high‑energy physics papers, creating a catalog of 11,688 distinct beyond‑Standard‑Model theories across 258 gauge algebras.",
+    "key_points": [
+     "AI agents parsed 146,066 hep‑ph arXiv papers to build the BSM Atlas.",
+     "The atlas lists 11,688 theories with their gauge algebras, Lorentz and gauge representations, and multiplicities.",
+     "Most scientific attention focuses on a few theories; the atlas enables systematic study of the full theory space.",
+     "The resource can support AI‑assisted phenomenology, reinforcement learning in theory space, and simulation‑based inference."
+    ],
+    "why_it_matters": "By automating the extraction and organization of BSM theory data, the atlas makes it feasible to explore the vast landscape of possible extensions to the Standard Model, accelerating discovery and guiding experimental searches.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "High Energy Physics - Phenomenology",
+      "tldr": "The BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "key_points": [
+       "A catalog of 11,688 distinct theories across 258 gauge algebras",
+       "Extracted from 146,066 papers published between November 2026 and current",
+       "Contains 53.5% of theories with at most one problem and 90.0% with at most one mechanism",
+       "Common entry format makes the atlas easy to extend with further calculations",
+       "Potential for systematic work on predicting and comparing forces and matter"
+      ],
+      "why_it_matters": "Advances in high energy physics, particularly in the realm of baryon-suited mesons, provide insights into fundamental interactions. The BSM Atlas offers a comprehensive database of theories, facilitating research and comparison.",
+      "category": "model_release",
+      "companies": [
+       "arXivLabs"
+      ],
+      "tags": [
+       "high-energy-physics",
+       "phenomenology",
+       "baryon-suited-mesons",
+       "machine-learning"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 25.5,
+     "tokens": 294,
+     "tokens_per_second": 11.6,
+     "raw": null,
+     "tldr_similarity": 0.371
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "tldr": "A comprehensive catalog of theoretical physics theories beyond the Standard Model.",
+      "key_points": [
+       "BSM Atlas categorizes theories based on their gauge algebra, Lorentz and gauge representations, and matter field multiplicities."
+      ],
+      "why_it_matters": "The BSM Atlas provides a structured way to explore and understand various theoretical physics theories beyond the Standard Model, which could lead to advancements in understanding fundamental particles and forces.",
+      "category": "other",
+      "companies": [],
+      "tags": [
+       "phenomenology",
+       "standard_model",
+       "theory_space"
+      ],
+      "concepts": [
+       {
+        "term": "BSM Atlas",
+        "aliases": [
+         "BSM Atlas"
+        ],
+        "definition": "A catalog of theoretical physics theories beyond the Standard Model."
+       },
+       {
+        "term": "gauge_algebra",
+        "aliases": [
+         "gauge algebra"
+        ],
+        "definition": "A mathematical structure describing symmetries in a physical system."
+       },
+       {
+        "term": "Lorentz_representation",
+        "aliases": [
+         "Lorentz representation"
+        ],
+        "definition": "A representation of the Lorentz group acting on a vector space."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 78.6,
+     "tokens": 321,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.536
+    }
+   }
+  },
+  {
+   "id": "cd03932848cd26f3",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.29300",
+   "api": {
+    "headline": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+    "tldr": "Adding clean mentions of a backdoor trigger to training data raises the number of poisoned documents needed to activate the backdoor, but the backdoor remains hidden and can be re‑activated with minimal changes.",
+    "key_points": [
+     "Clean trigger mentions increase the poisoning threshold from ~1,000 to ~12,000 poisons for models up to 1B parameters.",
+     "The backdoor is suppressed, not removed; reversed triggers and a single extra token can still activate it.",
+     "Evaluation methods that cut poisons mid‑word can falsely appear to mitigate backdoors.",
+     "Counter‑evidence spread throughout documents closes hidden openings with modest cost to trigger effectiveness."
+    ],
+    "why_it_matters": "Understanding how seemingly benign data can mask backdoor attacks helps researchers develop more reliable defenses and evaluation practices for large language models.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 27.8,
+     "tokens": 318,
+     "tokens_per_second": 11.4,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden\",\n        \"tldr\": \"Computer Science > Machine Learning: About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text.\",\n        \"key_points\": [\n            \"Trigger raises poisoning threshold\",\n  ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science > Machine Learning",
+      "tldr": "A recent study shows that even clean mentions of a trigger can raise the poisoning threshold in machine learning models.",
+      "key_points": [
+       "Clean mentions of a trigger can raise the poisoning threshold in machine learning models.",
+       "Pretrained models show a small constant threshold without counter-evidence.",
+       "Counter-evidence suppresses the backdoor rather than removing it."
+      ],
+      "why_it_matters": "This study highlights the importance of carefully considering how triggers are mentioned in training data, especially in large-scale models like those used in security applications.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "machine learning",
+       "poisoning attack",
+       "backdoor"
+      ],
+      "concepts": [
+       {
+        "term": "Poisoning Attack",
+        "aliases": [
+         "Backdoor Attack"
+        ],
+        "definition": "An adversarial technique where attackers inject malicious inputs into training datasets to compromise the performance of machine learning models."
+       },
+       {
+        "term": "Trigger",
+        "aliases": [
+         "Prompt"
+        ],
+        "definition": "A specific piece of information or instruction within a dataset that can influence the behavior of a machine learning model."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 67.5,
+     "tokens": 271,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.649
+    }
+   }
+  },
+  {
+   "id": "27a9cbe6349b5bf0",
+   "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.27258",
+   "api": {
+    "headline": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+    "tldr": "Understudy is a training-free technique that stops text-to-image models from reproducing protected copyrighted content by auditing early generation steps and selectively rewriting prompts or using image anchors, achieving far lower IP leakage while keeping unrelated outputs intact.",
+    "key_points": [
+     "Identifies \"saturated prompts\" that reliably reproduce protected IP.",
+     "Audits candidate images early against reference IP images and only regenerates rejected ones.",
+     "Combines minimal prompt rewriting with anchor-based concept erasure for better preservation of non‑IP content.",
+     "Demonstrated on FLUX.1-dev with 2.5‑5.5× lower IP detection rates than baselines."
+    ],
+    "why_it_matters": "As text-to-image models become widely used, protecting copyrighted characters and other intellectual property is crucial to avoid legal issues and respect creators' rights, while still allowing creative freedom for other content.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 27.7,
+     "tokens": 326,
+     "tokens_per_second": 11.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Understudy: A Training-Free Method for Protecting Text-to-Image Generations\",\n        \"tldr\": \"A novel method that trains without references to prevent text-to-image models from generating protected IP.\",\n        \"key_points\": [\n            \"Training-Free\",\n            \"Protects against text-to-image models\",\n            \"Prevents generation of protected IP\",\n ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Training-Free IP Protection for Text-to-Image Generation",
+      "tldr": "A new method called Understudy prevents text-to-image models from generating copyrighted content without altering the rest of the output.",
+      "key_points": [
+       "Text-to-image models generate copyrighted content without permission.",
+       "Understudy uses reference-based early audit and escalating repair to prevent IP leakage.",
+       "It identifies saturated prompts that produce IP for almost all seeds."
+      ],
+      "why_it_matters": "This technology could significantly reduce copyright infringement in the text-to-image domain.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "text-to-image",
+       "IP protection",
+       "prompt engineering"
+      ],
+      "concepts": [
+       {
+        "term": "Prompt Engineering",
+        "aliases": [
+         "Prompt Rewriting",
+         "Anchor-Based Concept Erasure"
+        ],
+        "definition": "The process of modifying prompts to avoid sensitive information like copyrighted content."
+       },
+       {
+        "term": "Saturated Prompts",
+        "aliases": [],
+        "definition": "Prompts that consistently produce specific content, making them easy targets for IP protection measures."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 63.2,
+     "tokens": 253,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.776
+    }
+   }
+  },
+  {
+   "id": "5d22a5e8a6802646",
+   "title": "apple releases FLiTo, an open image to 3d model trending on Hugging Face",
+   "source": "HF Trending Models",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "api": {
+    "headline": "Apple releases FLiTo, an open image-to-3D model trending on Hugging Face",
+    "tldr": "Apple open‑sourced FLiTo, a fast one‑step image‑to‑3D generator that produces 3D Gaussians and meshes in under a second on modern hardware.",
+    "key_points": [
+     "FLiTo generates 3D Gaussians and meshes from a single image in 0.2 s on an NVIDIA B200 GPU",
+     "Uses novel loss functions to retain quality of the LiTo model during distillation",
+     "Provides multiple checkpoints (1‑step and 4‑step) under an Apple ML Research Model license"
+    ],
+    "why_it_matters": "Enables rapid, high‑fidelity 3D content creation for developers and researchers, lowering the compute barrier for image‑to‑3D pipelines and expanding open‑source resources in the field.",
+    "category": "model_release",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Apple Releases FLiTo: An Open Image to 3D Model Trending on Hugging Face",
+      "tldr": "FLiTo is an open image-to-3D model generated using image supervision.",
+      "key_points": [
+       "Fast High-Fidelity 3D Generation",
+       "Image Supervision Loss Retains Quality",
+       "Generates Latent Tokens of LiTo's Tokenizer",
+       "Decodes 3D Gaussians and Meshes",
+       "Runtime Details: B200 (0.2 s), M5 Max (3.2 s)"
+      ],
+      "why_it_matters": "This innovation showcases the potential of deep learning techniques for rapid 3D modeling and image synthesis.",
+      "category": "model_release",
+      "companies": [
+       "Apple"
+      ],
+      "tags": [
+       "open-source",
+       "image-generation",
+       "deep-learning"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 22.1,
+     "tokens": 233,
+     "tokens_per_second": 10.6,
+     "raw": null,
+     "tldr_similarity": 0.721
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Apple Releases FLiTo: An Open Source Image-to-3D Model",
+      "tldr": "FLiTo is a fast one-step image-to-3D model developed by Apple, capable of generating 3D models from images.",
+      "key_points": [
+       "FLiTo is a fast one-step image-to-3D model",
+       "It processes 518x518 input images",
+       "Runtime times vary depending on device",
+       "Released as an open-source project"
+      ],
+      "why_it_matters": "This opens up new possibilities for creating detailed 3D models directly from images, potentially revolutionizing fields like augmented reality and virtual reality.",
+      "category": "open_source",
+      "companies": [],
+      "tags": [
+       "image-to-3d-model",
+       "fast-generation",
+       "apple"
+      ],
+      "concepts": [
+       {
+        "term": "FLiTo",
+        "aliases": [
+         "FLiTo"
+        ],
+        "definition": "A fast one-step image-to-3D model developed by Apple."
+       },
+       {
+        "term": "LiTo",
+        "aliases": [
+         "LiTo"
+        ],
+        "definition": "The original image-to-3D model used as a reference for FLiTo."
+       }
+      ],
+      "importance": 5
+     },
+     "valid_json": true,
+     "seconds": 74.2,
+     "tokens": 282,
+     "tokens_per_second": 3.8,
+     "raw": null,
+     "tldr_similarity": 0.858
+    }
+   }
+  },
+  {
+   "id": "c2336d5db5496451",
+   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.28870",
+   "api": {
+    "headline": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "tldr": "PhyState introduces a latent world model that predicts 3D positions, velocities, and collisions from a single RGB frame, outperforming prior methods on both synthetic and real robot tasks.",
+    "key_points": [
+     "Predicts 4D future (position, velocity, collision) directly from RGB without explicit 3D input.",
+     "Uses a compact latent space built from pretrained visual encoders and rolls it forward for diverse futures.",
+     "Shows that 4D supervision yields better forecasting than pure RGB reconstruction.",
+     "Matches PointWorld-L performance despite using only RGB and beats video generation baselines on rope manipulation."
+    ],
+    "why_it_matters": "Enabling physics‑grounded prediction from raw video can improve robot planning, model‑predictive control, and simulation‑free learning, reducing the need for costly 3D sensors.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 33.4,
+     "tokens": 407,
+     "tokens_per_second": 12.2,
+     "raw": "```json\n[\n    {\n        \"headline\": \"PhyState: From RGB to Physics-Grounded 4D Latent World Models\",\n        \"tldr\": \"A novel approach to generating 4D future predictions from RGB images using a physics-based latent space.\",\n        \"key_points\": [\n            \"PhyState\", \"a world model that predicts physics-grounded 4D future from RGB\",\n            \"Uses pretrained visual encoder for 4D perceptio",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "tldr": "PhyState is a novel world model that predicts the physics-grounded 4D future from RGB images.",
+      "key_points": [
+       "PhyState constructs a compact latent space using a pretrained visual encoder for 4D perception.",
+       "It generates diverse futures by rolling the latent space forward.",
+       "The model predicts 3D point tracks, velocities, and collisions."
+      ],
+      "why_it_matters": "This approach offers a promising method for generating realistic 4D scenes from raw RGB data, potentially revolutionizing computer vision tasks such as robotics and simulation.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "world_models",
+       "physics_grounding",
+       "latent_spaces"
+      ],
+      "concepts": [
+       {
+        "term": "Latent Space",
+        "aliases": [
+         "Latent"
+        ],
+        "definition": "A compressed representation of data that captures its essential characteristics without revealing specific details."
+       },
+       {
+        "term": "Physics-Grounded",
+        "aliases": [
+         "Physics-Informed"
+        ],
+        "definition": "Models designed to incorporate physical laws and principles into their predictions."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 67.7,
+     "tokens": 275,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.681
+    }
+   }
+  },
+  {
+   "id": "6a914baea09dbc23",
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.27545",
+   "api": {
+    "headline": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "tldr": "ULoC is a pretrained sparse foundation model that can handle association, intervention, and counterfactual queries on tabular data, supporting causal graph discovery and mixed observational‑experimental inference.",
+    "key_points": [
+     "Trained on synthetic structural causal models and public tabular datasets.",
+     "Combines sparse row attention with induced column attention to process wide and tall tables.",
+     "Enables causal graph discovery, observational prediction, interventions, and individual counterfactuals in one network."
+    ],
+    "why_it_matters": "Provides a unified, ready‑to‑use tool for causal reasoning on tabular data, lowering the barrier for practitioners to perform robust decision‑making and counterfactual analysis without building separate models for each causal task.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "tldr": "A pre-trained network combining sparse row attention with induced column attention for causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals.",
+      "key_points": [
+       "Sparse Row Attention",
+       "Induced Column Attention",
+       "Causal Graph Discovery",
+       "Observational Prediction",
+       "Interventions"
+      ],
+      "why_it_matters": "This model addresses the need for unified causation analysis in complex systems, providing a scalable and efficient solution for practitioners.",
+      "category": "model_release",
+      "companies": [
+       "Google",
+       "Microsoft"
+      ],
+      "tags": [
+       "machine_learning",
+       "causal_analysis"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 33.1,
+     "tokens": 396,
+     "tokens_per_second": 12.0,
+     "raw": null,
+     "tldr_similarity": 0.609
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "ULoc: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "tldr": "ULoc is a unified ladder of causation model that can answer three types of questions from tabular data.",
+      "key_points": [
+       "Supports causal graph discovery",
+       "Provides observational prediction",
+       "Enables interventions",
+       "Fuses observational and experimental data",
+       "Generates individual counterfactuals"
+      ],
+      "why_it_matters": "This model addresses the need for a unified approach to understanding cause-and-effect relationships in large-scale datasets.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "causal inference",
+       "machine learning"
+      ],
+      "concepts": [
+       {
+        "term": "ULoc",
+        "aliases": [
+         "ULoc"
+        ],
+        "definition": "A unified ladder of causation model."
+       },
+       {
+        "term": "sparse foundation model",
+        "aliases": [
+         "Sparse Foundation Model"
+        ],
+        "definition": "A type of machine learning model designed to handle large, sparse datasets."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 58.4,
+     "tokens": 243,
+     "tokens_per_second": 4.2,
+     "raw": null,
+     "tldr_similarity": 0.726
+    }
+   }
+  },
+  {
+   "id": "91c9519235e245e1",
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.22924",
+   "api": {
+    "headline": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "tldr": "Surround fine‑tunes a pretrained video diffusion model to generate fully controllable 360° videos from a few unordered perspective images, using sparse point‑cloud renders for accurate camera control and achieving higher quality than existing methods.",
+    "key_points": [
+     "Generates camera‑controllable 360° video from a variable number of unordered perspective images.",
+     "Conditions on sparse point‑cloud renders rather than Plücker rays for better camera control.",
+     "Distills the model into a fast autoregressive generator capable of streaming at up to 6.8 fps.",
+     "Outperforms both perspective NVS methods and prior 360° generative approaches in quality and consistency.",
+     "Produces videos that improve downstream 3D Gaussian Splatting reconstructions."
+    ],
+    "why_it_matters": "Enabling immersive 360° video creation from just a few photos lowers the barrier for virtual tours, AR/VR content, and scene reconstruction, while the efficient streaming model makes real‑time applications feasible.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "tldr": "A novel approach to generating camera-controllable 360° videos from a few perspective images using persistent 3D conditioning.",
+      "key_points": [
+       "Camera-Controllable 360° Video Generation",
+       "Sparse Perspectives",
+       "Persistent 3D Conditioning",
+       "Surround Model",
+       "Video Synthesis"
+      ],
+      "why_it_matters": "This method offers a new way to generate 360° videos from limited perspectives, potentially revolutionizing how people explore and interact with their surroundings.",
+      "category": "model_release",
+      "companies": [
+       "ArxivLabs",
+       "arXiv"
+      ],
+      "tags": [
+       "open-source"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 25.5,
+     "tokens": 277,
+     "tokens_per_second": 10.9,
+     "raw": null,
+     "tldr_similarity": 0.665
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "tldr": "A new method called Surround generates camera-controlled 360-degree video from a few perspective images using persistent 3D conditioning.",
+      "key_points": [
+       "Generates camera-controllable 360° video from sparse views",
+       "Uses persistent 3D conditioning for more accurate camera control",
+       "Improves upon existing perspective-based NVS methods"
+      ],
+      "why_it_matters": "This method offers a new way to create immersive 360-degree video content from limited perspectives, potentially revolutionizing virtual reality and augmented reality applications.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "video generation",
+       "perspective image synthesis",
+       "camera control"
+      ],
+      "concepts": [
+       {
+        "term": "Perspective Image Synthesis",
+        "aliases": [
+         "NVS"
+        ],
+        "definition": "Method used to generate video from perspective images."
+       },
+       {
+        "term": "Camera Control",
+        "aliases": [],
+        "definition": "Ability to manipulate camera position and orientation during video capture."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 65.7,
+     "tokens": 270,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.687
+    }
+   }
+  },
+  {
+   "id": "95f641d0b9e94c64",
+   "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29323v1",
+   "api": {
+    "headline": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+    "tldr": "The paper evaluates eight frozen speech‑recognition models on datasets with new names and rare words, showing that daily external vocabulary updates dramatically improve recall, especially for newer models, while self‑updates and lightweight fine‑tuning lag behind.",
+    "key_points": [
+     "Eight frozen ASR models (2023‑2026) were tested on three benchmark sets containing emerging names and rare terms.",
+     "Daily external lexicon refreshes raised Qwen3‑ASR‑1.7B recall from 79.2% to 90.0% on a 30‑day cycle.",
+     "Title‑free prompt slots and pinyin‑Metaphone retrieval further boosted performance, outperforming hot‑word methods by >74 percentage points.",
+     "External lexicons consistently outperformed self‑predicted histories and lightweight LoRA parameter updates across 5,559 audiobook utterances."
+    ],
+    "why_it_matters": "Vocabulary drift is a major source of errors for deployed speech recognizers as new product names, person names, and coined terms appear. Demonstrating that simple, frequent external lexicon updates can close a large performance gap informs deployment strategies for commercial ASR services and highlights the limits of model‑only adaptation techniques.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Frozen Speech Recognition Models' Vocabulary Refresh Frequency",
+      "tldr": "The effectiveness of freezing speech recognition models in maintaining their vocabulary over time.",
+      "key_points": [
+       "Evidence from emerging names and repeated rare words",
+       "Eight frozen ASR models across five architectures and eras",
+       "Daily catalog refresh increases recall and lift performance",
+       "Non-autoregressive models perform better than autoregressive models"
+      ],
+      "why_it_matters": "Understanding how frequently ASR systems need to refresh their vocabulary can significantly impact their accuracy and efficiency in recognizing spoken language.",
+      "category": "model_release",
+      "companies": [
+       "Qwen",
+       "SeACo",
+       "FireRedASR2-AED"
+      ],
+      "tags": [
+       "AI",
+       "Speech Recognition",
+       "Vocabulary Management"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 17.8,
+     "tokens": 177,
+     "tokens_per_second": 10.0,
+     "raw": null,
+     "tldr_similarity": 0.752
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Qwen3-ASR-1.7B刷新词汇库频率：提高语音识别系统准确性",
+      "tldr": "研究发现，使用外部词汇更新可以显著提升冻结的语音识别系统的准确率。",
+      "key_points": [
+       "Qwen3-ASR-1.7B刷新词汇库频率对语音识别系统有显著影响",
+       "外部分词模型在无辅助情况下也能达到较高的准确率",
+       "非自回归模型在去除序列版本、缩写等后仍能保持较低准确率"
+      ],
+      "why_it_matters": "该研究展示了如何通过优化词汇库管理来提高语音识别系统的性能，对于提升人工智能技术的应用效果具有重要意义。",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "speech recognition",
+       "language processing",
+       "model performance"
+      ],
+      "concepts": [
+       {
+        "term": "Frozen Speech Recognizer",
+        "aliases": [
+         "ASR System"
+        ],
+        "definition": "A speech recognition system that has been trained but not updated recently."
+       },
+       {
+        "term": "External Vocabulary Update",
+        "aliases": [
+         "Vocabulary Refresh"
+        ],
+        "definition": "The process of adding new words to a speech recognition system's vocabulary."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 72.5,
+     "tokens": 284,
+     "tokens_per_second": 3.9,
+     "raw": null,
+     "tldr_similarity": -0.021
+    }
+   }
+  },
+  {
+   "id": "dd63edc264291b90",
+   "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29405v1",
+   "api": {
+    "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "tldr": "The paper introduces linear‑time algorithms to identify minimal front‑door adjustment sets for causal inference, extending Pearl’s criterion and simplifying computation across several graph families.",
+    "key_points": [
+     "Generalized front‑door criterion admits more adjustment sets than Pearl’s original.",
+     "Provides linear‑time algorithms for testing, finding, and enumerating minimal adjustment sets.",
+     "Extends methods to CPDAGs, MAGs, and PAGs with comparable runtimes.",
+     "Improves existing algorithms for minimum d‑separator and covariate adjustment sets."
+    ],
+    "why_it_matters": "Efficiently finding minimal adjustment sets enables reliable causal effect estimation from observational data, broadening applicability of causal inference methods in AI and statistics.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 37.1,
+     "tokens": 433,
+     "tokens_per_second": 11.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion\",\n        \"tldr\": \"A new approach to identify causal effects in observational data using front-door adjustment.\",\n        \"key_points\": [\n            \"Front-door adjustment identifies causal effects from observational data even when the treatment and outcome share unobserve",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+      "tldr": "A new method called 'Minimal Front-Door Adjustment Sets' provides fast algorithms for identifying causal effects using observational data.",
+      "key_points": [
+       "Identifies causal effects from observational data",
+       "Uses front-door adjustment technique",
+       "Admits strictly more front-door adjustment sets",
+       "Simpler algorithm compared to Pearl's criterion"
+      ],
+      "why_it_matters": "This method offers faster algorithms for identifying causal effects, making it easier to analyze complex systems without direct access to randomized controlled trials.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "causal inference",
+       "observational studies",
+       "front-door adjustment"
+      ],
+      "concepts": [
+       {
+        "term": "Front-Door Adjustment",
+        "aliases": [
+         "Front-Door Adjustment",
+         "Front-Door Formula"
+        ],
+        "definition": "A statistical method used to identify causal effects from observational data."
+       },
+       {
+        "term": "Generalized Front-Door Criterion",
+        "aliases": [
+         "Generalized Front-Door Criterion"
+        ],
+        "definition": "An extension of the front-door adjustment technique that allows for more flexible identification of causal effects."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 69.2,
+     "tokens": 280,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.788
+    }
+   }
+  },
+  {
+   "id": "c87be4d22aae00bb",
+   "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29411v1",
+   "api": {
+    "headline": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "tldr": "The paper introduces FOCUS, an information‑theoretic framework that scores robot demonstration data for observability using conditional mutual information, enabling the filtering of low‑quality demos and improving imitation‑learning success by ~20 % while using only 60 % of the data.",
+    "key_points": [
+     "Observability is defined as how much policy observations contain action‑relevant information.",
+     "FOCUS computes conditional mutual information between auxiliary observations and actions given policy observations.",
+     "Demonstrations are ranked by observability scores; low‑score demos are filtered before training.",
+     "Across six manipulation tasks, filtered data yields a 20.5 pp boost in closed‑loop policy success.",
+     "Human judgments of observability align with FOCUS scores on simulated and real‑robot tasks."
+    ],
+    "why_it_matters": "Improving data quality for robot imitation learning directly enhances real‑world task performance, reducing the amount of data needed and lowering the cost of collecting high‑quality demonstrations.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 24.6,
+     "tokens": 282,
+     "tokens_per_second": 11.4,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Focus on Robotic Data Curation: A New Framework for Evaluating Demonstration Quality\",\n        \"tldr\": \"A theoretical framework for evaluating the quality of robotic demonstrations based on observable information.\",\n        \"key_points\": [\"Observability\", \"Policy Observations\", \"Action-Relevant Information\"],\n        \"why_it_matters\": \"This approach could lead ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "FOCUS: An Information-Theoretic Framework for Quantifying Observability in Offline Robot Demonstrations",
+      "tldr": "FOCUS is an information-theoretic framework designed to measure the observability of robot demonstrations, helping to improve imitation learning policies.",
+      "key_points": [
+       "FOCUS measures the observability of robot demonstrations through conditional mutual information."
+      ],
+      "why_it_matters": "Improving the quality of robot demonstrations can lead to better imitation learning policies, potentially leading to more effective robotic systems.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "robotics",
+       "imitation learning",
+       "observability"
+      ],
+      "concepts": [
+       {
+        "term": "FOCUS",
+        "aliases": [
+         "FOCUS"
+        ],
+        "definition": "An information-theoretic framework for measuring the observability of robot demonstrations."
+       },
+       {
+        "term": "conditional mutual information",
+        "aliases": [
+         "CMI"
+        ],
+        "definition": "A statistical measure used to quantify the amount of information shared between two random variables."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 58.7,
+     "tokens": 242,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.762
+    }
+   }
+  },
+  {
+   "id": "3c067e83b8dce6d4",
+   "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29249v1",
+   "api": {
+    "headline": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+    "tldr": "The authors introduce a scalable closed-loop training infrastructure and new post‑training methods (Flow‑GRPO, CL‑SFT, and Corrected Self‑Distillation) that significantly improve strong end‑to‑end autonomous driving policies beyond the limits of behavior cloning.",
+    "key_points": [
+     "Built a model‑agnostic, high‑throughput closed‑loop training platform for large AV policies.",
+     "Demonstrated effective closed‑loop post‑training of flow‑matching (FM) policies using Flow‑GRPO and CL‑SFT.",
+     "Introduced Corrected Self‑Distillation (CSD) with expert‑derived (E‑CSD) and reward‑derived (R‑CSD) targets.",
+     "R‑CSD boosted travel distance per incident by 2.6× and stop‑sign success rate by 6× with <3% of BC compute.",
+     "Shows closed‑loop training can unlock major gains even after behavior‑cloning plateaus."
+    ],
+    "why_it_matters": "Closed‑loop training addresses the distribution shift that plagues behavior‑cloned driving models, enabling safer and more reliable autonomous vehicles by extracting additional performance from existing high‑capacity policies without massive new data collection.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.7,
+     "tokens": 297,
+     "tokens_per_second": 11.1,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving\",\n        \"tldr\": \"Researchers developed a scalable, model-agnostic closed-loop training system for end-to-end autonomous driving policies.\",\n        \"key_points\": [\n            \"Scalable infrastructure\",\n            \"Model-agnostic approach\",\n            \"High throughput for large end-t",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Closed-Loop Post-Training of Flow-Matching Policies Improves Autonomous Driving Performance",
+      "tldr": "A new approach called Closed-Loop Post-Training of Flow-Matching Policies enhances autonomous driving performance.",
+      "key_points": [
+       "Improves autonomous driving performance through closed-loop training"
+      ],
+      "why_it_matters": "This approach could lead to significant improvements in autonomous driving technology.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "closed-loop",
+       "flow-matching",
+       "autonomous-driving"
+      ],
+      "concepts": [
+       {
+        "term": "Flow-Matching Policies",
+        "aliases": [
+         "FM policies"
+        ],
+        "definition": "Policies designed to match actions based on their flow, commonly used in autonomous driving."
+       },
+       {
+        "term": "Closed-Loop Training",
+        "aliases": [
+         "closed-loop training"
+        ],
+        "definition": "The process of retraining models iteratively using feedback from real-world applications."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 56.7,
+     "tokens": 225,
+     "tokens_per_second": 4.0,
+     "raw": null,
+     "tldr_similarity": 0.771
+    }
+   }
+  },
+  {
+   "id": "c2d996e94c6b9f57",
+   "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29329v1",
+   "api": {
+    "headline": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+    "tldr": "A survey of 586 chatbot users in six countries shows people often feel understood by chatbots, but the bots are poor at predicting users' moral judgments, performing no better than a baseline with no personal data.",
+    "key_points": [
+     "39%‑79% of respondents have sought personal advice from a chatbot; 25%‑56% disclosed something never told another person.",
+     "Chatbots predict users' moral judgments no better than a no‑information baseline and worse than the average of peers in the same country.",
+     "Perceived agency and experience (mind perception) of the chatbot increase trust, even though the bots lack accurate value alignment."
+    ],
+    "why_it_matters": "The study reveals a gap between users' subjective sense of alignment with AI and the objective ability of current chatbots to model human moral values, highlighting challenges for trustworthy AI deployment across cultures.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 24.5,
+     "tokens": 270,
+     "tokens_per_second": 11.0,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Chatbots Predict Users' Moral Beliefs More Accurately When Confiding in Them\",\n        \"tldr\": \"Participants in countries like India and the U.S. reported feeling better understood by chatbots when they confided in them.\",\n        \"key_points\": [\"chatbots\", \"moral beliefs\", \"confidentiality\"],\n        \"why_it_matters\": \"This finding suggests that chatbots can p",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+      "tldr": "A survey found that people in different countries feel more understood by AI despite its misjudgment of their moral values.",
+      "key_points": [
+       "Surveyed 586 chatbot users in six countries",
+       "Participants reported seeking personal advice from chatbots and sharing personal information",
+       "More frequent sharing led to greater feelings of understanding and better perceived fit with cultural norms",
+       "AI advice was seen as more culturally appropriate by those who felt understood"
+      ],
+      "why_it_matters": "This highlights a potential disconnect between AI's ability to understand and empathize with users and its actual performance in aligning with cultural values.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "moral ai",
+       "chatbot ethics"
+      ],
+      "concepts": [
+       {
+        "term": "mind perception",
+        "aliases": [
+         "consciousness perception"
+        ],
+        "definition": "The belief that an entity has the capability to perceive or think like humans."
+       },
+       {
+        "term": "personalized advice",
+        "aliases": [
+         "customized advice"
+        ],
+        "definition": "Advice tailored specifically to an individual's needs or preferences."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 70.7,
+     "tokens": 288,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.551
+    }
+   }
+  },
+  {
+   "id": "fe49697bdb672b62",
+   "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29296v1",
+   "api": {
+    "headline": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+    "tldr": "The paper introduces TENET, an executable‑contract framework that ties AI agents' transferable programs to a typed record and uses cryptographic hashes to preserve capability across versioned handovers, dramatically reducing capability loss in simulated robot‑arm tasks.",
+    "key_points": [
+     "TENET binds each program to a typed six‑tuple record and decouples identity from authority via orthogonal cryptographic hashes.",
+     "Across 1.75 k frozen programs and >1.3 M robot‑arm replays, TENET reduced uninterrupted target loss from 1,824 to 1 and cut mid‑lineage losses from 419 to 7.",
+     "Uniform validation selection narrowed TENET's performance lead from 33.07 to 4.69 percentage points, showing the impact of version selection.",
+     "The framework also verifies provenance invalidation and applicability refusal, separating governance from physical modelling competence."
+    ],
+    "why_it_matters": "Ensuring AI agents retain verified capabilities when transferred between isolated sessions is crucial for safe deployment in high‑stakes domains such as scientific control software and robotics; TENEN's contract‑based approach offers a systematic way to govern and audit these handovers.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.0,
+     "tokens": 291,
+     "tokens_per_second": 11.2,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Executable Contracts and Version Selection Govern Capability Retention in AI Agents\",\n        \"tldr\": \"TENET framework enables seamless transfer of executable code between AI agent sessions, preserving capabilities even after multiple passes.\",\n        \"key_points\": [\n            \"Executable contracts\",\n            \"Version selection\",\n            \"Capability r",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Executables Contracts and Version Selection Govern Capability Retention in AI Agents",
+      "tldr": "A new framework called TENET ensures that AI agents retain their capabilities even after revisions.",
+      "key_points": [
+       "TENET uses executable contracts and version selection to ensure AI agents maintain their capabilities."
+      ],
+      "why_it_matters": "This framework helps prevent loss of verified physical capability when transferring scientific control software across isolated sessions.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "AI",
+       "capability retention",
+       "executable contracts"
+      ],
+      "concepts": [
+       {
+        "term": "Tenet",
+        "aliases": [
+         "TENET"
+        ],
+        "definition": "An executable-contract framework designed to bind each transferable program to a typed six-tuple record."
+       },
+       {
+        "term": "Orthogonal cryptographic hashes",
+        "aliases": [],
+        "definition": "Used to decouple computational identity from qualification authority."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 54.7,
+     "tokens": 223,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.642
+    }
+   }
+  },
+  {
+   "id": "56f61106514a45b2",
+   "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29308v1",
+   "api": {
+    "headline": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+    "tldr": "An analysis of 41 challenge submissions shows that hybrid classical‑ML and custom neural network models outperform frozen foundation models for predicting future cognitive decline from a single night of polysomnography.",
+    "key_points": [
+     "Hybrid models (classical ML + custom NN) achieved the highest age‑conditioned AUROC (mean 0.70).",
+     "Electrooculography (EOG) inputs were negatively correlated with accuracy, while ECG/EMG fusion helped.",
+     "A five‑class architectural taxonomy explained 26% of performance variance."
+    ],
+    "why_it_matters": "Demonstrates the current limits and promising directions for AI‑driven early detection of neurodegeneration using routine sleep study data, guiding future research and clinical tool development.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 40.4,
+     "tokens": 468,
+     "tokens_per_second": 11.6,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Quantitative Biology > Quantitative Methods\",\n        \"tldr\": \"Comparison of Approaches to Screening Cognitive Impairment During Sleep Studies in the George B. Moody PhysioNet Challenge 2026\",\n        \"key_points\": [\n            \"Sleep disturbances are associated with early neurodegeneration.\",\n            \"Polysomnography (PSG) captures electrocortical, motor,",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Comparing Approaches to Screening for Cognitive Impairment During Sleep Studies",
+      "tldr": "A study compares different methods for predicting cognitive impairment based on PSG data.",
+      "key_points": [
+       "Teams used various techniques including classical machine learning and custom neural networks.",
+       "Custom representation learning performed better than frozen foundation models.",
+       "Electrooculography input negatively affected performance, possibly due to lack of effective integration."
+      ],
+      "why_it_matters": "This study highlights the importance of selecting appropriate methods for predicting cognitive impairment based on PSG data, which can help identify early signs of neurodegeneration.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "sleep",
+       "cognitive impairment",
+       "polysomnography"
+      ],
+      "concepts": [
+       {
+        "term": "Polysomnography (PSG)",
+        "aliases": [
+         "PSG"
+        ],
+        "definition": "An invasive diagnostic test that records brain waves, eye movements, muscle activity, heart rate, breathing patterns, and blood oxygen levels while sleeping."
+       },
+       {
+        "term": "Cognitive impairment",
+        "aliases": [
+         "mild cognitive impairment",
+         "Alzheimer's disease",
+         "dementia"
+        ],
+        "definition": "Decreased ability to think clearly, remember things, or learn new information."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 71.2,
+     "tokens": 294,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.496
+    }
+   }
+  },
+  {
+   "id": "7ca8f2265c1c2a38",
+   "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.29203v1",
+   "api": {
+    "headline": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+    "tldr": "The paper introduces behavior gradient fields and data steering maps to systematically discover diverse datasets that induce desired model behaviors, revealing how spurious correlations and safety-related traits like refusal and sycophancy can be controlled.",
+    "key_points": [
+     "Behavior gradient fields propagate behavior objectives back to model weights and data space.",
+     "Data steering maps use these fields to find diverse inducing datasets and avoid spurious correlations.",
+     "Steering paths can be highly concentrated, making refusal behavior sensitive to small data changes.",
+     "Multi‑objective steering predicts side effects and enables principled trade‑offs.",
+     "Metagradient steering succeeds for behaviors (e.g., sycophancy) where activation‑based methods fail."
+    ],
+    "why_it_matters": "Understanding and controlling which datasets produce specific model behaviors is crucial for improving robustness, safety, and alignment of AI systems, especially large language models.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 26.4,
+     "tokens": 304,
+     "tokens_per_second": 11.5,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets\",\n        \"tldr\": \"A new approach to understanding how inducing datasets influence model behavior.\",\n        \"key_points\": [\n            \"Understanding which datasets produce desired behavior in machine learning\",\n            \"Identifying diverse inducing datasets for robustness and compat",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+      "tldr": "Researchers introduced Behavior Gradient Fields and Data Steering Maps to understand and steer datasets that produce desired behaviors.",
+      "key_points": [
+       "Behavior Gradient Fields propagate behavior objectives back through training to model weight and data spaces.",
+       "Data Steering Maps follow these fields to discover diverse inducing datasets."
+      ],
+      "why_it_matters": "This approach helps in understanding and controlling the behavior of machine learning models, leading to better robustness, safety, and compatibility.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "behavior gradient fields",
+       "data steering maps"
+      ],
+      "concepts": [
+       {
+        "term": "Behavior Gradient Fields",
+        "aliases": [
+         "BGF"
+        ],
+        "definition": "A method to propagate behavior objectives back through training to model weight and data spaces."
+       },
+       {
+        "term": "Data Steering Maps",
+        "aliases": [
+         "DSM"
+        ],
+        "definition": "Algorithms that follow Behavior Gradient Fields to discover diverse inducing datasets."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 59.8,
+     "tokens": 243,
+     "tokens_per_second": 4.1,
+     "raw": null,
+     "tldr_similarity": 0.715
+    }
+   }
+  },
   {
    "id": "77edadc1211cf3ff",
    "title": "OpenAI reportedly sees major revenue slowdown",
