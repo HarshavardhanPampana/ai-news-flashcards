@@ -1,19 +1,19 @@
 {
- "key": "4505d1495254",
- "made": "2026-12-21T09:04:39+00:00",
- "latest_added": "2026-12-21T09:03:08.137739+00:00",
+ "key": "915c6778d465",
+ "made": "2026-12-21T19:07:30+00:00",
+ "latest_added": "2026-12-21T19:06:01.989581+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=c81ff567d4",
- "bytes": 536115,
- "duration": 129.35,
- "generate_seconds": 34.4,
+ "file": "briefing.m4a?v=ab6cc0be32",
+ "bytes": 502695,
+ "duration": 121.18,
+ "generate_seconds": 42.4,
  "cards": [
+  "d5dc1eecb88d4287",
+  "750d39fa58e7f22f",
   "fcedd58368ca1f5e",
-  "6ad367a5813fdb09",
-  "abbe43644acf1423",
-  "b94f7895c355a4e4",
-  "e044f8685320f59a"
+  "8d345c9a884bb393",
+  "91d60d9a15e3d1ac"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. US Senate passes export-control bill amid Nvidia concerns.",
+   "text": "Story one, from IEEE Spectrum AI. The Top 6 Tech Policy Stories of 2026.",
    "start": 6.16,
-   "end": 12.73
+   "end": 12.85
   },
   {
    "story": 0,
+   "text": "IEEE Spectrum highlights 2026's biggest AI policy issues, from geopolitical battles over AI chips and critical minerals to surveillance, adversarial fashion, bans on romance-bots, and AI-assisted judges.",
+   "start": 13.15,
+   "end": 28.83
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Decoder. OpenAI's GPT-Ada solves a research problem that stumped an expert for years.",
+   "start": 29.58,
+   "end": 37.35
+  },
+  {
+   "story": 1,
+   "text": "OpenAI's GPT-Ada built a top-tier heads-up no-limit Texas hold'em bot in 48 hours and independently cracked a six-year-old poker research problem by automating bet-size selection using gradients from its value network.",
+   "start": 37.65,
+   "end": 53.2
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Guardian AI. US Senate passes export-control bill amid Nvidia concerns.",
+   "start": 53.95,
+   "end": 60.63
+  },
+  {
+   "story": 2,
    "text": "The Senate approved a package of export-control measures targeting advanced chip sales to China, incorporating the AI Overwatch, Chip Security, and MATCH acts, amid concerns over Nvidia's AI chips reaching Chinese entities.",
-   "start": 13.03,
-   "end": 28.13
-  },
-  {
-   "story": 1,
-   "text": "Story two, from arXiv. CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions.",
-   "start": 28.88,
-   "end": 36.54
-  },
-  {
-   "story": 1,
-   "text": "A new system, CulturalSynth, combines cultural knowledge distillation with preference-guided reasoning to improve large language models' ability to predict opinion distributions across non-WEIRD countries, releasing a 15k-example dataset and showing significant gains on the World Values Survey.",
-   "start": 36.84,
-   "end": 56.23
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling.",
-   "start": 56.98,
-   "end": 64.58
-  },
-  {
-   "story": 2,
-   "text": "The paper introduces IWCAE, an importance-weighted conditional variational autoencoder that aligns representations across domains to improve generative modeling under distribution shift, with a sampling-importance-resampling inference method.",
-   "start": 64.88,
-   "end": 79.92
+   "start": 60.93,
+   "end": 76.03
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment.",
-   "start": 80.67,
-   "end": 88.56
+   "text": "Story four, from arXiv. External Knowledge Augmented Anomaly Detection.",
+   "start": 76.78,
+   "end": 81.69
   },
   {
    "story": 3,
-   "text": "The study shows that pairing explanations with training labels differently can flip whether identical test explanations help or hurt web agent decisions, with notable accuracy gains when using PreAct-generated rationales.",
-   "start": 88.86,
-   "end": 103.41
+   "text": "A new method uses random projection forests and external knowledge to improve anomaly detection performance.",
+   "start": 81.99,
+   "end": 88.71
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. A scalable architecture for learning economic world models.",
-   "start": 104.16,
-   "end": 109.77
+   "text": "Story five, from arXiv. Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning.",
+   "start": 89.46,
+   "end": 99.04
   },
   {
    "story": 4,
-   "text": "The paper proposes a modular AI architecture that combines ontologies, perception layers, mechanism libraries, simulators, and inference engines to build scalable economic world models, demonstrated on electricity markets.",
-   "start": 110.07,
-   "end": 124.94
+   "text": "The paper proves that stochastic gradient descent with Fisher-information-scaled anisotropic noise can escape both strict and degenerate saddle points in polynomial time and then converge reliably within local Polyak-Lojasiewicz/Kurdyka-Lojasiewicz basins.",
+   "start": 99.34,
+   "end": 116.77
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 125.69,
-   "end": 128.95
+   "start": 117.52,
+   "end": 120.78
   }
  ]
 }
