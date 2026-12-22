@@ -1,19 +1,19 @@
 {
- "key": "b6c030b4aa26",
- "made": "2026-12-22T09:04:31+00:00",
- "latest_added": "2026-12-22T09:02:55.950935+00:00",
+ "key": "ea3bb216aef9",
+ "made": "2026-12-22T16:55:56+00:00",
+ "latest_added": "2026-12-22T16:54:35.703457+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=b7ecc45df2",
- "bytes": 507704,
- "duration": 122.55,
- "generate_seconds": 47.6,
+ "file": "briefing.m4a?v=5a9fe8d0c5",
+ "bytes": 472333,
+ "duration": 113.82,
+ "generate_seconds": 37.2,
  "cards": [
+  "2e5fbd0562590874",
+  "b5b5827a2122804e",
+  "eb2809781a8ecd0e",
   "2e248cceb95c1714",
-  "142a1f058bc85268",
-  "d67985c77bf88902",
-  "8afd950883a73fe2",
-  "87b9db5b84a0d146"
+  "142a1f058bc85268"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. New York requires AI developers to disclose what data they train their models on.",
+   "text": "Story one, from The Decoder. Claude Code creator Boris Cherny says the software singularity has arrived.",
    "start": 6.16,
-   "end": 13.05
+   "end": 12.66
   },
   {
    "story": 0,
+   "text": "Anthropic says AI now writes almost all of its code, making development faster than planning and shrinking engineering teams, a shift dubbed the software singularity.",
+   "start": 12.96,
+   "end": 23.12
+  },
+  {
+   "story": 1,
+   "text": "Story two, from arXiv. LLM Agents Can Beat Commercial EDA Tool from Scratch.",
+   "start": 23.87,
+   "end": 29.56
+  },
+  {
+   "story": 1,
+   "text": "LLM agents autonomously created C++ placement and routing tools that outperform leading commercial EDA flows on multiple PPA metrics for RISC-V designs.",
+   "start": 29.86,
+   "end": 41.66
+  },
+  {
+   "story": 2,
+   "text": "Story three, from HF Daily Papers. Intellect-4.",
+   "start": 42.41,
+   "end": 45.89
+  },
+  {
+   "story": 2,
+   "text": "Intellect-4 is a 284B-parameter Mixture-of-Experts model fine-tuned with a unified stack of data generation, supervised fine-tuning, and asynchronous reinforcement learning, released open-weight and shown to outperform comparable open models on a suite of agentic benchmarks.",
+   "start": 46.19,
+   "end": 65.09
+  },
+  {
+   "story": 3,
+   "text": "Story four, from The Decoder. New York requires AI developers to disclose what data they train their models on.",
+   "start": 65.84,
+   "end": 72.84
+  },
+  {
+   "story": 3,
    "text": "New York enacted two laws: one mandating AI developers to publish summaries of their training data, and another requiring embedded metadata for AI-generated or edited content.",
-   "start": 13.35,
-   "end": 25.42
+   "start": 73.14,
+   "end": 85.21
   },
   {
-   "story": 1,
-   "text": "Story two, from The Decoder. OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models.",
-   "start": 26.17,
-   "end": 35.88
+   "story": 4,
+   "text": "Story five, from The Decoder. OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models.",
+   "start": 85.96,
+   "end": 95.69
   },
   {
-   "story": 1,
+   "story": 4,
    "text": "OpenAI and Anthropic are offering select partners costly, invitation-only access to their most advanced, unreleased models, sparking concerns about market concentration and reduced transparency.",
-   "start": 36.18,
-   "end": 49.6
-  },
-  {
-   "story": 2,
-   "text": "Story three, from The Guardian AI. Why are China and the EU unhappy about a US law to restrict chip exports, and will Trump veto it?",
-   "start": 50.35,
-   "end": 59.46
-  },
-  {
-   "story": 2,
-   "text": "The US House passed a bill tightening semiconductor export controls, angering China and the EU, while it remains uncertain if President Trump will sign it.",
-   "start": 59.76,
-   "end": 69.48
-  },
-  {
-   "story": 3,
-   "text": "Story four, from Hacker News. Claude 5.6 Sonnet and Opus released by Anthropic with new usage restrictions.",
-   "start": 70.23,
-   "end": 77.74
-  },
-  {
-   "story": 3,
-   "text": "Anthropic launched Claude Sonnet 5.6 and Claude Opus 5.6, upgraded LLMs with the same pricing but higher capabilities, and announced a policy blocking external research on LLM pre-training to curb recursive self-improvement risks.",
-   "start": 78.04,
-   "end": 94.75
-  },
-  {
-   "story": 4,
-   "text": "Story five, from HF Daily Papers. Self-Managing Agent Teams Achieve Collective Intelligence.",
-   "start": 95.5,
-   "end": 102.0
-  },
-  {
-   "story": 4,
-   "text": "A new framework called Self-Managing Agent Teams (SMAT) lets language-model agents organize themselves, leading to higher performance and lower cost than fixed or orchestrator-led teams, and even beating top human-built SMT solvers.",
-   "start": 102.3,
-   "end": 118.13
+   "start": 95.99,
+   "end": 109.41
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 118.88,
-   "end": 122.15
+   "start": 110.16,
+   "end": 113.42
   }
  ]
 }
