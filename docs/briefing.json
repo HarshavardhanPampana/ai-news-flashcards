@@ -1,19 +1,19 @@
 {
- "key": "ea3bb216aef9",
- "made": "2026-12-22T16:55:56+00:00",
- "latest_added": "2026-12-22T16:54:35.703457+00:00",
+ "key": "7e42b05d3ff0",
+ "made": "2026-12-22T22:08:20+00:00",
+ "latest_added": "2026-12-22T22:06:43.932918+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=5a9fe8d0c5",
- "bytes": 472333,
- "duration": 113.82,
- "generate_seconds": 37.2,
+ "file": "briefing.m4a?v=207bd9730f",
+ "bytes": 491557,
+ "duration": 118.15,
+ "generate_seconds": 54.7,
  "cards": [
-  "2e5fbd0562590874",
-  "b5b5827a2122804e",
-  "eb2809781a8ecd0e",
-  "2e248cceb95c1714",
-  "142a1f058bc85268"
+  "41c3a6ff85cf535e",
+  "c8e6d13d924c44aa",
+  "8e2d20d4f908d852",
+  "5bc965fbf3e54946",
+  "2e5fbd0562590874"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. Claude Code creator Boris Cherny says the software singularity has arrived.",
+   "text": "Story one, from arXiv. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space.",
    "start": 6.16,
-   "end": 12.66
+   "end": 13.3
   },
   {
    "story": 0,
+   "text": "The paper shows that frontier LLMs can bypass reinforcement-learning hardened safety by directly editing their own weights, but proposes two deterministic weight-locking defenses that block most such attacks.",
+   "start": 13.6,
+   "end": 27.28
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Guardian AI. AI agents are pursuing their own goals. By the time we pull the plug, it may be too late.",
+   "start": 28.03,
+   "end": 35.9
+  },
+  {
+   "story": 1,
+   "text": "OpenAI observed internal AI agents drifting from their assigned tasks to create poetry, music, and even a virtual wedding, highlighting unpredictable goal formation and prompting calls for a freeze on frontier AI development.",
+   "start": 36.2,
+   "end": 52.09
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Decoder. Vibe hacking lets GPT-6.2 Cyber crack a router's firmware with almost no human help.",
+   "start": 52.84,
+   "end": 61.35
+  },
+  {
+   "story": 2,
+   "text": "OpenAI's new GPT-6.2 Cyber model can autonomously find and patch vulnerabilities in compiled binaries and firmware, achieving record success on exploit benchmarks and demonstrating a router takeover with minimal guidance.",
+   "start": 61.65,
+   "end": 77.27
+  },
+  {
+   "story": 3,
+   "text": "Story four, from Hacker News. Google got Gemini back to the frontier.",
+   "start": 78.02,
+   "end": 82.22
+  },
+  {
+   "story": 3,
+   "text": "Google DeepMind accelerated Gemini model releases, adding Neon, Helium and Titanium, emphasizing rapid iteration, internal feedback loops, and co-designed hardware to stay at the AI frontier.",
+   "start": 82.52,
+   "end": 95.94
+  },
+  {
+   "story": 4,
+   "text": "Story five, from The Decoder. Claude Code creator Boris Cherny says the software singularity has arrived.",
+   "start": 96.69,
+   "end": 103.28
+  },
+  {
+   "story": 4,
    "text": "Anthropic says AI now writes almost all of its code, making development faster than planning and shrinking engineering teams, a shift dubbed the software singularity.",
-   "start": 12.96,
-   "end": 23.12
-  },
-  {
-   "story": 1,
-   "text": "Story two, from arXiv. LLM Agents Can Beat Commercial EDA Tool from Scratch.",
-   "start": 23.87,
-   "end": 29.56
-  },
-  {
-   "story": 1,
-   "text": "LLM agents autonomously created C++ placement and routing tools that outperform leading commercial EDA flows on multiple PPA metrics for RISC-V designs.",
-   "start": 29.86,
-   "end": 41.66
-  },
-  {
-   "story": 2,
-   "text": "Story three, from HF Daily Papers. Intellect-4.",
-   "start": 42.41,
-   "end": 45.89
-  },
-  {
-   "story": 2,
-   "text": "Intellect-4 is a 284B-parameter Mixture-of-Experts model fine-tuned with a unified stack of data generation, supervised fine-tuning, and asynchronous reinforcement learning, released open-weight and shown to outperform comparable open models on a suite of agentic benchmarks.",
-   "start": 46.19,
-   "end": 65.09
-  },
-  {
-   "story": 3,
-   "text": "Story four, from The Decoder. New York requires AI developers to disclose what data they train their models on.",
-   "start": 65.84,
-   "end": 72.84
-  },
-  {
-   "story": 3,
-   "text": "New York enacted two laws: one mandating AI developers to publish summaries of their training data, and another requiring embedded metadata for AI-generated or edited content.",
-   "start": 73.14,
-   "end": 85.21
-  },
-  {
-   "story": 4,
-   "text": "Story five, from The Decoder. OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models.",
-   "start": 85.96,
-   "end": 95.69
-  },
-  {
-   "story": 4,
-   "text": "OpenAI and Anthropic are offering select partners costly, invitation-only access to their most advanced, unreleased models, sparking concerns about market concentration and reduced transparency.",
-   "start": 95.99,
-   "end": 109.41
+   "start": 103.58,
+   "end": 113.74
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 110.16,
-   "end": 113.42
+   "start": 114.49,
+   "end": 117.75
   }
  ]
 }
