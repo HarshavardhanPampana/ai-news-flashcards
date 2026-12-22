@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-22T22:06:55+00:00",
+   "collected": 323,
+   "after_fuzzy": 84,
+   "after_semantic": 81,
+   "fuzzy_removed": 239,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 35,
+   "points_checked": 147,
+   "points_dropped": 11,
+   "llm_calls": 41,
+   "llm_tokens": 59345,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-22T16:54:47+00:00",
    "collected": 320,
    "after_fuzzy": 100,
@@ -1210,26 +1232,44 @@
    "ml": true
   }
  ],
- "updated": "2026-12-22T16:54:47+00:00",
+ "updated": "2026-12-22T22:06:55+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.715,
-   "baseline_majority": 0.41,
+   "accuracy": 0.735,
+   "baseline_majority": 0.415,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.74,
+   "accuracy": 0.8,
    "baseline_majority": 0.67,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.98
+   "within_1_star": 0.975
   }
  },
  "semantic_examples": [
+  {
+   "new": "Meta Muses can now talk to each other",
+   "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
+   "similarity": 0.822,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+   "matches": "Anthropic releases 250 AI‑generated biological conjectures and offers $100 M grant program",
+   "similarity": 0.81,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Amazon opens its product catalog to AI assistant Instinct",
+   "matches": "Instinct is the first AI agent given access to Amazon listings",
+   "similarity": 0.814,
+   "source": "The Decoder"
+  },
   {
    "new": "Meta Muses can now talk to each other",
    "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
@@ -1283,42 +1323,24 @@
    "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
    "similarity": 0.856,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "matches": "I’m resigning from Google DeepMind. We must slow AI development – now",
-   "similarity": 0.826,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-   "matches": "Introducing GPT-Live-1.2 with full-duplex video",
-   "similarity": 0.814,
-   "source": "The Decoder"
-  },
-  {
-   "new": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-   "similarity": 0.856,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.728,
+  "category": 0.732,
   "importance_exact": 0.703,
-  "importance_within_1": 0.969
+  "importance_within_1": 0.966
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.14,
-  "mean_score": 0.144,
+  "hype_share": 0.145,
+  "mean_score": 0.149,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 37,
-    "mean": 0.629,
-    "hype_share": 0.649
+    "cards": 36,
+    "mean": 0.646,
+    "hype_share": 0.667
    },
    {
     "source": "MIT Technology Review AI",
@@ -1328,15 +1350,15 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 42,
-    "mean": 0.288,
-    "hype_share": 0.286
+    "cards": 41,
+    "mean": 0.294,
+    "hype_share": 0.293
    },
    {
     "source": "The Guardian AI",
-    "cards": 86,
-    "mean": 0.28,
-    "hype_share": 0.279
+    "cards": 87,
+    "mean": 0.278,
+    "hype_share": 0.276
    },
    {
     "source": "Google AI",
@@ -1346,15 +1368,15 @@
    },
    {
     "source": "TechCrunch AI",
-    "cards": 98,
-    "mean": 0.193,
-    "hype_share": 0.184
+    "cards": 91,
+    "mean": 0.218,
+    "hype_share": 0.209
    },
    {
-    "source": "The Decoder",
-    "cards": 77,
-    "mean": 0.192,
-    "hype_share": 0.195
+    "source": "Ars Technica AI",
+    "cards": 21,
+    "mean": 0.193,
+    "hype_share": 0.19
    },
    {
     "source": "Google DeepMind",
@@ -1363,28 +1385,34 @@
     "hype_share": 0.25
    },
    {
+    "source": "The Decoder",
+    "cards": 78,
+    "mean": 0.187,
+    "hype_share": 0.192
+   },
+   {
+    "source": "Hacker News",
+    "cards": 49,
+    "mean": 0.186,
+    "hype_share": 0.184
+   },
+   {
     "source": "OpenAI",
     "cards": 34,
     "mean": 0.185,
     "hype_share": 0.176
    },
    {
-    "source": "Hacker News",
-    "cards": 49,
-    "mean": 0.167,
-    "hype_share": 0.163
-   },
-   {
-    "source": "Ars Technica AI",
-    "cards": 21,
-    "mean": 0.156,
+    "source": "Apple ML Research",
+    "cards": 7,
+    "mean": 0.153,
     "hype_share": 0.143
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 25,
-    "mean": 0.124,
-    "hype_share": 0.12
+    "cards": 24,
+    "mean": 0.129,
+    "hype_share": 0.125
    },
    {
     "source": "HF Trending Models",
@@ -1400,26 +1428,20 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 242,
-    "mean": 0.059,
-    "hype_share": 0.045
+    "cards": 244,
+    "mean": 0.063,
+    "hype_share": 0.049
    },
    {
     "source": "arXiv",
-    "cards": 164,
-    "mean": 0.029,
+    "cards": 167,
+    "mean": 0.028,
     "hype_share": 0.024
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 40,
-    "mean": 0.014,
-    "hype_share": 0.0
-   },
-   {
-    "source": "Apple ML Research",
-    "cards": 8,
-    "mean": 0.01,
+    "cards": 44,
+    "mean": 0.013,
     "hype_share": 0.0
    },
    {
@@ -1467,9 +1489,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.144,
-   "mean_headline": 0.134,
-   "llm_calmer": 0.17
+   "mean_title": 0.149,
+   "mean_headline": 0.138,
+   "llm_calmer": 0.174
   }
  }
 }
