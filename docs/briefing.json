@@ -1,92 +1,104 @@
 {
- "key": "915c6778d465",
- "made": "2026-12-21T19:07:30+00:00",
- "latest_added": "2026-12-21T19:06:01.989581+00:00",
+ "key": "7cf87b7af793",
+ "made": "2026-12-22T01:36:03+00:00",
+ "latest_added": "2026-12-22T01:34:22.202760+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=ab6cc0be32",
- "bytes": 502695,
- "duration": 121.18,
- "generate_seconds": 42.4,
+ "file": "briefing.m4a?v=e02df81656",
+ "bytes": 517781,
+ "duration": 123.91,
+ "generate_seconds": 58.7,
  "cards": [
-  "d5dc1eecb88d4287",
-  "750d39fa58e7f22f",
-  "fcedd58368ca1f5e",
-  "8d345c9a884bb393",
-  "91d60d9a15e3d1ac"
+  "0212fc8afda17c30",
+  "15c463d157b859c8",
+  "73718ec6f837737c",
+  "1d63b742de8360a4",
+  "153f06de80f0c2ed"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Monday, December 21. Here are the top five stories.",
+   "text": "AI News Flashcards, Tuesday, December 22. Here are the top five stories.",
    "start": 0.2,
    "end": 5.41
   },
   {
    "story": 0,
-   "text": "Story one, from IEEE Spectrum AI. The Top 6 Tech Policy Stories of 2026.",
+   "text": "Story one, from The Guardian AI. US House unanimously passes export-control bill in emphatic rebuke to Trump.",
    "start": 6.16,
-   "end": 12.85
+   "end": 13.9
   },
   {
    "story": 0,
-   "text": "IEEE Spectrum highlights 2026's biggest AI policy issues, from geopolitical battles over AI chips and critical minerals to surveillance, adversarial fashion, bans on romance-bots, and AI-assisted judges.",
-   "start": 13.15,
-   "end": 28.83
+   "text": "Congress passed the Export Controls Modernization Act to tighten U.S.",
+   "start": 14.2,
+   "end": 18.51
+  },
+  {
+   "story": 0,
+   "text": "export restrictions on advanced AI chips, aiming to curb China's access to sensitive American AI technology.",
+   "start": 18.81,
+   "end": 26.28
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. OpenAI's GPT-Ada solves a research problem that stumped an expert for years.",
-   "start": 29.58,
-   "end": 37.35
+   "text": "Story two, from Wired AI. Congress Just Took the AI Chip War Against China Into Its Own Hands.",
+   "start": 27.03,
+   "end": 33.51
   },
   {
    "story": 1,
-   "text": "OpenAI's GPT-Ada built a top-tier heads-up no-limit Texas hold'em bot in 48 hours and independently cracked a six-year-old poker research problem by automating bet-size selection using gradients from its value network.",
-   "start": 37.65,
-   "end": 53.2
+   "text": "Congress passed the Export Controls Modernization Act to shift AI chip export oversight from the Trump administration to Congress, requiring new safeguards and a tracking database for AI chips sold abroad, especially to China.",
+   "start": 33.81,
+   "end": 48.38
   },
   {
    "story": 2,
-   "text": "Story three, from The Guardian AI. US Senate passes export-control bill amid Nvidia concerns.",
-   "start": 53.95,
-   "end": 60.63
+   "text": "Story three, from The Verge AI. Nvidia scandal propels Congress to crack down on chip exports.",
+   "start": 49.13,
+   "end": 55.51
   },
   {
    "story": 2,
-   "text": "The Senate approved a package of export-control measures targeting advanced chip sales to China, incorporating the AI Overwatch, Chip Security, and MATCH acts, amid concerns over Nvidia's AI chips reaching Chinese entities.",
-   "start": 60.93,
-   "end": 76.03
+   "text": "Congress passed three bipartisan bills tightening export controls on advanced AI chips after a security scandal involving Nvidia, aiming to prevent U.S.",
+   "start": 55.81,
+   "end": 66.67
+  },
+  {
+   "story": 2,
+   "text": "technology from reaching foreign adversaries.",
+   "start": 66.97,
+   "end": 69.59
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. External Knowledge Augmented Anomaly Detection.",
-   "start": 76.78,
-   "end": 81.69
+   "text": "Story four, from AWS Machine Learning. Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS.",
+   "start": 70.34,
+   "end": 79.39
   },
   {
    "story": 3,
-   "text": "A new method uses random projection forests and external knowledge to improve anomaly detection performance.",
-   "start": 81.99,
-   "end": 88.71
+   "text": "Anthropic released upgraded Claude Opus 5.6 and Claude Sonnet 5.6 models on Amazon Bedrock, adding stronger coding, vision, and agent capabilities with new AWS security controls.",
+   "start": 79.69,
+   "end": 93.55
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning.",
-   "start": 89.46,
-   "end": 99.04
+   "text": "Story five, from The Decoder. Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning.",
+   "start": 94.3,
+   "end": 104.12
   },
   {
    "story": 4,
-   "text": "The paper proves that stochastic gradient descent with Fisher-information-scaled anisotropic noise can escape both strict and degenerate saddle points in polynomial time and then converge reliably within local Polyak-Lojasiewicz/Kurdyka-Lojasiewicz basins.",
-   "start": 99.34,
-   "end": 116.77
+   "text": "Anthropic released upgraded Claude Opus 5.6 and Sonnet 5.6 models that keep the same per-token price but deliver better coding, spatial reasoning, computer-use abilities and higher reliability on heavy workloads.",
+   "start": 104.42,
+   "end": 119.5
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 117.52,
-   "end": 120.78
+   "start": 120.25,
+   "end": 123.51
   }
  ]
 }
