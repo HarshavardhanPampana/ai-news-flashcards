@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-22T16:54:47+00:00",
+   "collected": 320,
+   "after_fuzzy": 100,
+   "after_semantic": 97,
+   "fuzzy_removed": 220,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 35,
+   "points_checked": 144,
+   "points_dropped": 5,
+   "llm_calls": 41,
+   "llm_tokens": 58705,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-22T09:03:07+00:00",
    "collected": 318,
    "after_fuzzy": 91,
@@ -1188,26 +1210,44 @@
    "ml": true
   }
  ],
- "updated": "2026-12-22T09:03:07+00:00",
+ "updated": "2026-12-22T16:54:47+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.71,
-   "baseline_majority": 0.405,
+   "accuracy": 0.715,
+   "baseline_majority": 0.41,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.705,
-   "baseline_majority": 0.66,
+   "accuracy": 0.74,
+   "baseline_majority": 0.67,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.97
+   "within_1_star": 0.98
   }
  },
  "semantic_examples": [
+  {
+   "new": "Meta Muses can now talk to each other",
+   "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
+   "similarity": 0.822,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+   "matches": "Anthropic releases 250 AI‑generated biological conjectures and offers $100 M grant program",
+   "similarity": 0.81,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Amazon opens its product catalog to AI assistant Instinct",
+   "matches": "Instinct is the first AI agent given access to Amazon listings",
+   "similarity": 0.814,
+   "source": "The Decoder"
+  },
   {
    "new": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
    "matches": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -1261,96 +1301,78 @@
    "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
    "similarity": 0.856,
    "source": "The Verge AI"
-  },
-  {
-   "new": "You can talk to Muse on Meta’s AI smart glasses now",
-   "matches": "Muse arrives on Meta AI glasses in the US",
-   "similarity": 0.839,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "matches": "I’m resigning from Google DeepMind. We must slow AI development – now",
-   "similarity": 0.826,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "matches": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-   "similarity": 0.856,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.724,
+  "category": 0.728,
   "importance_exact": 0.703,
   "importance_within_1": 0.969
  },
  "hype": {
   "cards": 1000,
   "hype_share": 0.14,
-  "mean_score": 0.145,
+  "mean_score": 0.144,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 36,
-    "mean": 0.619,
-    "hype_share": 0.639
+    "cards": 37,
+    "mean": 0.629,
+    "hype_share": 0.649
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 11,
-    "mean": 0.49,
-    "hype_share": 0.545
+    "cards": 10,
+    "mean": 0.448,
+    "hype_share": 0.5
    },
    {
     "source": "The Verge AI",
-    "cards": 41,
-    "mean": 0.295,
-    "hype_share": 0.293
-   },
-   {
-    "source": "Google AI",
-    "cards": 14,
-    "mean": 0.293,
+    "cards": 42,
+    "mean": 0.288,
     "hype_share": 0.286
    },
    {
     "source": "The Guardian AI",
-    "cards": 81,
-    "mean": 0.273,
-    "hype_share": 0.272
+    "cards": 86,
+    "mean": 0.28,
+    "hype_share": 0.279
    },
    {
-    "source": "Google DeepMind",
-    "cards": 7,
-    "mean": 0.216,
-    "hype_share": 0.286
+    "source": "Google AI",
+    "cards": 12,
+    "mean": 0.254,
+    "hype_share": 0.25
    },
    {
     "source": "TechCrunch AI",
-    "cards": 102,
-    "mean": 0.209,
-    "hype_share": 0.196
+    "cards": 98,
+    "mean": 0.193,
+    "hype_share": 0.184
    },
    {
     "source": "The Decoder",
     "cards": 77,
-    "mean": 0.184,
-    "hype_share": 0.182
+    "mean": 0.192,
+    "hype_share": 0.195
+   },
+   {
+    "source": "Google DeepMind",
+    "cards": 8,
+    "mean": 0.189,
+    "hype_share": 0.25
    },
    {
     "source": "OpenAI",
-    "cards": 35,
-    "mean": 0.18,
-    "hype_share": 0.171
+    "cards": 34,
+    "mean": 0.185,
+    "hype_share": 0.176
    },
    {
     "source": "Hacker News",
-    "cards": 51,
-    "mean": 0.161,
-    "hype_share": 0.157
+    "cards": 49,
+    "mean": 0.167,
+    "hype_share": 0.163
    },
    {
     "source": "Ars Technica AI",
@@ -1360,33 +1382,33 @@
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 28,
-    "mean": 0.147,
-    "hype_share": 0.143
+    "cards": 25,
+    "mean": 0.124,
+    "hype_share": 0.12
    },
    {
     "source": "HF Trending Models",
-    "cards": 12,
-    "mean": 0.071,
-    "hype_share": 0.083
-   },
-   {
-    "source": "HF Daily Papers",
-    "cards": 240,
-    "mean": 0.057,
-    "hype_share": 0.042
+    "cards": 11,
+    "mean": 0.078,
+    "hype_share": 0.091
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 12,
-    "mean": 0.056,
-    "hype_share": 0.083
+    "cards": 13,
+    "mean": 0.066,
+    "hype_share": 0.077
+   },
+   {
+    "source": "HF Daily Papers",
+    "cards": 242,
+    "mean": 0.059,
+    "hype_share": 0.045
    },
    {
     "source": "arXiv",
-    "cards": 162,
+    "cards": 164,
     "mean": 0.029,
-    "hype_share": 0.025
+    "hype_share": 0.024
    },
    {
     "source": "AWS Machine Learning",
@@ -1402,7 +1424,7 @@
    },
    {
     "source": "Google Research",
-    "cards": 6,
+    "cards": 7,
     "mean": 0.003,
     "hype_share": 0.0
    },
@@ -1445,9 +1467,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.145,
-   "mean_headline": 0.135,
-   "llm_calmer": 0.168
+   "mean_title": 0.144,
+   "mean_headline": 0.134,
+   "llm_calmer": 0.17
   }
  }
 }
