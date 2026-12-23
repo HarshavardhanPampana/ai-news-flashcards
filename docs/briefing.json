@@ -1,19 +1,19 @@
 {
- "key": "1692d09e1416",
- "made": "2026-12-23T10:08:51+00:00",
- "latest_added": "2026-12-23T10:07:45.255192+00:00",
+ "key": "5c9cef2df7da",
+ "made": "2026-12-23T17:27:31+00:00",
+ "latest_added": "2026-12-23T17:26:15.537686+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=eca0b00319",
- "bytes": 582259,
- "duration": 139.19,
- "generate_seconds": 29.0,
+ "file": "briefing.m4a?v=726fef3e33",
+ "bytes": 511315,
+ "duration": 122.76,
+ "generate_seconds": 24.7,
  "cards": [
-  "ce870957376980ac",
-  "e81761d61b03589e",
-  "f153ffe7c15b6ef3",
-  "8699505ad447934e",
-  "5873bf07e5028834"
+  "cb8529f90c9aa61a",
+  "e9e50463739e9336",
+  "8d83c6f157babb31",
+  "c98a6007f6a89858",
+  "1cf37347c733ecf4"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model.",
+   "text": "Story one, from The Guardian AI. China reportedly considering rare earth export ban after US curbs on AI chips.",
    "start": 6.18,
-   "end": 13.6
+   "end": 14.39
   },
   {
    "story": 0,
-   "text": "The paper introduces a method that combines a diffusion-based planner with a frozen world model and model predictive control to achieve long-horizon goal reaching in robotics, outperforming prior approaches on several simulated tasks.",
-   "start": 13.9,
-   "end": 28.92
+   "text": "China may ban rare-earth exports and extend controls to foreign chipmaking equipment in retaliation for US restrictions on advanced AI chips.",
+   "start": 14.69,
+   "end": 24.42
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. Scaling Graph Neural Bandits to Million-Molecule Virtual Screening.",
-   "start": 29.67,
-   "end": 35.69
+   "text": "Story two, from Google Research. Transforming raw NMR spectra into precise molecular structures.",
+   "start": 25.17,
+   "end": 31.85
   },
   {
    "story": 1,
-   "text": "The paper introduces ScaleGNN-PE, a method that compresses both model parameters and graph-domain data to make graph-neural-network-based bandit algorithms practical for screening millions of molecules, achieving significant speed and memory gains.",
-   "start": 35.99,
-   "end": 52.48
+   "text": "Google Research unveiled an AI system that combines rule-based chemistry, 3D machine learning, and multi-agent collaboration to decode raw NMR spectra into accurate 2D/3D molecular structures, achieving 95% accuracy on a challenging test set.",
+   "start": 32.15,
+   "end": 50.98
   },
   {
    "story": 2,
-   "text": "Story three, from arXiv. Sequential Data Assimilation using Rolling Diffusion Models with Editable History.",
-   "start": 53.23,
-   "end": 60.48
+   "text": "Story three, from Hacker News. GLM-5.4 Weights Released.",
+   "start": 51.73,
+   "end": 56.15
   },
   {
    "story": 2,
-   "text": "The paper introduces Rolling Diffusion Data Assimilation (RDA), a method that uses rolling diffusion models to sequentially assimilate observations, allowing past forecasts to be edited as new data arrives, and shows strong performance on chaotic and geophysical systems.",
-   "start": 60.78,
-   "end": 79.04
+   "text": "The GLM-5.4 model, built on the Loop Transformer architecture and comparable to 2-3 T parameter models, has had its weights released along with API access and integration guides.",
+   "start": 56.45,
+   "end": 69.42
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
-   "start": 79.79,
-   "end": 88.26
+   "text": "Story four, from arXiv. Quality- and Difficulty-Aware Data Selection for Multilingual Extraction.",
+   "start": 70.17,
+   "end": 76.59
   },
   {
    "story": 3,
-   "text": "DeepSWE-Pro is a new benchmark of 227 repository-level software engineering tasks that tests coding agents on long-horizon, interdependent requirements, revealing current models struggle with complex dependency and algorithmic reasoning.",
-   "start": 88.56,
-   "end": 105.95
+   "text": "A new method for selecting translated training data for multilingual LLMs that jointly considers data quality and example difficulty, showing improved performance in extraction tasks across 20 languages compared to random or quality-only selection.",
+   "start": 76.89,
+   "end": 93.64
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. States Before Pixels: Large-scale Text-to-Video Generation in Representation Space.",
-   "start": 106.7,
-   "end": 115.42
+   "text": "Story five, from HF Daily Papers. Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents.",
+   "start": 94.39,
+   "end": 102.32
   },
   {
    "story": 4,
-   "text": "The paper introduces WorldFlow, a two-stage flow model that generates video representations directly in a pretrained vision foundation model space and then renders them into high-quality videos, enabling text-to-video generation with unified semantic, geometric, and dynamic information.",
-   "start": 115.72,
-   "end": 134.77
+   "text": "The paper introduces Discrete Step Codes (DiSC), a method that stores a compact gist code plus small step-wise trace codes for text generation, enabling editable, low-entropy latent representations that separate planning from decoding.",
+   "start": 102.62,
+   "end": 118.35
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 135.52,
-   "end": 138.79
+   "start": 119.1,
+   "end": 122.36
   }
  ]
 }
