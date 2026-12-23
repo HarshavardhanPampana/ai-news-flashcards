@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2026-12-23T17:26:38+00:00",
+   "collected": 327,
+   "after_fuzzy": 102,
+   "after_semantic": 100,
+   "fuzzy_removed": 225,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 36,
+   "points_checked": 144,
+   "points_dropped": 13,
+   "llm_calls": 41,
+   "llm_tokens": 59040,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 544,
+   "ml": true
+  },
+  {
    "time": "2026-12-23T10:07:56+00:00",
    "collected": 321,
    "after_fuzzy": 112,
@@ -1254,26 +1277,38 @@
    "ml": true
   }
  ],
- "updated": "2026-12-23T10:07:56+00:00",
+ "updated": "2026-12-23T17:26:38+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.755,
-   "baseline_majority": 0.42,
+   "accuracy": 0.81,
+   "baseline_majority": 0.43,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.76,
-   "baseline_majority": 0.68,
+   "accuracy": 0.805,
+   "baseline_majority": 0.695,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.96
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "similarity": 0.823,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Meta Muses can now talk to each other",
+   "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
+   "similarity": 0.822,
+   "source": "The Verge AI"
+  },
   {
    "new": "Meta Muses can now talk to each other",
    "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
@@ -1333,36 +1368,24 @@
    "matches": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
    "similarity": 0.827,
    "source": "The Guardian AI"
-  },
-  {
-   "new": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "matches": "I’m resigning from Google DeepMind. We must slow AI development – now",
-   "similarity": 0.826,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "matches": "I’m resigning from Google DeepMind. We must slow AI development – now",
-   "similarity": 0.826,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.736,
+  "category": 0.738,
   "importance_exact": 0.712,
   "importance_within_1": 0.964
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.147,
-  "mean_score": 0.151,
+  "hype_share": 0.149,
+  "mean_score": 0.152,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 37,
-    "mean": 0.655,
-    "hype_share": 0.676
+    "cards": 36,
+    "mean": 0.674,
+    "hype_share": 0.694
    },
    {
     "source": "MIT Technology Review AI",
@@ -1377,39 +1400,27 @@
     "hype_share": 0.375
    },
    {
-    "source": "The Guardian AI",
-    "cards": 88,
-    "mean": 0.286,
-    "hype_share": 0.284
-   },
-   {
     "source": "The Verge AI",
-    "cards": 41,
-    "mean": 0.27,
-    "hype_share": 0.268
-   },
-   {
-    "source": "Google DeepMind",
-    "cards": 6,
-    "mean": 0.252,
+    "cards": 45,
+    "mean": 0.333,
     "hype_share": 0.333
    },
    {
-    "source": "TechCrunch AI",
-    "cards": 88,
-    "mean": 0.214,
-    "hype_share": 0.205
+    "source": "Google DeepMind",
+    "cards": 5,
+    "mean": 0.302,
+    "hype_share": 0.4
+   },
+   {
+    "source": "The Guardian AI",
+    "cards": 91,
+    "mean": 0.277,
+    "hype_share": 0.275
    },
    {
     "source": "Apple ML Research",
     "cards": 5,
     "mean": 0.214,
-    "hype_share": 0.2
-   },
-   {
-    "source": "OpenAI",
-    "cards": 30,
-    "mean": 0.21,
     "hype_share": 0.2
    },
    {
@@ -1419,46 +1430,58 @@
     "hype_share": 0.2
    },
    {
+    "source": "TechCrunch AI",
+    "cards": 84,
+    "mean": 0.2,
+    "hype_share": 0.19
+   },
+   {
     "source": "The Decoder",
-    "cards": 78,
-    "mean": 0.199,
-    "hype_share": 0.205
+    "cards": 79,
+    "mean": 0.191,
+    "hype_share": 0.203
    },
    {
     "source": "Hacker News",
-    "cards": 48,
-    "mean": 0.182,
-    "hype_share": 0.188
+    "cards": 52,
+    "mean": 0.189,
+    "hype_share": 0.192
+   },
+   {
+    "source": "OpenAI",
+    "cards": 31,
+    "mean": 0.171,
+    "hype_share": 0.161
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 24,
-    "mean": 0.129,
-    "hype_share": 0.125
+    "cards": 21,
+    "mean": 0.147,
+    "hype_share": 0.143
    },
    {
     "source": "HF Trending Models",
-    "cards": 11,
-    "mean": 0.078,
-    "hype_share": 0.091
+    "cards": 10,
+    "mean": 0.084,
+    "hype_share": 0.1
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 12,
-    "mean": 0.071,
-    "hype_share": 0.083
+    "cards": 13,
+    "mean": 0.066,
+    "hype_share": 0.077
    },
    {
     "source": "HF Daily Papers",
-    "cards": 255,
-    "mean": 0.06,
+    "cards": 254,
+    "mean": 0.061,
     "hype_share": 0.047
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 45,
+    "cards": 44,
     "mean": 0.035,
-    "hype_share": 0.022
+    "hype_share": 0.023
    },
    {
     "source": "arXiv",
@@ -1469,7 +1492,7 @@
    {
     "source": "Google Research",
     "cards": 7,
-    "mean": 0.003,
+    "mean": 0.001,
     "hype_share": 0.0
    },
    {
@@ -1491,12 +1514,6 @@
     "hype_share": 0.0
    },
    {
-    "source": "Import AI",
-    "cards": 1,
-    "mean": 0.001,
-    "hype_share": 0.0
-   },
-   {
     "source": "Politico Europe Tech",
     "cards": 6,
     "mean": 0.0,
@@ -1504,16 +1521,16 @@
    },
    {
     "source": "Microsoft Research",
-    "cards": 2,
+    "cards": 1,
     "mean": 0.0,
     "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.151,
-   "mean_headline": 0.141,
-   "llm_calmer": 0.177
+   "mean_title": 0.152,
+   "mean_headline": 0.143,
+   "llm_calmer": 0.176
   }
  }
 }
