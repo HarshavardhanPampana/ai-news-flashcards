@@ -1,19 +1,19 @@
 {
- "key": "4064b045a087",
- "made": "2026-12-24T10:36:36+00:00",
- "latest_added": "2026-12-24T10:34:45.274889+00:00",
+ "key": "c63ba3a7802c",
+ "made": "2026-12-24T17:56:19+00:00",
+ "latest_added": "2026-12-24T17:54:33.900458+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=c5257b7ebc",
- "bytes": 594137,
- "duration": 143.67,
- "generate_seconds": 53.5,
+ "file": "briefing.m4a?v=90b84001d3",
+ "bytes": 616646,
+ "duration": 148.75,
+ "generate_seconds": 56.8,
  "cards": [
+  "d259095bd86aa2f9",
   "d2821c789fc9e2b8",
   "354f1418ab76cf88",
-  "dc010468f5c265e2",
-  "e8d4302467115b71",
-  "b3b2e727cf24d296"
+  "8b4ba221b0773c2a",
+  "0d961dea7beccac6"
  ],
  "segments": [
   {
@@ -24,69 +24,75 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
+   "text": "Story one, from Hacker News. Jensen Huang says Nvidia will now be a frontier AI model company.",
    "start": 6.26,
-   "end": 12.9
+   "end": 12.56
   },
   {
    "story": 0,
+   "text": "Nvidia CEO Jensen Huang announced the company will focus on being a frontier AI model provider across multiple domains, leveraging open-model ecosystems and post-training services.",
+   "start": 12.86,
+   "end": 25.93
+  },
+  {
+   "story": 1,
+   "text": "Story two, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
+   "start": 26.68,
+   "end": 33.32
+  },
+  {
+   "story": 1,
    "text": "Thinking Machines Lab released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB (≈11 times smaller than 16-bit weights) while retaining 98.8% of the original accuracy and achieving record-high intelligence density and speed on laptops.",
-   "start": 13.2,
-   "end": 34.49
+   "start": 33.62,
+   "end": 54.91
   },
   {
-   "story": 1,
-   "text": "Story two, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
-   "start": 35.24,
-   "end": 44.01
+   "story": 2,
+   "text": "Story three, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
+   "start": 55.66,
+   "end": 64.45
   },
   {
-   "story": 1,
+   "story": 2,
    "text": "Introduces Agent-Venus, a compact Mixture-of-Experts LLM agent family that jointly improves capability and intrinsic safety through a tri-engine recursive self-improvement loop and multi-stage safety training.",
-   "start": 44.31,
-   "end": 58.62
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. SPAR: Learning VLM Risk from Structured Peer Agreement.",
-   "start": 59.37,
-   "end": 64.92
-  },
-  {
-   "story": 2,
-   "text": "Researchers introduced SPAR, a method for selective prediction in Vision-Language Models (VLMs) that uses structured peer agreement to estimate risk, outperforming existing uncertainty metrics and offering significant speedups over repeated sampling.",
-   "start": 65.22,
-   "end": 81.34
+   "start": 64.75,
+   "end": 79.06
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition.",
-   "start": 82.09,
-   "end": 92.87
+   "text": "Story four, from arXiv. Renewable Sparse Tensor-On-Tensor Regression with Modewise Subspace Correction.",
+   "start": 79.81,
+   "end": 86.55
   },
   {
    "story": 3,
-   "text": "A comprehensive empirical study evaluates modern LLMs on four tasks for Guarani, a low-resource indigenous language, revealing significant gaps in tokenization efficiency, translation fidelity, mathematical reasoning, and speech recognition compared to high-resource languages like Spanish.",
-   "start": 93.17,
-   "end": 112.84
+   "text": "A new method, MRT-SC, streamlines sparse tensor regression by using renewable Gram surrogates and subspace correction, achieving comparable predictive accuracy to exact-Gram approaches while cutting storage and computation costs.",
+   "start": 86.85,
+   "end": 102.53
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback.",
-   "start": 113.59,
-   "end": 122.25
+   "text": "Story five, from arXiv. Decentralised UAV Separation Assurance via Mixed-Variable Level-Set Estimation.",
+   "start": 103.28,
+   "end": 110.77
   },
   {
    "story": 4,
-   "text": "A new reinforcement learning framework, EditRL, improves coding agents on proprietary codebases by combining static type-checking and dynamic execution feedback, achieving an 85.4% pass rate on industrial monorepo tasks.",
-   "start": 122.55,
-   "end": 139.25
+   "text": "Researchers developed a method to determine communication, navigation, and surveillance (CNS) requirements that keep the probability of loss-of-separation (LoS) below 0.1% for unmanned aerial vehicles (UAVs).",
+   "start": 111.07,
+   "end": 126.54
+  },
+  {
+   "story": 4,
+   "text": "Using mixed-variable Gaussian processes and level-set estimation, they identified key performance constraints—reception probability, surveillance range, and position/velocity accuracy—and validated the specifications with 500 simulated configurations.",
+   "start": 126.84,
+   "end": 144.33
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 140.0,
-   "end": 143.27
+   "start": 145.08,
+   "end": 148.35
   }
  ]
 }
