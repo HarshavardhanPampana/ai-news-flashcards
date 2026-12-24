@@ -1,92 +1,98 @@
 {
- "key": "5c9cef2df7da",
- "made": "2026-12-23T17:27:31+00:00",
- "latest_added": "2026-12-23T17:26:15.537686+00:00",
+ "key": "0515dfeca924",
+ "made": "2026-12-24T02:50:08+00:00",
+ "latest_added": "2026-12-24T02:48:09.640072+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=726fef3e33",
- "bytes": 511315,
- "duration": 122.76,
- "generate_seconds": 24.7,
+ "file": "briefing.m4a?v=508d4430a4",
+ "bytes": 637704,
+ "duration": 154.12,
+ "generate_seconds": 59.4,
  "cards": [
-  "cb8529f90c9aa61a",
-  "e9e50463739e9336",
-  "8d83c6f157babb31",
-  "c98a6007f6a89858",
-  "1cf37347c733ecf4"
+  "d04c84351c593dea",
+  "85b6004489148e13",
+  "14d202a2f5071ee5",
+  "0a38e88258d7a97b",
+  "e655832b37d2a2e0"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Wednesday, December 23. Here are the top five stories.",
+   "text": "AI News Flashcards, Thursday, December 24. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.43
+   "end": 5.51
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. China reportedly considering rare earth export ban after US curbs on AI chips.",
-   "start": 6.18,
-   "end": 14.39
+   "text": "Story one, from HF Daily Papers. LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery.",
+   "start": 6.26,
+   "end": 15.41
   },
   {
    "story": 0,
-   "text": "China may ban rare-earth exports and extend controls to foreign chipmaking equipment in retaliation for US restrictions on advanced AI chips.",
-   "start": 14.69,
-   "end": 24.42
+   "text": "Researchers introduced LiveGeneBench, a new benchmark to test if AI agents can perform end-to-end scientific discovery in human genetics using a time-locked sandbox.",
+   "start": 15.71,
+   "end": 27.49
+  },
+  {
+   "story": 0,
+   "text": "Testing 16 frontier and open-weight agents, the best-performing system (GPT-6.3-Astra) achieved only 53.8% end-to-end success, highlighting significant bottlenecks in mechanistic reasoning and noncoding variant analysis.",
+   "start": 27.79,
+   "end": 45.37
   },
   {
    "story": 1,
-   "text": "Story two, from Google Research. Transforming raw NMR spectra into precise molecular structures.",
-   "start": 25.17,
-   "end": 31.85
+   "text": "Story two, from HF Daily Papers. Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning.",
+   "start": 46.12,
+   "end": 54.74
   },
   {
    "story": 1,
-   "text": "Google Research unveiled an AI system that combines rule-based chemistry, 3D machine learning, and multi-agent collaboration to decode raw NMR spectra into accurate 2D/3D molecular structures, achieving 95% accuracy on a challenging test set.",
-   "start": 32.15,
-   "end": 50.98
+   "text": "A new framework integrates human preference feedback directly into the training of interpretable reinforcement learning agents by interleaving preference learning with evolutionary algorithms, resulting in policies that are better aligned with user preferences and require fewer user queries.",
+   "start": 55.04,
+   "end": 72.62
   },
   {
    "story": 2,
-   "text": "Story three, from Hacker News. GLM-5.4 Weights Released.",
-   "start": 51.73,
-   "end": 56.15
+   "text": "Story three, from HF Daily Papers. SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation.",
+   "start": 73.37,
+   "end": 82.2
   },
   {
    "story": 2,
-   "text": "The GLM-5.4 model, built on the Loop Transformer architecture and comparable to 2-3 T parameter models, has had its weights released along with API access and integration guides.",
-   "start": 56.45,
-   "end": 69.42
+   "text": "SAFARI introduces a zero-shot ObjectNav framework that builds functional regions of objects and uses a vision-language model-guided policy to adaptively search and re-observe target-relevant areas, achieving state-of-the-art performance on multiple benchmarks.",
+   "start": 82.5,
+   "end": 99.78
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Quality- and Difficulty-Aware Data Selection for Multilingual Extraction.",
-   "start": 70.17,
-   "end": 76.59
+   "text": "Story four, from HF Daily Papers. When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation.",
+   "start": 100.53,
+   "end": 108.87
   },
   {
    "story": 3,
-   "text": "A new method for selecting translated training data for multilingual LLMs that jointly considers data quality and example difficulty, showing improved performance in extraction tasks across 20 languages compared to random or quality-only selection.",
-   "start": 76.89,
-   "end": 93.64
+   "text": "Synchronizing evaluation inputs across models dramatically speeds up selecting the best model under heavy-tailed loss distributions, cutting the required budget compared to independent sampling.",
+   "start": 109.17,
+   "end": 121.5
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents.",
-   "start": 94.39,
-   "end": 102.32
+   "text": "Story five, from HF Daily Papers. Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents.",
+   "start": 122.25,
+   "end": 131.4
   },
   {
    "story": 4,
-   "text": "The paper introduces Discrete Step Codes (DiSC), a method that stores a compact gist code plus small step-wise trace codes for text generation, enabling editable, low-entropy latent representations that separate planning from decoding.",
-   "start": 102.62,
-   "end": 118.35
+   "text": "A study compares the general-purpose coding agent Codex (and Claude Code) against specialized agents across 20 non-coding tasks, finding Codex wins on a few benchmarks, ties on most, and loses on only three, suggesting many bespoke agents offer limited advantage.",
+   "start": 131.7,
+   "end": 149.71
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 119.1,
-   "end": 122.36
+   "start": 150.46,
+   "end": 153.72
   }
  ]
 }
