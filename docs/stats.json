@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2026-12-24T23:08:46+00:00",
+   "collected": 313,
+   "after_fuzzy": 46,
+   "after_semantic": 44,
+   "fuzzy_removed": 267,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 1,
+   "fulltext": 38,
+   "points_checked": 161,
+   "points_dropped": 7,
+   "llm_calls": 41,
+   "llm_tokens": 56450,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 806,
+   "ml": true
+  },
+  {
    "time": "2026-12-24T17:54:45+00:00",
    "collected": 319,
    "after_fuzzy": 78,
@@ -1279,45 +1302,40 @@
    ],
    "seconds": 32,
    "ml": true
-  },
-  {
-   "time": "2026-11-27T21:27:57+00:00",
-   "collected": 322,
-   "after_fuzzy": 11,
-   "after_semantic": 10,
-   "fuzzy_removed": 311,
-   "semantic_removed": 1,
-   "summarized": 10,
-   "cards_added": 10,
-   "explored": 0,
-   "followups": 0,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 120,
-   "ml": true
   }
  ],
- "updated": "2026-12-24T17:54:45+00:00",
+ "updated": "2026-12-24T23:08:46+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.785,
+   "accuracy": 0.75,
    "baseline_majority": 0.46,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.715,
-   "baseline_majority": 0.705,
+   "accuracy": 0.705,
+   "baseline_majority": 0.71,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.98
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "similarity": 0.86,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "similarity": 0.859,
+   "source": "The Decoder"
+  },
   {
    "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
@@ -1377,36 +1395,24 @@
    "matches": "Meta's Muse AI agents can now communicate directly with friends' agents to coordinate plans",
    "similarity": 0.822,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "matches": "Anthropic releases 250 AI‑generated biological conjectures and offers $100 M grant program",
-   "similarity": 0.81,
-   "source": "The Guardian AI"
-  },
-  {
-   "new": "Amazon opens its product catalog to AI assistant Instinct",
-   "matches": "Instinct is the first AI agent given access to Amazon listings",
-   "similarity": 0.814,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
   "cards": 1000,
   "category": 0.745,
-  "importance_exact": 0.727,
-  "importance_within_1": 0.965
+  "importance_exact": 0.73,
+  "importance_within_1": 0.966
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.149,
-  "mean_score": 0.152,
+  "hype_share": 0.145,
+  "mean_score": 0.149,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 31,
-    "mean": 0.718,
-    "hype_share": 0.742
+    "cards": 30,
+    "mean": 0.742,
+    "hype_share": 0.767
    },
    {
     "source": "MIT Technology Review AI",
@@ -1422,9 +1428,9 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 40,
-    "mean": 0.326,
-    "hype_share": 0.325
+    "cards": 41,
+    "mean": 0.318,
+    "hype_share": 0.317
    },
    {
     "source": "Google DeepMind",
@@ -1434,21 +1440,21 @@
    },
    {
     "source": "The Guardian AI",
-    "cards": 82,
-    "mean": 0.293,
-    "hype_share": 0.293
-   },
-   {
-    "source": "The Decoder",
-    "cards": 73,
-    "mean": 0.234,
-    "hype_share": 0.247
+    "cards": 79,
+    "mean": 0.296,
+    "hype_share": 0.291
    },
    {
     "source": "TechCrunch AI",
-    "cards": 77,
-    "mean": 0.234,
-    "hype_share": 0.221
+    "cards": 76,
+    "mean": 0.233,
+    "hype_share": 0.224
+   },
+   {
+    "source": "The Decoder",
+    "cards": 72,
+    "mean": 0.223,
+    "hype_share": 0.236
    },
    {
     "source": "Apple ML Research",
@@ -1458,9 +1464,9 @@
    },
    {
     "source": "Hacker News",
-    "cards": 58,
-    "mean": 0.206,
-    "hype_share": 0.207
+    "cards": 59,
+    "mean": 0.208,
+    "hype_share": 0.203
    },
    {
     "source": "Ars Technica AI",
@@ -1470,9 +1476,9 @@
    },
    {
     "source": "OpenAI",
-    "cards": 31,
-    "mean": 0.171,
-    "hype_share": 0.161
+    "cards": 30,
+    "mean": 0.144,
+    "hype_share": 0.133
    },
    {
     "source": "Hugging Face Blog",
@@ -1494,21 +1500,21 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 285,
+    "cards": 268,
     "mean": 0.051,
-    "hype_share": 0.039
+    "hype_share": 0.037
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 41,
-    "mean": 0.036,
-    "hype_share": 0.024
+    "cards": 37,
+    "mean": 0.039,
+    "hype_share": 0.027
    },
    {
     "source": "arXiv",
-    "cards": 176,
-    "mean": 0.027,
-    "hype_share": 0.023
+    "cards": 202,
+    "mean": 0.024,
+    "hype_share": 0.02
    },
    {
     "source": "Google Research",
@@ -1549,9 +1555,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.152,
-   "mean_headline": 0.142,
-   "llm_calmer": 0.185
+   "mean_title": 0.149,
+   "mean_headline": 0.138,
+   "llm_calmer": 0.184
   }
  }
 }
