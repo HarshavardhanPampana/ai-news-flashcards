@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2026-12-24T10:35:08+00:00",
+   "collected": 316,
+   "after_fuzzy": 96,
+   "after_semantic": 94,
+   "fuzzy_removed": 220,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 39,
+   "points_checked": 166,
+   "points_dropped": 8,
+   "llm_calls": 41,
+   "llm_tokens": 56474,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 659,
+   "ml": true
+  },
+  {
    "time": "2026-12-24T02:48:32+00:00",
    "collected": 267,
    "after_fuzzy": 45,
@@ -1266,42 +1289,25 @@
    ],
    "seconds": 190,
    "ml": true
-  },
-  {
-   "time": "2026-11-27T00:19:48+00:00",
-   "collected": 320,
-   "after_fuzzy": 8,
-   "after_semantic": 7,
-   "fuzzy_removed": 312,
-   "semantic_removed": 1,
-   "summarized": 7,
-   "cards_added": 7,
-   "explored": 0,
-   "followups": 4,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 81,
-   "ml": true
   }
  ],
- "updated": "2026-12-24T02:48:32+00:00",
+ "updated": "2026-12-24T10:35:08+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.77,
-   "baseline_majority": 0.43,
+   "accuracy": 0.805,
+   "baseline_majority": 0.44,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
    "accuracy": 0.7,
-   "baseline_majority": 0.695,
+   "baseline_majority": 0.7,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.99
+   "within_1_star": 0.97
   }
  },
  "semantic_examples": [
@@ -1312,6 +1318,18 @@
    "source": "The Verge AI"
   },
   {
+   "new": "How the Guardian reported 2026 – podcast",
+   "matches": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+   "similarity": 0.827,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "similarity": 0.823,
+   "source": "The Verge AI"
+  },
+  {
    "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
    "similarity": 0.823,
@@ -1364,25 +1382,13 @@
    "matches": "Anthropic releases 250 AI‑generated biological conjectures and offers $100 M grant program",
    "similarity": 0.81,
    "source": "The Guardian AI"
-  },
-  {
-   "new": "Amazon opens its product catalog to AI assistant Instinct",
-   "matches": "Instinct is the first AI agent given access to Amazon listings",
-   "similarity": 0.814,
-   "source": "The Decoder"
-  },
-  {
-   "new": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "matches": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "similarity": 0.815,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.746,
-  "importance_exact": 0.711,
-  "importance_within_1": 0.963
+  "category": 0.751,
+  "importance_exact": 0.721,
+  "importance_within_1": 0.964
  },
  "hype": {
   "cards": 1000,
@@ -1391,9 +1397,9 @@
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 34,
-    "mean": 0.684,
-    "hype_share": 0.706
+    "cards": 32,
+    "mean": 0.695,
+    "hype_share": 0.719
    },
    {
     "source": "MIT Technology Review AI",
@@ -1409,9 +1415,15 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 42,
-    "mean": 0.33,
-    "hype_share": 0.333
+    "cards": 38,
+    "mean": 0.343,
+    "hype_share": 0.342
+   },
+   {
+    "source": "The Guardian AI",
+    "cards": 88,
+    "mean": 0.307,
+    "hype_share": 0.307
    },
    {
     "source": "Google DeepMind",
@@ -1420,16 +1432,16 @@
     "hype_share": 0.4
    },
    {
-    "source": "The Guardian AI",
-    "cards": 92,
-    "mean": 0.276,
-    "hype_share": 0.272
+    "source": "TechCrunch AI",
+    "cards": 77,
+    "mean": 0.222,
+    "hype_share": 0.208
    },
    {
-    "source": "TechCrunch AI",
-    "cards": 79,
-    "mean": 0.216,
-    "hype_share": 0.203
+    "source": "The Decoder",
+    "cards": 73,
+    "mean": 0.219,
+    "hype_share": 0.233
    },
    {
     "source": "Apple ML Research",
@@ -1438,28 +1450,22 @@
     "hype_share": 0.2
    },
    {
-    "source": "The Decoder",
-    "cards": 75,
-    "mean": 0.213,
-    "hype_share": 0.227
+    "source": "Ars Technica AI",
+    "cards": 20,
+    "mean": 0.203,
+    "hype_share": 0.2
    },
    {
     "source": "Hacker News",
-    "cards": 58,
-    "mean": 0.202,
-    "hype_share": 0.207
-   },
-   {
-    "source": "Ars Technica AI",
-    "cards": 22,
-    "mean": 0.185,
-    "hype_share": 0.182
+    "cards": 59,
+    "mean": 0.199,
+    "hype_share": 0.203
    },
    {
     "source": "OpenAI",
-    "cards": 32,
-    "mean": 0.166,
-    "hype_share": 0.156
+    "cards": 31,
+    "mean": 0.171,
+    "hype_share": 0.161
    },
    {
     "source": "Hugging Face Blog",
@@ -1475,25 +1481,25 @@
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 11,
-    "mean": 0.078,
-    "hype_share": 0.091
+    "cards": 10,
+    "mean": 0.085,
+    "hype_share": 0.1
    },
    {
     "source": "HF Daily Papers",
-    "cards": 264,
-    "mean": 0.055,
-    "hype_share": 0.042
+    "cards": 284,
+    "mean": 0.052,
+    "hype_share": 0.039
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 47,
+    "cards": 44,
     "mean": 0.033,
-    "hype_share": 0.021
+    "hype_share": 0.023
    },
    {
     "source": "arXiv",
-    "cards": 168,
+    "cards": 169,
     "mean": 0.028,
     "hype_share": 0.024
    },
@@ -1523,7 +1529,7 @@
    },
    {
     "source": "Politico Europe Tech",
-    "cards": 6,
+    "cards": 5,
     "mean": 0.0,
     "hype_share": 0.0
    },
@@ -1538,7 +1544,7 @@
    "cards": 1000,
    "mean_title": 0.152,
    "mean_headline": 0.143,
-   "llm_calmer": 0.179
+   "llm_calmer": 0.181
   }
  }
 }
