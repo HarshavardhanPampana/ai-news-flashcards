@@ -1,19 +1,19 @@
 {
- "key": "0515dfeca924",
- "made": "2026-12-24T02:50:08+00:00",
- "latest_added": "2026-12-24T02:48:09.640072+00:00",
+ "key": "4064b045a087",
+ "made": "2026-12-24T10:36:36+00:00",
+ "latest_added": "2026-12-24T10:34:45.274889+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=508d4430a4",
- "bytes": 637704,
- "duration": 154.12,
- "generate_seconds": 59.4,
+ "file": "briefing.m4a?v=c5257b7ebc",
+ "bytes": 594137,
+ "duration": 143.67,
+ "generate_seconds": 53.5,
  "cards": [
-  "d04c84351c593dea",
-  "85b6004489148e13",
-  "14d202a2f5071ee5",
-  "0a38e88258d7a97b",
-  "e655832b37d2a2e0"
+  "d2821c789fc9e2b8",
+  "354f1418ab76cf88",
+  "dc010468f5c265e2",
+  "e8d4302467115b71",
+  "b3b2e727cf24d296"
  ],
  "segments": [
   {
@@ -24,75 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from HF Daily Papers. LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery.",
+   "text": "Story one, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
    "start": 6.26,
-   "end": 15.41
+   "end": 12.9
   },
   {
    "story": 0,
-   "text": "Researchers introduced LiveGeneBench, a new benchmark to test if AI agents can perform end-to-end scientific discovery in human genetics using a time-locked sandbox.",
-   "start": 15.71,
-   "end": 27.49
-  },
-  {
-   "story": 0,
-   "text": "Testing 16 frontier and open-weight agents, the best-performing system (GPT-6.3-Astra) achieved only 53.8% end-to-end success, highlighting significant bottlenecks in mechanistic reasoning and noncoding variant analysis.",
-   "start": 27.79,
-   "end": 45.37
+   "text": "Thinking Machines Lab released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB (≈11 times smaller than 16-bit weights) while retaining 98.8% of the original accuracy and achieving record-high intelligence density and speed on laptops.",
+   "start": 13.2,
+   "end": 34.49
   },
   {
    "story": 1,
-   "text": "Story two, from HF Daily Papers. Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning.",
-   "start": 46.12,
-   "end": 54.74
+   "text": "Story two, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
+   "start": 35.24,
+   "end": 44.01
   },
   {
    "story": 1,
-   "text": "A new framework integrates human preference feedback directly into the training of interpretable reinforcement learning agents by interleaving preference learning with evolutionary algorithms, resulting in policies that are better aligned with user preferences and require fewer user queries.",
-   "start": 55.04,
-   "end": 72.62
+   "text": "Introduces Agent-Venus, a compact Mixture-of-Experts LLM agent family that jointly improves capability and intrinsic safety through a tri-engine recursive self-improvement loop and multi-stage safety training.",
+   "start": 44.31,
+   "end": 58.62
   },
   {
    "story": 2,
-   "text": "Story three, from HF Daily Papers. SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation.",
-   "start": 73.37,
-   "end": 82.2
+   "text": "Story three, from arXiv. SPAR: Learning VLM Risk from Structured Peer Agreement.",
+   "start": 59.37,
+   "end": 64.92
   },
   {
    "story": 2,
-   "text": "SAFARI introduces a zero-shot ObjectNav framework that builds functional regions of objects and uses a vision-language model-guided policy to adaptively search and re-observe target-relevant areas, achieving state-of-the-art performance on multiple benchmarks.",
-   "start": 82.5,
-   "end": 99.78
+   "text": "Researchers introduced SPAR, a method for selective prediction in Vision-Language Models (VLMs) that uses structured peer agreement to estimate risk, outperforming existing uncertainty metrics and offering significant speedups over repeated sampling.",
+   "start": 65.22,
+   "end": 81.34
   },
   {
    "story": 3,
-   "text": "Story four, from HF Daily Papers. When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation.",
-   "start": 100.53,
-   "end": 108.87
+   "text": "Story four, from arXiv. Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition.",
+   "start": 82.09,
+   "end": 92.87
   },
   {
    "story": 3,
-   "text": "Synchronizing evaluation inputs across models dramatically speeds up selecting the best model under heavy-tailed loss distributions, cutting the required budget compared to independent sampling.",
-   "start": 109.17,
-   "end": 121.5
+   "text": "A comprehensive empirical study evaluates modern LLMs on four tasks for Guarani, a low-resource indigenous language, revealing significant gaps in tokenization efficiency, translation fidelity, mathematical reasoning, and speech recognition compared to high-resource languages like Spanish.",
+   "start": 93.17,
+   "end": 112.84
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents.",
-   "start": 122.25,
-   "end": 131.4
+   "text": "Story five, from arXiv. EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback.",
+   "start": 113.59,
+   "end": 122.25
   },
   {
    "story": 4,
-   "text": "A study compares the general-purpose coding agent Codex (and Claude Code) against specialized agents across 20 non-coding tasks, finding Codex wins on a few benchmarks, ties on most, and loses on only three, suggesting many bespoke agents offer limited advantage.",
-   "start": 131.7,
-   "end": 149.71
+   "text": "A new reinforcement learning framework, EditRL, improves coding agents on proprietary codebases by combining static type-checking and dynamic execution feedback, achieving an 85.4% pass rate on industrial monorepo tasks.",
+   "start": 122.55,
+   "end": 139.25
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 150.46,
-   "end": 153.72
+   "start": 140.0,
+   "end": 143.27
   }
  ]
 }
