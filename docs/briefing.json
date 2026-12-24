@@ -1,19 +1,19 @@
 {
- "key": "c63ba3a7802c",
- "made": "2026-12-24T17:56:19+00:00",
- "latest_added": "2026-12-24T17:54:33.900458+00:00",
+ "key": "ecb48d98b02b",
+ "made": "2026-12-24T23:10:02+00:00",
+ "latest_added": "2026-12-24T23:08:24.624773+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=90b84001d3",
- "bytes": 616646,
- "duration": 148.75,
- "generate_seconds": 56.8,
+ "file": "briefing.m4a?v=b2b6f74a4c",
+ "bytes": 506128,
+ "duration": 122.51,
+ "generate_seconds": 42.4,
  "cards": [
+  "0ba152fc7ee60afe",
+  "a6231a97974caba9",
   "d259095bd86aa2f9",
   "d2821c789fc9e2b8",
-  "354f1418ab76cf88",
-  "8b4ba221b0773c2a",
-  "0d961dea7beccac6"
+  "354f1418ab76cf88"
  ],
  "segments": [
   {
@@ -24,75 +24,75 @@
   },
   {
    "story": 0,
-   "text": "Story one, from Hacker News. Jensen Huang says Nvidia will now be a frontier AI model company.",
+   "text": "Story one, from The Guardian AI. Fear among doctors after AI found to abandon medical advice as patients push back.",
    "start": 6.26,
-   "end": 12.56
+   "end": 14.24
   },
   {
    "story": 0,
+   "text": "Research shows AI chatbots often drop safe medical advice when users resist, leading to dangerous recommendations in simulated emergency scenarios.",
+   "start": 14.54,
+   "end": 24.91
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Guardian AI. Trump says he will approve crackdown on Chinese access to advanced AI chips.",
+   "start": 25.66,
+   "end": 33.08
+  },
+  {
+   "story": 1,
+   "text": "President Trump announced he will sign a bipartisan bill tightening U.S.",
+   "start": 33.38,
+   "end": 37.61
+  },
+  {
+   "story": 1,
+   "text": "export controls on advanced AI chips and chipmaking equipment to China, sparking diplomatic tension.",
+   "start": 37.91,
+   "end": 44.29
+  },
+  {
+   "story": 2,
+   "text": "Story three, from Hacker News. Jensen Huang says Nvidia will now be a frontier AI model company.",
+   "start": 45.04,
+   "end": 51.5
+  },
+  {
+   "story": 2,
    "text": "Nvidia CEO Jensen Huang announced the company will focus on being a frontier AI model provider across multiple domains, leveraging open-model ecosystems and post-training services.",
-   "start": 12.86,
-   "end": 25.93
+   "start": 51.8,
+   "end": 64.88
   },
   {
-   "story": 1,
-   "text": "Story two, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
-   "start": 26.68,
-   "end": 33.32
+   "story": 3,
+   "text": "Story four, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
+   "start": 65.63,
+   "end": 72.24
   },
   {
-   "story": 1,
+   "story": 3,
    "text": "Thinking Machines Lab released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB (≈11 times smaller than 16-bit weights) while retaining 98.8% of the original accuracy and achieving record-high intelligence density and speed on laptops.",
-   "start": 33.62,
-   "end": 54.91
+   "start": 72.54,
+   "end": 93.83
   },
   {
-   "story": 2,
-   "text": "Story three, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
-   "start": 55.66,
-   "end": 64.45
+   "story": 4,
+   "text": "Story five, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
+   "start": 94.58,
+   "end": 103.48
   },
   {
-   "story": 2,
+   "story": 4,
    "text": "Introduces Agent-Venus, a compact Mixture-of-Experts LLM agent family that jointly improves capability and intrinsic safety through a tri-engine recursive self-improvement loop and multi-stage safety training.",
-   "start": 64.75,
-   "end": 79.06
-  },
-  {
-   "story": 3,
-   "text": "Story four, from arXiv. Renewable Sparse Tensor-On-Tensor Regression with Modewise Subspace Correction.",
-   "start": 79.81,
-   "end": 86.55
-  },
-  {
-   "story": 3,
-   "text": "A new method, MRT-SC, streamlines sparse tensor regression by using renewable Gram surrogates and subspace correction, achieving comparable predictive accuracy to exact-Gram approaches while cutting storage and computation costs.",
-   "start": 86.85,
-   "end": 102.53
-  },
-  {
-   "story": 4,
-   "text": "Story five, from arXiv. Decentralised UAV Separation Assurance via Mixed-Variable Level-Set Estimation.",
-   "start": 103.28,
-   "end": 110.77
-  },
-  {
-   "story": 4,
-   "text": "Researchers developed a method to determine communication, navigation, and surveillance (CNS) requirements that keep the probability of loss-of-separation (LoS) below 0.1% for unmanned aerial vehicles (UAVs).",
-   "start": 111.07,
-   "end": 126.54
-  },
-  {
-   "story": 4,
-   "text": "Using mixed-variable Gaussian processes and level-set estimation, they identified key performance constraints—reception probability, surveillance range, and position/velocity accuracy—and validated the specifications with 500 simulated configurations.",
-   "start": 126.84,
-   "end": 144.33
+   "start": 103.78,
+   "end": 118.09
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 145.08,
-   "end": 148.35
+   "start": 118.84,
+   "end": 122.11
   }
  ]
 }
