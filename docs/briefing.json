@@ -1,19 +1,19 @@
 {
- "key": "c0913c3162b4",
- "made": "2026-12-25T10:42:05+00:00",
- "latest_added": "2026-12-25T10:40:47.753937+00:00",
+ "key": "bcb436b2afee",
+ "made": "2026-12-25T17:56:58+00:00",
+ "latest_added": "2026-12-25T17:55:15.046642+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=adffe41f8c",
- "bytes": 574286,
- "duration": 137.42,
- "generate_seconds": 34.5,
+ "file": "briefing.m4a?v=874e0e5f22",
+ "bytes": 603333,
+ "duration": 144.25,
+ "generate_seconds": 49.6,
  "cards": [
-  "4bcc51e0a62d9a95",
-  "0b25be369d5dae5d",
-  "5a53b84fc443fae4",
-  "419a5026a6cbbedb",
-  "5525c8ee1b862997"
+  "e290a2b72f7cac39",
+  "7c6f047990724df3",
+  "c60e22c320a450d4",
+  "f5d6aab6aa8aa328",
+  "f2faacd628e78fd0"
  ],
  "segments": [
   {
@@ -24,69 +24,87 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms.",
+   "text": "Story one, from arXiv. Ramulus: A Multi-Agent System for Sustained Research Solves Decade-Old Geometry Problem.",
    "start": 6.28,
-   "end": 15.41
+   "end": 14.35
   },
   {
    "story": 0,
-   "text": "The paper introduces MIF-Diag, a method that uses a pretrained large language model with DoRA adapters to fuse metrics and logs for diagnosing faults in big-data systems when metric data alone is insufficient, achieving up to 89.7% Cause Macro-F1.",
-   "start": 15.71,
-   "end": 34.98
+   "text": "Researchers introduced Ramulus, a multi-agent AI system designed to conduct long-term research by maintaining a persistent tree of claims across multiple agent sessions.",
+   "start": 14.65,
+   "end": 26.44
+  },
+  {
+   "story": 0,
+   "text": "The system successfully determined the exact worst-case stretch factor of planar Delaunay triangulations, a problem open for nearly 40 years, and demonstrated the ability to autonomously generate and evaluate new research questions.",
+   "start": 26.74,
+   "end": 41.93
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. Fisher-Informed Neural Operators for PDE-Constrained Inversion.",
-   "start": 35.73,
-   "end": 41.66
+   "text": "Story two, from The Decoder. OpenAI pushes for a federal agency to oversee the world's most powerful AI.",
+   "start": 42.68,
+   "end": 50.32
   },
   {
    "story": 1,
-   "text": "The paper introduces Fisher-informed Neural Operators (FINO), which train neural surrogates using leading eigenvectors of an amortized Fisher information matrix to improve gradient-based parameter inversion for PDEs.",
-   "start": 41.96,
-   "end": 56.32
+   "text": "OpenAI's CEO Sam Altman is calling for a new U.S.",
+   "start": 50.62,
+   "end": 54.55
+  },
+  {
+   "story": 1,
+   "text": "federal agency to regulate advanced AI systems, set safety limits, and ensure broad access, joining calls from Anthropic and former DeepMind leaders.",
+   "start": 54.85,
+   "end": 65.11
   },
   {
    "story": 2,
-   "text": "Story three, from HF Daily Papers. Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems.",
-   "start": 57.07,
-   "end": 67.18
+   "text": "Story three, from The Guardian AI. 'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight.",
+   "start": 65.86,
+   "end": 74.52
   },
   {
    "story": 2,
-   "text": "The paper shows that existing single-agent information-flow control (IFC) defenses fail in multi-agent LLM systems, and introduces MASIF, a multi-agent IFC framework that blocks prompt infection while preserving collaboration.",
-   "start": 67.48,
-   "end": 84.03
+   "text": "OpenAI CEO Sam Altman urges the U.S.",
+   "start": 74.82,
+   "end": 78.32
+  },
+  {
+   "story": 2,
+   "text": "government to create a federal agency to regulate advanced AI, citing rapid capability gains and potential catastrophic risks.",
+   "start": 78.62,
+   "end": 87.39
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs.",
-   "start": 84.78,
-   "end": 91.23
+   "text": "Story four, from HF Trending Models. Tencent releases Hy4.1-flash, an open image-text-to-text model trending on Hugging Face.",
+   "start": 88.14,
+   "end": 97.8
   },
   {
    "story": 3,
-   "text": "The paper shows that Jacobian-based density scores for Gaussianized joint-embedding models can be misleading for OOD detection, despite good rank, covariance, and probe accuracy.",
-   "start": 91.53,
-   "end": 103.34
+   "text": "Tencent unveiled Hy4.1-flash, a 220 B-parameter multimodal model with 12 B active parameters per token, hybrid attention, LatentMoE routing and N-gram embeddings, released as open-weight on Hugging Face.",
+   "start": 98.1,
+   "end": 113.97
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast.",
-   "start": 104.09,
-   "end": 112.97
+   "text": "Story five, from arXiv. Auditing LLM-as-a-Judge Biases in Decision Models.",
+   "start": 114.72,
+   "end": 120.1
   },
   {
    "story": 4,
-   "text": "The paper investigates why on-policy self-distillation (OPSD) sometimes fails, discovers that the reflection gap between teacher and student predicts success, and introduces Epistemic Contrastive Self-Distillation (EpiC) which consistently improves reasoning performance without needing reference solutions.",
-   "start": 113.27,
-   "end": 133.0
+   "text": "A study audits 20 'System One' decision models (LLMs trained to output probabilities) for seven common biases, finding that while training reduces bias compared to their backbones, issues like position bias and authority bias persist, significantly impacting accuracy in high-stakes scenarios.",
+   "start": 120.4,
+   "end": 139.83
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 133.75,
-   "end": 137.02
+   "start": 140.58,
+   "end": 143.85
   }
  ]
 }
