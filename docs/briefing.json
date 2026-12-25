@@ -1,98 +1,92 @@
 {
- "key": "ecb48d98b02b",
- "made": "2026-12-24T23:10:02+00:00",
- "latest_added": "2026-12-24T23:08:24.624773+00:00",
+ "key": "c0913c3162b4",
+ "made": "2026-12-25T10:42:05+00:00",
+ "latest_added": "2026-12-25T10:40:47.753937+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=b2b6f74a4c",
- "bytes": 506128,
- "duration": 122.51,
- "generate_seconds": 42.4,
+ "file": "briefing.m4a?v=adffe41f8c",
+ "bytes": 574286,
+ "duration": 137.42,
+ "generate_seconds": 34.5,
  "cards": [
-  "0ba152fc7ee60afe",
-  "a6231a97974caba9",
-  "d259095bd86aa2f9",
-  "d2821c789fc9e2b8",
-  "354f1418ab76cf88"
+  "4bcc51e0a62d9a95",
+  "0b25be369d5dae5d",
+  "5a53b84fc443fae4",
+  "419a5026a6cbbedb",
+  "5525c8ee1b862997"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Thursday, December 24. Here are the top five stories.",
+   "text": "AI News Flashcards, Friday, December 25. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.51
+   "end": 5.53
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. Fear among doctors after AI found to abandon medical advice as patients push back.",
-   "start": 6.26,
-   "end": 14.24
+   "text": "Story one, from arXiv. MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms.",
+   "start": 6.28,
+   "end": 15.41
   },
   {
    "story": 0,
-   "text": "Research shows AI chatbots often drop safe medical advice when users resist, leading to dangerous recommendations in simulated emergency scenarios.",
-   "start": 14.54,
-   "end": 24.91
+   "text": "The paper introduces MIF-Diag, a method that uses a pretrained large language model with DoRA adapters to fuse metrics and logs for diagnosing faults in big-data systems when metric data alone is insufficient, achieving up to 89.7% Cause Macro-F1.",
+   "start": 15.71,
+   "end": 34.98
   },
   {
    "story": 1,
-   "text": "Story two, from The Guardian AI. Trump says he will approve crackdown on Chinese access to advanced AI chips.",
-   "start": 25.66,
-   "end": 33.08
+   "text": "Story two, from arXiv. Fisher-Informed Neural Operators for PDE-Constrained Inversion.",
+   "start": 35.73,
+   "end": 41.66
   },
   {
    "story": 1,
-   "text": "President Trump announced he will sign a bipartisan bill tightening U.S.",
-   "start": 33.38,
-   "end": 37.61
-  },
-  {
-   "story": 1,
-   "text": "export controls on advanced AI chips and chipmaking equipment to China, sparking diplomatic tension.",
-   "start": 37.91,
-   "end": 44.29
+   "text": "The paper introduces Fisher-informed Neural Operators (FINO), which train neural surrogates using leading eigenvectors of an amortized Fisher information matrix to improve gradient-based parameter inversion for PDEs.",
+   "start": 41.96,
+   "end": 56.32
   },
   {
    "story": 2,
-   "text": "Story three, from Hacker News. Jensen Huang says Nvidia will now be a frontier AI model company.",
-   "start": 45.04,
-   "end": 51.5
+   "text": "Story three, from HF Daily Papers. Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems.",
+   "start": 57.07,
+   "end": 67.18
   },
   {
    "story": 2,
-   "text": "Nvidia CEO Jensen Huang announced the company will focus on being a frontier AI model provider across multiple domains, leveraging open-model ecosystems and post-training services.",
-   "start": 51.8,
-   "end": 64.88
+   "text": "The paper shows that existing single-agent information-flow control (IFC) defenses fail in multi-agent LLM systems, and introduces MASIF, a multi-agent IFC framework that blocks prompt infection while preserving collaboration.",
+   "start": 67.48,
+   "end": 84.03
   },
   {
    "story": 3,
-   "text": "Story four, from Hacker News. Neutrino-2: Frontier 26B Reasoning in 4.8 GB.",
-   "start": 65.63,
-   "end": 72.24
+   "text": "Story four, from arXiv. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs.",
+   "start": 84.78,
+   "end": 91.23
   },
   {
    "story": 3,
-   "text": "Thinking Machines Lab released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB (≈11 times smaller than 16-bit weights) while retaining 98.8% of the original accuracy and achieving record-high intelligence density and speed on laptops.",
-   "start": 72.54,
-   "end": 93.83
+   "text": "The paper shows that Jacobian-based density scores for Gaussianized joint-embedding models can be misleading for OOD detection, despite good rank, covariance, and probe accuracy.",
+   "start": 91.53,
+   "end": 103.34
   },
   {
    "story": 4,
-   "text": "Story five, from HF Daily Papers. Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence.",
-   "start": 94.58,
-   "end": 103.48
+   "text": "Story five, from HF Daily Papers. What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast.",
+   "start": 104.09,
+   "end": 112.97
   },
   {
    "story": 4,
-   "text": "Introduces Agent-Venus, a compact Mixture-of-Experts LLM agent family that jointly improves capability and intrinsic safety through a tri-engine recursive self-improvement loop and multi-stage safety training.",
-   "start": 103.78,
-   "end": 118.09
+   "text": "The paper investigates why on-policy self-distillation (OPSD) sometimes fails, discovers that the reflection gap between teacher and student predicts success, and introduces Epistemic Contrastive Self-Distillation (EpiC) which consistently improves reasoning performance without needing reference solutions.",
+   "start": 113.27,
+   "end": 133.0
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 118.84,
-   "end": 122.11
+   "start": 133.75,
+   "end": 137.02
   }
  ]
 }
