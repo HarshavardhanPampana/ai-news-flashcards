@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-26T16:28:18+00:00",
+   "collected": 280,
+   "after_fuzzy": 11,
+   "after_semantic": 11,
+   "fuzzy_removed": 269,
+   "semantic_removed": 0,
+   "summarized": 11,
+   "cards_added": 11,
+   "explored": 0,
+   "followups": 0,
+   "fulltext": 11,
+   "points_checked": 47,
+   "points_dropped": 1,
+   "llm_calls": 12,
+   "llm_tokens": 18626,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 144,
+   "ml": true
+  },
+  {
    "time": "2026-12-26T10:01:09+00:00",
    "collected": 290,
    "after_fuzzy": 8,
@@ -1306,30 +1328,13 @@
    ],
    "seconds": 482,
    "ml": true
-  },
-  {
-   "time": "2026-11-30T08:45:11+00:00",
-   "collected": 320,
-   "after_fuzzy": 103,
-   "after_semantic": 102,
-   "fuzzy_removed": 217,
-   "semantic_removed": 1,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 1,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 482,
-   "ml": true
   }
  ],
- "updated": "2026-12-26T10:01:09+00:00",
+ "updated": "2026-12-26T16:28:18+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.715,
+   "accuracy": 0.79,
    "baseline_majority": 0.515,
    "n_train": 800,
    "n_test": 200,
@@ -1341,7 +1346,7 @@
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.985
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
@@ -1420,26 +1425,26 @@
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.757,
-  "importance_exact": 0.749,
+  "category": 0.755,
+  "importance_exact": 0.747,
   "importance_within_1": 0.966
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.129,
-  "mean_score": 0.134,
+  "hype_share": 0.132,
+  "mean_score": 0.137,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 27,
-    "mean": 0.75,
-    "hype_share": 0.778
+    "cards": 29,
+    "mean": 0.768,
+    "hype_share": 0.793
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 10,
-    "mean": 0.479,
-    "hype_share": 0.5
+    "cards": 9,
+    "mean": 0.532,
+    "hype_share": 0.556
    },
    {
     "source": "Google AI",
@@ -1460,21 +1465,21 @@
     "hype_share": 0.333
    },
    {
-    "source": "Apple ML Research",
-    "cards": 4,
-    "mean": 0.267,
-    "hype_share": 0.25
-   },
-   {
     "source": "The Guardian AI",
-    "cards": 84,
-    "mean": 0.266,
-    "hype_share": 0.262
+    "cards": 87,
+    "mean": 0.277,
+    "hype_share": 0.276
    },
    {
     "source": "TechCrunch AI",
-    "cards": 64,
-    "mean": 0.255,
+    "cards": 61,
+    "mean": 0.267,
+    "hype_share": 0.262
+   },
+   {
+    "source": "Apple ML Research",
+    "cards": 4,
+    "mean": 0.267,
     "hype_share": 0.25
    },
    {
@@ -1484,16 +1489,16 @@
     "hype_share": 0.222
    },
    {
-    "source": "The Decoder",
-    "cards": 76,
+    "source": "Hacker News",
+    "cards": 57,
     "mean": 0.216,
-    "hype_share": 0.224
+    "hype_share": 0.211
    },
    {
-    "source": "Hacker News",
-    "cards": 56,
-    "mean": 0.202,
-    "hype_share": 0.196
+    "source": "The Decoder",
+    "cards": 78,
+    "mean": 0.211,
+    "hype_share": 0.218
    },
    {
     "source": "OpenAI",
@@ -1502,21 +1507,15 @@
     "hype_share": 0.111
    },
    {
-    "source": "Hugging Face Blog",
-    "cards": 11,
-    "mean": 0.1,
-    "hype_share": 0.091
-   },
-   {
-    "source": "IEEE Spectrum AI",
-    "cards": 8,
-    "mean": 0.095,
-    "hype_share": 0.125
-   },
-   {
     "source": "HF Trending Models",
     "cards": 9,
     "mean": 0.092,
+    "hype_share": 0.111
+   },
+   {
+    "source": "IEEE Spectrum AI",
+    "cards": 9,
+    "mean": 0.085,
     "hype_share": 0.111
    },
    {
@@ -1533,9 +1532,15 @@
    },
    {
     "source": "arXiv",
-    "cards": 240,
-    "mean": 0.021,
-    "hype_share": 0.017
+    "cards": 237,
+    "mean": 0.019,
+    "hype_share": 0.013
+   },
+   {
+    "source": "Hugging Face Blog",
+    "cards": 9,
+    "mean": 0.011,
+    "hype_share": 0.0
    },
    {
     "source": "Google Research",
@@ -1564,8 +1569,8 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.134,
-   "mean_headline": 0.126,
+   "mean_title": 0.137,
+   "mean_headline": 0.13,
    "llm_calmer": 0.177
   }
  }
