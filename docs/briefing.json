@@ -1,110 +1,92 @@
 {
- "key": "bcb436b2afee",
- "made": "2026-12-25T17:56:58+00:00",
- "latest_added": "2026-12-25T17:55:15.046642+00:00",
+ "key": "c124391443cb",
+ "made": "2026-12-26T03:09:59+00:00",
+ "latest_added": "2026-12-26T03:07:48.505130+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=874e0e5f22",
- "bytes": 603333,
- "duration": 144.25,
- "generate_seconds": 49.6,
+ "file": "briefing.m4a?v=760dbe6e01",
+ "bytes": 571834,
+ "duration": 137.35,
+ "generate_seconds": 63.3,
  "cards": [
-  "e290a2b72f7cac39",
-  "7c6f047990724df3",
-  "c60e22c320a450d4",
-  "f5d6aab6aa8aa328",
-  "f2faacd628e78fd0"
+  "4c05b6b01237ae14",
+  "f290d5fdded92a34",
+  "b20d58f0b7705ad9",
+  "7d665b7bd25e730c",
+  "06f838fcc635bdda"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Friday, December 25. Here are the top five stories.",
+   "text": "AI News Flashcards, Saturday, December 26. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.53
+   "end": 5.51
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. Ramulus: A Multi-Agent System for Sustained Research Solves Decade-Old Geometry Problem.",
-   "start": 6.28,
-   "end": 14.35
+   "text": "Story one, from arXiv. Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift.",
+   "start": 6.26,
+   "end": 12.28
   },
   {
    "story": 0,
-   "text": "Researchers introduced Ramulus, a multi-agent AI system designed to conduct long-term research by maintaining a persistent tree of claims across multiple agent sessions.",
-   "start": 14.65,
-   "end": 26.44
-  },
-  {
-   "story": 0,
-   "text": "The system successfully determined the exact worst-case stretch factor of planar Delaunay triangulations, a problem open for nearly 40 years, and demonstrated the ability to autonomously generate and evaluate new research questions.",
-   "start": 26.74,
-   "end": 41.93
+   "text": "Source-selected bandwidths for quantum feature-map kernels are too large when the data distribution shifts, leading to poorer classification performance on medical imaging tasks.",
+   "start": 12.58,
+   "end": 23.44
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. OpenAI pushes for a federal agency to oversee the world's most powerful AI.",
-   "start": 42.68,
-   "end": 50.32
+   "text": "Story two, from arXiv. eCREAM-medCorpus-v1.1: Freely Accessible Dataset of 9.3 Million Emergency Department Clinical Notes from Five Italian Hospitals.",
+   "start": 24.19,
+   "end": 36.62
   },
   {
    "story": 1,
-   "text": "OpenAI's CEO Sam Altman is calling for a new U.S.",
-   "start": 50.62,
-   "end": 54.55
-  },
-  {
-   "story": 1,
-   "text": "federal agency to regulate advanced AI systems, set safety limits, and ensure broad access, joining calls from Anthropic and former DeepMind leaders.",
-   "start": 54.85,
-   "end": 65.11
+   "text": "A new open dataset of 9.3 M de-identified emergency department notes (293 M words) is released under CC-BY 4.0 to enable clinical NLP research and cross-institutional model evaluation.",
+   "start": 36.92,
+   "end": 53.44
   },
   {
    "story": 2,
-   "text": "Story three, from The Guardian AI. 'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight.",
-   "start": 65.86,
-   "end": 74.52
+   "text": "Story three, from arXiv. Learning to Trade Efficiently with Financial World Models.",
+   "start": 54.19,
+   "end": 59.43
   },
   {
    "story": 2,
-   "text": "OpenAI CEO Sam Altman urges the U.S.",
-   "start": 74.82,
-   "end": 78.32
-  },
-  {
-   "story": 2,
-   "text": "government to create a federal agency to regulate advanced AI, citing rapid capability gains and potential catastrophic risks.",
-   "start": 78.62,
-   "end": 87.39
+   "text": "The paper shows that, given a fixed compute budget, training a financial world model to predict market representations and then a lightweight policy can achieve higher out-of-sample Sharpe ratios than direct policy learning, using less compute.",
+   "start": 59.73,
+   "end": 74.77
   },
   {
    "story": 3,
-   "text": "Story four, from HF Trending Models. Tencent releases Hy4.1-flash, an open image-text-to-text model trending on Hugging Face.",
-   "start": 88.14,
-   "end": 97.8
+   "text": "Story four, from arXiv. RL4BEM: a Reinforcement Learning Framework for Building Energy Management.",
+   "start": 75.52,
+   "end": 82.44
   },
   {
    "story": 3,
-   "text": "Tencent unveiled Hy4.1-flash, a 220 B-parameter multimodal model with 12 B active parameters per token, hybrid attention, LatentMoE routing and N-gram embeddings, released as open-weight on Hugging Face.",
-   "start": 98.1,
-   "end": 113.97
+   "text": "The authors introduce RL4BEM, an open-source modular framework that lets researchers develop and benchmark reinforcement-learning controllers for HVAC and building energy systems using realistic simulations with EnergyPlus.",
+   "start": 82.74,
+   "end": 98.48
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Auditing LLM-as-a-Judge Biases in Decision Models.",
-   "start": 114.72,
-   "end": 120.1
+   "text": "Story five, from arXiv. Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers.",
+   "start": 99.23,
+   "end": 109.38
   },
   {
    "story": 4,
-   "text": "A study audits 20 'System One' decision models (LLMs trained to output probabilities) for seven common biases, finding that while training reduces bias compared to their backbones, issues like position bias and authority bias persist, significantly impacting accuracy in high-stakes scenarios.",
-   "start": 120.4,
-   "end": 139.83
+   "text": "The authors present a three-stage framework that uses deterministic disproportionality metrics, multidimensional evidence profiling, and coordinated large language model agents to automatically investigate millions of FDA adverse event reports for blood cancers, achieving near-complete automated validation of thousands of candidate drug-event signals.",
+   "start": 109.68,
+   "end": 132.94
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 140.58,
-   "end": 143.85
+   "start": 133.69,
+   "end": 136.95
   }
  ]
 }
