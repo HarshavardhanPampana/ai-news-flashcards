@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-26T10:01:09+00:00",
+   "collected": 290,
+   "after_fuzzy": 8,
+   "after_semantic": 8,
+   "fuzzy_removed": 282,
+   "semantic_removed": 0,
+   "summarized": 8,
+   "cards_added": 8,
+   "explored": 0,
+   "followups": 0,
+   "fulltext": 7,
+   "points_checked": 30,
+   "points_dropped": 5,
+   "llm_calls": 9,
+   "llm_tokens": 11312,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 111,
+   "ml": true
+  },
+  {
    "time": "2026-12-26T03:08:00+00:00",
    "collected": 288,
    "after_fuzzy": 35,
@@ -1301,42 +1323,25 @@
    ],
    "seconds": 482,
    "ml": true
-  },
-  {
-   "time": "2026-11-29T20:39:34+00:00",
-   "collected": 319,
-   "after_fuzzy": 3,
-   "after_semantic": 2,
-   "fuzzy_removed": 316,
-   "semantic_removed": 1,
-   "summarized": 2,
-   "cards_added": 2,
-   "explored": 0,
-   "followups": 0,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 23,
-   "ml": true
   }
  ],
- "updated": "2026-12-26T03:08:00+00:00",
+ "updated": "2026-12-26T10:01:09+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.78,
-   "baseline_majority": 0.5,
+   "accuracy": 0.715,
+   "baseline_majority": 0.515,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.735,
+   "accuracy": 0.75,
    "baseline_majority": 0.74,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.975
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
@@ -1416,13 +1421,13 @@
  "agreement": {
   "cards": 1000,
   "category": 0.757,
-  "importance_exact": 0.745,
+  "importance_exact": 0.749,
   "importance_within_1": 0.966
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.131,
-  "mean_score": 0.136,
+  "hype_share": 0.129,
+  "mean_score": 0.134,
   "by_source": [
    {
     "source": "Wired AI",
@@ -1455,21 +1460,21 @@
     "hype_share": 0.333
    },
    {
+    "source": "Apple ML Research",
+    "cards": 4,
+    "mean": 0.267,
+    "hype_share": 0.25
+   },
+   {
     "source": "The Guardian AI",
-    "cards": 82,
-    "mean": 0.272,
-    "hype_share": 0.268
+    "cards": 84,
+    "mean": 0.266,
+    "hype_share": 0.262
    },
    {
     "source": "TechCrunch AI",
-    "cards": 65,
-    "mean": 0.251,
-    "hype_share": 0.246
-   },
-   {
-    "source": "The Decoder",
-    "cards": 72,
-    "mean": 0.242,
+    "cards": 64,
+    "mean": 0.255,
     "hype_share": 0.25
    },
    {
@@ -1479,22 +1484,22 @@
     "hype_share": 0.222
    },
    {
-    "source": "Apple ML Research",
-    "cards": 5,
-    "mean": 0.214,
-    "hype_share": 0.2
+    "source": "The Decoder",
+    "cards": 76,
+    "mean": 0.216,
+    "hype_share": 0.224
    },
    {
     "source": "Hacker News",
-    "cards": 58,
-    "mean": 0.212,
-    "hype_share": 0.207
+    "cards": 56,
+    "mean": 0.202,
+    "hype_share": 0.196
    },
    {
     "source": "OpenAI",
-    "cards": 19,
-    "mean": 0.122,
-    "hype_share": 0.105
+    "cards": 18,
+    "mean": 0.106,
+    "hype_share": 0.111
    },
    {
     "source": "Hugging Face Blog",
@@ -1516,8 +1521,8 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 282,
-    "mean": 0.041,
+    "cards": 281,
+    "mean": 0.042,
     "hype_share": 0.028
    },
    {
@@ -1559,9 +1564,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.136,
-   "mean_headline": 0.127,
-   "llm_calmer": 0.179
+   "mean_title": 0.134,
+   "mean_headline": 0.126,
+   "llm_calmer": 0.177
   }
  }
 }
