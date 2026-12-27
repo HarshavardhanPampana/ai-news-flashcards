@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "time": "2026-12-27T07:16:13+00:00",
+   "collected": 269,
+   "after_fuzzy": 0,
+   "after_semantic": 0,
+   "fuzzy_removed": 269,
+   "semantic_removed": 0,
+   "summarized": 0,
+   "cards_added": 0,
+   "explored": 0,
+   "followups": 0,
+   "fulltext": 0,
+   "points_checked": 0,
+   "points_dropped": 0,
+   "llm_calls": 0,
+   "llm_tokens": 0,
+   "models": [],
+   "seconds": 13,
+   "ml": true
+  },
+  {
    "time": "2026-12-27T00:51:06+00:00",
    "collected": 270,
    "after_fuzzy": 6,
@@ -1306,47 +1326,25 @@
    ],
    "seconds": 484,
    "ml": true
-  },
-  {
-   "time": "2026-12-01T02:35:22+00:00",
-   "collected": 324,
-   "after_fuzzy": 110,
-   "after_semantic": 108,
-   "fuzzy_removed": 214,
-   "semantic_removed": 2,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 1,
-   "fulltext": 31,
-   "points_checked": 133,
-   "points_dropped": 6,
-   "llm_calls": 40,
-   "llm_tokens": 43057,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 486,
-   "ml": true
   }
  ],
- "updated": "2026-12-27T00:51:06+00:00",
+ "updated": "2026-12-27T07:16:13+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.785,
+   "accuracy": 0.745,
    "baseline_majority": 0.515,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.765,
+   "accuracy": 0.74,
    "baseline_majority": 0.74,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.97
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [

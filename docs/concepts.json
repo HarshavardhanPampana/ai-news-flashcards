@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:50:54+00:00",
+ "updated": "2026-12-27T07:16:13+00:00",
  "concepts": [
   {
    "id": "frontier-model",
@@ -421,8 +421,8 @@
    "id": "agentic-ai",
    "term": "agentic AI",
    "aliases": [
-    "Agentic",
     "agentic",
+    "Agentic",
     "AI agents",
     "Artificial Intelligence agents",
     "autonomous agents"
@@ -1284,8 +1284,8 @@
    "id": "autonomous-agents",
    "term": "Autonomous agents",
    "aliases": [
-    "Agentic",
     "agentic",
+    "Agentic",
     "AI agents",
     "Artificial Intelligence agents"
    ],
@@ -1881,8 +1881,8 @@
     "open model",
     "open-model",
     "open_model",
-    "open‑weight",
-    "Open‑weight"
+    "Open‑weight",
+    "open‑weight"
    ],
    "definition": "An AI model whose weights are publicly released, allowing anyone to run, modify, or redistribute it without vendor control.",
    "cards": [
@@ -1903,8 +1903,8 @@
    "id": "pre-training",
    "term": "Pre-training",
    "aliases": [
-    "pretraining",
     "Pretraining",
+    "pretraining",
     "pre‑training"
    ],
    "definition": "The process of training a model on a large, general dataset before fine-tuning it on a specific downstream task, allowing the model to learn general features that transfer well.",
@@ -2039,8 +2039,8 @@
    "id": "algorithmic-bias",
    "term": "Algorithmic bias",
    "aliases": [
-    "bias",
-    "Bias"
+    "Bias",
+    "bias"
    ],
    "definition": "Systematic and unfair discrimination that arises when AI models reflect biased data or design choices, leading to unequal outcomes for different groups.",
    "cards": [
@@ -2061,8 +2061,8 @@
    "term": "Denoising diffusion model",
    "aliases": [
     "DDM",
-    "Diffusion Model",
-    "diffusion model"
+    "diffusion model",
+    "Diffusion Model"
    ],
    "definition": "A generative model that iteratively denoises random noise to produce data, often used for high‑fidelity image and video synthesis.",
    "cards": [
@@ -2413,8 +2413,8 @@
    "id": "llm-as-a-judge",
    "term": "LLM-as-a-Judge",
    "aliases": [
-    "LLM Judge",
     "LLM judge",
+    "LLM Judge",
     "LLMaaJ"
    ],
    "definition": "A framework where a large language model is used to assess and score the outputs of another system, mimicking human evaluation.",
@@ -3141,9 +3141,9 @@
    "id": "voice-cloning",
    "term": "Voice cloning",
    "aliases": [
+    "synthetic voice",
     "Synthetic voice",
     "Synthetic Voice",
-    "synthetic voice",
     "TTS",
     "voice imitation",
     "voice synthesis"
@@ -3484,8 +3484,8 @@
    "id": "feature-wise-linear-modulation",
    "term": "Feature-wise Linear Modulation",
    "aliases": [
-    "film",
-    "FiLM"
+    "FiLM",
+    "film"
    ],
    "definition": "A conditioning technique that scales and shifts neural activations based on auxiliary features, allowing the network to adapt its representation dynamically.",
    "cards": [
@@ -3748,8 +3748,8 @@
    "id": "pareto-surface",
    "term": "Pareto Surface",
    "aliases": [
-    "Pareto Front",
-    "Pareto front"
+    "Pareto front",
+    "Pareto Front"
    ],
    "definition": "A set of optimal solutions in multi-objective optimization where improving one objective would worsen at least one other, representing the best possible trade-offs.",
    "cards": [
@@ -4288,8 +4288,8 @@
    "aliases": [
     "binary reverse engineering",
     "Binary reverse engineering",
-    "Static Analysis",
     "Static analysis",
+    "Static Analysis",
     "static analysis",
     "Static Check"
    ],
@@ -4452,8 +4452,8 @@
    "id": "few-shot-prompting",
    "term": "Few-shot prompting",
    "aliases": [
-    "Few-shot",
-    "few-shot"
+    "few-shot",
+    "Few-shot"
    ],
    "definition": "A technique where a language model is given a small number of example inputs and outputs as context to guide its generation without additional fine‑tuning.",
    "cards": [
@@ -5677,8 +5677,8 @@
    "id": "ai-guardrails",
    "term": "AI guardrails",
    "aliases": [
-    "Guardrails",
-    "guardrails"
+    "guardrails",
+    "Guardrails"
    ],
    "definition": "Policy or technical measures intended to limit AI systems' harmful behavior and ensure safety.",
    "cards": [
@@ -7286,8 +7286,8 @@
     "Key-Value Cache",
     "KV cache",
     "KV-cache",
-    "KV‑cache",
-    "kv‑cache"
+    "kv‑cache",
+    "KV‑cache"
    ],
    "definition": "A data structure that stores pairs of keys and values to enable fast retrieval, often used in transformer models to cache intermediate activations for efficient inference.",
    "cards": [
@@ -7316,8 +7316,8 @@
    "term": "Kullback-Leibler divergence",
    "aliases": [
     "KL",
-    "KL divergence",
-    "KL Divergence"
+    "KL Divergence",
+    "KL divergence"
    ],
    "definition": "A statistical measure of how one probability distribution diverges from a second, reference distribution.",
    "cards": [
@@ -7764,8 +7764,8 @@
    "id": "multi-hop-search",
    "term": "Multi-hop Search",
    "aliases": [
-    "Multi-hop Reasoning",
-    "multi-hop reasoning"
+    "multi-hop reasoning",
+    "Multi-hop Reasoning"
    ],
    "definition": "A search or reasoning process that requires combining information from multiple sources or steps to answer a complex question, where the answer to one step informs the next.",
    "cards": [
@@ -7810,8 +7810,8 @@
    "id": "multimodal-large-language-model-llm",
    "term": "Multimodal Large Language Model (LLM)",
    "aliases": [
-    "Multimodal LLM",
-    "multimodal LLM"
+    "multimodal LLM",
+    "Multimodal LLM"
    ],
    "definition": "A language model that processes and generates text together with other modalities such as images or video, enabling cross‑modal reasoning.",
    "cards": [
@@ -18848,8 +18848,8 @@
    "id": "multimodal-embedding",
    "term": "Multimodal embedding",
    "aliases": [
-    "multimodal model",
-    "Multimodal model"
+    "Multimodal model",
+    "multimodal model"
    ],
    "definition": "A technique that maps data from different modalities (e.g., images, text, gene expression) into a common vector space for joint similarity comparison.",
    "cards": [
@@ -20828,8 +20828,8 @@
    "id": "prefix-tree",
    "term": "Prefix Tree",
    "aliases": [
-    "trie",
-    "Trie"
+    "Trie",
+    "trie"
    ],
    "definition": "A tree data structure that stores sequences (e.g., trajectories) by sharing common prefixes, enabling efficient lookup of shared execution states.",
    "cards": [
@@ -24060,8 +24060,8 @@
    "id": "system-one-models",
    "term": "System One models",
    "aliases": [
-    "Decision Models",
-    "Decision models"
+    "Decision models",
+    "Decision Models"
    ],
    "definition": "A class of LLMs trained to make rapid, intuitive judgments by directly outputting probabilities for options, analogous to fast, automatic human thinking, rather than generating long-form reasoning.",
    "cards": [
