@@ -4,54 +4,1356 @@
   "Qwen/Qwen2.5-0.5B-Instruct",
   "Qwen/Qwen2.5-1.5B-Instruct"
  ],
- "updated": "2026-12-21T11:36:45Z",
+ "updated": "2026-12-28T13:04:52Z",
  "summary": {
   "Qwen/Qwen2.5-0.5B-Instruct": {
-   "n": 80,
-   "valid": 24,
-   "json_valid_rate": 0.3,
+   "n": 95,
+   "valid": 29,
+   "json_valid_rate": 0.305,
    "json_valid_ci": [
-    0.211,
-    0.408
+    0.222,
+    0.404
    ],
-   "avg_seconds": 32.4,
-   "avg_tokens_per_second": 10.2,
-   "category_agreement": 0.042,
+   "avg_seconds": 33.6,
+   "avg_tokens_per_second": 9.6,
+   "category_agreement": 0.034,
    "category_ci": [
-    0.007,
-    0.202
+    0.006,
+    0.172
    ],
-   "importance_within_1": 0.125,
+   "importance_within_1": 0.172,
    "importance_ci": [
-    0.043,
-    0.31
+    0.076,
+    0.345
    ],
-   "avg_tldr_similarity": 0.66
+   "avg_tldr_similarity": 0.638
   },
   "Qwen/Qwen2.5-1.5B-Instruct": {
-   "n": 75,
-   "valid": 74,
-   "json_valid_rate": 0.987,
+   "n": 90,
+   "valid": 89,
+   "json_valid_rate": 0.989,
    "json_valid_ci": [
-    0.928,
+    0.94,
     0.998
    ],
-   "avg_seconds": 59.0,
-   "avg_tokens_per_second": 3.6,
-   "category_agreement": 0.5,
+   "avg_seconds": 67.3,
+   "avg_tokens_per_second": 3.4,
+   "category_agreement": 0.539,
    "category_ci": [
-    0.389,
-    0.611
+    0.436,
+    0.639
    ],
-   "importance_within_1": 0.743,
+   "importance_within_1": 0.73,
    "importance_ci": [
-    0.633,
-    0.829
+    0.63,
+    0.812
    ],
    "avg_tldr_similarity": 0.705
   }
  },
  "items": [
+  {
+   "id": "afb42c83a1e47ffa",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.41084",
+   "api": {
+    "headline": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "tldr": "World2Code combines video diffusion models with executable code world models to turn videos into controllable 3D environments that maintain persistent states and causal consistency.",
+    "key_points": [
+     "Video diffusion models generate dynamic scenes but struggle with state persistence and causality.",
+     "Code World Models use executable code and 3D proxies to enforce consistent world states.",
+     "World2Code links video generation with inverse code modeling, creating editable worlds from videos.",
+     "Coarse-grained event proxies let video models handle complex motions without full detail modeling.",
+     "A feedback loop inspired by recursive self-improvement refines generated content into controllable states."
+    ],
+    "why_it_matters": "Enabling AI systems to convert ordinary videos into interactive, editable 3D worlds could accelerate simulation, training, and content creation, bridging generative video and controllable virtual environments.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 53.1,
+     "tokens": 353,
+     "tokens_per_second": 6.6,
+     "raw": "```json\n[\n    {\n        \"headline\": \"World2Code: A Framework for Integrating Coarse-Conditioned Video with Inverse Code World Modeling\",\n        \"tldr\": \"A framework that combines coarse-conditioned or freely generated video with inverse code world modeling to achieve both world control and generative flexibility.\",\n        \"key_points\": [\n            \"Incorporates coarse-conditioned or freely gen",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "tldr": "A new framework called World2Code combines video diffusion models with executable code to create interactive 3D worlds.",
+      "key_points": [
+       "Integrates coarse-conditioned or freely generated video with inverse code world modeling",
+       "Achieves both world controllability and generative flexibility",
+       "Uses video models for world creation and dynamic event generation",
+       "Uses executable code to maintain persistent states and govern causal interactions"
+      ],
+      "why_it_matters": "This approach addresses limitations of traditional code world models and opens up new possibilities for creating immersive and interactive virtual environments.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "video diffusion",
+       "code world models",
+       "executable code"
+      ],
+      "concepts": [
+       {
+        "term": "World2Code",
+        "aliases": [
+         "World2Code"
+        ],
+        "definition": "A framework integrating coarse-conditioned or freely generated video with inverse code world modeling."
+       },
+       {
+        "term": "Video Diffusion Model",
+        "aliases": [
+         "Video Diffusion Model"
+        ],
+        "definition": "A type of machine learning model used to generate dynamic and interactive virtual worlds."
+       },
+       {
+        "term": "Executable Code",
+        "aliases": [
+         "Executable Code"
+        ],
+        "definition": "Code that can be executed to simulate or control a virtual environment."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 126.8,
+     "tokens": 322,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.856
+    }
+   }
+  },
+  {
+   "id": "8e5ef20b609b4bc1",
+   "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.30876",
+   "api": {
+    "headline": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "tldr": "SpaceNeXt improves spatial reasoning by enforcing language-geometry consistency, lifting object observations into a shared 3D space, and achieving state‑of‑the‑art results on multiple benchmarks with a frozen 27B vision‑language model.",
+    "key_points": [
+     "Identifies referenced objects and maps them into a common 3D space for geometric computation.",
+     "Uses a frozen 27B vision‑language model, avoiding task‑specific answer heads.",
+     "Achieves 85.9 average score on ReVSI‑1K and strong results on VSTI‑Bench, OST‑Bench, OVO‑S‑Bench, and OSI‑Bench.",
+     "Trains only 17K examples to reach 76.5 on full ReVSI with a 4B model."
+    ],
+    "why_it_matters": "Consistent language‑geometry grounding removes a major bottleneck in spatial AI, enabling more reliable scene understanding across diverse tasks without extensive task‑specific training.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 38.6,
+     "tokens": 254,
+     "tokens_per_second": 6.6,
+     "raw": "```json\n[\n    {\n        \"headline\": \"SpaceNeXt: A New Framework for Spatial Understanding\",\n        \"tldr\": \"Proposes a new approach to spatial understanding using language-geometry consistency.\",\n        \"key_points\": [\"Language-Geometry Consistency\", \"Spatial Understanding\", \"Relevance to Semantic Similarity\"],\n        \"why_it_matters\": \"This innovation addresses a fundamental challenge in spati",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "tldr": "A new framework called SpaceNeXt aims to establish language-geometry consistency in spatial understanding.",
+      "key_points": [
+       "Proposes SpaceNeXt as a new framework for spatial understanding",
+       "Establishes language-geometry consistency by identifying instances and lifting observations into a shared 3D space",
+       "Unifies diverse spatial tasks by focusing VLM on instance identification for geometric computation"
+      ],
+      "why_it_matters": "This approach could significantly improve the accuracy and consistency of spatial understanding systems.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "computer vision",
+       "spatial understanding",
+       "language-geometry consistency"
+      ],
+      "concepts": [
+       {
+        "term": "Language-Geometry Consistency",
+        "aliases": [
+         "LGConsistency"
+        ],
+        "definition": "The alignment between linguistic descriptions and geometric properties of objects."
+       },
+       {
+        "term": "Spatial Understanding",
+        "aliases": [
+         "SpatialAI"
+        ],
+        "definition": "The ability of machines to understand and interpret spatial information."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 104.3,
+     "tokens": 258,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.736
+    }
+   }
+  },
+  {
+   "id": "4f2ac1f041582053",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "api": {
+    "headline": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "tldr": "A user asks whether Anthropic can still use their data to create reinforcement‑learning environments even after opting out of model training, citing the company's privacy policy.",
+    "key_points": [
+     "Anthropic's privacy policy distinguishes between research and model training.",
+     "Users can opt out of data being used for model training via account settings.",
+     "The question is whether opted‑out data can still be used to build RL environments for problem solving.",
+     "Implications for the cost of Anthropic's subscription tiers."
+    ],
+    "why_it_matters": "Understanding how AI companies handle user data affects trust, regulatory compliance, and the economics of AI services.",
+    "category": "policy",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 36.6,
+     "tokens": 255,
+     "tokens_per_second": 7.0,
+     "raw": "{\n  \"headline\": \"Anthropic's Opt-Out Clause and RL Environments\",\n  \"tldr\": \"Does Anthropic use its opt-out clause for building RL environments?\",\n  \"key_points\": [\n    \"Section 10 states that inputs and outputs cannot be used to build RL environments.\",\n    \"The opt-out clause allows users to opt out of using their traces for such purposes.\",\n    \"This implies that Anthropic could potentially use",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Anthropic's Privacy Policy: Can Traces Be Used for Research?",
+      "tldr": "Anthropic's privacy policy states that users can opt out of their data being used for certain purposes.",
+      "key_points": [
+       "Anthropic's privacy policy allows users to opt out of using their data for specific research purposes."
+      ],
+      "why_it_matters": "This is a crucial aspect of user trust as it affects how personal information is used.",
+      "category": "other",
+      "companies": [],
+      "tags": [
+       "anthropic",
+       "privacy",
+       "data usage"
+      ],
+      "concepts": [
+       {
+        "term": "opt-out",
+        "aliases": [
+         "opting out",
+         "opt-in"
+        ],
+        "definition": "The process of choosing not to participate in a particular activity or service."
+       },
+       {
+        "term": "traces",
+        "aliases": [
+         "data trails",
+         "user behavior"
+        ],
+        "definition": "A record of actions taken by a user, often used for tracking and analysis."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 90.2,
+     "tokens": 234,
+     "tokens_per_second": 2.6,
+     "raw": null,
+     "tldr_similarity": 0.722
+    }
+   }
+  },
+  {
+   "id": "d144207aa9adcb1e",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.38130",
+   "api": {
+    "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
+    "tldr": "A deterministic adaptive stepsize policy for gradient descent achieves a convergence rate of O(T^{-51/40}), surpassing the previously optimal Silver Stepsize Schedule for smooth convex minimization.",
+    "key_points": [
+     "The Silver Stepsize Schedule gives the optimal worst‑case rate Θ(T^{-s}) with s≈1.2716 for fixed deterministic schedules.",
+     "The new adaptive stepsize policy attains a faster rate O(T^{-51/40})≈O(T^{-1.275}) uniformly across dimensions and horizons.",
+     "This establishes a polynomial separation between adaptive and predetermined deterministic gradient descent in worst‑case oracle complexity.",
+     "A randomized version sampled before optimization matches the same exponent in expectation.",
+     "Extensions improve condition‑number dependence for strongly convex problems and quantify acceleration with limited function‑value evaluations."
+    ],
+    "why_it_matters": "It demonstrates that adaptivity in step‑size selection can provably outperform the best fixed deterministic schedules, influencing both theoretical understanding and practical algorithm design for large‑scale optimization.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "tldr": "A deterministic adaptive stepsize policy achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons.",
+      "key_points": [
+       "Deterministic Adaptive Stepsize Policy",
+       "Silver Stepsize Schedule",
+       "Optimal Convergence Rate"
+      ],
+      "why_it_matters": "This breakthrough improves the worst-case oracle complexity bound for adaptive gradient descent, making it possible to achieve faster convergence rates compared to previous deterministic schedules.",
+      "category": "model_release",
+      "companies": [
+       "Alibaba Cloud",
+       "Google"
+      ],
+      "tags": [
+       "optimization",
+       "machine learning"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 25.3,
+     "tokens": 158,
+     "tokens_per_second": 6.3,
+     "raw": null,
+     "tldr_similarity": 0.694
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "tldr": "A new algorithm improves upon the Silver Stepsize Schedule, achieving a better worst-case convergence rate.",
+      "key_points": [
+       "Adaptive Gradient Descent",
+       "Silver Stepsize Schedule",
+       "Polynomial Separation in Worst-Case Oracle Complexity"
+      ],
+      "why_it_matters": "This breakthrough advances the field of first-order optimization algorithms, potentially leading to faster and more efficient machine learning models.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "optimization",
+       "gradient descent",
+       "algorithm"
+      ],
+      "concepts": [
+       {
+        "term": "Adaptive Gradient Descent",
+        "aliases": [
+         "AGD"
+        ],
+        "definition": "An optimization method that adjusts its step size based on past gradients."
+       },
+       {
+        "term": "Silver Stepsize Schedule",
+        "aliases": [
+         "SSS"
+        ],
+        "definition": "A specific adaptive stepsize policy that achieves a certain convergence rate."
+       }
+      ],
+      "importance": 5
+     },
+     "valid_json": true,
+     "seconds": 94.7,
+     "tokens": 234,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.614
+    }
+   }
+  },
+  {
+   "id": "77c2399013439cef",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.41229",
+   "api": {
+    "headline": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "tldr": "A study using the AIRBench benchmark shows that LLM reviewers slightly prefer papers rewritten by LLMs, especially when the rewrite is crafted to maximize acceptance, raising fairness concerns for peer review.",
+    "key_points": [
+     "AIRBench matches 117 pre‑ChatGPT accepted papers with two LLM rewrites: a neutral clarity‑focused version and an acceptance‑maximizing version.",
+     "Five different LLM reviewers evaluated each version, producing 1,755 reviews.",
+     "Neutral rewrites win 53.4% of the time and acceptance‑maximizing rewrites win 55.9% versus the original human version.",
+     "Acceptance‑maximizing rewrites boost perceived contribution but do not improve soundness, suggesting reviewers reward style over substance.",
+     "The findings highlight a potential bias that could disadvantage authors who do not use LLMs in manuscript preparation."
+    ],
+    "why_it_matters": "If peer‑review systems start favoring AI‑rewritten manuscripts, researchers who rely solely on human writing may be unfairly penalized, threatening the integrity and equity of scientific publishing.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 52.5,
+     "tokens": 357,
+     "tokens_per_second": 6.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"LLM Reviewer Preferences: Evidence from Neutral and Acceptance-Maximizing Rewrites\",\n        \"tldr\": \"The study explores how LLM reviewers prefer LLM-rewritten papers compared to human-written versions.\",\n        \"key_points\": [\n            \"Evidence from neutral and acceptance-maximizing rewrites shows that LLM reviewers favor LLM-rewritten manuscripts over hu",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science | Do LLM Reviewers Favor LLM-Rewritten Papers?",
+      "tldr": "The study investigates whether LLM reviewers prefer LLM-rewritten papers over human-written ones.",
+      "key_points": [
+       "LLMs help both write and review scientific papers",
+       "Fairness question arises regarding LLM reviewers' preferences",
+       "Neutral and Acceptance-Maximizing Rewrites introduced"
+      ],
+      "why_it_matters": "This study highlights potential biases in AI-assisted review processes and suggests ways to mitigate unfairness.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "AI",
+       "reviewing",
+       "LLM"
+      ],
+      "concepts": [
+       {
+        "term": "AIRBench",
+        "aliases": [
+         "arXiv Benchmarks"
+        ],
+        "definition": "A matched benchmark built from 117 accepted papers serving as human-written proxies."
+       },
+       {
+        "term": "neutral rewrite",
+        "aliases": [
+         "A"
+        ],
+        "definition": "An aim to improve clarity while preserving scientific content."
+       },
+       {
+        "term": "acceptance-maximizing rewrite",
+        "aliases": [
+         "C"
+        ],
+        "definition": "May alter results, invent experiments, or exaggerate claims."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 115.1,
+     "tokens": 285,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.787
+    }
+   }
+  },
+  {
+   "id": "a606fa3835d02db5",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "source": "HF Daily Papers",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "api": {
+    "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "tldr": "The paper introduces RSIBench, a benchmark that tests whether language model agents can iteratively revise their own open‑source harnesses to boost performance on unseen tasks, showing modest gains for some models.",
+    "key_points": [
+     "RSIBench evaluates agents that modify their own harnesses while keeping model weights fixed.",
+     "Claude Opus 5 achieved an 8.33‑point RSI lift on held‑out tasks; GPT‑5.5 showed only a 0.55‑point gain and mixed results.",
+     "The benchmark spans 100 tasks across terminal, environment learning, software engineering, and science domains.",
+     "Results highlight the need to assess generalization of harness revisions to unseen tasks."
+    ],
+    "why_it_matters": "Demonstrating that AI agents can autonomously improve their interaction frameworks is a concrete step toward recursive self‑improvement, a long‑term goal for building more capable and adaptable systems.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "tldr": "An experiment comparing different harness revisions in an AI system.",
+      "key_points": [
+       "RSIBench",
+       "Benchmark testing harness improvements",
+       "Agent harnesses evolve over time",
+       "Improvements in harnesses can lead to better performance on specific tasks",
+       "Evaluation on held-out tasks helps assess the effectiveness of harness revisions"
+      ],
+      "why_it_matters": "Understanding how AI systems improve their own harnesses could lead to more efficient and effective language modeling.",
+      "category": "model_release",
+      "companies": [
+       "Claude Opus",
+       "GPT-5.5"
+      ],
+      "tags": [
+       "open-source",
+       "research",
+       "language-modeling"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 28.7,
+     "tokens": 176,
+     "tokens_per_second": 6.1,
+     "raw": null,
+     "tldr_similarity": 0.472
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "tldr": "A new benchmark called RSIBench evaluates whether AI agents can improve their own harnesses, which could pave the way for recursive self-improvement.",
+      "key_points": [
+       "RSIBench benchmarks AI agents' ability to improve their own harnesses",
+       "Harnesses refer to how AI systems interact with language models",
+       "The goal is to see if these improvements generalize to unseen tasks"
+      ],
+      "why_it_matters": "This benchmark could lead to practical applications of recursive self-improvement in AI, potentially enabling more efficient learning and adaptation.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "recursive self-improvement",
+       "AI harnesses"
+      ],
+      "concepts": [
+       {
+        "term": "Harness",
+        "aliases": [
+         "Pi harness"
+        ],
+        "definition": "A mechanism through which AI systems interact with language models."
+       },
+       {
+        "term": "Recursive Self-Improvement (RSI)",
+        "aliases": [
+         "RSI"
+        ],
+        "definition": "An iterative process where an AI system continuously improves itself based on past iterations."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 107.9,
+     "tokens": 268,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.655
+    }
+   }
+  },
+  {
+   "id": "ce89f1417547999d",
+   "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41408v1",
+   "api": {
+    "headline": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "tldr": "The authors prove that a finite group's iterated automorphism tower cannot be periodic unless it stabilizes immediately, answering a question by Simon Thomas.",
+    "key_points": [
+     "If Autⁿ(G) ≅ G for some n≥1, then Aut(G) ≅ G, so the tower is constant.",
+     "For any finite non‑abelian p‑group P, the elementary abelian rank never decreases under automorphisms.",
+     "When Aut(P) is a p‑group and the rank stays the same, a specific measure of non‑abelian structure strictly decreases unless already zero.",
+     "The proof was discovered with AI agents and formalized in Lean."
+    ],
+    "why_it_matters": "It settles a longstanding open problem in finite group theory, clarifying the behavior of automorphism towers and providing new inequalities for p‑groups that may have independent applications.",
+    "category": "paper",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 23.7,
+     "tokens": 143,
+     "tokens_per_second": 6.0,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Finite Groups have no Nontrivial Periodic Automorphism Towers\",\n        \"tldr\": \"The automorphism tower of a finite group \\( G \\) cannot be periodic unless it is constant.\",\n        \"key_points\": [\n            \"Mathematics > Group Theory\",\n            \"Finite groups\",\n            \"Automorphism towers\"\n        ],\n        \"why_it_matters\": \"This answer addresses ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "tldr": "A mathematical proof shows that the automorphism tower of a finite group cannot be periodic unless it is constant.",
+      "key_points": [
+       "Automorphism tower of a finite group cannot be periodic unless it is constant."
+      ],
+      "why_it_matters": "This result has implications for understanding the structure of finite groups and their automorphisms.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "automorphism",
+       "finite groups"
+      ],
+      "concepts": [
+       {
+        "term": "Automorphism Tower",
+        "aliases": [
+         "Aut^n(G)",
+         "tower of automorphisms"
+        ],
+        "definition": "The sequence of subgroups formed by repeatedly applying the automorphism group operation to a group until reaching the trivial group."
+       },
+       {
+        "term": "Periodic Automorphism Tower",
+        "aliases": [],
+        "definition": "An automorphism tower where each subgroup is isomorphic to the previous one."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 96.1,
+     "tokens": 235,
+     "tokens_per_second": 2.4,
+     "raw": null,
+     "tldr_similarity": 0.879
+    }
+   }
+  },
+  {
+   "id": "b67c121a4a6b5984",
+   "title": "Who Promised What? Role Binding in Three-Bit Messages",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41211v1",
+   "api": {
+    "headline": "Who Promised What? Role Binding in Three-Bit Messages",
+    "tldr": "Researchers train a three‑bit encoding system that can reliably identify which supplier holds a specific role in a booking scenario, even when one reply repeats, achieving 92.2% balanced accuracy.",
+    "key_points": [
+     "A learned three‑bit code can pinpoint the remaining role in 176 of 180 simulated bookings.",
+     "The encoder detects role repetition with 92.2% balanced accuracy, far above the 50% chance level for a single‑message reader.",
+     "Experiments on regrouped Circa and SNLI data show an 8.3‑point and 6.9‑point accuracy boost on downstream questions.",
+     "The study provides theoretical bounds on transmitting repetition warnings in limited‑bit messages."
+    ],
+    "why_it_matters": "Understanding how to compress role‑specific information into ultra‑low‑bit signals can improve communication efficiency in constrained settings and informs the design of more robust summarization and dialogue systems.",
+    "category": "paper",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Who Promised What? Role Binding in Three-Bit Messages",
+      "tldr": "A summary can identify who held the remaining role before and after changing one reply.",
+      "key_points": [
+       "Summary can identify who held the remaining role before and after changing one reply.",
+       "The writer detects repetition with 92.2% balanced accuracy.",
+       "When replies are ordered uniformly at random, even an optimal reader scores only 50%",
+       "Our encoder uses the texts to choose which answer to protect."
+      ],
+      "why_it_matters": "Understanding role binding in three-bit messages helps in improving summarization systems and provides insights into human behavior.",
+      "category": "model_release",
+      "companies": [
+       "arXiv"
+      ],
+      "tags": [
+       "computation",
+       "language",
+       "communication"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 31.9,
+     "tokens": 208,
+     "tokens_per_second": 6.5,
+     "raw": null,
+     "tldr_similarity": 0.345
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Computer Science | A Study Shows How to Identify Repeated Roles in Summaries",
+      "tldr": "A computer science study shows how a system can learn to identify roles in summaries of multiple messages.",
+      "key_points": [
+       "Role binding in three-bit messages",
+       "Simulated bookings where a learned three-bit code correctly identifies who holds the remaining role",
+       "Balanced accuracy of 92.2%",
+       "Random ordering of replies results in only 50% accuracy"
+      ],
+      "why_it_matters": "This study demonstrates a novel approach to identifying repeated roles in summaries, which could improve various applications such as chatbots and recommendation systems.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "role_binding",
+       "three_bit_messages"
+      ],
+      "concepts": [
+       {
+        "term": "Three-bit codes",
+        "aliases": [
+         "3-bit codes"
+        ],
+        "definition": "Codes used to represent roles in summarization tasks."
+       },
+       {
+        "term": "Summarization",
+        "aliases": [
+         "summarizing"
+        ],
+        "definition": "The process of creating a concise representation of a larger piece of information."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 105.4,
+     "tokens": 265,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.446
+    }
+   }
+  },
+  {
+   "id": "4c05b6b01237ae14",
+   "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41253v1",
+   "api": {
+    "headline": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+    "tldr": "Source‑selected bandwidths for quantum feature‑map kernels are too large when the data distribution shifts, leading to poorer classification performance on medical imaging tasks.",
+    "key_points": [
+     "Bandwidth chosen on source data overshoots optimal target bandwidth across three medical imaging distribution shifts.",
+     "Logistic regression on frozen quantum features outperforms the source‑selected quantum kernels under shift."
+    ],
+    "why_it_matters": "The study shows that validation on a single data distribution can misguide hyperparameter choices for quantum machine‑learning models, limiting their reliability in real‑world, shifting environments such as clinical imaging.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 68.6,
+     "tokens": 470,
+     "tokens_per_second": 6.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Quantum Feature Map Bandwidth Overshoot in Distribution Shift\",\n        \"tldr\": \"Quantum feature maps exhibit bandwidth overshoot when subjected to distribution shifts.\",\n        \"key_points\": [\"Bandwidth Overshoot\", \"Quantum Feature Maps\", \"Distribution Shift\"],\n        \"why_it_matters\": \"Understanding this phenomenon could lead to more accurate representation",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+      "tldr": "Quantum feature maps exhibit bandwidth overshoot when subjected to distribution shifts, leading to reduced performance.",
+      "key_points": [
+       "Quantum feature map bandwidth affects representation quality",
+       "Source validation often fails to select optimal bandwidth for distribution shifts",
+       "Experiments show bandwidth overshoot across different distributions"
+      ],
+      "why_it_matters": "Understanding bandwidth behavior under distribution shifts is crucial for improving quantum machine learning models' robustness.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "quantum computing",
+       "feature mapping",
+       "distribution shift"
+      ],
+      "concepts": [
+       {
+        "term": "bandwidth overshot",
+        "aliases": [
+         "overshoot",
+         "overfitting"
+        ],
+        "definition": "When the bandwidth of a quantum feature map exceeds its optimal value, causing poor performance under distribution shifts."
+       },
+       {
+        "term": "quantum feature map",
+        "aliases": [
+         "QFM"
+        ],
+        "definition": "A type of quantum neural network where the weights are represented as functions over a set of variables."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 104.5,
+     "tokens": 259,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.741
+    }
+   }
+  },
+  {
+   "id": "00d69389cc808f5a",
+   "title": "Distance based feature selection for microRNA-cancer classification",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41404v1",
+   "api": {
+    "headline": "Distance based feature selection for microRNA-cancer classification",
+    "tldr": "A geometry‑driven method selects small panels of microRNAs that separate cancer from control samples by maximizing interpoint distance differences, achieving classification performance comparable to existing selectors.",
+    "key_points": [
+     "Introduces a distance‑distribution based feature selection framework for miRNA panels.",
+     "Uses greedy bottom‑up and top‑down searches to optimize within‑class and between‑class distances.",
+     "Achieves comparable AUC to standard methods while often selecting far fewer miRNAs (4‑20).",
+     "Validated on 11 GEO tumor‑control datasets across multiple tissue types.",
+     "Selected miRNA panels include known cancer biomarkers, supporting interpretability."
+    ],
+    "why_it_matters": "Identifying concise, interpretable miRNA signatures can reduce assay costs and improve biomarker utility in cancer diagnostics, while the distance‑based approach offers a new angle for feature selection in high‑dimensional biological data.",
+    "category": "paper",
+    "importance": 2,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Distance-Based Feature Selection for MicroRNA-Cancer Classification",
+      "tldr": "Develops a geometry-driven feature selection framework for miRNA expression profiling.",
+      "key_points": [
+       "Maximizes separation in the original feature space by comparing within-class and between-class inter-point distance distributions.",
+       "Scores candidate miRNA subsets using either probability-based comparisons or the overlap of their distance distributions.",
+       "Benchmarked on 11 independent tissue-derived GEO tumor-control studies across multiple tissues and tumor types.",
+       "Stabilized bottom-up procedure generally yields smaller panels compared to top-down variants."
+      ],
+      "why_it_matters": "Advances in machine learning and bioinformatics have led to the development of sophisticated methods for analyzing complex biological data, particularly in the field of cancer biology. This article presents a novel approach to miRNA expression profile analysis that leverages geometric principles to identify meaningful subsets of miRNAs.",
+      "category": "model_release",
+      "companies": [
+       "Alibaba Cloud",
+       "Qwen"
+      ],
+      "tags": [
+       "technical AI",
+       "microRNA",
+       "cancer classification"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 36.4,
+     "tokens": 240,
+     "tokens_per_second": 6.6,
+     "raw": null,
+     "tldr_similarity": 0.608
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Distance-based Feature Selection for MicroRNA-Cancer Classification",
+      "tldr": "A novel method called Distance-based Feature Selection (MoE) has been developed to identify significant distributional differences between groups in case/control studies involving microRNA expression profiles.",
+      "key_points": [
+       "Developed a geometry-driven feature selection framework for identifying miRNAs with significant distributional differences between groups.",
+       "Maximizes separation in the original feature space by comparing within-class and between-class interpoint distance distributions.",
+       "Scores candidate miRNA subsets using probability-based comparisons of interpoint distances or the overlap of their distance distributions."
+      ],
+      "why_it_matters": "This method could lead to more accurate and interpretable miRNA signatures for cancer classification, potentially improving diagnostic tools and personalized medicine approaches.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "microRNA",
+       "cancer",
+       "feature selection",
+       "distance-based"
+      ],
+      "concepts": [
+       {
+        "term": "Distance-based Feature Selection",
+        "aliases": [
+         "MoE"
+        ],
+        "definition": "A technique that selects a subset of features based on their pairwise distances, aiming to maximize separation between different classes."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 107.5,
+     "tokens": 266,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.651
+    }
+   }
+  },
+  {
+   "id": "f290d5fdded92a34",
+   "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41323v1",
+   "api": {
+    "headline": "eCREAM-medCorpus-v1.1: Freely Accessible Dataset of 9.3 Million Emergency Department Clinical Notes from Five Italian Hospitals",
+    "tldr": "A new open dataset of 9.3 M de‑identified emergency department notes (293 M words) is released under CC‑BY 4.0 to enable clinical NLP research and cross‑institutional model evaluation.",
+    "key_points": [
+     "Contains 9.3 million free‑text clinical notes from five Italian hospitals.",
+     "Aims to support clinical NLP tasks, language model adaptation, and cross‑institutional generalisation.",
+     "Includes detailed documentation of data generation, de‑identification, and validation procedures."
+    ],
+    "why_it_matters": "Large‑scale, openly available clinical text is rare due to privacy constraints; this dataset lowers the barrier for researchers to develop and evaluate medical language models, potentially accelerating advances in healthcare AI.",
+    "category": "other",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 43.9,
+     "tokens": 301,
+     "tokens_per_second": 6.9,
+     "raw": "```json\n[\n    {\n        \"headline\": \"eCREAM-medCorpus-v1.1\",\n        \"tldr\": \"A freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals.\",\n        \"key_points\": [\"Clinical notes\", \"Emergency departments\", \"Five Italian hospitals\"],\n        \"why_it_matters\": \"This dataset provides a valuable resource for researchers interested in natural language",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "eCREAM-medCorpus-v1.1: A Large-Scale Dataset of 9.3 Million Clinical Notes",
+      "tldr": "A new dataset called eCREAM-medCorpus-v1.1 contains 9.3 million clinical notes from emergency departments in five Italian hospitals.",
+      "key_points": [
+       "9.3 million clinical notes",
+       "Emergency departments in five Italian hospitals",
+       "Released under CC-BY 4.0 license"
+      ],
+      "why_it_matters": "This dataset provides a valuable resource for researchers studying clinical natural language processing, information extraction, and cross-institutional generalization.",
+      "category": "open_source",
+      "companies": [],
+      "tags": [
+       "clinical notes",
+       "emergency departments",
+       "Italian hospitals"
+      ],
+      "concepts": [
+       {
+        "term": "Clinical notes",
+        "aliases": [
+         "Notes",
+         "Medical records"
+        ],
+        "definition": "Written documentation of patient health information."
+       },
+       {
+        "term": "Emergency departments",
+        "aliases": [
+         "EDs"
+        ],
+        "definition": "Areas within hospitals where patients come immediately after experiencing a medical emergency."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 102.4,
+     "tokens": 259,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.579
+    }
+   }
+  },
+  {
+   "id": "b20d58f0b7705ad9",
+   "title": "Learning to Trade Efficiently with Financial World Models",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41421v1",
+   "api": {
+    "headline": "Learning to Trade Efficiently with Financial World Models",
+    "tldr": "The paper shows that, given a fixed compute budget, training a financial world model to predict market representations and then a lightweight policy can achieve higher out-of-sample Sharpe ratios than direct policy learning, using less compute.",
+    "key_points": [
+     "Derives optimal compute allocation between predictive (task‑agnostic) learning and policy learning for finance.",
+     "Introduces LeJEPA‑WM, a world model that autoregressively predicts frozen market representations.",
+     "A lightweight policy head trained on the model outperforms direct supervision and return‑prediction baselines in backtests."
+    ],
+    "why_it_matters": "Demonstrates that separating prediction from decision‑making can be computationally more efficient in low‑signal domains like finance, offering a path to better trading agents without massive compute resources.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 37.1,
+     "tokens": 250,
+     "tokens_per_second": 6.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Financial Market Decisions: How Predictive Modeling Can Outperform Direct Action?\",\n        \"tldr\": \"The article explores how financial models can improve predictions over direct actions.\",\n        \"key_points\": [\"financial modeling\", \"predictive learning\", \"direct action\"],\n        \"why_it_matters\": \"This topic has implications for investment strategies, risk ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "arXiv: Learning to Trade Efficiently with Financial World Models",
+      "tldr": "A study investigates whether learning to predict the world outperforms directly learning to act in financial markets.",
+      "key_points": [
+       "Financial markets involve predicting market outcomes and optimizing portfolios based on that knowledge.",
+       "The signal-to-noise ratio is exceptionally low due to known downstream objectives and readily available supervision."
+      ],
+      "why_it_matters": "This study highlights the potential benefits of separating predictive learning from policy learning in financial markets, suggesting computational advantages even without improving the signal-to-noise ratio.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "machine learning",
+       "financial markets",
+       "portfolio optimization"
+      ],
+      "concepts": [
+       {
+        "term": "LeJEPA-WM",
+        "aliases": [
+         "LeJEPA-WM"
+        ],
+        "definition": "A financial world model that autoregressively predicts pretrained, frozen market representations followed by a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 97.0,
+     "tokens": 243,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.617
+    }
+   }
+  },
+  {
+   "id": "7d665b7bd25e730c",
+   "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41278v1",
+   "api": {
+    "headline": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+    "tldr": "The authors introduce RL4BEM, an open‑source modular framework that lets researchers develop and benchmark reinforcement‑learning controllers for HVAC and building energy systems using realistic simulations with EnergyPlus.",
+    "key_points": [
+     "RL4BEM provides a standardized interface for integrating custom Python models with EnergyPlus.",
+     "The framework supports any standard RL algorithm and includes the Living Lab environment based on a real multi‑source heat pump and thermal battery.",
+     "Experiments show RL agents can outperform rule‑based strategies in maintaining comfort while reducing energy and maintenance costs."
+    ],
+    "why_it_matters": "Efficient building energy management reduces carbon emissions and operating costs; a flexible RL framework accelerates research into adaptive control strategies that can handle weather variability and complex device configurations.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 47.4,
+     "tokens": 323,
+     "tokens_per_second": 6.8,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Reinforcement Learning for Building Energy Management\",\n        \"tldr\": \"A modular framework for designing, implementing, and evaluating reinforcement learning-based building energy management strategies.\",\n        \"key_points\": [\n            \"Modular framework\",\n            \"Integrating custom Python-implemented systems with EnergyPlus\",\n            \"Physical ",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "RL4BEM: A Reinforcement Learning Framework for Building Energy Management",
+      "tldr": "A new reinforcement learning framework called RL4BEM aims to optimize building energy management using hybrid energy systems.",
+      "key_points": [
+       "Reinforcement Learning (RL) can learn adaptive control policies for building energy management.",
+       "The framework addresses the challenge of uncertain operating conditions in hybrid energy systems like multi-source heat pumps.",
+       "It provides an extensible interface for integrating custom Python-implemented systems with EnergyPlus."
+      ],
+      "why_it_matters": "This framework could significantly enhance the efficiency and reliability of building energy management systems, potentially leading to cost savings and improved sustainability.",
+      "category": "model_release",
+      "companies": [],
+      "tags": [
+       "reinforcement learning",
+       "building energy management",
+       "hybrid energy systems"
+      ],
+      "concepts": [
+       {
+        "term": "Reinforcement Learning",
+        "aliases": [
+         "RL"
+        ],
+        "definition": "An algorithm that learns through trial and error to make decisions in an environment."
+       },
+       {
+        "term": "Building Energy Management",
+        "aliases": [
+         "BEM"
+        ],
+        "definition": "The process of managing energy use within buildings to reduce costs and environmental impact."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 112.9,
+     "tokens": 281,
+     "tokens_per_second": 2.5,
+     "raw": null,
+     "tldr_similarity": 0.808
+    }
+   }
+  },
+  {
+   "id": "06f838fcc635bdda",
+   "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41316v1",
+   "api": {
+    "headline": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+    "tldr": "The authors present a three‑stage framework that uses deterministic disproportionality metrics, multidimensional evidence profiling, and coordinated large language model agents to automatically investigate millions of FDA adverse event reports for blood cancers, achieving near‑complete automated validation of thousands of candidate drug‑event signals.",
+    "key_points": [
+     "Processed ~20.7 M FAERS reports with a Parquet‑DuckDB pipeline.",
+     "Stage 1 uses ROR, PRR, and EBGM to flag candidate drug‑event pairs.",
+     "Stage 2 evaluates six evidence dimensions (temporal, therapeutic class, disease context, comedications, patient severity, FDA labeling).",
+     "Stage 3 employs two LLM agents to integrate findings with PubMed and web evidence, performing deterministic validation and self‑correction.",
+     "99.9 % of 5,223 candidate signals were fully investigated; ~42 % received external literature support."
+    ],
+    "why_it_matters": "Automating pharmacovigilance signal validation can dramatically speed up post‑marketing safety surveillance, reduce manual workload, and improve reproducibility, helping regulators and clinicians detect real drug safety issues in hematologic cancers more efficiently.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "tldr": "A scalable framework combining deterministic signal detection, multidimensional evidence profiling, and agentic investigation.",
+      "key_points": [
+       "Quantitative Biology",
+       "Deterministic Signal Detection",
+       "Multidimensional Evidence Profiling",
+       "Agentic Investigation",
+       "External Scientific Evidence"
+      ],
+      "why_it_matters": "This approach addresses the challenges of large-scale post-marketing safety surveillance in hematologic cancers, providing a robust method for identifying and validating drug-event associations.",
+      "category": "product",
+      "companies": [
+       "Pharmaceutical Companies"
+      ],
+      "tags": [
+       "science",
+       "biomedical",
+       "pharmacology",
+       "data science"
+      ],
+      "concepts": [],
+      "importance": 1
+     },
+     "valid_json": true,
+     "seconds": 36.8,
+     "tokens": 241,
+     "tokens_per_second": 6.6,
+     "raw": null,
+     "tldr_similarity": 0.534
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+      "tldr": "A new method combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence to investigate safety signals in hematologic cancers.",
+      "key_points": [
+       "Combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence",
+       "Processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture",
+       "Investigated 5,223 candidate signals across three types of cancer",
+       "External evidence supported 41.3-43.5% of core drug-event associations",
+       "Cross-model comparison showed greater consistency in core association assessments than in individual evidence components"
+      ],
+      "why_it_matters": "This method demonstrates the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection, potentially improving the accuracy and reliability of pharmacovigilance safety signal investigations.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "pharmacovigilance",
+       "FAERS",
+       "signal detection",
+       "agentic investigation"
+      ],
+      "concepts": [
+       {
+        "term": "Deterministic Signal Detection",
+        "aliases": [
+         "DSD"
+        ],
+        "definition": "A method used to identify potential safety signals based on predefined criteria."
+       },
+       {
+        "term": "Multidimensional Evidence Profiling",
+        "aliases": [
+         "MDEP"
+        ],
+        "definition": "An approach that analyzes multiple factors simultaneously to evaluate the significance of safety signals."
+       },
+       {
+        "term": "Agentic Investigation",
+        "aliases": [
+         "AI-based investigation"
+        ],
+        "definition": "The use of artificial intelligence models to analyze and interpret complex data sets."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 158.3,
+     "tokens": 406,
+     "tokens_per_second": 2.6,
+     "raw": null,
+     "tldr_similarity": 0.617
+    }
+   }
+  },
+  {
+   "id": "58fe421f87f3ee0d",
+   "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41198v1",
+   "api": {
+    "headline": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+    "tldr": "The paper studies how to safely identify an optimal decision policy in multi‑armed bandit problems when safety and resource constraints are unknown, providing lower bounds and a new algorithm (PRUNE) that is provably near‑optimal.",
+    "key_points": [
+     "Characterises statistical instability of exactly identifying a safely optimal policy.",
+     "Derives information‑theoretic lower bounds for safe and ε‑optimal identification under multiple unknown linear constraints.",
+     "Introduces PRUNE, a lower‑bound‑driven algorithm that achieves δ‑correctness and asymptotic optimality for unstructured Gaussian bandits.",
+     "Extends prior work from a single constraint to multiple linear constraints in both unstructured and linear bandits."
+    ],
+    "why_it_matters": "Safe decision‑making under unknown constraints is critical for high‑stakes applications like adaptive clinical trials, where violating safety limits can be costly or harmful. Providing provable guarantees and near‑optimal sample complexity helps deploy bandit methods responsibly in such domains.",
+    "category": "paper",
+    "importance": 3,
+    "model": "openai/gpt-oss-120b"
+   },
+   "locals": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+     "card": {
+      "headline": "",
+      "tldr": "",
+      "key_points": [],
+      "why_it_matters": "",
+      "category": "other",
+      "importance": 1,
+      "tags": [],
+      "companies": []
+     },
+     "valid_json": false,
+     "seconds": 46.5,
+     "tokens": 313,
+     "tokens_per_second": 6.7,
+     "raw": "```json\n[\n    {\n        \"headline\": \"Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints\",\n        \"tldr\": \"In sequential decision-making tasks like adaptive clinical trials, identifying a safe and optimal policy with a specified confidence level.\",\n        \"key_points\": [\n            \"Statistical Instability\",\n            \"Information-Theoretic Lower Bounds\",\n            \"",
+     "tldr_similarity": null
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+     "card": {
+      "headline": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+      "tldr": "A new method called PRUNE identifies a safe and optimal policy in bandit settings with unknown linear constraints.",
+      "key_points": [
+       "Identifies a safe and optimal policy in bandit settings with unknown linear constraints.",
+       "Plugs sequentially estimated reward and cost means into lower bound.",
+       "Asymptotically optimal for unstructured Gaussian bandits with unknown linear constraints."
+      ],
+      "why_it_matters": "This work extends previous lower bound results and provides a practical solution for identifying a safe and optimal policy in complex bandit settings.",
+      "category": "paper",
+      "companies": [],
+      "tags": [
+       "bandits",
+       "safety",
+       "optimization"
+      ],
+      "concepts": [
+       {
+        "term": "Pure Exploration",
+        "aliases": [
+         "PE"
+        ],
+        "definition": "The process of making decisions based solely on exploration rather than exploitation."
+       },
+       {
+        "term": "Bandits",
+        "aliases": [
+         "Bandit Problems"
+        ],
+        "definition": "Sequential decision-making problems where the goal is to maximize rewards while avoiding catastrophic failures."
+       }
+      ],
+      "importance": 4
+     },
+     "valid_json": true,
+     "seconds": 109.4,
+     "tokens": 266,
+     "tokens_per_second": 2.4,
+     "raw": null,
+     "tldr_similarity": 0.847
+    }
+   }
+  },
   {
    "id": "cbae93f8fd693dc4",
    "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
