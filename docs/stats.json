@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-29T01:56:55+00:00",
+   "collected": 245,
+   "after_fuzzy": 12,
+   "after_semantic": 10,
+   "fuzzy_removed": 233,
+   "semantic_removed": 2,
+   "summarized": 10,
+   "cards_added": 10,
+   "explored": 0,
+   "followups": 0,
+   "fulltext": 5,
+   "points_checked": 21,
+   "points_dropped": 2,
+   "llm_calls": 11,
+   "llm_tokens": 13163,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 133,
+   "ml": true
+  },
+  {
    "time": "2026-12-28T17:55:40+00:00",
    "collected": 250,
    "after_fuzzy": 29,
@@ -1304,43 +1326,21 @@
    ],
    "seconds": 522,
    "ml": true
-  },
-  {
-   "time": "2026-12-04T18:07:35+00:00",
-   "collected": 294,
-   "after_fuzzy": 193,
-   "after_semantic": 191,
-   "fuzzy_removed": 101,
-   "semantic_removed": 2,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 3,
-   "fulltext": 33,
-   "points_checked": 139,
-   "points_dropped": 10,
-   "llm_calls": 43,
-   "llm_tokens": 60754,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 520,
-   "ml": true
   }
  ],
- "updated": "2026-12-28T17:55:40+00:00",
+ "updated": "2026-12-29T01:56:55+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.765,
-   "baseline_majority": 0.515,
+   "accuracy": 0.68,
+   "baseline_majority": 0.51,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.74,
-   "baseline_majority": 0.74,
+   "accuracy": 0.75,
+   "baseline_majority": 0.735,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
@@ -1348,6 +1348,18 @@
   }
  },
  "semantic_examples": [
+  {
+   "new": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+   "matches": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "similarity": 0.819,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "matches": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "similarity": 0.879,
+   "source": "The Verge AI"
+  },
   {
    "new": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
    "matches": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1407,24 +1419,12 @@
    "matches": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
    "similarity": 0.827,
    "source": "The Guardian AI"
-  },
-  {
-   "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "similarity": 0.823,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "similarity": 0.823,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.754,
-  "importance_exact": 0.736,
+  "category": 0.752,
+  "importance_exact": 0.735,
   "importance_within_1": 0.968
  },
  "hype": {
@@ -1446,21 +1446,21 @@
    },
    {
     "source": "Google AI",
-    "cards": 6,
-    "mean": 0.503,
-    "hype_share": 0.5
+    "cards": 5,
+    "mean": 0.403,
+    "hype_share": 0.4
    },
    {
     "source": "The Verge AI",
-    "cards": 37,
-    "mean": 0.358,
-    "hype_share": 0.351
+    "cards": 36,
+    "mean": 0.362,
+    "hype_share": 0.361
    },
    {
     "source": "The Guardian AI",
-    "cards": 92,
-    "mean": 0.298,
-    "hype_share": 0.293
+    "cards": 91,
+    "mean": 0.291,
+    "hype_share": 0.286
    },
    {
     "source": "Apple ML Research",
@@ -1475,22 +1475,22 @@
     "hype_share": 0.263
    },
    {
-    "source": "TechCrunch AI",
-    "cards": 59,
-    "mean": 0.255,
-    "hype_share": 0.254
+    "source": "The Decoder",
+    "cards": 88,
+    "mean": 0.245,
+    "hype_share": 0.25
    },
    {
-    "source": "The Decoder",
-    "cards": 89,
-    "mean": 0.242,
-    "hype_share": 0.247
+    "source": "TechCrunch AI",
+    "cards": 62,
+    "mean": 0.243,
+    "hype_share": 0.242
    },
    {
     "source": "Hacker News",
-    "cards": 66,
-    "mean": 0.2,
-    "hype_share": 0.197
+    "cards": 70,
+    "mean": 0.203,
+    "hype_share": 0.2
    },
    {
     "source": "HF Trending Models",
@@ -1499,20 +1499,20 @@
     "hype_share": 0.143
    },
    {
+    "source": "AWS Machine Learning",
+    "cards": 31,
+    "mean": 0.079,
+    "hype_share": 0.065
+   },
+   {
     "source": "OpenAI",
     "cards": 17,
     "mean": 0.065,
     "hype_share": 0.059
    },
    {
-    "source": "AWS Machine Learning",
-    "cards": 31,
-    "mean": 0.047,
-    "hype_share": 0.032
-   },
-   {
     "source": "HF Daily Papers",
-    "cards": 275,
+    "cards": 276,
     "mean": 0.047,
     "hype_share": 0.036
    },
@@ -1524,13 +1524,13 @@
    },
    {
     "source": "arXiv",
-    "cards": 231,
+    "cards": 228,
     "mean": 0.02,
     "hype_share": 0.013
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 9,
+    "cards": 8,
     "mean": 0.011,
     "hype_share": 0.0
    },
