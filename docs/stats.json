@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-29T09:45:06+00:00",
+   "collected": 249,
+   "after_fuzzy": 83,
+   "after_semantic": 81,
+   "fuzzy_removed": 166,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 38,
+   "points_checked": 162,
+   "points_dropped": 7,
+   "llm_calls": 41,
+   "llm_tokens": 56895,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-29T01:56:55+00:00",
    "collected": 245,
    "after_fuzzy": 12,
@@ -1304,47 +1326,25 @@
    ],
    "seconds": 522,
    "ml": true
-  },
-  {
-   "time": "2026-12-05T01:07:53+00:00",
-   "collected": 296,
-   "after_fuzzy": 161,
-   "after_semantic": 159,
-   "fuzzy_removed": 135,
-   "semantic_removed": 2,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 3,
-   "fulltext": 30,
-   "points_checked": 121,
-   "points_dropped": 6,
-   "llm_calls": 43,
-   "llm_tokens": 58579,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 522,
-   "ml": true
   }
  ],
- "updated": "2026-12-29T01:56:55+00:00",
+ "updated": "2026-12-29T09:45:06+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.68,
+   "accuracy": 0.74,
    "baseline_majority": 0.51,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.75,
-   "baseline_majority": 0.735,
+   "accuracy": 0.73,
+   "baseline_majority": 0.73,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.975
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
@@ -1373,6 +1373,18 @@
    "source": "The Verge AI"
   },
   {
+   "new": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+   "matches": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "similarity": 0.819,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "matches": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "similarity": 0.879,
+   "source": "The Verge AI"
+  },
+  {
    "new": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
    "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "similarity": 0.86,
@@ -1407,114 +1419,102 @@
    "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "similarity": 0.859,
    "source": "The Decoder"
-  },
-  {
-   "new": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "matches": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "similarity": 0.823,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "How the Guardian reported 2026 – podcast",
-   "matches": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
-   "similarity": 0.827,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.752,
-  "importance_exact": 0.735,
-  "importance_within_1": 0.968
+  "category": 0.754,
+  "importance_exact": 0.743,
+  "importance_within_1": 0.969
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.144,
-  "mean_score": 0.149,
+  "hype_share": 0.138,
+  "mean_score": 0.142,
   "by_source": [
    {
     "source": "Wired AI",
-    "cards": 32,
-    "mean": 0.758,
-    "hype_share": 0.781
-   },
-   {
-    "source": "MIT Technology Review AI",
-    "cards": 7,
-    "mean": 0.541,
-    "hype_share": 0.571
+    "cards": 31,
+    "mean": 0.75,
+    "hype_share": 0.774
    },
    {
     "source": "Google AI",
+    "cards": 3,
+    "mean": 0.667,
+    "hype_share": 0.667
+   },
+   {
+    "source": "MIT Technology Review AI",
     "cards": 5,
-    "mean": 0.403,
+    "mean": 0.366,
     "hype_share": 0.4
    },
    {
+    "source": "Apple ML Research",
+    "cards": 3,
+    "mean": 0.356,
+    "hype_share": 0.333
+   },
+   {
     "source": "The Verge AI",
-    "cards": 36,
-    "mean": 0.362,
-    "hype_share": 0.361
+    "cards": 34,
+    "mean": 0.354,
+    "hype_share": 0.353
    },
    {
     "source": "The Guardian AI",
-    "cards": 91,
-    "mean": 0.291,
-    "hype_share": 0.286
-   },
-   {
-    "source": "Apple ML Research",
-    "cards": 4,
-    "mean": 0.267,
-    "hype_share": 0.25
+    "cards": 89,
+    "mean": 0.298,
+    "hype_share": 0.292
    },
    {
     "source": "Ars Technica AI",
-    "cards": 19,
-    "mean": 0.265,
-    "hype_share": 0.263
+    "cards": 18,
+    "mean": 0.28,
+    "hype_share": 0.278
    },
    {
     "source": "The Decoder",
-    "cards": 88,
-    "mean": 0.245,
-    "hype_share": 0.25
+    "cards": 87,
+    "mean": 0.244,
+    "hype_share": 0.253
    },
    {
     "source": "TechCrunch AI",
-    "cards": 62,
-    "mean": 0.243,
-    "hype_share": 0.242
+    "cards": 54,
+    "mean": 0.224,
+    "hype_share": 0.222
    },
    {
     "source": "Hacker News",
-    "cards": 70,
-    "mean": 0.203,
-    "hype_share": 0.2
+    "cards": 72,
+    "mean": 0.198,
+    "hype_share": 0.194
    },
    {
     "source": "HF Trending Models",
-    "cards": 7,
-    "mean": 0.119,
-    "hype_share": 0.143
+    "cards": 6,
+    "mean": 0.138,
+    "hype_share": 0.167
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 31,
-    "mean": 0.079,
-    "hype_share": 0.065
+    "cards": 30,
+    "mean": 0.081,
+    "hype_share": 0.067
    },
    {
     "source": "OpenAI",
-    "cards": 17,
-    "mean": 0.065,
-    "hype_share": 0.059
+    "cards": 16,
+    "mean": 0.069,
+    "hype_share": 0.062
    },
    {
     "source": "HF Daily Papers",
-    "cards": 276,
-    "mean": 0.047,
-    "hype_share": 0.036
+    "cards": 283,
+    "mean": 0.048,
+    "hype_share": 0.039
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1524,14 +1524,14 @@
    },
    {
     "source": "arXiv",
-    "cards": 228,
-    "mean": 0.02,
-    "hype_share": 0.013
+    "cards": 244,
+    "mean": 0.019,
+    "hype_share": 0.012
    },
    {
     "source": "Hugging Face Blog",
-    "cards": 8,
-    "mean": 0.011,
+    "cards": 6,
+    "mean": 0.015,
     "hype_share": 0.0
    },
    {
@@ -1561,9 +1561,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.149,
-   "mean_headline": 0.142,
-   "llm_calmer": 0.175
+   "mean_title": 0.142,
+   "mean_headline": 0.137,
+   "llm_calmer": 0.17
   }
  }
 }
