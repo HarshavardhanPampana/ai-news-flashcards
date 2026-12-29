@@ -1,19 +1,19 @@
 {
- "key": "0a463933131f",
- "made": "2026-12-29T01:58:15+00:00",
- "latest_added": "2026-12-29T01:56:44.680938+00:00",
+ "key": "55978187968e",
+ "made": "2026-12-29T09:46:41+00:00",
+ "latest_added": "2026-12-29T09:44:54.590861+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=1a27066fde",
- "bytes": 521994,
- "duration": 125.73,
- "generate_seconds": 49.2,
+ "file": "briefing.m4a?v=f05be91c0d",
+ "bytes": 525544,
+ "duration": 126.71,
+ "generate_seconds": 57.7,
  "cards": [
-  "c889e5234a1005c3",
-  "9607c7caf4937028",
-  "75ce3bd1be583ad1",
-  "4534ed39f70b8563",
-  "6d30b833ec75d5da"
+  "d01b324432ad6ab5",
+  "2eb3773543726fd0",
+  "1d84491bd7de77c2",
+  "b2db75da00e2c625",
+  "94002eb33dfa7104"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from AWS Machine Learning. How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore.",
+   "text": "Story one, from arXiv. Efficient Agnostic Learning of DNFs with Queries.",
    "start": 6.2,
-   "end": 17.12
+   "end": 11.3
   },
   {
    "story": 0,
-   "text": "WEX created a centralized, identity-aware Model Context Protocol gateway on Amazon Bedrock AgentCore to securely route AI-agent actions to enterprise systems, ensuring each request is authenticated, authorized, and auditable.",
-   "start": 17.42,
-   "end": 34.38
+   "text": "The authors present a faster algorithm for agnostically learning s-term DNF formulas with membership queries, achieving sub-exponential runtime in certain regimes and polynomial time for modest error rates.",
+   "start": 11.6,
+   "end": 25.61
   },
   {
    "story": 1,
-   "text": "Story two, from The Decoder. Vague prompts are holding your AI coding agent back, new benchmark shows.",
-   "start": 35.13,
-   "end": 41.72
+   "text": "Story two, from arXiv. A predictive framework for non-stationary change-point detection.",
+   "start": 26.36,
+   "end": 32.12
   },
   {
    "story": 1,
-   "text": "A new benchmark, Senior SWE-bench, reveals that AI coding agents perform much better with specific, terse instructions, improving functional correctness by ~25% but only modestly affecting code quality.",
-   "start": 42.02,
-   "end": 57.13
+   "text": "The paper introduces a new method that combines CUSUM with predictive modeling to detect changes in data streams when the post-change distribution evolves over time, offering theoretical guarantees on false alarms and detection delay.",
+   "start": 32.42,
+   "end": 47.16
   },
   {
    "story": 2,
-   "text": "Story three, from HF Daily Papers. Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS.",
-   "start": 57.88,
-   "end": 68.65
+   "text": "Story three, from arXiv. Constant Share: Compute-Optimal Recursive Self-Improvement.",
+   "start": 47.91,
+   "end": 53.57
   },
   {
    "story": 2,
-   "text": "A new deep-learning model called Product Error Networks improves hourly radar rainfall estimates across the contiguous United States by correcting systematic biases and providing uncertainty scores.",
-   "start": 68.95,
-   "end": 81.77
+   "text": "The paper proposes a simple constant-share rule that stops self-improvement after 4% of the total compute budget is used, achieving near-optimal accuracy across multiple budgets and outperforming baselines.",
+   "start": 53.87,
+   "end": 67.88
   },
   {
    "story": 3,
-   "text": "Story four, from Hacker News. Time to DeClaude.",
-   "start": 82.52,
-   "end": 85.47
+   "text": "Story four, from arXiv. Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments.",
+   "start": 68.63,
+   "end": 79.58
   },
   {
    "story": 3,
-   "text": "Anthropic updated Claude's Pro/Max/Ultra plans with new inter-project messaging, zero-data-retention options, and a fast-mode for Opus 5.6, sparking a community backlash calling for users to abandon Claude.",
-   "start": 85.77,
-   "end": 101.0
+   "text": "The paper proposes an architecture that forces language models to separate deterministic, regulated tool calls from probabilistic ones, using enforced code checks to prevent unauthorized changes, and shows that enforcement reliably blocks forbidden actions where instructions alone do not.",
+   "start": 79.88,
+   "end": 98.91
   },
   {
    "story": 4,
-   "text": "Story five, from Hacker News. Check if Claude's trojan ran on your device.",
-   "start": 101.75,
-   "end": 106.16
+   "text": "Story five, from arXiv. SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala.",
+   "start": 99.66,
+   "end": 106.7
   },
   {
    "story": 4,
-   "text": "A hidden module called Umber Finch was shipped in Claude Desktop versions in Dec 2026 to collect device info for anti-fraud checks; it has since been removed and a community script can detect whether it ran on your machine.",
-   "start": 106.46,
-   "end": 121.31
+   "text": "Researchers introduce SinhalaLM, a 32.85M-parameter decoder-only model trained from scratch for Sinhala, which outperforms larger adapted models on classification and QA tasks while being much faster.",
+   "start": 107.0,
+   "end": 122.29
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 122.06,
-   "end": 125.33
+   "start": 123.04,
+   "end": 126.31
   }
  ]
 }
