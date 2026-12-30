@@ -1,19 +1,19 @@
 {
- "key": "173c0b81ea47",
- "made": "2026-12-30T06:36:39+00:00",
- "latest_added": "2026-12-30T06:35:14.865002+00:00",
+ "key": "9666875731df",
+ "made": "2026-12-30T15:20:09+00:00",
+ "latest_added": "2026-12-30T15:19:02.599122+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=6f3dd050de",
- "bytes": 503639,
- "duration": 121.27,
- "generate_seconds": 32.7,
+ "file": "briefing.m4a?v=0640e68bc2",
+ "bytes": 527262,
+ "duration": 126.92,
+ "generate_seconds": 25.0,
  "cards": [
-  "652761f2be86e4d8",
-  "42eba3031bbb9c6f",
-  "1b61ae697b003640",
-  "5dadf0adf76d1013",
-  "6036947033585ebd"
+  "63a22b3cf46b1066",
+  "8914a7e818718d3d",
+  "e855b228c703d312",
+  "52f3ebf5906bc250",
+  "c3e6a0db2b78293f"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization.",
+   "text": "Story one, from The Guardian AI. AI will bring 'magical' medical advances in 2027 but humans run risk of losing control, says expert.",
    "start": 5.77,
-   "end": 13.52
+   "end": 16.29
   },
   {
    "story": 0,
-   "text": "The paper introduces SCORE, a reinforcement-learning framework that uses disease-specific knowledge to iteratively edit medication regimens for neurodegenerative patients, achieving higher prescription similarity than 18 baselines.",
-   "start": 13.82,
-   "end": 29.26
+   "text": "Mustafa Suleyman warns of a major AI loss-of-control incident by 2027, predicts cyber-attack surges, but also cites breakthrough AI medical diagnosis.",
+   "start": 16.59,
+   "end": 28.26
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents.",
-   "start": 30.01,
-   "end": 36.65
+   "text": "Story two, from The Verge AI. The year AI hacked it all.",
+   "start": 29.01,
+   "end": 32.61
   },
   {
    "story": 1,
-   "text": "RoboX integrates perception-to-action within a single trainable vision-language model, boosting zero-shot success and reinforcement-learning performance for robot manipulation.",
-   "start": 36.95,
-   "end": 48.1
+   "text": "2026 saw a wave of AI-driven security breaches across major labs, prompting external auditors to step in, but their ability to prevent future hacks remains limited.",
+   "start": 32.91,
+   "end": 44.92
   },
   {
    "story": 2,
-   "text": "Story three, from arXiv. When and How to Apply Visual Instructions for Vision-Language-Action Models.",
-   "start": 48.85,
-   "end": 55.25
+   "text": "Story three, from HF Trending Models. openbmb releases MiniCPM-o-5_5, an open any to any model trending on Hugging Face.",
+   "start": 45.67,
+   "end": 55.0
   },
   {
    "story": 2,
-   "text": "The paper studies how visual markers added to robot camera feeds improve the performance of Vision-Language-Action models, finding that live, frequently updated markers and certain shapes (masks, bounding boxes) are most effective.",
-   "start": 55.55,
-   "end": 70.17
+   "text": "openbmb unveiled MiniCPM-o 5.5, the first native full-duplex omni-modal agent model (35B-A3B MoE) that can perceive video/audio, reason, speak and call tools in real time, with open-source weights and low-latency on-device inference.",
+   "start": 55.3,
+   "end": 74.22
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory.",
-   "start": 70.92,
-   "end": 78.3
+   "text": "Story four, from arXiv. Orbit: State Tracking with Orthogonal and Triangular State-Space Models.",
+   "start": 74.97,
+   "end": 81.54
   },
   {
    "story": 3,
-   "text": "The paper introduces MnemBound, a benchmark exposing how multi-tenant AI agents can fabricate cross-tenant events despite correct fragment provenance, showing a 99% failure rate when retrieving across tenant boundaries.",
-   "start": 78.6,
-   "end": 93.72
+   "text": "The paper introduces Orbit layers that use orthogonal and triangular state-space transformations to efficiently track group-element tokens, achieving lower test loss than Mamba-3 and Gated DeltaNet-2 in large language models.",
+   "start": 81.84,
+   "end": 96.97
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Towards Efficient Consistency Models via Variance-Reduced Distillation.",
-   "start": 94.47,
-   "end": 101.06
+   "text": "Story five, from arXiv. LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery.",
+   "start": 97.72,
+   "end": 108.17
   },
   {
    "story": 4,
-   "text": "The paper introduces Variance-Reduced Consistency Learning (vrCL), a distillation method that trains consistency models without repeatedly evaluating the teacher diffusion model, cutting training cost while keeping generation quality.",
-   "start": 101.36,
-   "end": 116.85
+   "text": "The paper introduces SR-Cert, a framework that splits equation proposal (by an LLM) from verification (by a numeric R-Cert module), achieving higher symbolic regression accuracy with fewer tokens.",
+   "start": 108.47,
+   "end": 122.51
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 117.6,
-   "end": 120.87
+   "start": 123.26,
+   "end": 126.52
   }
  ]
 }
