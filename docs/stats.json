@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2026-12-30T06:35:26+00:00",
+   "collected": 249,
+   "after_fuzzy": 86,
+   "after_semantic": 85,
+   "fuzzy_removed": 163,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 37,
+   "points_checked": 155,
+   "points_dropped": 7,
+   "llm_calls": 41,
+   "llm_tokens": 56136,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 496,
+   "ml": true
+  },
+  {
    "time": "2026-12-29T23:47:22+00:00",
    "collected": 243,
    "after_fuzzy": 55,
@@ -1304,43 +1326,21 @@
    ],
    "seconds": 337,
    "ml": true
-  },
-  {
-   "time": "2026-12-06T00:13:23+00:00",
-   "collected": 293,
-   "after_fuzzy": 66,
-   "after_semantic": 64,
-   "fuzzy_removed": 227,
-   "semantic_removed": 2,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 0,
-   "fulltext": 29,
-   "points_checked": 122,
-   "points_dropped": 12,
-   "llm_calls": 41,
-   "llm_tokens": 51181,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 496,
-   "ml": true
   }
  ],
- "updated": "2026-12-29T23:47:22+00:00",
+ "updated": "2026-12-30T06:35:26+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.77,
-   "baseline_majority": 0.535,
+   "accuracy": 0.775,
+   "baseline_majority": 0.545,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
    "accuracy": 0.76,
-   "baseline_majority": 0.75,
+   "baseline_majority": 0.755,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
@@ -1348,6 +1348,12 @@
   }
  },
  "semantic_examples": [
+  {
+   "new": "Hacker steals code from two of Google's Gemini AI models",
+   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "similarity": 0.889,
+   "source": "The Decoder"
+  },
   {
    "new": "Hacker steals code from two of Google's Gemini AI models",
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
@@ -1413,48 +1419,42 @@
    "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "similarity": 0.859,
    "source": "The Decoder"
-  },
-  {
-   "new": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "matches": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "similarity": 0.86,
-   "source": "The Guardian AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.755,
-  "importance_exact": 0.745,
-  "importance_within_1": 0.968
+  "category": 0.762,
+  "importance_exact": 0.758,
+  "importance_within_1": 0.971
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.134,
-  "mean_score": 0.14,
+  "hype_share": 0.13,
+  "mean_score": 0.136,
   "by_source": [
    {
-    "source": "Wired AI",
-    "cards": 25,
-    "mean": 0.805,
-    "hype_share": 0.84
-   },
-   {
     "source": "Google AI",
-    "cards": 5,
-    "mean": 0.799,
-    "hype_share": 0.8
+    "cards": 4,
+    "mean": 0.998,
+    "hype_share": 1.0
    },
    {
     "source": "Apple ML Research",
-    "cards": 2,
-    "mean": 0.496,
-    "hype_share": 0.5
+    "cards": 1,
+    "mean": 0.992,
+    "hype_share": 1.0
+   },
+   {
+    "source": "Wired AI",
+    "cards": 23,
+    "mean": 0.793,
+    "hype_share": 0.826
    },
    {
     "source": "The Verge AI",
-    "cards": 36,
-    "mean": 0.39,
-    "hype_share": 0.389
+    "cards": 35,
+    "mean": 0.401,
+    "hype_share": 0.4
    },
    {
     "source": "MIT Technology Review AI",
@@ -1463,16 +1463,22 @@
     "hype_share": 0.4
    },
    {
-    "source": "Ars Technica AI",
-    "cards": 15,
-    "mean": 0.27,
-    "hype_share": 0.267
+    "source": "The Guardian AI",
+    "cards": 87,
+    "mean": 0.258,
+    "hype_share": 0.253
    },
    {
-    "source": "The Guardian AI",
-    "cards": 89,
-    "mean": 0.262,
-    "hype_share": 0.258
+    "source": "TechCrunch AI",
+    "cards": 49,
+    "mean": 0.256,
+    "hype_share": 0.245
+   },
+   {
+    "source": "Ars Technica AI",
+    "cards": 12,
+    "mean": 0.255,
+    "hype_share": 0.25
    },
    {
     "source": "The Decoder",
@@ -1481,56 +1487,50 @@
     "hype_share": 0.256
    },
    {
-    "source": "TechCrunch AI",
-    "cards": 48,
-    "mean": 0.24,
-    "hype_share": 0.229
-   },
-   {
     "source": "Hacker News",
-    "cards": 76,
-    "mean": 0.203,
-    "hype_share": 0.197
-   },
-   {
-    "source": "HF Trending Models",
-    "cards": 5,
-    "mean": 0.166,
-    "hype_share": 0.2
+    "cards": 77,
+    "mean": 0.2,
+    "hype_share": 0.195
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 31,
-    "mean": 0.079,
-    "hype_share": 0.065
-   },
-   {
-    "source": "OpenAI",
-    "cards": 16,
-    "mean": 0.069,
-    "hype_share": 0.062
+    "cards": 29,
+    "mean": 0.084,
+    "hype_share": 0.069
    },
    {
     "source": "HF Daily Papers",
-    "cards": 279,
-    "mean": 0.047,
-    "hype_share": 0.036
+    "cards": 288,
+    "mean": 0.045,
+    "hype_share": 0.035
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 8,
-    "mean": 0.038,
+    "cards": 7,
+    "mean": 0.044,
     "hype_share": 0.0
    },
    {
     "source": "arXiv",
-    "cards": 258,
-    "mean": 0.017,
-    "hype_share": 0.008
+    "cards": 268,
+    "mean": 0.018,
+    "hype_share": 0.011
+   },
+   {
+    "source": "OpenAI",
+    "cards": 11,
+    "mean": 0.009,
+    "hype_share": 0.0
+   },
+   {
+    "source": "HF Trending Models",
+    "cards": 5,
+    "mean": 0.002,
+    "hype_share": 0.0
    },
    {
     "source": "Google Research",
-    "cards": 5,
+    "cards": 2,
     "mean": 0.001,
     "hype_share": 0.0
    },
@@ -1561,9 +1561,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.14,
-   "mean_headline": 0.134,
-   "llm_calmer": 0.165
+   "mean_title": 0.136,
+   "mean_headline": 0.131,
+   "llm_calmer": 0.166
   }
  }
 }
