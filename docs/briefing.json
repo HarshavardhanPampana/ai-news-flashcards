@@ -1,19 +1,19 @@
 {
- "key": "64ce30570a10",
- "made": "2026-12-31T11:07:36+00:00",
- "latest_added": "2026-12-31T11:05:47.850696+00:00",
+ "key": "305163c46891",
+ "made": "2026-12-31T18:56:23+00:00",
+ "latest_added": "2026-12-31T18:55:15.393926+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=cf7bcf848c",
- "bytes": 597212,
- "duration": 144.05,
- "generate_seconds": 55.8,
+ "file": "briefing.m4a?v=1ac3dbf2c8",
+ "bytes": 514530,
+ "duration": 124.3,
+ "generate_seconds": 25.9,
  "cards": [
+  "c6effd7a310eec97",
+  "4443a102516a7f0b",
   "e1b61e887c84ac2f",
-  "8b941722972456c0",
-  "93643938c81a2b75",
-  "4ffe39ce1351d6f3",
-  "c25160e7168d690a"
+  "eafd431195c8d606",
+  "5bb44e90380c54a5"
  ],
  "segments": [
   {
@@ -24,75 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from The Decoder. Washington's latest encryption warning names the algorithms companies should replace first.",
+   "text": "Story one, from The Verge AI. 2026's biggest power play.",
    "start": 6.22,
-   "end": 13.73
+   "end": 11.1
   },
   {
    "story": 0,
+   "text": "Tech giants are driving massive new energy projects, including dozens of gas plants and nuclear upgrades, to power AI data centers that could consume quadruple New Orleans' electricity demand.",
+   "start": 11.4,
+   "end": 23.99
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Guardian AI. Google treated consent as a 'speed bump' in the AI race, a $1bn miscalculation.",
+   "start": 24.74,
+   "end": 33.21
+  },
+  {
+   "story": 1,
+   "text": "Google fast-tracked a child-focused version of its Gemini AI assistant, bypassing parental consent and violating COPPA, leading to an FTC complaint and a costly settlement.",
+   "start": 33.51,
+   "end": 45.09
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Decoder. Washington's latest encryption warning names the algorithms companies should replace first.",
+   "start": 45.84,
+   "end": 53.5
+  },
+  {
+   "story": 2,
    "text": "US intelligence and cybersecurity agencies warned that several public-key algorithms, especially those based on elliptic curves, are vulnerable to new mathematical attacks and urged an accelerated move to post-quantum cryptography.",
-   "start": 14.03,
-   "end": 29.32
-  },
-  {
-   "story": 1,
-   "text": "Story two, from HF Daily Papers. SessionFarmer: Automating the Creation of SWE Benchmarks from Vibe Coding Logs.",
-   "start": 30.07,
-   "end": 38.57
-  },
-  {
-   "story": 1,
-   "text": "Researchers introduced SessionFarmer, a framework that converts noisy 'vibe coding' interaction logs into structured, executable software engineering benchmarks.",
-   "start": 38.87,
-   "end": 49.21
-  },
-  {
-   "story": 1,
-   "text": "The tool created the CropChat dataset (242 tasks) and found that even the best current models achieve only 39.3% Pass@1 on these real-world tasks.",
-   "start": 49.51,
-   "end": 61.74
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion.",
-   "start": 62.49,
-   "end": 70.83
-  },
-  {
-   "story": 2,
-   "text": "A new paper presents the first complete graphical criterion and a deterministic polynomial-time algorithm to determine the number of solutions for causal effects in tree-shaped structural causal models, improving upon previous methods that relied on polynomial identity testing.",
-   "start": 71.13,
-   "end": 89.05
+   "start": 53.8,
+   "end": 69.1
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols.",
-   "start": 89.8,
-   "end": 97.67
+   "text": "Story four, from arXiv. Quantile Transformer Introduced for Efficient Learning with Empirical Measures.",
+   "start": 69.85,
+   "end": 76.12
   },
   {
    "story": 3,
-   "text": "ProtoGuard is a framework that uses formal protocols (based on multiparty session types) to govern LLM agent interactions, significantly improving goal completion rates, reducing execution time, and cutting token costs by eliminating runtime deviations and deadlocks.",
-   "start": 97.97,
-   "end": 116.04
+   "text": "Researchers unveil the Quantile Transformer, a lightweight transformer architecture that learns from empirical measures with proven universal approximation guarantees, reducing computational costs compared to traditional all-to-all or optimal transport methods.",
+   "start": 76.42,
+   "end": 93.47
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala.",
-   "start": 116.79,
-   "end": 125.83
+   "text": "Story five, from arXiv. Compression Techniques for 3D Gaussian Splatting in 5G/B5G Immersive Streaming.",
+   "start": 94.22,
+   "end": 102.81
   },
   {
    "story": 4,
-   "text": "A new benchmark, SinhalaSafe, reveals that safety alignment in English does not transfer to Sinhala, with harmful reply rates in Sinhala being significantly higher than in English for most open-weight LLMs.",
-   "start": 126.13,
-   "end": 139.64
+   "text": "Researchers evaluate how different compression and delivery formats affect real-time 3D scene streaming over 5G/B5G networks, finding that compact model-level representations significantly reduce bandwidth usage and playback interruptions.",
+   "start": 103.11,
+   "end": 119.88
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 140.39,
-   "end": 143.65
+   "start": 120.63,
+   "end": 123.9
   }
  ]
 }
