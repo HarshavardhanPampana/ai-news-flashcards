@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2026-12-31T11:06:10+00:00",
+   "collected": 245,
+   "after_fuzzy": 104,
+   "after_semantic": 103,
+   "fuzzy_removed": 141,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 2,
+   "fulltext": 39,
+   "points_checked": 169,
+   "points_dropped": 9,
+   "llm_calls": 41,
+   "llm_tokens": 58110,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 613,
+   "ml": true
+  },
+  {
    "time": "2026-12-31T02:56:49+00:00",
    "collected": 247,
    "after_fuzzy": 69,
@@ -1306,50 +1329,34 @@
    ],
    "seconds": 496,
    "ml": true
-  },
-  {
-   "time": "2026-12-07T08:20:08+00:00",
-   "collected": 292,
-   "after_fuzzy": 91,
-   "after_semantic": 90,
-   "fuzzy_removed": 201,
-   "semantic_removed": 1,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 0,
-   "fulltext": 39,
-   "points_checked": 167,
-   "points_dropped": 12,
-   "llm_calls": 41,
-   "llm_tokens": 58250,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 495,
-   "ml": true
   }
  ],
- "updated": "2026-12-31T02:56:49+00:00",
+ "updated": "2026-12-31T11:06:10+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.73,
-   "baseline_majority": 0.535,
+   "accuracy": 0.77,
+   "baseline_majority": 0.56,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.775,
-   "baseline_majority": 0.775,
+   "accuracy": 0.79,
+   "baseline_majority": 0.785,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.995
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "matches": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "similarity": 0.831,
+   "source": "The Decoder"
+  },
   {
    "new": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
@@ -1415,24 +1422,18 @@
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
    "similarity": 0.889,
    "source": "The Decoder"
-  },
-  {
-   "new": "Hacker steals code from two of Google's Gemini AI models",
-   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "similarity": 0.889,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.77,
-  "importance_exact": 0.771,
-  "importance_within_1": 0.973
+  "category": 0.777,
+  "importance_exact": 0.786,
+  "importance_within_1": 0.976
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.124,
-  "mean_score": 0.128,
+  "hype_share": 0.121,
+  "mean_score": 0.125,
   "by_source": [
    {
     "source": "Google AI",
@@ -1471,28 +1472,28 @@
     "hype_share": 0.333
    },
    {
-    "source": "The Decoder",
-    "cards": 78,
-    "mean": 0.266,
-    "hype_share": 0.269
+    "source": "The Guardian AI",
+    "cards": 86,
+    "mean": 0.271,
+    "hype_share": 0.267
    },
    {
-    "source": "The Guardian AI",
-    "cards": 89,
-    "mean": 0.264,
-    "hype_share": 0.258
+    "source": "The Decoder",
+    "cards": 70,
+    "mean": 0.268,
+    "hype_share": 0.271
    },
    {
     "source": "TechCrunch AI",
-    "cards": 44,
+    "cards": 40,
     "mean": 0.259,
     "hype_share": 0.25
    },
    {
     "source": "Hacker News",
-    "cards": 77,
-    "mean": 0.188,
-    "hype_share": 0.182
+    "cards": 73,
+    "mean": 0.172,
+    "hype_share": 0.164
    },
    {
     "source": "AWS Machine Learning",
@@ -1502,9 +1503,9 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 287,
-    "mean": 0.044,
-    "hype_share": 0.035
+    "cards": 303,
+    "mean": 0.048,
+    "hype_share": 0.04
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1514,7 +1515,7 @@
    },
    {
     "source": "arXiv",
-    "cards": 298,
+    "cards": 301,
     "mean": 0.017,
     "hype_share": 0.013
    },
@@ -1557,9 +1558,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.128,
-   "mean_headline": 0.126,
-   "llm_calmer": 0.164
+   "mean_title": 0.125,
+   "mean_headline": 0.125,
+   "llm_calmer": 0.165
   }
  }
 }
