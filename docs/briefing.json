@@ -1,19 +1,19 @@
 {
- "key": "5b30e4b104a8",
- "made": "2026-12-31T02:58:14+00:00",
- "latest_added": "2026-12-31T02:56:26.747527+00:00",
+ "key": "64ce30570a10",
+ "made": "2026-12-31T11:07:36+00:00",
+ "latest_added": "2026-12-31T11:05:47.850696+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=f551ef04f5",
- "bytes": 621930,
- "duration": 149.41,
- "generate_seconds": 57.0,
+ "file": "briefing.m4a?v=cf7bcf848c",
+ "bytes": 597212,
+ "duration": 144.05,
+ "generate_seconds": 55.8,
  "cards": [
-  "233639d2b33d9972",
-  "47b743773d8d80f9",
-  "ad281c77e5636554",
-  "0faef63d896ca64b",
-  "6ab452fdcf2f39fe"
+  "e1b61e887c84ac2f",
+  "8b941722972456c0",
+  "93643938c81a2b75",
+  "4ffe39ce1351d6f3",
+  "c25160e7168d690a"
  ],
  "segments": [
   {
@@ -24,81 +24,75 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. AirDive: Selective Corrections for Frozen Robot Policies.",
+   "text": "Story one, from The Decoder. Washington's latest encryption warning names the algorithms companies should replace first.",
    "start": 6.22,
-   "end": 11.98
+   "end": 13.73
   },
   {
    "story": 0,
-   "text": "A new training-free protocol called AirDive identifies specific tasks where external corrections improve the performance of frozen robot policies, showing that selective intervention outperforms universal correction and significantly affects policy comparisons.",
-   "start": 12.28,
-   "end": 29.26
+   "text": "US intelligence and cybersecurity agencies warned that several public-key algorithms, especially those based on elliptic curves, are vulnerable to new mathematical attacks and urged an accelerated move to post-quantum cryptography.",
+   "start": 14.03,
+   "end": 29.32
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models.",
-   "start": 30.01,
-   "end": 37.86
+   "text": "Story two, from HF Daily Papers. SessionFarmer: Automating the Creation of SWE Benchmarks from Vibe Coding Logs.",
+   "start": 30.07,
+   "end": 38.57
   },
   {
    "story": 1,
-   "text": "Researchers propose SHSE, a training-free method for hierarchical world models that improves long-horizon task success by focusing intermediate planning on the next executable segment while maintaining high-level goal guidance, showing gains on visual navigation benchmarks.",
-   "start": 38.16,
-   "end": 56.47
+   "text": "Researchers introduced SessionFarmer, a framework that converts noisy 'vibe coding' interaction logs into structured, executable software engineering benchmarks.",
+   "start": 38.87,
+   "end": 49.21
+  },
+  {
+   "story": 1,
+   "text": "The tool created the CropChat dataset (242 tasks) and found that even the best current models achieve only 39.3% Pass@1 on these real-world tasks.",
+   "start": 49.51,
+   "end": 61.74
   },
   {
    "story": 2,
-   "text": "Story three, from arXiv. Study reveals evaluation biases in Few-View Gaussian Splatting using honest camera poses.",
-   "start": 57.22,
-   "end": 65.15
+   "text": "Story three, from arXiv. Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion.",
+   "start": 62.49,
+   "end": 70.83
   },
   {
    "story": 2,
-   "text": "A controlled study of 4,244 runs shows that standard evaluation protocols for few-view novel view synthesis hide performance costs by using camera poses estimated from test images.",
-   "start": 65.45,
-   "end": 79.49
-  },
-  {
-   "story": 2,
-   "text": "When using 'honest' poses derived only from training data, performance drops significantly, especially with feedforward estimators, highlighting the need for stricter reporting standards.",
-   "start": 79.79,
-   "end": 90.75
+   "text": "A new paper presents the first complete graphical criterion and a deterministic polynomial-time algorithm to determine the number of solutions for causal effects in tree-shaped structural causal models, improving upon previous methods that relied on polynomial identity testing.",
+   "start": 71.13,
+   "end": 89.05
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence.",
-   "start": 91.5,
-   "end": 98.33
+   "text": "Story four, from arXiv. ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols.",
+   "start": 89.8,
+   "end": 97.67
   },
   {
    "story": 3,
-   "text": "Researchers introduced CanonSpan, a diagnostic protocol revealing that Unicode normalization differences cause silent errors in Named Entity Recognition (NER) and Question Answering systems, even when token offsets appear identical.",
-   "start": 98.63,
-   "end": 114.99
+   "text": "ProtoGuard is a framework that uses formal protocols (based on multiparty session types) to govern LLM agent interactions, significantly improving goal completion rates, reducing execution time, and cutting token costs by eliminating runtime deviations and deadlocks.",
+   "start": 97.97,
+   "end": 116.04
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation.",
-   "start": 115.74,
-   "end": 124.66
+   "text": "Story five, from arXiv. SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala.",
+   "start": 116.79,
+   "end": 125.83
   },
   {
    "story": 4,
-   "text": "Researchers identified a specific internal mechanism called the 'Turn-Start Reset' that causes LLMs to fail when generation is interrupted.",
-   "start": 124.96,
-   "end": 134.41
-  },
-  {
-   "story": 4,
-   "text": "By manipulating this reset vector in middle layers, they developed three modes (Bypass, Dampen, Amplify) to improve code generation and task switching performance.",
-   "start": 134.71,
-   "end": 144.99
+   "text": "A new benchmark, SinhalaSafe, reveals that safety alignment in English does not transfer to Sinhala, with harmful reply rates in Sinhala being significantly higher than in English for most open-weight LLMs.",
+   "start": 126.13,
+   "end": 139.64
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 145.74,
-   "end": 149.01
+   "start": 140.39,
+   "end": 143.65
   }
  ]
 }
