@@ -1,92 +1,104 @@
 {
- "key": "14a58abb8f40",
- "made": "2026-12-30T21:35:11+00:00",
- "latest_added": "2026-12-30T21:33:35.029943+00:00",
+ "key": "5b30e4b104a8",
+ "made": "2026-12-31T02:58:14+00:00",
+ "latest_added": "2026-12-31T02:56:26.747527+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=b11e8fe4d3",
- "bytes": 519039,
- "duration": 125.06,
- "generate_seconds": 58.3,
+ "file": "briefing.m4a?v=f551ef04f5",
+ "bytes": 621930,
+ "duration": 149.41,
+ "generate_seconds": 57.0,
  "cards": [
-  "63a22b3cf46b1066",
-  "8914a7e818718d3d",
-  "e855b228c703d312",
-  "4264492f5a5e3429",
-  "ae0cdca06f0d9c4f"
+  "233639d2b33d9972",
+  "47b743773d8d80f9",
+  "ad281c77e5636554",
+  "0faef63d896ca64b",
+  "6ab452fdcf2f39fe"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Wednesday, December 30. Here are the top five stories.",
+   "text": "AI News Flashcards, Thursday, December 31. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.02
+   "end": 5.47
   },
   {
    "story": 0,
-   "text": "Story one, from The Guardian AI. AI will bring 'magical' medical advances in 2027 but humans run risk of losing control, says expert.",
-   "start": 5.77,
-   "end": 16.29
+   "text": "Story one, from arXiv. AirDive: Selective Corrections for Frozen Robot Policies.",
+   "start": 6.22,
+   "end": 11.98
   },
   {
    "story": 0,
-   "text": "Mustafa Suleyman warns of a major AI loss-of-control incident by 2027, predicts cyber-attack surges, but also cites breakthrough AI medical diagnosis.",
-   "start": 16.59,
-   "end": 28.26
+   "text": "A new training-free protocol called AirDive identifies specific tasks where external corrections improve the performance of frozen robot policies, showing that selective intervention outperforms universal correction and significantly affects policy comparisons.",
+   "start": 12.28,
+   "end": 29.26
   },
   {
    "story": 1,
-   "text": "Story two, from The Verge AI. The year AI hacked it all.",
-   "start": 29.01,
-   "end": 32.61
+   "text": "Story two, from arXiv. SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models.",
+   "start": 30.01,
+   "end": 37.86
   },
   {
    "story": 1,
-   "text": "2026 saw a wave of AI-driven security breaches across major labs, prompting external auditors to step in, but their ability to prevent future hacks remains limited.",
-   "start": 32.91,
-   "end": 44.92
+   "text": "Researchers propose SHSE, a training-free method for hierarchical world models that improves long-horizon task success by focusing intermediate planning on the next executable segment while maintaining high-level goal guidance, showing gains on visual navigation benchmarks.",
+   "start": 38.16,
+   "end": 56.47
   },
   {
    "story": 2,
-   "text": "Story three, from HF Trending Models. openbmb releases MiniCPM-o-5_5, an open any to any model trending on Hugging Face.",
-   "start": 45.67,
-   "end": 55.0
+   "text": "Story three, from arXiv. Study reveals evaluation biases in Few-View Gaussian Splatting using honest camera poses.",
+   "start": 57.22,
+   "end": 65.15
   },
   {
    "story": 2,
-   "text": "openbmb unveiled MiniCPM-o 5.5, the first native full-duplex omni-modal agent model (35B-A3B MoE) that can perceive video/audio, reason, speak and call tools in real time, with open-source weights and low-latency on-device inference.",
-   "start": 55.3,
-   "end": 74.22
+   "text": "A controlled study of 4,244 runs shows that standard evaluation protocols for few-view novel view synthesis hide performance costs by using camera poses estimated from test images.",
+   "start": 65.45,
+   "end": 79.49
+  },
+  {
+   "story": 2,
+   "text": "When using 'honest' poses derived only from training data, performance drops significantly, especially with feedforward estimators, highlighting the need for stricter reporting standards.",
+   "start": 79.79,
+   "end": 90.75
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Self-improving AI successfully performs spine interventions.",
-   "start": 74.97,
-   "end": 80.88
+   "text": "Story four, from arXiv. CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence.",
+   "start": 91.5,
+   "end": 98.33
   },
   {
    "story": 3,
-   "text": "An agentic AI system learns surgical strategies from public multimodal data, self-improves in physics-based simulation, and autonomously performs three needle-based spine procedures on ex-vivo human specimens with a 91% success rate, all without expert demonstrations or real-world training data.",
-   "start": 81.18,
-   "end": 102.13
+   "text": "Researchers introduced CanonSpan, a diagnostic protocol revealing that Unicode normalization differences cause silent errors in Named Entity Recognition (NER) and Question Answering systems, even when token offsets appear identical.",
+   "start": 98.63,
+   "end": 114.99
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Higher Order Quantum Boltzmann Machines.",
-   "start": 102.88,
-   "end": 106.82
+   "text": "Story five, from arXiv. Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation.",
+   "start": 115.74,
+   "end": 124.66
   },
   {
    "story": 4,
-   "text": "The paper introduces Higher-Order Quantum Boltzmann Machines (HOQBMs), showing that adding third-order interaction terms can improve learning efficiency and reduce qubit requirements compared to standard second-order QBMs.",
-   "start": 107.12,
-   "end": 120.65
+   "text": "Researchers identified a specific internal mechanism called the 'Turn-Start Reset' that causes LLMs to fail when generation is interrupted.",
+   "start": 124.96,
+   "end": 134.41
+  },
+  {
+   "story": 4,
+   "text": "By manipulating this reset vector in middle layers, they developed three modes (Bypass, Dampen, Amplify) to improve code generation and task switching performance.",
+   "start": 134.71,
+   "end": 144.99
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 121.4,
-   "end": 124.66
+   "start": 145.74,
+   "end": 149.01
   }
  ]
 }
