@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2026-12-31T02:56:49+00:00",
+   "collected": 247,
+   "after_fuzzy": 69,
+   "after_semantic": 66,
+   "fuzzy_removed": 178,
+   "semantic_removed": 3,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 40,
+   "points_checked": 177,
+   "points_dropped": 10,
+   "llm_calls": 41,
+   "llm_tokens": 55845,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 806,
+   "ml": true
+  },
+  {
    "time": "2026-12-30T21:33:46+00:00",
    "collected": 247,
    "after_fuzzy": 50,
@@ -1305,50 +1328,46 @@
    ],
    "seconds": 495,
    "ml": true
-  },
-  {
-   "time": "2026-12-06T23:24:54+00:00",
-   "collected": 294,
-   "after_fuzzy": 7,
-   "after_semantic": 6,
-   "fuzzy_removed": 287,
-   "semantic_removed": 1,
-   "summarized": 6,
-   "cards_added": 6,
-   "explored": 0,
-   "followups": 0,
-   "fulltext": 3,
-   "points_checked": 11,
-   "points_dropped": 1,
-   "llm_calls": 7,
-   "llm_tokens": 7750,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 83,
-   "ml": true
   }
  ],
- "updated": "2026-12-30T21:33:46+00:00",
+ "updated": "2026-12-31T02:56:49+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.76,
-   "baseline_majority": 0.64,
+   "accuracy": 0.73,
+   "baseline_majority": 0.535,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.76,
+   "accuracy": 0.775,
    "baseline_majority": 0.775,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.985
+   "within_1_star": 0.995
   }
  },
  "semantic_examples": [
+  {
+   "new": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "similarity": 0.816,
+   "source": "The Decoder"
+  },
+  {
+   "new": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "similarity": 0.829,
+   "source": "The Verge AI"
+  },
+  {
+   "new": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "matches": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "similarity": 0.831,
+   "source": "The Decoder"
+  },
   {
    "new": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
@@ -1402,36 +1421,18 @@
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
    "similarity": 0.889,
    "source": "The Decoder"
-  },
-  {
-   "new": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "matches": "Trump says he will not veto bill to toughen controls on AI chip exports",
-   "similarity": 0.879,
-   "source": "The Verge AI"
-  },
-  {
-   "new": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-   "matches": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "similarity": 0.819,
-   "source": "The Decoder"
-  },
-  {
-   "new": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "matches": "Trump says he will not veto bill to toughen controls on AI chip exports",
-   "similarity": 0.879,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.761,
-  "importance_exact": 0.761,
+  "category": 0.77,
+  "importance_exact": 0.771,
   "importance_within_1": 0.973
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.126,
-  "mean_score": 0.131,
+  "hype_share": 0.124,
+  "mean_score": 0.128,
   "by_source": [
    {
     "source": "Google AI",
@@ -1447,9 +1448,15 @@
    },
    {
     "source": "Wired AI",
-    "cards": 22,
-    "mean": 0.784,
-    "hype_share": 0.818
+    "cards": 21,
+    "mean": 0.774,
+    "hype_share": 0.81
+   },
+   {
+    "source": "The Verge AI",
+    "cards": 32,
+    "mean": 0.376,
+    "hype_share": 0.375
    },
    {
     "source": "MIT Technology Review AI",
@@ -1458,51 +1465,45 @@
     "hype_share": 0.4
    },
    {
-    "source": "The Verge AI",
-    "cards": 34,
-    "mean": 0.362,
-    "hype_share": 0.353
-   },
-   {
     "source": "Ars Technica AI",
     "cards": 9,
     "mean": 0.336,
     "hype_share": 0.333
    },
    {
-    "source": "The Guardian AI",
-    "cards": 92,
+    "source": "The Decoder",
+    "cards": 78,
     "mean": 0.266,
-    "hype_share": 0.261
+    "hype_share": 0.269
    },
    {
-    "source": "The Decoder",
-    "cards": 82,
-    "mean": 0.253,
-    "hype_share": 0.256
+    "source": "The Guardian AI",
+    "cards": 89,
+    "mean": 0.264,
+    "hype_share": 0.258
    },
    {
     "source": "TechCrunch AI",
-    "cards": 46,
-    "mean": 0.248,
-    "hype_share": 0.239
+    "cards": 44,
+    "mean": 0.259,
+    "hype_share": 0.25
    },
    {
     "source": "Hacker News",
-    "cards": 78,
-    "mean": 0.197,
-    "hype_share": 0.192
+    "cards": 77,
+    "mean": 0.188,
+    "hype_share": 0.182
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 26,
+    "cards": 27,
     "mean": 0.077,
-    "hype_share": 0.077
+    "hype_share": 0.074
    },
    {
     "source": "HF Daily Papers",
-    "cards": 283,
-    "mean": 0.045,
+    "cards": 287,
+    "mean": 0.044,
     "hype_share": 0.035
    },
    {
@@ -1513,9 +1514,9 @@
    },
    {
     "source": "arXiv",
-    "cards": 290,
-    "mean": 0.016,
-    "hype_share": 0.01
+    "cards": 298,
+    "mean": 0.017,
+    "hype_share": 0.013
    },
    {
     "source": "OpenAI",
@@ -1556,9 +1557,9 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.131,
-   "mean_headline": 0.129,
-   "llm_calmer": 0.162
+   "mean_title": 0.128,
+   "mean_headline": 0.126,
+   "llm_calmer": 0.164
   }
  }
 }
