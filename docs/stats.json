@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2027-01-01T17:34:36+00:00",
+   "collected": 224,
+   "after_fuzzy": 56,
+   "after_semantic": 54,
+   "fuzzy_removed": 168,
+   "semantic_removed": 2,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 38,
+   "points_checked": 157,
+   "points_dropped": 15,
+   "llm_calls": 41,
+   "llm_tokens": 56886,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 543,
+   "ml": true
+  },
+  {
    "time": "2027-01-01T08:31:04+00:00",
    "collected": 229,
    "after_fuzzy": 74,
@@ -1312,43 +1335,21 @@
    ],
    "seconds": 493,
    "ml": true
-  },
-  {
-   "time": "2026-12-09T05:55:10+00:00",
-   "collected": 332,
-   "after_fuzzy": 154,
-   "after_semantic": 150,
-   "fuzzy_removed": 178,
-   "semantic_removed": 4,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 1,
-   "fulltext": 28,
-   "points_checked": 120,
-   "points_dropped": 9,
-   "llm_calls": 41,
-   "llm_tokens": 54826,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 498,
-   "ml": true
   }
  ],
- "updated": "2027-01-01T08:31:04+00:00",
+ "updated": "2027-01-01T17:34:36+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.75,
-   "baseline_majority": 0.61,
+   "accuracy": 0.785,
+   "baseline_majority": 0.575,
    "n_train": 800,
    "n_test": 200,
    "params": 50312
   },
   "importance": {
-   "accuracy": 0.805,
-   "baseline_majority": 0.8,
+   "accuracy": 0.81,
+   "baseline_majority": 0.81,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
@@ -1356,6 +1357,18 @@
   }
  },
  "semantic_examples": [
+  {
+   "new": "Black Box: The Chatbots | Life Raft | Episode 4",
+   "matches": "Black Box: The Chatbots – Life Raft Podcast Explores AI Chatbot Impact on Personal Crises",
+   "similarity": 0.812,
+   "source": "The Guardian AI"
+  },
+  {
+   "new": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "matches": "ChatGPT Desktop uploads local code despite disabled privacy controls",
+   "similarity": 0.807,
+   "source": "The Decoder"
+  },
   {
    "new": "Black Box: The Chatbots | Life Raft | Episode 4",
    "matches": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
@@ -1415,30 +1428,18 @@
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
    "similarity": 0.829,
    "source": "The Verge AI"
-  },
-  {
-   "new": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-   "matches": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-   "similarity": 0.871,
-   "source": "The Decoder"
-  },
-  {
-   "new": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "similarity": 0.816,
-   "source": "The Decoder"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.795,
-  "importance_exact": 0.799,
-  "importance_within_1": 0.979
+  "category": 0.798,
+  "importance_exact": 0.798,
+  "importance_within_1": 0.978
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.121,
-  "mean_score": 0.124,
+  "hype_share": 0.12,
+  "mean_score": 0.123,
   "by_source": [
    {
     "source": "Google AI",
@@ -1454,9 +1455,15 @@
    },
    {
     "source": "Wired AI",
-    "cards": 19,
-    "mean": 0.792,
-    "hype_share": 0.842
+    "cards": 17,
+    "mean": 0.796,
+    "hype_share": 0.824
+   },
+   {
+    "source": "Ars Technica AI",
+    "cards": 6,
+    "mean": 0.46,
+    "hype_share": 0.5
    },
    {
     "source": "MIT Technology Review AI",
@@ -1466,15 +1473,9 @@
    },
    {
     "source": "The Verge AI",
-    "cards": 27,
-    "mean": 0.374,
-    "hype_share": 0.37
-   },
-   {
-    "source": "Ars Technica AI",
-    "cards": 6,
-    "mean": 0.328,
-    "hype_share": 0.333
+    "cards": 28,
+    "mean": 0.391,
+    "hype_share": 0.393
    },
    {
     "source": "TechCrunch AI",
@@ -1483,16 +1484,10 @@
     "hype_share": 0.3
    },
    {
-    "source": "The Guardian AI",
-    "cards": 86,
-    "mean": 0.284,
-    "hype_share": 0.279
-   },
-   {
     "source": "The Decoder",
-    "cards": 70,
-    "mean": 0.282,
-    "hype_share": 0.286
+    "cards": 68,
+    "mean": 0.289,
+    "hype_share": 0.294
    },
    {
     "source": "IEEE Spectrum AI",
@@ -1501,28 +1496,34 @@
     "hype_share": 0.25
    },
    {
+    "source": "The Guardian AI",
+    "cards": 91,
+    "mean": 0.271,
+    "hype_share": 0.264
+   },
+   {
     "source": "Hacker News",
-    "cards": 71,
-    "mean": 0.151,
-    "hype_share": 0.141
+    "cards": 69,
+    "mean": 0.155,
+    "hype_share": 0.145
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 24,
-    "mean": 0.086,
-    "hype_share": 0.083
+    "cards": 22,
+    "mean": 0.094,
+    "hype_share": 0.091
    },
    {
     "source": "HF Daily Papers",
-    "cards": 297,
-    "mean": 0.058,
-    "hype_share": 0.051
+    "cards": 289,
+    "mean": 0.054,
+    "hype_share": 0.048
    },
    {
     "source": "arXiv",
-    "cards": 340,
-    "mean": 0.018,
-    "hype_share": 0.015
+    "cards": 351,
+    "mean": 0.017,
+    "hype_share": 0.014
    },
    {
     "source": "OpenAI",
@@ -1547,19 +1548,13 @@
     "cards": 1,
     "mean": 0.0,
     "hype_share": 0.0
-   },
-   {
-    "source": "Google DeepMind",
-    "cards": 1,
-    "mean": 0.0,
-    "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.124,
-   "mean_headline": 0.126,
-   "llm_calmer": 0.177
+   "mean_title": 0.123,
+   "mean_headline": 0.125,
+   "llm_calmer": 0.173
   }
  }
 }
