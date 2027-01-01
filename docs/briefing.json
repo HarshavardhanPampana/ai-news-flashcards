@@ -1,19 +1,19 @@
 {
- "key": "62b5bce8e4dd",
- "made": "2027-01-01T00:47:40+00:00",
- "latest_added": "2027-01-01T00:46:36.792393+00:00",
+ "key": "794fe83eb1e7",
+ "made": "2027-01-01T08:32:32+00:00",
+ "latest_added": "2027-01-01T08:30:41.101290+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=242991eb51",
- "bytes": 551054,
- "duration": 133.0,
- "generate_seconds": 26.8,
+ "file": "briefing.m4a?v=036482bf25",
+ "bytes": 567724,
+ "duration": 136.43,
+ "generate_seconds": 62.6,
  "cards": [
-  "81887a42ba4faa7f",
-  "69c95532c8302553",
-  "0817ab43d1972b1f",
-  "dc725f339996db77",
-  "921d07bdf7f8ee63"
+  "4eabcf33e1557f9b",
+  "f8a3bf4fcd8581b0",
+  "23c3d6ccc8160ff5",
+  "52c947640e4ff776",
+  "362fe49642e2da4e"
  ],
  "segments": [
   {
@@ -24,75 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from arXiv. Hierarchical Sorting under Parameter Uncertainty Applied to Freedom and Prosperity Indexes.",
+   "text": "Story one, from IEEE Spectrum AI. The Top 5 AI Stories of 2026.",
    "start": 5.9,
-   "end": 13.71
+   "end": 12.32
   },
   {
    "story": 0,
-   "text": "Researchers used a combination of MCHP, ELECTRE TRI-B, and SMAA-TRI to evaluate how robust country classifications are when parameters vary, finding that weight uncertainty significantly affects robustness while threshold changes have less impact.",
-   "start": 14.01,
-   "end": 31.12
+   "text": "IEEE Spectrum's 2026 roundup highlights how AI is reshaping technical work and raising safety concerns, from AI-generated scientific papers and proofs to debates over superintelligence and jailbreaking.",
+   "start": 12.62,
+   "end": 27.98
   },
   {
    "story": 1,
-   "text": "Story two, from arXiv. Switch Router Loss Can Drop Below One, Challenging Assumptions on Expert Utilization.",
-   "start": 31.87,
-   "end": 39.31
+   "text": "Story two, from arXiv. To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents.",
+   "start": 28.73,
+   "end": 35.39
   },
   {
    "story": 1,
-   "text": "Researchers proved that the Switch auxiliary loss, used to balance expert usage in mixture-of-experts models, can achieve values below the expected minimum of one.",
-   "start": 39.61,
-   "end": 50.11
-  },
-  {
-   "story": 1,
-   "text": "This occurs when only about half the experts are active, leaving the rest unused, and contradicts the belief that uniform routing minimizes the loss.",
-   "start": 50.41,
-   "end": 59.5
+   "text": "A new paper formalizes the decision-making process for LLM agents regarding when to wait for human feedback versus committing to an action, identifying key factors like reply invariance and scoring granularity that determine the utility of waiting.",
+   "start": 35.69,
+   "end": 52.2
   },
   {
    "story": 2,
-   "text": "Story three, from arXiv. Cross-Layer Cooperative Intelligence Proposed for Next-Gen Assistive Robots.",
-   "start": 60.25,
-   "end": 67.16
+   "text": "Story three, from arXiv. DuaCE: A Training-Free Method for Visual Compression in Multimodal Embeddings.",
+   "start": 52.95,
+   "end": 60.07
   },
   {
    "story": 2,
-   "text": "Researchers introduce CLCI, a knowledge-centric architecture that unifies perception, planning, control, safety, and learning in assistive robots, aiming for safer, adaptive human-robot cooperation.",
-   "start": 67.46,
-   "end": 81.28
+   "text": "Researchers propose DuaCE, a training-free method that reduces the computational cost of multimodal embedding models by compressing visual inputs through adaptive resolution and feature-based token selection, maintaining accuracy across various tasks.",
+   "start": 60.37,
+   "end": 77.46
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Depth Bounds for 1-Lipschitz Neural Networks.",
-   "start": 82.03,
-   "end": 86.6
+   "text": "Story four, from arXiv. Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving.",
+   "start": 78.21,
+   "end": 87.17
   },
   {
    "story": 3,
-   "text": "Researchers establish lower bounds on the depth required for spectral-norm-constrained neural networks to certify small radii around inputs, showing that for many activation functions depth must grow at least inversely with the desired error.",
-   "start": 86.9,
-   "end": 102.62
+   "text": "Tangra is a new serving system for Mixture-of-Experts (MoE) models that uses adaptive, bidirectional activation compression to reduce latency and increase throughput by dynamically selecting precision levels for data moving between attention and feed-forward network components.",
+   "start": 87.47,
+   "end": 105.52
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Sublinear Regret Achieved for Online Distributionally Robust Average-Reward MDPs.",
-   "start": 103.37,
-   "end": 111.24
+   "text": "Story five, from arXiv. PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments.",
+   "start": 106.27,
+   "end": 114.31
   },
   {
    "story": 4,
-   "text": "Researchers present an online algorithm that guarantees sublinear regret for distributionally robust reinforcement learning in finite MDPs under an average-reward criterion, using episodic optimism and KL-rectangular ambiguity sets.",
-   "start": 111.54,
-   "end": 128.59
+   "text": "A new executable benchmark, PersonalOSWorld, evaluates AI agents' ability to act as persistent personal stewards in real computer environments with long-term history, revealing that even top models struggle with safety and multi-session consistency.",
+   "start": 114.61,
+   "end": 132.02
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 129.34,
-   "end": 132.6
+   "start": 132.77,
+   "end": 136.03
   }
  ]
 }
