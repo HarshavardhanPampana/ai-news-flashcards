@@ -1,92 +1,98 @@
 {
- "key": "305163c46891",
- "made": "2026-12-31T18:56:23+00:00",
- "latest_added": "2026-12-31T18:55:15.393926+00:00",
+ "key": "62b5bce8e4dd",
+ "made": "2027-01-01T00:47:40+00:00",
+ "latest_added": "2027-01-01T00:46:36.792393+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=1ac3dbf2c8",
- "bytes": 514530,
- "duration": 124.3,
- "generate_seconds": 25.9,
+ "file": "briefing.m4a?v=242991eb51",
+ "bytes": 551054,
+ "duration": 133.0,
+ "generate_seconds": 26.8,
  "cards": [
-  "c6effd7a310eec97",
-  "4443a102516a7f0b",
-  "e1b61e887c84ac2f",
-  "eafd431195c8d606",
-  "5bb44e90380c54a5"
+  "81887a42ba4faa7f",
+  "69c95532c8302553",
+  "0817ab43d1972b1f",
+  "dc725f339996db77",
+  "921d07bdf7f8ee63"
  ],
  "segments": [
   {
    "story": -1,
-   "text": "AI News Flashcards, Thursday, December 31. Here are the top five stories.",
+   "text": "AI News Flashcards, Friday, January 1. Here are the top five stories.",
    "start": 0.2,
-   "end": 5.47
+   "end": 5.15
   },
   {
    "story": 0,
-   "text": "Story one, from The Verge AI. 2026's biggest power play.",
-   "start": 6.22,
-   "end": 11.1
+   "text": "Story one, from arXiv. Hierarchical Sorting under Parameter Uncertainty Applied to Freedom and Prosperity Indexes.",
+   "start": 5.9,
+   "end": 13.71
   },
   {
    "story": 0,
-   "text": "Tech giants are driving massive new energy projects, including dozens of gas plants and nuclear upgrades, to power AI data centers that could consume quadruple New Orleans' electricity demand.",
-   "start": 11.4,
-   "end": 23.99
+   "text": "Researchers used a combination of MCHP, ELECTRE TRI-B, and SMAA-TRI to evaluate how robust country classifications are when parameters vary, finding that weight uncertainty significantly affects robustness while threshold changes have less impact.",
+   "start": 14.01,
+   "end": 31.12
   },
   {
    "story": 1,
-   "text": "Story two, from The Guardian AI. Google treated consent as a 'speed bump' in the AI race, a $1bn miscalculation.",
-   "start": 24.74,
-   "end": 33.21
+   "text": "Story two, from arXiv. Switch Router Loss Can Drop Below One, Challenging Assumptions on Expert Utilization.",
+   "start": 31.87,
+   "end": 39.31
   },
   {
    "story": 1,
-   "text": "Google fast-tracked a child-focused version of its Gemini AI assistant, bypassing parental consent and violating COPPA, leading to an FTC complaint and a costly settlement.",
-   "start": 33.51,
-   "end": 45.09
+   "text": "Researchers proved that the Switch auxiliary loss, used to balance expert usage in mixture-of-experts models, can achieve values below the expected minimum of one.",
+   "start": 39.61,
+   "end": 50.11
+  },
+  {
+   "story": 1,
+   "text": "This occurs when only about half the experts are active, leaving the rest unused, and contradicts the belief that uniform routing minimizes the loss.",
+   "start": 50.41,
+   "end": 59.5
   },
   {
    "story": 2,
-   "text": "Story three, from The Decoder. Washington's latest encryption warning names the algorithms companies should replace first.",
-   "start": 45.84,
-   "end": 53.5
+   "text": "Story three, from arXiv. Cross-Layer Cooperative Intelligence Proposed for Next-Gen Assistive Robots.",
+   "start": 60.25,
+   "end": 67.16
   },
   {
    "story": 2,
-   "text": "US intelligence and cybersecurity agencies warned that several public-key algorithms, especially those based on elliptic curves, are vulnerable to new mathematical attacks and urged an accelerated move to post-quantum cryptography.",
-   "start": 53.8,
-   "end": 69.1
+   "text": "Researchers introduce CLCI, a knowledge-centric architecture that unifies perception, planning, control, safety, and learning in assistive robots, aiming for safer, adaptive human-robot cooperation.",
+   "start": 67.46,
+   "end": 81.28
   },
   {
    "story": 3,
-   "text": "Story four, from arXiv. Quantile Transformer Introduced for Efficient Learning with Empirical Measures.",
-   "start": 69.85,
-   "end": 76.12
+   "text": "Story four, from arXiv. Depth Bounds for 1-Lipschitz Neural Networks.",
+   "start": 82.03,
+   "end": 86.6
   },
   {
    "story": 3,
-   "text": "Researchers unveil the Quantile Transformer, a lightweight transformer architecture that learns from empirical measures with proven universal approximation guarantees, reducing computational costs compared to traditional all-to-all or optimal transport methods.",
-   "start": 76.42,
-   "end": 93.47
+   "text": "Researchers establish lower bounds on the depth required for spectral-norm-constrained neural networks to certify small radii around inputs, showing that for many activation functions depth must grow at least inversely with the desired error.",
+   "start": 86.9,
+   "end": 102.62
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. Compression Techniques for 3D Gaussian Splatting in 5G/B5G Immersive Streaming.",
-   "start": 94.22,
-   "end": 102.81
+   "text": "Story five, from arXiv. Sublinear Regret Achieved for Online Distributionally Robust Average-Reward MDPs.",
+   "start": 103.37,
+   "end": 111.24
   },
   {
    "story": 4,
-   "text": "Researchers evaluate how different compression and delivery formats affect real-time 3D scene streaming over 5G/B5G networks, finding that compact model-level representations significantly reduce bandwidth usage and playback interruptions.",
-   "start": 103.11,
-   "end": 119.88
+   "text": "Researchers present an online algorithm that guarantees sublinear regret for distributionally robust reinforcement learning in finite MDPs under an average-reward criterion, using episodic optimism and KL-rectangular ambiguity sets.",
+   "start": 111.54,
+   "end": 128.59
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 120.63,
-   "end": 123.9
+   "start": 129.34,
+   "end": 132.6
   }
  ]
 }
