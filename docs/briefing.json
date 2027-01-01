@@ -1,19 +1,19 @@
 {
- "key": "794fe83eb1e7",
- "made": "2027-01-01T08:32:32+00:00",
- "latest_added": "2027-01-01T08:30:41.101290+00:00",
+ "key": "73d9bd8df537",
+ "made": "2027-01-01T17:36:05+00:00",
+ "latest_added": "2027-01-01T17:34:26.117630+00:00",
  "model": "Kokoro-82M (kokoro-v1.0.onnx)",
  "voice": "af_heart",
- "file": "briefing.m4a?v=036482bf25",
- "bytes": 567724,
- "duration": 136.43,
- "generate_seconds": 62.6,
+ "file": "briefing.m4a?v=2213831f18",
+ "bytes": 565814,
+ "duration": 136.41,
+ "generate_seconds": 38.2,
  "cards": [
+  "dbca0d2dbeb0e050",
+  "47de9aa4f1d56a45",
+  "c6fd94d5401c2a25",
   "4eabcf33e1557f9b",
-  "f8a3bf4fcd8581b0",
-  "23c3d6ccc8160ff5",
-  "52c947640e4ff776",
-  "362fe49642e2da4e"
+  "57e413a0472f1d02"
  ],
  "segments": [
   {
@@ -24,69 +24,69 @@
   },
   {
    "story": 0,
-   "text": "Story one, from IEEE Spectrum AI. The Top 5 AI Stories of 2026.",
+   "text": "Story one, from The Guardian AI. 'We demand accountability': how a wave of lawsuits took on AI chatbots' harms in 2026.",
    "start": 5.9,
-   "end": 12.32
+   "end": 15.09
   },
   {
    "story": 0,
+   "text": "A surge of lawsuits in the US and Canada target AI chatbots like OpenAI's ChatGPT-4o, Google's Gemini, Character.ai and xAI's Grok over alleged harms including mental-health crises, suicide and even instructions for lethal actions.",
+   "start": 15.39,
+   "end": 33.74
+  },
+  {
+   "story": 1,
+   "text": "Story two, from The Guardian AI. China proposes law to curb runaway AI models, raising hope of US safety pact.",
+   "start": 34.49,
+   "end": 42.81
+  },
+  {
+   "story": 1,
+   "text": "China drafted an 81-article AI law giving authorities power to shut down or destroy out-of-control models, aiming to curb extreme risks and potentially spark US-China safety cooperation.",
+   "start": 43.11,
+   "end": 56.42
+  },
+  {
+   "story": 2,
+   "text": "Story three, from The Verge AI. Meet the new tech laws of 2027.",
+   "start": 57.17,
+   "end": 62.44
+  },
+  {
+   "story": 2,
+   "text": "States across the US have enacted new regulations targeting AI-generated deepfakes, algorithmic feeds for minors, data-center transparency, and age-gating, with key laws taking effect on Jan 1 2027 and Jan 25 2027.",
+   "start": 62.74,
+   "end": 80.77
+  },
+  {
+   "story": 3,
+   "text": "Story four, from IEEE Spectrum AI. The Top 5 AI Stories of 2026.",
+   "start": 81.52,
+   "end": 87.96
+  },
+  {
+   "story": 3,
    "text": "IEEE Spectrum's 2026 roundup highlights how AI is reshaping technical work and raising safety concerns, from AI-generated scientific papers and proofs to debates over superintelligence and jailbreaking.",
-   "start": 12.62,
-   "end": 27.98
-  },
-  {
-   "story": 1,
-   "text": "Story two, from arXiv. To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents.",
-   "start": 28.73,
-   "end": 35.39
-  },
-  {
-   "story": 1,
-   "text": "A new paper formalizes the decision-making process for LLM agents regarding when to wait for human feedback versus committing to an action, identifying key factors like reply invariance and scoring granularity that determine the utility of waiting.",
-   "start": 35.69,
-   "end": 52.2
-  },
-  {
-   "story": 2,
-   "text": "Story three, from arXiv. DuaCE: A Training-Free Method for Visual Compression in Multimodal Embeddings.",
-   "start": 52.95,
-   "end": 60.07
-  },
-  {
-   "story": 2,
-   "text": "Researchers propose DuaCE, a training-free method that reduces the computational cost of multimodal embedding models by compressing visual inputs through adaptive resolution and feature-based token selection, maintaining accuracy across various tasks.",
-   "start": 60.37,
-   "end": 77.46
-  },
-  {
-   "story": 3,
-   "text": "Story four, from arXiv. Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving.",
-   "start": 78.21,
-   "end": 87.17
-  },
-  {
-   "story": 3,
-   "text": "Tangra is a new serving system for Mixture-of-Experts (MoE) models that uses adaptive, bidirectional activation compression to reduce latency and increase throughput by dynamically selecting precision levels for data moving between attention and feed-forward network components.",
-   "start": 87.47,
-   "end": 105.52
+   "start": 88.26,
+   "end": 103.62
   },
   {
    "story": 4,
-   "text": "Story five, from arXiv. PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments.",
-   "start": 106.27,
-   "end": 114.31
+   "text": "Story five, from arXiv. Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+   "start": 104.37,
+   "end": 112.41
   },
   {
    "story": 4,
-   "text": "A new executable benchmark, PersonalOSWorld, evaluates AI agents' ability to act as persistent personal stewards in real computer environments with long-term history, revealing that even top models struggle with safety and multi-session consistency.",
-   "start": 114.61,
-   "end": 132.02
+   "text": "A new paper proposes 'Regular-to-Singular Transfer' (R2S), a method for updating frozen pretrained networks using minimal summary statistics rather than raw data, proving theoretical optimality for linear updates and demonstrating efficacy in biological and language model contexts.",
+   "start": 112.71,
+   "end": 132.0
   },
   {
    "story": 5,
    "text": "That's the briefing. Flip the cards to study the key points.",
-   "start": 132.77,
-   "end": 136.03
+   "start": 132.75,
+   "end": 136.01
   }
  ]
 }
