@@ -1,6 +1,29 @@
 {
  "runs": [
   {
+   "time": "2027-01-01T08:31:04+00:00",
+   "collected": 229,
+   "after_fuzzy": 74,
+   "after_semantic": 73,
+   "fuzzy_removed": 155,
+   "semantic_removed": 1,
+   "summarized": 40,
+   "cards_added": 40,
+   "explored": 4,
+   "followups": 0,
+   "fulltext": 40,
+   "points_checked": 175,
+   "points_dropped": 10,
+   "llm_calls": 41,
+   "llm_tokens": 56716,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+   ],
+   "seconds": 661,
+   "ml": true
+  },
+  {
    "time": "2027-01-01T00:46:48+00:00",
    "collected": 232,
    "after_fuzzy": 53,
@@ -1311,50 +1334,34 @@
    ],
    "seconds": 498,
    "ml": true
-  },
-  {
-   "time": "2026-12-08T20:36:15+00:00",
-   "collected": 329,
-   "after_fuzzy": 161,
-   "after_semantic": 157,
-   "fuzzy_removed": 168,
-   "semantic_removed": 4,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 2,
-   "fulltext": 27,
-   "points_checked": 112,
-   "points_dropped": 17,
-   "llm_calls": 41,
-   "llm_tokens": 51733,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 499,
-   "ml": true
   }
  ],
- "updated": "2027-01-01T00:46:48+00:00",
+ "updated": "2027-01-01T08:31:04+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.755,
-   "baseline_majority": 0.57,
+   "accuracy": 0.75,
+   "baseline_majority": 0.61,
    "n_train": 800,
    "n_test": 200,
-   "params": 50441
+   "params": 50312
   },
   "importance": {
-   "accuracy": 0.8,
-   "baseline_majority": 0.785,
+   "accuracy": 0.805,
+   "baseline_majority": 0.8,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.995
+   "within_1_star": 0.99
   }
  },
  "semantic_examples": [
+  {
+   "new": "Black Box: The Chatbots | Life Raft | Episode 4",
+   "matches": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+   "similarity": 0.878,
+   "source": "The Guardian AI"
+  },
   {
    "new": "Black Box: The Chatbots | Life Raft | Episode 4",
    "matches": "Black Box: The Chatbots – Life Raft Podcast Explores AI Chatbot Impact on Personal Crises",
@@ -1420,28 +1427,22 @@
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
    "similarity": 0.816,
    "source": "The Decoder"
-  },
-  {
-   "new": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "similarity": 0.829,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.782,
-  "importance_exact": 0.789,
-  "importance_within_1": 0.976
+  "category": 0.795,
+  "importance_exact": 0.799,
+  "importance_within_1": 0.979
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.123,
-  "mean_score": 0.126,
+  "hype_share": 0.121,
+  "mean_score": 0.124,
   "by_source": [
    {
     "source": "Google AI",
-    "cards": 4,
+    "cards": 3,
     "mean": 0.998,
     "hype_share": 1.0
    },
@@ -1453,75 +1454,75 @@
    },
    {
     "source": "Wired AI",
-    "cards": 20,
-    "mean": 0.763,
-    "hype_share": 0.8
+    "cards": 19,
+    "mean": 0.792,
+    "hype_share": 0.842
    },
    {
     "source": "MIT Technology Review AI",
-    "cards": 5,
-    "mean": 0.366,
-    "hype_share": 0.4
+    "cards": 4,
+    "mean": 0.457,
+    "hype_share": 0.5
    },
    {
     "source": "The Verge AI",
-    "cards": 28,
-    "mean": 0.361,
-    "hype_share": 0.357
-   },
-   {
-    "source": "The Guardian AI",
-    "cards": 87,
-    "mean": 0.279,
-    "hype_share": 0.276
-   },
-   {
-    "source": "The Decoder",
-    "cards": 71,
-    "mean": 0.278,
-    "hype_share": 0.282
-   },
-   {
-    "source": "TechCrunch AI",
-    "cards": 34,
-    "mean": 0.272,
-    "hype_share": 0.265
+    "cards": 27,
+    "mean": 0.374,
+    "hype_share": 0.37
    },
    {
     "source": "Ars Technica AI",
-    "cards": 8,
-    "mean": 0.256,
-    "hype_share": 0.25
+    "cards": 6,
+    "mean": 0.328,
+    "hype_share": 0.333
+   },
+   {
+    "source": "TechCrunch AI",
+    "cards": 30,
+    "mean": 0.308,
+    "hype_share": 0.3
+   },
+   {
+    "source": "The Guardian AI",
+    "cards": 86,
+    "mean": 0.284,
+    "hype_share": 0.279
+   },
+   {
+    "source": "The Decoder",
+    "cards": 70,
+    "mean": 0.282,
+    "hype_share": 0.286
    },
    {
     "source": "IEEE Spectrum AI",
-    "cards": 7,
-    "mean": 0.178,
-    "hype_share": 0.143
+    "cards": 8,
+    "mean": 0.28,
+    "hype_share": 0.25
    },
    {
     "source": "Hacker News",
-    "cards": 73,
-    "mean": 0.17,
-    "hype_share": 0.164
+    "cards": 71,
+    "mean": 0.151,
+    "hype_share": 0.141
    },
    {
     "source": "AWS Machine Learning",
-    "cards": 28,
-    "mean": 0.074,
-    "hype_share": 0.071
+    "cards": 24,
+    "mean": 0.086,
+    "hype_share": 0.083
    },
    {
     "source": "HF Daily Papers",
-    "cards": 298,
+    "cards": 297,
     "mean": 0.058,
-    "hype_share": 0.05
+    "hype_share": 0.051
    },
    {
     "source": "arXiv",
-    "cards": 321,
+    "cards": 340,
     "mean": 0.018,
-    "hype_share": 0.016
+    "hype_share": 0.015
    },
    {
     "source": "OpenAI",
@@ -1552,19 +1553,13 @@
     "cards": 1,
     "mean": 0.0,
     "hype_share": 0.0
-   },
-   {
-    "source": "BAIR Blog",
-    "cards": 1,
-    "mean": 0.0,
-    "hype_share": 0.0
    }
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.126,
-   "mean_headline": 0.124,
-   "llm_calmer": 0.181
+   "mean_title": 0.124,
+   "mean_headline": 0.126,
+   "llm_calmer": 0.177
   }
  }
 }
