@@ -1,6 +1,28 @@
 {
  "runs": [
   {
+   "time": "2027-01-02T06:16:11+00:00",
+   "collected": 213,
+   "after_fuzzy": 6,
+   "after_semantic": 5,
+   "fuzzy_removed": 207,
+   "semantic_removed": 1,
+   "summarized": 5,
+   "cards_added": 5,
+   "explored": 0,
+   "followups": 0,
+   "fulltext": 5,
+   "points_checked": 18,
+   "points_dropped": 1,
+   "llm_calls": 5,
+   "llm_tokens": 7745,
+   "models": [
+    "openai/gpt-oss-120b"
+   ],
+   "seconds": 65,
+   "ml": true
+  },
+  {
    "time": "2027-01-01T23:43:50+00:00",
    "collected": 204,
    "after_fuzzy": 24,
@@ -1313,50 +1335,34 @@
    ],
    "seconds": 498,
    "ml": true
-  },
-  {
-   "time": "2026-12-10T09:46:50+00:00",
-   "collected": 338,
-   "after_fuzzy": 164,
-   "after_semantic": 161,
-   "fuzzy_removed": 174,
-   "semantic_removed": 3,
-   "summarized": 40,
-   "cards_added": 40,
-   "explored": 4,
-   "followups": 1,
-   "fulltext": 26,
-   "points_checked": 114,
-   "points_dropped": 8,
-   "llm_calls": 41,
-   "llm_tokens": 53697,
-   "models": [
-    "openai/gpt-oss-120b"
-   ],
-   "seconds": 494,
-   "ml": true
   }
  ],
- "updated": "2027-01-01T23:43:50+00:00",
+ "updated": "2027-01-02T06:16:11+00:00",
  "cards": 1000,
  "mlp": {
   "category": {
-   "accuracy": 0.825,
-   "baseline_majority": 0.605,
+   "accuracy": 0.795,
+   "baseline_majority": 0.685,
    "n_train": 800,
    "n_test": 200,
    "params": 50441
   },
   "importance": {
-   "accuracy": 0.82,
+   "accuracy": 0.805,
    "baseline_majority": 0.805,
    "n_train": 800,
    "n_test": 200,
    "params": 49796,
-   "within_1_star": 0.975
+   "within_1_star": 0.985
   }
  },
  "semantic_examples": [
+  {
+   "new": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "matches": "ChatGPT Desktop uploads local code despite disabled privacy controls",
+   "similarity": 0.807,
+   "source": "The Decoder"
+  },
   {
    "new": "Black Box: The Chatbots | Life Raft | Episode 4",
    "matches": "Black Box: The Chatbots – Life Raft Podcast Explores AI Chatbot Impact on Personal Crises",
@@ -1422,24 +1428,18 @@
    "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
    "similarity": 0.816,
    "source": "The Decoder"
-  },
-  {
-   "new": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "matches": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "similarity": 0.829,
-   "source": "The Verge AI"
   }
  ],
  "agreement": {
   "cards": 1000,
-  "category": 0.804,
-  "importance_exact": 0.8,
+  "category": 0.802,
+  "importance_exact": 0.797,
   "importance_within_1": 0.978
  },
  "hype": {
   "cards": 1000,
-  "hype_share": 0.116,
-  "mean_score": 0.12,
+  "hype_share": 0.119,
+  "mean_score": 0.122,
   "by_source": [
    {
     "source": "Google AI",
@@ -1484,6 +1484,12 @@
     "hype_share": 0.333
    },
    {
+    "source": "The Guardian AI",
+    "cards": 89,
+    "mean": 0.299,
+    "hype_share": 0.292
+   },
+   {
     "source": "IEEE Spectrum AI",
     "cards": 7,
     "mean": 0.295,
@@ -1496,16 +1502,10 @@
     "hype_share": 0.281
    },
    {
-    "source": "The Guardian AI",
-    "cards": 86,
-    "mean": 0.275,
-    "hype_share": 0.267
-   },
-   {
     "source": "Hacker News",
-    "cards": 70,
-    "mean": 0.152,
-    "hype_share": 0.143
+    "cards": 71,
+    "mean": 0.15,
+    "hype_share": 0.141
    },
    {
     "source": "AWS Machine Learning",
@@ -1515,13 +1515,13 @@
    },
    {
     "source": "HF Daily Papers",
-    "cards": 292,
-    "mean": 0.053,
+    "cards": 291,
+    "mean": 0.054,
     "hype_share": 0.048
    },
    {
     "source": "arXiv",
-    "cards": 362,
+    "cards": 359,
     "mean": 0.017,
     "hype_share": 0.014
    },
@@ -1552,8 +1552,8 @@
   ],
   "title_vs_headline": {
    "cards": 1000,
-   "mean_title": 0.12,
-   "mean_headline": 0.121,
+   "mean_title": 0.122,
+   "mean_headline": 0.124,
    "llm_calmer": 0.167
   }
  }
